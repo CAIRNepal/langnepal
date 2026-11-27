@@ -1,4 +1,4 @@
-/* Lanepal — client app. Vanilla JS, hash routing. All upstream text is escaped before rendering. */
+/* LangNepal — client app. Vanilla JS, hash routing. All upstream text is escaped before rendering. */
 (() => {
   'use strict';
   const CFG = window.LANEPAL || { repo: 'OWNER/lanepal' };
@@ -120,7 +120,7 @@
         <line x1="${barX + (barW * S.langs.length) / nationalTotal}" x2="${barX + (barW * S.langs.length) / nationalTotal}" y1="${cy - 13}" y2="${cy + 7}" stroke="${mu}" stroke-dasharray="2 2"/>
         <text x="${barX}" y="${cy + 21}" font-size="12" fill="${ink}"><tspan font-weight="700">${t.langs}</tspan> of ${nationalTotal} languages · ${fmt(t.resources)} resources</text>`;
     });
-    g += `<text x="${barX + (barW * S.langs.length) / nationalTotal + 4}" y="${H - 22}" font-size="11" fill="${mu}">┆ ${S.langs.length} languages tracked by Lanepal</text>
+    g += `<text x="${barX + (barW * S.langs.length) / nationalTotal + 4}" y="${H - 22}" font-size="11" fill="${mu}">┆ ${S.langs.length} languages tracked by LangNepal</text>
       <text x="${W - 24}" y="${H - 6}" text-anchor="end" font-size="11" fill="${mu}">Dedicated = resources covering ≤10 languages, matched by task tag · snapshot ${esc(date(S.catalog.build.built_at))}</text></svg>`;
     return g;
   }
@@ -190,7 +190,7 @@
             <p class="publication-deck">Nepal is home to <b>${fmt(nationalTotal)} languages</b>. Explore the datasets, models and publications that shape language technology for them, and see which communities are missing.</p>
             <dl class="hero-facts">
               <div><dt>${fmt(nationalTotal)}</dt><dd>languages spoken in Nepal<small>${esc(nationalSource)}</small></dd></div>
-              <div><dt>${b.counts.languages}</dt><dd>tracked in the Lanepal registry</dd></div>
+              <div><dt>${b.counts.languages}</dt><dd>tracked in the LangNepal registry</dd></div>
               <div><dt>${b.counts.languages_with_focused_data}</dt><dd>have a dedicated dataset</dd></div>
               <div class="accent"><dt>${pct(b.counts.languages_with_focused_data, nationalTotal)}%</dt><dd>of Nepal’s languages covered by dedicated data</dd></div>
             </dl>
@@ -230,7 +230,7 @@
           <article><b>Heritage & identity</b><p>Every language holds stories, knowledge of land and medicine, songs and rituals found nowhere else. Many of Nepal's languages are endangered. Documenting them, with their communities, keeps that heritage alive and usable for future generations.</p></article>
         </div>
         <div class="spread" style="margin-top:26px"><h3 class="fig-title">What language data makes possible, and how much of Nepal it reaches today</h3>${exportBar([['tech-svg', 'SVG'], ['tech-png', 'PNG']])}</div>
-        <figure class="method-fig" id="techFig">${techSvg(nationalTotal)}<figcaption>Four kinds of language data (left) feed eight families of language technology (middle). Bars (right) show how many of Nepal's ${fmt(nationalTotal)} languages (2021 census) have at least one dedicated resource for that technology in this catalog. The dashed tick marks the ${S.langs.length} languages Lanepal currently tracks. Missing records are not proof that no resource exists.</figcaption></figure>
+        <figure class="method-fig" id="techFig">${techSvg(nationalTotal)}<figcaption>Four kinds of language data (left) feed eight families of language technology (middle). Bars (right) show how many of Nepal's ${fmt(nationalTotal)} languages (2021 census) have at least one dedicated resource for that technology in this catalog. The dashed tick marks the ${S.langs.length} languages LangNepal currently tracks. Missing records are not proof that no resource exists.</figcaption></figure>
       </section>
 
       <section class="chapter">
@@ -336,7 +336,7 @@
     if (!st.sort) st.sort = st.q ? 'relevance' : 'downloads';
     $main.innerHTML = `
       <section class="cat-head">
-        <div class="eyebrow">Lanepal / Research index</div>
+        <div class="eyebrow">LangNepal / Research index</div>
         <h1 class="cat-title">${st.type === 'paper' ? 'The research behind the resources' : 'A working collection of language research'}</h1>
         <p class="catalog-intro">${st.type === 'paper' ? 'Read the papers, identify the languages they cover, and follow their connections to datasets and models.' : 'Find datasets, models and publications. Compare language coverage, documentation and sources before choosing a resource.'}</p>
         <form id="catSearch" class="hero-search light" role="search"><input name="q" value="${esc(st.q)}" placeholder="Search titles, creators, descriptions, languages…" aria-label="Search" /><button class="btn btn-primary">Search</button></form>
@@ -420,7 +420,7 @@
       const box = document.getElementById('results'), more = document.getElementById('more');
       let shown = 0;
       const page = () => { box.insertAdjacentHTML('beforeend', rows.slice(shown, shown + 25).map(resultItem).join('')); shown += 25; more.style.display = shown < rows.length ? '' : 'none'; };
-      box.innerHTML = rows.length ? '' : `<div class="empty"><b>Nothing here yet.</b><p>No resources match these filters${st.lang ? ` for ${esc(langName(st.lang))}` : ''}. That is exactly the kind of gap Lanepal exists to show.</p><a class="btn btn-primary" href="#/submit${st.lang ? '?lang=' + esc(st.lang) : ''}">Submit a resource</a></div>`;
+      box.innerHTML = rows.length ? '' : `<div class="empty"><b>Nothing here yet.</b><p>No resources match these filters${st.lang ? ` for ${esc(langName(st.lang))}` : ''}. That is exactly the kind of gap LangNepal exists to show.</p><a class="btn btn-primary" href="#/submit${st.lang ? '?lang=' + esc(st.lang) : ''}">Submit a resource</a></div>`;
       more.onclick = page;
       page();
       const params = new URLSearchParams();
@@ -581,7 +581,7 @@
     const famOrder = FAMILY_ORDER.filter((f) => fams[f]);
     const endangered = S.langs.filter((l) => /endangered/.test(l.vitality || '')).length;
     $main.innerHTML = `
-      ${pageHead({ eyebrow: 'Languages of Nepal', title: 'More than 120 mother tongues, four families, one isolate', lead: `Nepal is one of the most linguistically diverse countries on Earth. The 2021 census recorded more than 120 mother tongues. Lanepal tracks ${S.langs.length} of them so far and shows, for each, where it is spoken and how much digital data exists.`,
+      ${pageHead({ eyebrow: 'Languages of Nepal', title: 'More than 120 mother tongues, four families, one isolate', lead: `Nepal is one of the most linguistically diverse countries on Earth. The 2021 census recorded more than 120 mother tongues. LangNepal tracks ${S.langs.length} of them so far and shows, for each, where it is spoken and how much digital data exists.`,
         extra: statRow([[S.langs.length, 'languages tracked'], [famOrder.length, 'families & isolates'], [endangered, 'endangered or worse'], [S.langs.filter((l) => !l.stats.focused_data).length, 'with no dedicated dataset']]) })}
       ${jumpNav([['sec-map', 'Map'], ['sec-fam', 'Families'], ['sec-prov', 'Provinces'], ['sec-table', 'All languages']])}
 
@@ -879,7 +879,7 @@
 
 
   // ---------- export (SVG / PNG / CSV) ----------
-  const CREDIT = () => `Lanepal · a CAIR-Nepal initiative · data as of ${date(S.catalog.build.built_at)} · CC0`;
+  const CREDIT = () => `LangNepal · a CAIR-Nepal initiative · data as of ${date(S.catalog.build.built_at)} · CC0`;
   function download(blob, name) {
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
@@ -1291,7 +1291,7 @@
     ];
     const ink = 'var(--text)', mu = 'var(--muted)', ac = 'var(--crimson)', bd = 'var(--border)', sf = 'var(--surface)', s2 = 'var(--surface-2)';
     let g = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-labelledby="methTitle methDesc" font-family="Inter, Helvetica, Arial, sans-serif" style="display:block">
-      <title id="methTitle">Lanepal methodology</title><desc id="methDesc">Five-stage pipeline from sources to publication, with a provenance record kept at every stage and a nightly feedback loop.</desc>
+      <title id="methTitle">LangNepal methodology</title><desc id="methDesc">Five-stage pipeline from sources to publication, with a provenance record kept at every stage and a nightly feedback loop.</desc>
       <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="${ink}"/></marker>
       <marker id="arrA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="${ac}"/></marker></defs>
       <rect width="${W}" height="${H}" fill="${sf}"/>`;
@@ -1333,7 +1333,7 @@
   }
   function methodologyCaption() {
     const b = S.catalog.build;
-    return `Figure: The Lanepal pipeline. (1) Records are drawn from the Hugging Face Hub, arXiv, DOI/Crossref, GitHub, Zenodo and community submissions through GitHub issue forms. (2) Datasets and models are harvested with ISO 639 language-tag queries for ${S.langs.length} languages of Nepal; models count only when their card declares the language. (3) Dataset cards are read at the pinned upstream commit to extract license, curators, collection method, intended uses and citation, and referenced papers are resolved. (4) Records are scoped (≤10 languages = Nepal-focused), scored for documentation (0–5), curated and validated. (5) The result is published as a versioned PROV-O/DCAT knowledge graph with nightly refreshes and monthly stable releases. A W3C PROV provenance record is kept at every stage. Snapshot ${date(b.built_at)}: ${fmt(b.counts.records)} records, ${fmt(b.counts.papers)} papers.`;
+    return `Figure: The LangNepal pipeline. (1) Records are drawn from the Hugging Face Hub, arXiv, DOI/Crossref, GitHub, Zenodo and community submissions through GitHub issue forms. (2) Datasets and models are harvested with ISO 639 language-tag queries for ${S.langs.length} languages of Nepal; models count only when their card declares the language. (3) Dataset cards are read at the pinned upstream commit to extract license, curators, collection method, intended uses and citation, and referenced papers are resolved. (4) Records are scoped (≤10 languages = Nepal-focused), scored for documentation (0–5), curated and validated. (5) The result is published as a versioned PROV-O/DCAT knowledge graph with nightly refreshes and monthly stable releases. A W3C PROV provenance record is kept at every stage. Snapshot ${date(b.built_at)}: ${fmt(b.counts.records)} records, ${fmt(b.counts.papers)} papers.`;
   }
 
   // ---------- about ----------
@@ -1344,10 +1344,10 @@
     const lic = Object.entries(S.stats.licenses).sort((a, b) => b[1] - a[1]).slice(0, 8);
     const maxL = lic[0]?.[1] || 1;
     $main.innerHTML = `
-      ${pageHead({ eyebrow: 'About & provenance', title: 'Every fact, traceable to its source', lead: 'Lanepal is a CAIR-Nepal initiative. It is an open catalog that helps researchers find data, helps communities see what exists for their language, and shows funders where the gaps are. It was inspired by Lanfrica for African languages, and is built for trust: each record says where it came from and who touched it.' })}
+      ${pageHead({ eyebrow: 'About & provenance', title: 'Every fact, traceable to its source', lead: 'LangNepal is a CAIR-Nepal initiative. It is an open catalog that helps researchers find data, helps communities see what exists for their language, and shows funders where the gaps are. It was inspired by Lanfrica for African languages, and is built for trust: each record says where it came from and who touched it.' })}
       ${jumpNav([['ab-method', 'Methodology'], ['ab-src', 'Sources'], ['ab-model', 'Provenance model'], ['ab-doc', 'Documentation score'], ['ab-runs', 'Sync log'], ['ab-data', 'Open data']])}
       <section class="chapter" id="ab-method">
-        ${chapter('01', 'Methodology', 'How Lanepal builds the catalog', 'Five stages turn scattered sources into a single, verifiable catalog. A provenance record follows every record through each stage, and the whole pipeline re-runs every night. You can export the figure for a paper or a presentation.')}
+        ${chapter('01', 'Methodology', 'How LangNepal builds the catalog', 'Five stages turn scattered sources into a single, verifiable catalog. A provenance record follows every record through each stage, and the whole pipeline re-runs every night. You can export the figure for a paper or a presentation.')}
         <div class="controls-row" style="justify-content:flex-end">${exportBar([['meth-svg', 'SVG'], ['meth-png', 'PNG'], ['meth-caption', 'Copy caption']])}</div>
         <figure class="method-fig">${methodologySvg()}<figcaption id="methCaption">${esc(methodologyCaption())}</figcaption></figure>
       </section>
@@ -1387,8 +1387,8 @@
       if (!k) return;
       const svg = $main.querySelector('.method-fig svg');
       const name = `lanepal-methodology-${date(S.catalog.build.built_at)}`;
-      if (k === 'meth-svg') exportSvg(svg, 'Lanepal: data collection, enrichment and provenance pipeline', name);
-      if (k === 'meth-png') exportSvgPng(svg, 'Lanepal: data collection, enrichment and provenance pipeline', name, 4);
+      if (k === 'meth-svg') exportSvg(svg, 'LangNepal: data collection, enrichment and provenance pipeline', name);
+      if (k === 'meth-png') exportSvgPng(svg, 'LangNepal: data collection, enrichment and provenance pipeline', name, 4);
       if (k === 'meth-caption') {
         const btn = e.target.closest('button');
         navigator.clipboard?.writeText(methodologyCaption()).then(() => { btn.textContent = 'Copied'; setTimeout(() => (btn.textContent = 'Copy caption'), 1500); }).catch(() => { btn.textContent = 'Select the caption below'; });

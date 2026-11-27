@@ -277,3 +277,23 @@ body { isolation:isolate; }
 .heritage-quote p + p { font:400 clamp(1.05rem,1.6vw,1.22rem)/1.7 Georgia,serif; color:var(--text); max-width:46em; }
 .heritage-quote em { font-style:italic; color:var(--crimson); }
 .heritage-quote.after-hero { margin:8px 0 28px; }
+
+/* Lanepal identity: book, Himalayan landscape, and connected research. */
+.brand-lockup { display:flex; flex-direction:column; align-items:flex-start; }
+.brand-logo { display:block; width:180px; height:60px; object-fit:contain; }
+.brand .brand-lockup small { font-size:.76rem; line-height:1.1; margin-left:56px; margin-top:-4px; }
+@media(max-width:600px) { .brand-logo { width:156px; height:52px; }.brand .brand-lockup small { margin-left:48px; font-size:.7rem; } }
+/* LangNepal brand kit */
+.brand-logo { width:auto; height:44px; object-fit:contain; }
+.brand-logo-full { height:64px; }
+@media(max-width:600px) { .brand-logo { height:36px; } .brand-logo-full { height:52px; } }
+.brand-logo-header { height:58px; }
+@media(max-width:600px) { .brand-logo-header { height:46px; } }
+/* header logo with tagline: large enough for the tagline to read */
+.topbar-inner { height:96px; }
+.brand-logo-header { height:76px; max-width:min(320px, 62vw); }
+.nav { top:96px; }
+@media(max-width:860px) { .topbar-inner { height:80px; } .brand-logo-header { height:60px; } .nav { top:80px; } }
+@media(max-width:600px) { .brand-logo-header { height:auto; width:min(250px, 66vw); } }
+.topbar .brand { flex:0 1 auto; min-width:0; }
+.menu-btn { flex:none; }
