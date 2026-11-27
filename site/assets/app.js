@@ -109,69 +109,75 @@
     ];
 
     $main.innerHTML = `
-      <section class="bleed hero-dark">
-        <svg class="ridge" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"><path d="M0 220 L0 150 L90 118 L160 140 L250 70 L320 112 L410 40 L470 92 L540 60 L620 128 L700 22 L780 96 L860 64 L930 120 L1010 48 L1090 104 L1170 74 L1250 132 L1330 90 L1440 126 L1440 220 Z" fill="currentColor" opacity=".16"/><path d="M0 220 L0 182 L120 150 L230 176 L340 132 L460 170 L580 140 L700 166 L820 128 L940 172 L1060 146 L1180 176 L1300 150 L1440 170 L1440 220 Z" fill="currentColor" opacity=".22"/></svg>
-        <div class="wrap hero-inner">
-          <div class="eyebrow light" lang="ne">नेपालका भाषाहरू · पत्ता लगाउने, जोड्ने, अघि बढाउने</div>
-          <h1 class="display">Nepal speaks in more than 120 languages.<br><span>Data exists for only a handful.</span></h1>
-          <p class="hero-lead">Lanepal is an open, evidence-first map of the datasets, models and research behind Nepal's languages. It shows what exists, how it was made, who made it, and where nothing exists yet.</p>
-          <form class="hero-search" onsubmit="event.preventDefault(); location.hash='#/catalog?q='+encodeURIComponent(this.q.value)">
-            <input name="q" placeholder="Search “Newari speech”, “Maithili translation”, “Tharu”…" aria-label="Search the catalog" />
-            <button class="btn btn-primary">Search</button>
-          </form>
-          <div class="hero-stats">
-            <div><b>${fmt(res.length)}</b><span>datasets & models</span></div>
-            <div><b>${fmt(b.counts.papers)}</b><span>linked papers</span></div>
-            <div><b>${b.counts.languages_with_focused_data}<small>/${b.counts.languages}</small></b><span>languages with dedicated data</span></div>
-            <div><b>100%</b><span>of facts traceable to a source</span></div>
+      <section class="publication-intro">
+        <div class="publication-meta"><span>Languages of Nepal · Research & resources</span><span>A CAIR-Nepal initiative</span></div>
+        <div class="publication-grid">
+          <div>
+            <h1 class="publication-title">Many languages.<br>An uneven <br><em>digital record.</em></h1>
+            <p class="publication-deck">Language technology begins with data. For Nepal, that foundation is distributed unevenly.</p><p class="opening-finding"><strong>${nepaliShare}%</strong><span>of Nepal-focused datasets and models in this catalog include Nepali.</span></p>
+            <p class="publication-summary">The current catalog brings together <a href="#/catalog">${fmt(res.length)} datasets and models</a> and <a href="#/catalog?type=paper">${fmt(b.counts.papers)} papers</a> across ${b.counts.languages} tracked languages. Every record includes its available documentation and sources.</p>
+            <a class="publication-link" href="#/catalog">Browse the resource catalog</a>
           </div>
+          <aside class="coverage-print">
+            <div class="print-heading"><span>LANGUAGE COVERAGE</span><span>${b.counts.languages} in the registry</span></div>
+            <h2>Whose language<br>becomes data?</h2>
+            <div class="coverage-index">${S.langs.map((l) => `<a href="#/language/${esc(l.code)}" class="${l.stats.focused_data ? 'has-data' : 'no-data'}" title="${esc(l.name)}: ${fmt(l.stats.focused_data)} dedicated datasets"><span>${esc(l.name.replace(/ \(.*\)/, ''))}</span><b>${fmt(l.stats.focused_data)}</b></a>`).join('')}</div>
+            <div class="print-caption"><span><i></i> Dedicated datasets cataloged</span><span>— No dedicated dataset</span></div>
+            <p>${b.counts.languages_with_focused_data} languages have dedicated datasets. ${gaps.length} have none recorded here.</p>
+            <small>Current catalog · ${esc(date(b.built_at))}. Missing records are not proof that no research exists.</small>
+          </aside>
         </div>
       </section>
 
+      <div class="research-desk"><span class="eyebrow">Search the collection</span><form class="hero-search light" role="search" onsubmit="event.preventDefault(); location.hash='#/catalog?q='+encodeURIComponent(this.q.value)"><input name="q" placeholder="Search a language, dataset, model or paper…" aria-label="Search the catalog" /><button class="btn btn-primary">Search</button></form><a href="#/about">Our methodology</a></div>
+      <section class="field-story">
+        <div class="field-story-language"><span class="eyebrow">A closer look · coverage gaps</span><span lang="ne">${esc(gaps[0]?.native || '')}</span><a href="#/language/${esc(gaps[0]?.code || '')}">${esc(gaps[0]?.name || '')}</a></div>
+        <div><h2>A language can have many speakers<br>and very little discoverable data.</h2><p>${gaps[0]?.speakers_2021 ? `The registry lists ${fmt(gaps[0].speakers_2021)} speakers of ${esc(gaps[0].name)}.` : 'Speaker communities and digital resources do not grow at the same rate.'} Yet the current catalog records no dedicated dataset for it. The sections below examine this mismatch: who is represented, how resources connect, and what their documentation lets us verify.</p><span class="story-source">Speaker figures: curated registry, based on the 2021 census; verify primary sources before citation.</span></div>
+      </section>
       <section class="chapter">
-        ${chapter('01', 'The richness', 'Four language families, one isolate and a sign language, all in one country', `From Nepali, spoken across all seven provinces, to Kusunda, a language isolate related to no other language on Earth. Each word below is a language Lanepal tracks, sized by speakers and coloured by family.`)}
+        ${chapter('01', 'Language registry', 'The languages behind the records', `From Nepali, spoken across all seven provinces, to Kusunda, a language isolate related to no other language on Earth. Explore the languages in our registry, sized by speaker population and coloured by family.`)}
         <div class="cloud">${cloud}</div>
         <div class="map-legend" style="justify-content:center">${FAMILY_ORDER.filter((f) => fams[f]).map((f) => `<span><i style="background:var(${FAMILY_TINT[f]})"></i>${esc(f)} (${fams[f].length})</span>`).join('')}</div>
       </section>
 
       <section class="chapter">
-        ${chapter('02', 'The imbalance', `${nepaliShare}% of Nepal-focused resources are for Nepali`, `Each dot below is a dataset, placed by its size on a log scale: text in rows (sentences, documents or pairs) on the left axis, speech in audio clips on the right. Look at the steep cliff after the first few columns. Most languages have a few small datasets or none at all.`)}
+        ${chapter('02', 'Resource distribution', `${nepaliShare}% of Nepal-focused resources are for Nepali`, `Each dot below is a dataset, placed by its size on a log scale: text in rows (sentences, documents or pairs) on the left axis, speech in audio clips on the right. Look at the steep cliff after the first few columns. Most languages have a few small datasets or none at all.`)}
         <div id="homeShape" class="shape-box"></div>
-        <div class="spread"><div class="map-legend"><span><i style="background:var(--c3)"></i>text · rows</span><span><i style="background:var(--crimson)"></i>speech · audio clips</span><span>faded: slice of a multilingual corpus</span></div><a href="#/map?view=shape" class="more">Explore the chart →</a></div>
+        <div class="spread"><div class="map-legend"><span><i style="background:var(--c3)"></i>text · rows</span><span><i style="background:var(--crimson)"></i>speech · audio clips</span><span>faded: slice of a multilingual corpus</span></div><a href="#/map?view=shape" class="more">Explore the chart</a></div>
       </section>
 
       <section class="chapter">
-        ${chapter('03', 'The connections', 'Data, models and research form one web', `Nepali is the hub. The other languages ring it, grouped by family. Datasets, models and papers settle between the languages and tasks they serve. Green edges show which data a model was trained on; amber edges show which paper describes a resource.`)}
+        ${chapter('03', 'Research connections', 'From datasets to models and publications', `Nepali is the hub. The other languages ring it, grouped by family. Datasets, models and papers settle between the languages and tasks they serve. Green edges show which data a model was trained on; amber edges show which paper describes a resource.`)}
         <div class="graph-wrap" style="height:min(72vh,640px)"><canvas id="homeGraph" aria-label="Knowledge graph of Nepal language resources"></canvas><div id="homeTip" class="graph-tip" hidden></div><div id="homeInfo" class="graph-info muted small"></div></div>
-        <div class="spread"><div class="map-legend">${Object.entries(KIND_COLORS).filter(([k]) => k !== 'creator').map(([k, v]) => `<span><i style="background:var(${v})"></i>${k}</span>`).join('')}</div><a href="#/map?view=graph" class="more">Open the interactive data map →</a></div>
+        <div class="spread"><div class="map-legend">${Object.entries(KIND_COLORS).filter(([k]) => k !== 'creator').map(([k, v]) => `<span><i style="background:var(${v})"></i>${k}</span>`).join('')}</div><a href="#/map?view=graph" class="more">Open the interactive data map</a></div>
       </section>
 
       <section class="chapter">
-        ${chapter('04', 'The silence', `${gaps.length} of ${S.langs.length} languages have no dedicated dataset`, `Some have more than a million speakers. Others are endangered, and every unrecorded year makes them harder to document. This is where new data matters most.`)}
+        ${chapter('04', 'Coverage gaps', `${gaps.length} languages without a dedicated dataset in the catalog`, `These languages have no dedicated dataset in the current catalog. Absence here does not mean none exists: it marks an opportunity to discover, document and contribute.`)}
         <div class="two-col">
           <div class="gap-grid">${gaps.slice(0, 12).map((l) => `<a class="gap-card" href="#/language/${esc(l.code)}"><span class="native">${esc(l.native)}</span><b>${esc(l.name)}</b><small>${l.speakers_2021 ? fmt(l.speakers_2021) + ' speakers' : esc(l.family)}${l.vitality && l.vitality !== 'national' ? ' · ' + esc(l.vitality) : ''}</small></a>`).join('')}</div>
           <div><div id="homeMap" class="map" style="height:100%;min-height:360px"></div></div>
         </div>
-        <div class="spread" style="margin-top:10px"><span class="muted small">Hollow circles mark languages with no dedicated dataset.</span><a href="#/languages" class="more">Languages of Nepal →</a></div>
+        <div class="spread" style="margin-top:10px"><span class="muted small">Hollow circles mark languages with no dedicated dataset.</span><a href="#/languages" class="more">Languages of Nepal</a></div>
       </section>
 
       <section class="chapter">
-        ${chapter('05', 'The fine print', 'What the data doesn’t tell you', `Reuse needs a license, named curators, and an account of how the data was collected and what it is for. Here is how many of the ${fmt(ds.length)} datasets provide each.${hours ? ` Only ${fmt(Math.round(hours))} hours of speech are documented by duration.` : ''}`)}
+        ${chapter('05', 'Documentation', 'What can a researcher verify?', `Reuse needs a license, named curators, and an account of how the data was collected and what it is for. Here is how many of the ${fmt(ds.length)} datasets provide each.${hours ? ` Only ${fmt(Math.round(hours))} hours of speech are documented by duration.` : ''}`)}
         <div class="doc-bars">${docFields.map(([k, label]) => { const p = pct(ds.filter((r) => !(r.dm || []).includes(k)).length, ds.length);
           return `<div class="doc-bar"><b>${p}%</b><div><div class="track"><span style="width:${p}%"></span></div><span>${label}</span></div></div>`; }).join('')}</div>
         <p class="muted small" style="margin-top:12px">Every record page shows these five facts. Each one links to the exact dataset-card section, issue or API response it came from, so you can check it yourself.</p>
       </section>
 
       <section class="chapter">
-        ${chapter('06', 'Explore', 'Start from any layer', '')}
-        <div class="layers">${layers.map(([t, n, href], i) => `<a class="layer-card" href="${href}"><span class="ch-n small">${String(i + 1).padStart(2, '0')}</span><b>${esc(t)}</b><span>${esc(n)}</span><i>→</i></a>`).join('')}</div>
+        ${chapter('06', 'Browse', 'The collection', '')}
+        <div class="layers">${layers.map(([t, n, href], i) => `<a class="layer-card" href="${href}"><b>${esc(t)}</b><span>${esc(n)}</span></a>`).join('')}</div>
         <div class="sources">Built from open sources and re-synced weekly: <span>Hugging Face Hub</span><span>arXiv</span><span>DOI / Crossref</span><span>GitHub</span><span>Zenodo</span><span>community submissions</span></div>
       </section>
 
       <section class="bleed cta-dark">
         <div class="wrap">
-          <div class="eyebrow light">Help close the gap</div>
-          <h2 class="display sm">Every resource added makes a language easier to find.</h2>
+          <div class="eyebrow light">Contribute to the catalog</div>
+          <h2 class="display sm">Know a resource we have missed?</h2>
           <ol class="cta-steps"><li><b>Describe it</b><span>Fill a short form: what it is, its license, and how the data was collected.</span></li><li><b>Review in the open</b><span>A bot opens a pull request on GitHub; maintainers review it.</span></li><li><b>Published with provenance</b><span>Your name, the review and the merge are recorded with the record permanently.</span></li></ol>
           <a class="btn btn-primary btn-lg" href="#/submit">Submit a resource</a> <a class="btn btn-ghost btn-lg" href="#/about">How provenance works</a>
         </div>
@@ -194,21 +200,21 @@
     const langs = r.languages.map(langName);
     const langText = langs.slice(0, 3).join(', ') + (langs.length > 3 ? ` +${langs.length - 3}` : '');
     const size = r.media === 'audio' && r.hours ? `${fmt(r.hours)} h audio` : r.rows ? `${si(r.rows)} ${r.media === 'audio' ? 'clips' : 'rows'}` : null;
-    return `<article class="rc" data-href="#/record/${esc(r.f)}">
-      <div class="rc-icon t-${esc(r.type)}${r.media === 'audio' ? ' t-audio' : ''}" aria-hidden="true">${r.media === 'audio' && r.type !== 'paper' ? '♪' : TYPE_ICON[r.type] || '•'}</div>
+    return `<article class="rc ${r.type === 'paper' ? 'rc-paper' : 'rc-resource'}" data-href="#/record/${esc(r.f)}">
+      ${r.type === 'paper' ? `<div class="paper-year"><span>${esc(r.year || '—')}</span><small>PUBLICATION</small></div>` : `<div class="rc-icon t-${esc(r.type)}${r.media === 'audio' ? ' t-audio' : ''}" aria-hidden="true">${r.media === 'audio' && r.type !== 'paper' ? '♪' : TYPE_ICON[r.type] || '•'}</div>`}
       <div class="rc-main">
-        <div class="rc-kicker">${esc(r.type)}${r.media === 'audio' ? ' · speech' : ''}${r.scope === 'multilingual' ? ` · <span title="Covers ${r.language_count} languages">multilingual (${fmt(r.language_count)})</span>` : ' · <span class="focus">Nepal-focused</span>'}${r.community ? ' · community' : ''}</div>
+        <div class="rc-kicker">${esc(r.type)}${r.media === 'audio' ? ' · speech' : ''}${r.scope === 'multilingual' ? ` · <span>${r.type === 'paper' ? `${r.languages.length} tracked language${r.languages.length === 1 ? '' : 's'}` : `multilingual (${fmt(r.language_count)})`}</span>` : ' · <span class="focus">Nepal-focused</span>'}${r.community ? ' · community' : ''}</div>
         <h3><a href="#/record/${esc(r.f)}">${esc(r.title)}</a></h3>
-        <div class="rc-by">${esc(r.author || '')}${r.year ? ' · ' + esc(r.year) : ''}</div>
+        <div class="rc-by">${esc(r.author || '')}${r.year && r.type !== 'paper' ? ' · ' + esc(r.year) : ''}</div>
         ${r.description ? `<p class="rc-desc">${esc(r.description)}</p>` : ''}
         <div class="rc-meta"><span>${esc(langText)}</span>${(r.tasks || []).slice(0, 2).map((t) => `<span>${esc(pretty(t))}</span>`).join('')}${r.papers ? `<span>${r.papers} paper${r.papers > 1 ? 's' : ''}</span>` : ''}</div>
       </div>
-      <dl class="rc-side">
+      ${r.type !== 'paper' || r.downloads != null || size ? `<dl class="rc-side">
         ${r.downloads != null ? `<div><dt>Downloads</dt><dd>${si(r.downloads)}</dd></div>` : ''}
         ${size ? `<div><dt>Size</dt><dd>${esc(size)}</dd></div>` : ''}
         ${r.type !== 'paper' ? `<div><dt>License</dt><dd class="${r.license ? '' : 'warn'}">${esc(r.license || 'unknown')}</dd></div>` : ''}
         ${r.type !== 'paper' && r.doc != null ? `<div><dt>Docs</dt><dd>${meter(r.doc)}</dd></div>` : ''}
-      </dl>
+      </dl>` : ''}
     </article>`;
   }
 
@@ -221,8 +227,9 @@
     if (!st.sort) st.sort = st.q ? 'relevance' : 'downloads';
     $main.innerHTML = `
       <section class="cat-head">
-        <div class="eyebrow">Catalog</div>
-        <h1 class="cat-title">Find data, models and research</h1>
+        <div class="eyebrow">Lanepal / Research index</div>
+        <h1 class="cat-title">${st.type === 'paper' ? 'The research behind the resources' : 'A working collection of language research'}</h1>
+        <p class="catalog-intro">${st.type === 'paper' ? 'Read the papers, identify the languages they cover, and follow their connections to datasets and models.' : 'Find datasets, models and publications. Compare language coverage, documentation and sources before choosing a resource.'}</p>
         <form id="catSearch" class="hero-search light" role="search"><input name="q" value="${esc(st.q)}" placeholder="Search titles, creators, descriptions, languages…" aria-label="Search" /><button class="btn btn-primary">Search</button></form>
         <div class="cat-tabs" id="typeTabs"></div>
       </section>
@@ -397,7 +404,7 @@
         <div class="row small" style="margin-top:6px">${pp.url ? ext(pp.url, 'Paper') : ''} ${pp.pdf ? ext(pp.pdf, 'PDF') : ''}</div>
         <div class="src"><span>Link evidence</span> ${esc((pp.evidence?.method || []).join(', ') || pp.evidence?.quote || '—')} · <code>${esc(pp.relation_file)}</code></div></article>`).join('')}</section>` : '';
 
-    const linkedHtml = isPaper && r.linked_records?.length ? `<section class="r-sec"><h2>Resources linked to this paper</h2>${r.linked_records.map((x) => `<a class="link-row" href="#/record/${esc(x.f)}"><span class="rc-kicker">${esc(pretty(x.relation))}</span><b>${esc(x.title)}</b><i>→</i></a>`).join('')}</section>` : '';
+    const linkedHtml = isPaper && r.linked_records?.length ? `<section class="r-sec"><h2>Resources linked to this paper</h2>${r.linked_records.map((x) => `<a class="link-row" href="#/record/${esc(x.f)}"><span class="rc-kicker">${esc(pretty(x.relation))}</span><b>${esc(x.title)}</b></a>`).join('')}</section>` : '';
 
     const history = [...(prov.history || [])].sort((a, b) => (a.at || '').localeCompare(b.at || ''));
     const git = prov.git || prov.community?.git || [];
@@ -569,9 +576,9 @@
           <div class="fact"><dt>Licensed · well documented</dt><dd>${fmt(l.stats.licensed)} · ${fmt(l.stats.documented)}</dd></div>
         </dl>
         ${tasks.length ? `<div class="controls-row"><span class="ctl-l">Top tasks</span>${tasks.map(([t, n]) => `<a class="chip" href="#/catalog?lang=${esc(code)}&task=${encodeURIComponent(t)}">${esc(pretty(t))} · ${n}</a>`).join('')}</div>` : ''}
-        ${l.stats.focused_data ? '' : `<div class="callout warn"><b>No dedicated dataset for ${esc(l.name)} yet.</b> ${groups[3][2].length ? `It appears only inside ${fmt(groups[3][2].length)} large multilingual resources.` : ''} <a href="#/submit?lang=${esc(code)}">Submit one →</a></div>`}
+        ${l.stats.focused_data ? '' : `<div class="callout warn"><b>No dedicated dataset for ${esc(l.name)} yet.</b> ${groups[3][2].length ? `It appears only inside ${fmt(groups[3][2].length)} large multilingual resources.` : ''} <a href="#/submit?lang=${esc(code)}">Submit one</a></div>`}
         ${jumpNav(groups.filter((g) => g[2].length).map(([id, label, rows]) => [`lg-${id}`, `${label} (${fmt(rows.length)})`]))}
-        ${groups.filter((g) => g[2].length).map(([id, label, rows]) => `<section class="chapter tight" id="lg-${id}"><div class="spread"><h2 class="ch-title sm">${label} <span class="muted">${fmt(rows.length)}</span></h2>${rows.length > 8 ? `<a class="more" href="#/catalog?lang=${esc(code)}${id === 'multi' ? '&scope=all' : `&type=${id === 'datasets' ? 'dataset' : id === 'models' ? 'model' : 'paper'}`}">See all →</a>` : ''}</div>${rows.slice(0, 8).map(resultItem).join('')}</section>`).join('')}
+        ${groups.filter((g) => g[2].length).map(([id, label, rows]) => `<section class="chapter tight" id="lg-${id}"><div class="spread"><h2 class="ch-title sm">${label} <span class="muted">${fmt(rows.length)}</span></h2>${rows.length > 8 ? `<a class="more" href="#/catalog?lang=${esc(code)}${id === 'multi' ? '&scope=all' : `&type=${id === 'datasets' ? 'dataset' : id === 'models' ? 'model' : 'paper'}`}">See all</a>` : ''}</div>${rows.slice(0, 8).map(resultItem).join('')}</section>`).join('')}
       </div>`;
     bindJump();
     drawMap('langMap', { focus: code, compact: true });
@@ -607,7 +614,7 @@
       m.bindPopup(`<b>${esc(l.name)}</b> <span style="font-family:'Noto Sans Devanagari'">${esc(l.native)}</span><br><span style="color:#777">${esc(l.family)} · ${esc(l.branch)}</span><br>${esc(l.region)}<br>
         Scripts: ${esc(l.scripts.join(', '))}${l.vitality ? '<br>Vitality: ' + esc(l.vitality) : ''}<br>
         <b>${fmt(l.stats.focused_data)}</b> focused datasets · ${fmt(l.stats.focused_models)} models · ${fmt(l.stats.papers)} papers<br>
-        ${l.speakers_2021 ? fmt(l.speakers_2021) + ' speakers (2021)<br>' : ''}<a href="#/language/${esc(l.code)}">Open language page →</a>`);
+        ${l.speakers_2021 ? fmt(l.speakers_2021) + ' speakers (2021)<br>' : ''}<a href="#/language/${esc(l.code)}">Open language page</a>`);
       if (focus === l.code) { if (!compact) m.openPopup(); map.setView([l.lat, l.lng], 7.5); }
     }
     if (legendEl) {
@@ -755,7 +762,7 @@
   // ---------- shared page chrome ----------
   const pageHead = ({ eyebrow, title, lead = '', aside = '', extra = '' }) => `
     <section class="page-head"><div class="ph-main"><div class="eyebrow">${eyebrow}</div><h1 class="ph-title">${title}</h1>${lead ? `<p class="ph-lead">${lead}</p>` : ''}${extra}</div>${aside ? `<div class="ph-aside">${aside}</div>` : ''}</section>`;
-  const chapter = (n, eyebrow, title, body) => `<header class="ch-head"><span class="ch-n">${n}</span><div><div class="eyebrow">${eyebrow}</div><h2 class="ch-title">${title}</h2>${body ? `<p class="ch-lead">${body}</p>` : ''}</div></header>`;
+  const chapter = (n, eyebrow, title, body) => `<header class="ch-head"><div><div class="eyebrow">${eyebrow}</div><h2 class="ch-title">${title}</h2>${body ? `<p class="ch-lead">${body}</p>` : ''}</div></header>`;
   const jumpNav = (items) => `<nav class="jump" aria-label="On this page">${items.map(([id, label], i) => `<button data-jump="${id}"><span>${String(i + 1).padStart(2, '0')}</span>${label}</button>`).join('')}</nav>`;
   const bindJump = () => $main.querySelectorAll('[data-jump]').forEach((b) => b.addEventListener('click', () => document.getElementById(b.dataset.jump)?.scrollIntoView({ behavior: 'smooth', block: 'start' })));
   const seg = (name, cur, items) => `<div class="seg" role="group">${items.map(([v, l]) => `<button data-seg="${name}" data-v="${v}" class="${cur === v ? 'on' : ''}">${l}</button>`).join('')}</div>`;
@@ -1182,7 +1189,7 @@
       </section>
       <section class="chapter" id="ab-data">
         ${chapter('05', 'Open data', 'Download everything', 'Catalog metadata is released under CC0. Each resource keeps its own license, so check it before use.')}
-        <div class="layers">${[['catalog.json', 'All records'], ['catalog.csv', 'Spreadsheet'], ['languages.json', 'Language registry'], ['graph.json', 'Knowledge graph'], ['stats.json', 'Statistics']].map(([f, d], i) => `<a class="layer-card" href="data/${f}"><span class="ch-n small">${String(i + 1).padStart(2, '0')}</span><b>${f}</b><span>${d}</span><i>↓</i></a>`).join('')}</div>
+        <div class="layers">${[['catalog.json', 'All records'], ['catalog.csv', 'Spreadsheet'], ['languages.json', 'Language registry'], ['graph.json', 'Knowledge graph'], ['stats.json', 'Statistics']].map(([f, d], i) => `<a class="layer-card" href="data/${f}"><b>${f}</b><span>${d}</span><i>↓</i></a>`).join('')}</div>
       </section>`;
     bindJump();
   }

@@ -4,8 +4,9 @@
 // Inputs:  site/, data/languages.json, data/hf/datasets.json, data/submissions/*.json, data/curation.json
 // Outputs: dist/ (site), dist/data/{catalog,languages,stats,build}.json, dist/data/records/<id>.json, dist/data/catalog.csv
 
-import { cpSync, rmSync, mkdirSync, writeFileSync, existsSync } from 'node:fs';
+import { cpSync, rmSync, mkdirSync, writeFileSync, readFileSync, existsSync } from 'node:fs';
 import { relative } from 'node:path';
+import { createHash } from 'node:crypto';
 import { p, readJSON, writeJSON, listJSON, loadLanguages, gitHistory, gitHead } from './lib.mjs';
 import { validateAll } from './validate.mjs';
 
@@ -308,6 +309,13 @@ function main() {
   // Write dist
   rmSync(DIST, { recursive: true, force: true });
   cpSync(p('site'), DIST, { recursive: true });
+  // Content versions keep a cached script from being paired with new styles.
+  const htmlPath = p('dist/index.html');
+  const html = readFileSync(htmlPath, 'utf8').replace(/(assets\/[^"?]+\.(?:css|js))(?=")/g, (asset) => {
+    const version = createHash('sha256').update(readFileSync(p('dist', asset))).digest('hex').slice(0, 12);
+    return `${asset}?v=${version}`;
+  });
+  writeFileSync(htmlPath, html);
   mkdirSync(p('dist/data/records'), { recursive: true });
   writeFileSync(p('dist/.nojekyll'), '');
   writeFileSync(p('dist/config.js'), `window.LANEPAL = ${JSON.stringify({ repo: build.repo, built_at: build.built_at, commit: build.commit })};\n`);
