@@ -9,6 +9,7 @@ import { relative } from 'node:path';
 import { createHash } from 'node:crypto';
 import { p, readJSON, writeJSON, listJSON, loadLanguages, gitHistory, gitHead } from './lib.mjs';
 import { validateAll } from './validate.mjs';
+import { buildKnowledgeGraph, validateKnowledgeGraph, projectGraph, projectCatalog, projectRecords, projectLanguages } from './knowledge-graph.mjs';
 
 const DIST = p('dist');
 const normUrl = (u) => (u || '').trim().replace(/^http:/, 'https:').replace(/\/+$/, '').toLowerCase();
@@ -286,7 +287,7 @@ function main() {
   const lastRun = syncLog.runs.at(-1) || null;
   const build = {
     built_at: new Date().toISOString(),
-    commit: process.env.GITHUB_SHA || gitHead(),
+    commit: gitHead() || process.env.GITHUB_SHA,
     repo: repoSlug(),
     last_hf_sync: lastRun && { finished_at: lastRun.finished_at, run_url: lastRun.run_url, active: lastRun.active, created: lastRun.created, updated: lastRun.updated, removed_upstream: lastRun.removed_upstream, queries: lastRun.queries },
     counts: {
@@ -354,11 +355,20 @@ function main() {
     hours: r.documentation?.audio_hours?.value ?? null,
   }));
 
-  for (const r of visible) writeJSON(p(`dist/data/records/${fileId(r.id)}.json`), r);
-  writeJSON(p('dist/data/catalog.json'), { build, records: compact });
-  writeJSON(p('dist/data/languages.json'), { _provenance: readJSON(p('data/languages.json'))._provenance, languages: languages.map((l) => ({ ...l, stats: perLang[l.code] })) });
+  const graphLanguages = languages.map(l => ({ ...l, stats: perLang[l.code] }));
   writeJSON(p('dist/data/stats.json'), { build, tasks, licenses, years, types, per_language: perLang, hf_provenance: hf._provenance });
-  writeJSON(p('dist/data/graph.json'), buildGraph(visible, languages, perLang));
+  const releaseIndex = readJSON(p('data/releases.json'), { schema_version: 1, releases: [] });
+  const release = process.env.LANEPAL_RELEASE ? JSON.parse(process.env.LANEPAL_RELEASE) : null;
+  const knowledgeGraph = buildKnowledgeGraph({ graph: buildGraph(visible, languages, perLang), records: visible, languages: graphLanguages, catalog: compact, build, releases: releaseIndex.releases, release });
+  const graphErrors = validateKnowledgeGraph(knowledgeGraph);
+  if (graphErrors.length) throw new Error(graphErrors.slice(0, 20).join('\n'));
+  writeJSON(p('dist/data/knowledge-graph.jsonld'), knowledgeGraph);
+  for (const r of projectRecords(knowledgeGraph)) writeJSON(p(`dist/data/records/${fileId(r.id)}.json`), r);
+  writeJSON(p('dist/data/catalog.json'), { build, records: projectCatalog(knowledgeGraph) });
+  writeJSON(p('dist/data/languages.json'), { _provenance: readJSON(p('data/languages.json'))._provenance, languages: projectLanguages(knowledgeGraph) });
+  writeJSON(p('dist/data/graph.json'), projectGraph(knowledgeGraph));
+  writeJSON(p('dist/data/releases.json'), releaseIndex);
+  cpSync(p('schema'), p('dist/schema/v1'), { recursive: true });
   writeJSON(p('dist/data/sync-log.json'), { runs: syncLog.runs.map(({ query_log, ...rest }) => ({ ...rest, query_log })) });
 
   const csvCell = (v) => {
@@ -366,7 +376,7 @@ function main() {
     return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
   };
   const cols = ['id', 'type', 'source', 'title', 'url', 'languages', 'scope', 'tasks', 'license', 'downloads', 'likes', 'year', 'added'];
-  writeFileSync(p('dist/data/catalog.csv'), [cols.join(','), ...compact.map((r) => cols.map((c) => csvCell(r[c])).join(','))].join('\n') + '\n');
+  writeFileSync(p('dist/data/catalog.csv'), [cols.join(','), ...projectCatalog(knowledgeGraph).map((r) => cols.map((c) => csvCell(r[c])).join(','))].join('\n') + '\n');
 
   console.log(`Built ${visible.length} records for ${languages.length} languages → dist/`, build.counts);
 }

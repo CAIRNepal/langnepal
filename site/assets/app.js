@@ -113,8 +113,8 @@
         <div class="publication-meta"><span>Languages of Nepal · Research & resources</span><span>A CAIR-Nepal initiative</span></div>
         <div class="publication-grid">
           <div>
-            <h1 class="publication-title">Many languages.<br>An uneven <br><em>digital record.</em></h1>
-            <p class="publication-deck">Language technology begins with data. For Nepal, that foundation is distributed unevenly.</p><p class="opening-finding"><strong>${nepaliShare}%</strong><span>of Nepal-focused datasets and models in this catalog include Nepali.</span></p>
+            <h1 class="publication-title">Nepal’s languages.<br><em>A connected<br>research landscape.</em></h1>
+            <p class="publication-deck">Explore the languages, datasets, models and publications that shape language technology in Nepal.</p><p class="opening-finding"><strong>${nepaliShare}%</strong><span>of Nepal-focused datasets and models in this catalog include Nepali.</span></p>
             <p class="publication-summary">The current catalog brings together <a href="#/catalog">${fmt(res.length)} datasets and models</a> and <a href="#/catalog?type=paper">${fmt(b.counts.papers)} papers</a> across ${b.counts.languages} tracked languages. Every record includes its available documentation and sources.</p>
             <a class="publication-link" href="#/catalog">Browse the resource catalog</a>
           </div>
@@ -125,11 +125,19 @@
             <div class="print-caption"><span><i></i> Dedicated datasets cataloged</span><span>— No dedicated dataset</span></div>
             <p>${b.counts.languages_with_focused_data} languages have dedicated datasets. ${gaps.length} have none recorded here.</p>
             <small>Current catalog · ${esc(date(b.built_at))}. Missing records are not proof that no research exists.</small>
+            <button type="button" class="coverage-export" id="exportCoverage">Export PNG</button>
           </aside>
         </div>
       </section>
 
       <div class="research-desk"><span class="eyebrow">Search the collection</span><form class="hero-search light" role="search" onsubmit="event.preventDefault(); location.hash='#/catalog?q='+encodeURIComponent(this.q.value)"><input name="q" placeholder="Search a language, dataset, model or paper…" aria-label="Search the catalog" /><button class="btn btn-primary">Search</button></form><a href="#/about">Our methodology</a></div>
+      <section class="chapter network-chapter" id="language-network">
+        ${chapter('', 'Interactive knowledge graph', 'Follow a language into its research', 'Select a language, then explore its datasets, models and linked papers. Every line represents a relationship in the catalog. Select a research node to open its evidence.')}
+          <aside class="hero-network" aria-label="Explore Nepal’s language research network">
+            <div class="network-heading"><span>THE CONNECTED RESEARCH LANDSCAPE</span><span lang="ne">भाषा · तथ्याङ्क · अनुसन्धान</span></div>
+            <div id="heroNetwork"><p class="loading">Connecting languages and research…</p></div>
+            <div class="network-legend"><span class="legend-language">Languages</span><span class="legend-dataset">Datasets</span><span class="legend-model">Models</span><span class="legend-paper">Papers</span></div>
+          </aside>      </section>
       <section class="field-story">
         <div class="field-story-language"><span class="eyebrow">A closer look · coverage gaps</span><span lang="ne">${esc(gaps[0]?.native || '')}</span><a href="#/language/${esc(gaps[0]?.code || '')}">${esc(gaps[0]?.name || '')}</a></div>
         <div><h2>A language can have many speakers<br>and very little discoverable data.</h2><p>${gaps[0]?.speakers_2021 ? `The registry lists ${fmt(gaps[0].speakers_2021)} speakers of ${esc(gaps[0].name)}.` : 'Speaker communities and digital resources do not grow at the same rate.'} Yet the current catalog records no dedicated dataset for it. The sections below examine this mismatch: who is represented, how resources connect, and what their documentation lets us verify.</p><span class="story-source">Speaker figures: curated registry, based on the 2021 census; verify primary sources before citation.</span></div>
@@ -171,7 +179,7 @@
       <section class="chapter">
         ${chapter('06', 'Browse', 'The collection', '')}
         <div class="layers">${layers.map(([t, n, href], i) => `<a class="layer-card" href="${href}"><b>${esc(t)}</b><span>${esc(n)}</span></a>`).join('')}</div>
-        <div class="sources">Built from open sources and re-synced weekly: <span>Hugging Face Hub</span><span>arXiv</span><span>DOI / Crossref</span><span>GitHub</span><span>Zenodo</span><span>community submissions</span></div>
+        <div class="sources">Built from open sources and scheduled for nightly updates: <span>Hugging Face Hub</span><span>arXiv</span><span>DOI / Crossref</span><span>GitHub</span><span>Zenodo</span><span>community submissions</span></div>
       </section>
 
       <section class="bleed cta-dark">
@@ -182,6 +190,8 @@
           <a class="btn btn-primary btn-lg" href="#/submit">Submit a resource</a> <a class="btn btn-ghost btn-lg" href="#/about">How provenance works</a>
         </div>
       </section>`;
+    document.getElementById('exportCoverage').onclick = () => window.LanepalNetwork.exportCoverage(S.langs, S.catalog.build);
+    Promise.resolve(S.graph || fetch('data/graph.json').then(r => { if (!r.ok) throw new Error('Graph unavailable'); return r.json(); }).then(g => (S.graph = g))).then(g => window.LanepalNetwork.mount(document.getElementById('heroNetwork'), g, S.langs)).catch(() => { const el = document.getElementById('heroNetwork'); if (el) el.innerHTML = '<p class="notice">The network could not load. <a href="#/languages">Browse the language registry</a>.</p>'; });
     shapeChart(document.getElementById('homeShape'), { compact: true, textMetric: 'rows', speechMetric: 'rows', multi: true });
     drawMap('homeMap', { compact: true });
     Promise.all([
@@ -1167,7 +1177,7 @@
       <section class="chapter" id="ab-src">
         ${chapter('01', 'Sources', 'Where records come from', '')}
         <div class="fam-grid">
-          <article class="fam-card" style="--fc:var(--c1)"><h3>Hugging Face harvest</h3><p class="small muted">Every week the Hub API is queried for every language code in the registry, plus name searches. Each record keeps the query that found it, the upstream commit, and when it was first seen and last verified. Records removed upstream are kept and marked, never silently dropped.</p></article>
+          <article class="fam-card" style="--fc:var(--c1)"><h3>Hugging Face harvest</h3><p class="small muted">Each night the Hub API is queried for every language code in the registry, plus name searches. Each record keeps the query that found it, the upstream commit, and when it was first seen and last verified. Records removed upstream are kept and marked, never silently dropped.</p></article>
           <article class="fam-card" style="--fc:var(--c3)"><h3>Dataset cards & links</h3><p class="small muted">Dataset cards are read at the exact upstream commit. License, curators, collection method, annotation, uses, limitations, citation and speech hours are extracted, and each fact links to the section it came from.</p></article>
           <article class="fam-card" style="--fc:var(--c2)"><h3>Papers</h3><p class="small muted">arXiv and DOI references are resolved through arXiv and doi.org. Each paper–data link records who asserted it (upstream metadata, a person or an extraction agent), its confidence and its review status.</p></article>
           <article class="fam-card" style="--fc:var(--crimson)"><h3>Community</h3><p class="small muted">Submissions arrive as GitHub issues, become bot pull requests and are merged by maintainers. The record keeps the submitter, issue, PR, reviewer, merge commit and git history.</p></article>
@@ -1175,7 +1185,7 @@
       </section>
       <section class="chapter" id="ab-model">
         ${chapter('02', 'Model', 'How provenance is recorded', 'Each record carries a provenance block modelled on W3C PROV: the <b>entity</b> (record), the <b>activities</b> that produced or changed it (harvest, enrichment, submission, review, curation) and the <b>agents</b> responsible (a sync run, a person, a bot, a model). All of it is plain JSON in git, so the full history is auditable.')}
-        <ol class="flow"><li><b>Harvested or submitted</b><span>Source URL, query or issue, timestamp</span></li><li><b>Enriched</b><span>Card at a pinned commit, papers resolved</span></li><li><b>Reviewed</b><span>Pull request, reviewer, merge commit</span></li><li><b>Re-verified weekly</b><span>Upstream changes are logged in the history</span></li></ol>
+        <ol class="flow"><li><b>Harvested or submitted</b><span>Source URL, query or issue, timestamp</span></li><li><b>Enriched</b><span>Card at a pinned commit, papers resolved</span></li><li><b>Reviewed</b><span>Pull request, reviewer, merge commit</span></li><li><b>Re-verified nightly</b><span>Upstream changes are logged in the history</span></li></ol>
       </section>
       <section class="chapter" id="ab-doc">
         ${chapter('03', 'Quality', 'The documentation score', `One point each for a declared <b>license</b>, named <b>curators</b>, a description of <b>how data was collected</b>, stated <b>intended uses</b>, and a <b>citation</b>. ${fmt(b.counts.no_dataset_card)} harvested datasets have no dataset card at all.`)}
@@ -1188,10 +1198,21 @@
           <tbody>${runs.map((r) => `<tr><td>${esc(String(r.finished_at).replace('T', ' ').slice(0, 16))}</td><td class="num">${r.queries}</td><td class="num">${fmt(r.active)}</td><td class="num">${fmt(r.created)}</td><td class="num">${fmt(r.updated)}</td><td class="num">${fmt(r.removed_upstream)}</td><td>${r.run_url ? ext(r.run_url, 'log') : esc(r.workflow)}</td></tr>`).join('') || '<tr><td colspan="7" class="muted">No runs recorded yet.</td></tr>'}</tbody></table></div>
       </section>
       <section class="chapter" id="ab-data">
-        ${chapter('05', 'Open data', 'Download everything', 'Catalog metadata is released under CC0. Each resource keeps its own license, so check it before use.')}
-        <div class="layers">${[['catalog.json', 'All records'], ['catalog.csv', 'Spreadsheet'], ['languages.json', 'Language registry'], ['graph.json', 'Knowledge graph'], ['stats.json', 'Statistics']].map(([f, d], i) => `<a class="layer-card" href="data/${f}"><b>${f}</b><span>${d}</span><i>↓</i></a>`).join('')}</div>
+        ${chapter('05', 'Open data', 'Versioned knowledge graph releases', 'Catalog metadata is released under CC0. Each resource keeps its own license, so check it before use.')}
+        <div id="releaseChannels" class="release-channels"><p class="muted">Loading release history…</p></div>
+        <p class="note">The files below are the current working build. For reproducible research, choose a stable release with a version, source commit and checksums.</p>
+        <div class="layers">${[['knowledge-graph.jsonld', 'Canonical graph · PROV-O / DCAT'], ['releases.json', 'Release history'], ['catalog.json', 'All records'], ['catalog.csv', 'Spreadsheet'], ['languages.json', 'Language registry'], ['graph.json', 'Knowledge graph'], ['stats.json', 'Statistics']].map(([f, d], i) => `<a class="layer-card" href="data/${f}"><b>${f}</b><span>${d}</span><i>↓</i></a>`).join('')}</div>
+        <p class="note"><a href="schema/v1/graph.schema.json">JSON Schema v1</a> · <a href="schema/v1/context.jsonld">JSON-LD context</a> · <a href="schema/v1/ontology.ttl">Ontology</a> · <a href="schema/v1/shapes.ttl">SHACL shapes</a> · <a href="https://github.com/${esc(CFG.repo)}/blob/main/docs/knowledge-graph.md">Schema and citation guide</a></p>
       </section>`;
     bindJump();
+    fetch('data/releases.json').then(r => { if (!r.ok) throw new Error('Release index unavailable'); return r.json(); }).then(index => {
+      const el = document.getElementById('releaseChannels'); if (!el) return;
+      el.innerHTML = ['stable', 'nightly'].map(channel => {
+        const releases = index.releases.filter(r => r.channel === channel).sort((a,b) => b.created_at.localeCompare(a.created_at));
+        const latest = releases[0];
+        return `<article class="release-channel"><span class="eyebrow">${channel === 'stable' ? 'Monthly · stable' : 'Nightly · prerelease'}</span><h3>${latest ? 'v' + esc(latest.version) : 'Awaiting first release'}</h3><p>${channel === 'stable' ? 'A fixed snapshot for citations and reproducible analysis.' : 'The latest successful data refresh, including unreviewed upstream changes.'}</p>${latest ? `<p class="small">Published ${esc(date(latest.created_at))} · schema ${esc(latest.schema_version)}</p><a class="btn" href="${safeUrl(latest.url)}">Downloads & release notes</a>` : `<p class="small muted">The release workflow will publish this channel when enabled on GitHub.</p>`}</article>`;
+      }).join('') + `<p class="note"><a href="https://github.com/${esc(CFG.repo)}/releases">All published releases</a>. Stable snapshots use MAJOR.MINOR.PATCH; nightly snapshots add a dated prerelease suffix. No release files are replaced after publication.</p>`;
+    }).catch(() => { const el = document.getElementById('releaseChannels'); if (el) el.innerHTML = '<p class="notice">Release history could not load. Current build downloads remain available below.</p>'; });
   }
 
   function notFound() {

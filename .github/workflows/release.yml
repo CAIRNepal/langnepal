@@ -1,0 +1,51 @@
+name: Release knowledge graph
+on:
+  workflow_run:
+    workflows: ["Sync Hugging Face"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: "auto: nightly plus first stable snapshot of the month"
+        type: choice
+        options: [auto, nightly, stable]
+        default: auto
+      bump:
+        description: "Stable version increment (schema-major changes force major)"
+        type: choice
+        options: [minor, patch, major]
+        default: minor
+permissions:
+  contents: write
+concurrency:
+  group: data-writes
+  cancel-in-progress: false
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: npm test
+      - name: Prepare, validate, and publish snapshots
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_CHANNEL: ${{ inputs.channel || 'auto' }}
+          RELEASE_BUMP: ${{ inputs.bump || 'minor' }}
+        run: node scripts/release.mjs --publish --channel "$RELEASE_CHANNEL" --bump "$RELEASE_BUMP"
+      - name: Record published releases
+        run: |
+          git config user.name "lanepal-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/releases.json
+          git diff --cached --quiet && exit 0
+          git commit -m "data: index published knowledge graph releases"
+          git push origin HEAD:main
