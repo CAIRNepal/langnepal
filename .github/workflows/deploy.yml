@@ -25,12 +25,14 @@ jobs:
         with:
           ref: main
           fetch-depth: 0 # full history: build attaches git commits to record provenance
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-python@v5
         with:
-          node-version: 20
-      - run: node --test tests/*.test.mjs
-      - run: node scripts/build.mjs
-      - run: node scripts/check-graph.mjs
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install ".[graph,dev]"
+      - run: python -m pytest -q
+      - run: python -m langnepal build
+      - run: python -m langnepal check-graph
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

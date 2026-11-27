@@ -22,19 +22,21 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-python@v5
         with:
-          node-version: 20
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install .
 
       - name: Parse and validate issue
         id: parse
         env:
           ISSUE_JSON: ${{ toJSON(github.event.issue) }}
-        run: node scripts/issue-to-record.mjs
+        run: python -m langnepal issue-to-record
 
       - name: Validate repository data
         if: steps.parse.outputs.ok == 'true'
-        run: node scripts/validate.mjs
+        run: python -m langnepal validate
 
       - name: Open or update pull request
         id: pr

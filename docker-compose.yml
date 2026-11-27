@@ -1,0 +1,32 @@
+# docker compose up --build                 site + API on http://localhost:8000 (API docs: /api/docs); set LANGNEPAL_PORT to change
+# docker compose run --rm pipeline sync      refresh data from Hugging Face into ./data
+# docker compose run --rm pipeline enrich    dataset cards, links, papers
+# docker compose up --build -d               rebuild the image so the web service serves the refreshed data
+services:
+  web:
+    build:
+      context: .
+      args:
+        GITHUB_REPOSITORY: CAIRNepal/langnepal
+    image: langnepal:latest
+    ports:
+      - "${LANGNEPAL_PORT:-8000}:8000"   # LANGNEPAL_PORT=8077 docker compose up if 8000 is taken
+    environment:
+      LANGNEPAL_CORS: "*"
+    restart: unless-stopped
+
+  # Runs pipeline commands against the working copy (./data and ./dist are bind-mounted).
+  pipeline:
+    image: langnepal:latest
+    profiles: ["pipeline"]
+    entrypoint: ["python", "-m", "langnepal"]
+    user: "0:0"
+    working_dir: /app
+    environment:
+      LANGNEPAL_ROOT: /app
+      LANGNEPAL_DIST: /app/dist
+      HF_TOKEN: ${HF_TOKEN:-}
+      S2_API_KEY: ${S2_API_KEY:-}
+    volumes:
+      - ./data:/app/data
+      - ./dist:/app/dist

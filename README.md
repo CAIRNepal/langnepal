@@ -4,13 +4,39 @@ An open, provenance-tracked catalog of datasets, models and papers for the langu
 
 ## Quick start
 
+Python ≥ 3.11.
+
 ```bash
-npm run sync      # harvest HF datasets + models   → data/hf/
-npm run enrich    # dataset cards, links, papers     → data/enrichment, data/papers, data/relations
-npm test          # parser + data validation
-npm run dev       # build dist/ and serve on http://127.0.0.1:4321
+python -m pip install -e ".[dev]"          # add ,graph for JSON Schema / RDF / SHACL validation
+python -m langnepal sync                    # harvest HF datasets + models   → data/hf/
+python -m langnepal enrich                  # dataset cards, links, papers   → data/enrichment, data/papers, data/relations
+python -m langnepal build                   # site + data + knowledge graph  → dist/
+python -m pytest -q                         # tests
+python -m langnepal serve --reload          # site + API on http://127.0.0.1:8000 (API docs: /api/docs)
 ```
-Node ≥ 20, no npm dependencies. Optional env: `HF_TOKEN` (rate limits), `S2_API_KEY` (citation counts).
+Optional env: `HF_TOKEN` (rate limits), `S2_API_KEY` (citation counts). `python -m langnepal --help` lists every command.
+
+## Backend and API
+
+`langnepal/api` is a FastAPI app that serves the built site (the same files GitHub Pages serves) plus a read-only REST API:
+
+| Endpoint | What it returns |
+|---|---|
+| `GET /api/catalog?q=&type=&media=&lang=&task=&license=&doc=&source=&scope=&sort=&limit=&offset=&facets=` | search and filter records, with optional facet counts |
+| `GET /api/records/{id}` | full record with documentation and provenance, e.g. `/api/records/hf:org/name` |
+| `GET /api/languages`, `GET /api/languages/{code}` | language registry; one language with its datasets, models and papers |
+| `GET /api/stats`, `GET /api/graph`, `GET /api/knowledge-graph`, `GET /api/releases` | statistics, graph projection, JSON-LD graph, release index |
+| `GET /api/health` | build time, commit, last Hugging Face sync |
+
+Interactive documentation: `/api/docs` (OpenAPI at `/api/openapi.json`). The app reloads data automatically when `dist/` is rebuilt.
+
+## Docker
+
+```bash
+docker compose up --build                   # http://localhost:8000
+docker compose run --rm pipeline sync       # refresh ./data (then: pipeline enrich, and up --build to serve it)
+```
+The image builds `dist/` from the committed data and runs uvicorn as a non-root user with a health check. The `Docker image` workflow publishes `ghcr.io/cairnepal/langnepal` on every push to `main` and after each data sync. GitHub Pages remains a static mirror built by the same Python build.
 
 ## What's on the site
 - **Home** — linked layers (languages → text → speech → models → papers → community) with live counts, the auto-generated *shape of the data* chart, the knowledge graph, computed key findings, data gaps.
@@ -28,9 +54,12 @@ data/papers/papers.json    resolved papers (arXiv / DOI)
 data/relations/*.json      record ↔ paper links (upstream, human, agent)
 data/submissions/*.json    community records (one file each)
 data/curation.json         maintainer overrides with reasons
-scripts/                   fetch-hf, enrich, issue-to-record, record-merge, validate, build
+langnepal/                 Python package: sync, enrich, validate, build, knowledge graph, releases, submissions, API
+langnepal/api/             FastAPI app (site + /api)
+tests/                     pytest suite
 site/                      static front end (vanilla JS, Leaflet, d3-force)
-.github/                   issue forms + workflows (submission → PR, merge provenance, nightly sync, Pages deploy)
+.github/                   issue forms + workflows (submission → PR, merge provenance, nightly sync, releases, Pages deploy, Docker image)
+Dockerfile, docker-compose.yml
 ```
 
 ## Setting up on GitHub

@@ -25,12 +25,13 @@ The archive additionally includes detailed record files, sync history, schema/co
 ## Local verification and publication
 
 ```sh
-npm test
-npm run build
-node scripts/check-graph.mjs
-node scripts/release.mjs --channel auto     # prepare .release/ locally; no upload/index change
+python -m pytest -q
+python -m langnepal build
+python -m langnepal check-graph
+python -m langnepal validate-rdf            # needs: pip install ".[graph]"
+python -m langnepal release --channel auto  # prepare .release/ locally; no upload/index change
 ```
 
-Publishing is performed by GitHub Actions using `--publish`. It requires a clean committed checkout, contents-write permission, GitHub CLI, and the Python standards validators in `requirements-graph.txt`. The workflow installs these validators and blocks publication if JSON Schema, RDF or SHACL validation fails. No tokens are stored in the repository. Only the trusted `main` branch may publish. A protected main branch must permit the bot's data/index commits, or the workflow must be adapted to use reviewed PRs.
+Publishing is performed by GitHub Actions using `--publish`. It requires a clean committed checkout, contents-write permission, GitHub CLI, and the standards validators from the `graph` extra (`pip install ".[graph]"`). The workflow installs these validators and blocks publication if JSON Schema, RDF or SHACL validation fails. No tokens are stored in the repository. Only the trusted `main` branch may publish. A protected main branch must permit the bot's data/index commits, or the workflow must be adapted to use reviewed PRs.
 
 The site deploys after the release workflow completes successfully, so the downloads section sees the published index. Workflow changes take effect only after they are committed and pushed to the default branch with Actions enabled. Local preparation does not schedule hosted runs or publish a release.

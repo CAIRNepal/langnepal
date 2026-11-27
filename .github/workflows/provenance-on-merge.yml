@@ -23,9 +23,11 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-python@v5
         with:
-          node-version: 20
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install .
       - name: Find changed submission files
         id: files
         env:
@@ -40,8 +42,8 @@ jobs:
         env:
           PR_JSON: ${{ toJSON(github.event.pull_request) }}
         run: |
-          node scripts/record-merge.mjs $(cat changed.txt)
-          node scripts/validate.mjs
+          python -m langnepal record-merge $(cat changed.txt)
+          python -m langnepal validate
       - name: Commit
         if: steps.files.outputs.count != '0'
         env:

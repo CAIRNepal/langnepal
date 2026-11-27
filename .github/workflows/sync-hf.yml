@@ -26,24 +26,26 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-python@v5
         with:
-          node-version: 20
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install .
       - name: Harvest
         env:
           HF_TOKEN: ${{ secrets.HF_TOKEN }} # optional, raises rate limits
-        run: node scripts/fetch-hf.mjs
+        run: python -m langnepal sync
       - name: Enrich (cards, links, papers)
         env:
           S2_API_KEY: ${{ secrets.S2_API_KEY }} # optional, adds citation counts
-        run: node scripts/enrich.mjs ${{ inputs.force_enrich && '--force' || '' }}
-      - run: node scripts/validate.mjs
+        run: python -m langnepal enrich ${{ inputs.force_enrich && '--force' || '' }}
+      - run: python -m langnepal validate
       - name: Commit
         run: |
           git config user.name "lanepal-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
           git diff --cached --quiet && { echo "No changes"; exit 0; }
-          SUMMARY=$(node -e 'const r=require("./data/hf/sync-log.json").runs.at(-1);console.log(`${r.active} active, +${r.created} new, ${r.updated} updated, ${r.removed_upstream} removed upstream`)')
+          SUMMARY=$(python -m langnepal sync-summary)
           git commit -m "data: Hugging Face sync — ${SUMMARY}" -m "Run: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
           git push

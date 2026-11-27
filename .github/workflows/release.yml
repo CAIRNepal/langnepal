@@ -33,18 +33,16 @@ jobs:
           fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
-      - run: python3 -m pip install -r requirements-graph.txt
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 20
-      - run: npm test
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install ".[graph,dev]"
+      - run: python -m pytest -q
       - name: Prepare, validate, and publish snapshots
         env:
           GH_TOKEN: ${{ github.token }}
           RELEASE_CHANNEL: ${{ inputs.channel || 'auto' }}
           RELEASE_BUMP: ${{ inputs.bump || 'minor' }}
-        run: node scripts/release.mjs --publish --channel "$RELEASE_CHANNEL" --bump "$RELEASE_BUMP"
+        run: python -m langnepal release --publish --channel "$RELEASE_CHANNEL" --bump "$RELEASE_BUMP"
       - name: Record published releases
         run: |
           git config user.name "lanepal-bot"

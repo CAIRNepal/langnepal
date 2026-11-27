@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "langnepal"
+version = "2.0.0"
+description = "LangNepal — Connecting Nepal's Languages to the Digital World. Data pipeline, knowledge graph and FastAPI backend."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "CAIR-Nepal" }]
+dependencies = [
+  "fastapi>=0.115",
+  "uvicorn[standard]>=0.30",
+  "httpx>=0.27",
+]
+
+[project.optional-dependencies]
+graph = ["jsonschema==4.25.1", "rdflib==7.6.0", "pyshacl==0.40.2"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+langnepal = "langnepal.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["langnepal*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
