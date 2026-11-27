@@ -1,0 +1,87 @@
+name: Submission to pull request
+# Issue (label "submission") → validated record → bot PR that closes the issue.
+on:
+  issues:
+    types: [opened, edited, reopened, labeled]
+
+permissions:
+  contents: write
+  issues: write
+  pull-requests: write
+
+concurrency:
+  group: submission-${{ github.event.issue.number }}
+  cancel-in-progress: true
+
+jobs:
+  process:
+    if: contains(github.event.issue.labels.*.name, 'submission') && github.event.issue.state == 'open'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Parse and validate issue
+        id: parse
+        env:
+          ISSUE_JSON: ${{ toJSON(github.event.issue) }}
+        run: node scripts/issue-to-record.mjs
+
+      - name: Validate repository data
+        if: steps.parse.outputs.ok == 'true'
+        run: node scripts/validate.mjs
+
+      - name: Open or update pull request
+        id: pr
+        if: steps.parse.outputs.ok == 'true'
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: submission/issue-${{ github.event.issue.number }}
+          add-paths: data/submissions/*.json
+          commit-message: "data: add ${{ steps.parse.outputs.record_id }} (submission #${{ github.event.issue.number }})"
+          title: "Add ${{ steps.parse.outputs.record_id }} (#${{ github.event.issue.number }})"
+          labels: submission
+          body: |
+            Automated from submission #${{ github.event.issue.number }} by @${{ github.event.issue.user.login }}.
+
+            - Record: `${{ steps.parse.outputs.file }}`
+            - Provenance (submitter, issue, form version, validation run) is embedded in the record.
+            - On merge, `provenance-on-merge.yml` stamps reviewer + merge commit into the record and the site redeploys.
+
+            **Reviewer checklist**
+            - [ ] URL resolves and matches the description
+            - [ ] Languages are correct
+            - [ ] License and data provenance are plausible
+            - [ ] Not a duplicate
+
+            Closes #${{ github.event.issue.number }}
+
+      - name: Comment on issue
+        uses: actions/github-script@v7
+        env:
+          OK: ${{ steps.parse.outputs.ok }}
+          ERRORS_MD: ${{ steps.parse.outputs.errors_md }}
+          PR_URL: ${{ steps.pr.outputs.pull-request-url }}
+          RECORD_ID: ${{ steps.parse.outputs.record_id }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        with:
+          script: |
+            const marker = '<!-- lanepal-bot -->';
+            const ok = process.env.OK === 'true';
+            const body = ok
+              ? `${marker}\n✅ Thanks! Your submission passed validation.\n\nPull request: ${process.env.PR_URL || '(unchanged)'}\nRecord id: \`${process.env.RECORD_ID}\`\n\nA maintainer will review it. You can still edit this issue — the PR updates automatically.\n\n<sub>[validation run](${process.env.RUN_URL})</sub>`
+              : `${marker}\n⚠️ This submission needs a few changes before a pull request can be opened:\n\n${process.env.ERRORS_MD}\n\nPlease **edit this issue** to fix them — the check runs again automatically.\n\n<sub>[validation run](${process.env.RUN_URL})</sub>`;
+            const { owner, repo } = context.repo;
+            const issue_number = context.issue.number;
+            const comments = await github.paginate(github.rest.issues.listComments, { owner, repo, issue_number });
+            const mine = comments.find((c) => c.body?.includes(marker));
+            if (mine) await github.rest.issues.updateComment({ owner, repo, comment_id: mine.id, body });
+            else await github.rest.issues.createComment({ owner, repo, issue_number, body });
+            const label = 'needs-changes';
+            if (ok) await github.rest.issues.removeLabel({ owner, repo, issue_number, name: label }).catch(() => {});
+            else await github.rest.issues.addLabels({ owner, repo, issue_number, labels: [label] });

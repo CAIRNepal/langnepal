@@ -1,0 +1,107 @@
+name: Submit a language resource
+description: Add a dataset, corpus, model, paper, tool or lexicon for a language of Nepal to the Lanepal catalog.
+title: "[Submission]: "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for contributing to **Lanepal**. A bot will validate this issue and open a pull request automatically.
+        If validation fails it will comment here — just **edit this issue** to fix it and the PR updates itself.
+        Field labels below are parsed by `scripts/issue-to-record.mjs`; please don't rename them.
+  - type: input
+    id: resource_name
+    attributes:
+      label: Resource name
+      placeholder: e.g. Nepal Bhasa–English parallel corpus
+    validations:
+      required: true
+  - type: dropdown
+    id: resource_type
+    attributes:
+      label: Resource type
+      options: [dataset, corpus, model, paper, tool, lexicon, benchmark, other]
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: URL
+      description: Canonical landing page (Hugging Face, Zenodo, GitHub, ACL Anthology, institutional repository…)
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: languages
+    attributes:
+      label: Languages
+      description: Comma-separated ISO 639-3 codes or names, e.g. `new, mai` or `Tharu, Nepali`. See the Languages page for codes.
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What it contains, size, domain, intended use.
+    validations:
+      required: true
+  - type: dropdown
+    id: modality
+    attributes:
+      label: Modality
+      options: [text, speech, parallel-text, image, video, sign, multimodal, other]
+    validations:
+      required: true
+  - type: input
+    id: tasks
+    attributes:
+      label: Tasks
+      description: Comma-separated, e.g. `machine translation, ASR, NER, sentiment analysis`
+  - type: input
+    id: license
+    attributes:
+      label: License
+      placeholder: e.g. CC-BY-4.0, MIT, custom / unknown
+  - type: dropdown
+    id: access
+    attributes:
+      label: Access
+      options: [open, gated, on request, restricted, unknown]
+  - type: input
+    id: creators
+    attributes:
+      label: Creators / authors
+      description: People or organisations, comma-separated.
+  - type: input
+    id: year
+    attributes:
+      label: Year
+      placeholder: "2025"
+  - type: textarea
+    id: citation
+    attributes:
+      label: Citation or DOI
+      description: BibTeX, DOI, or a formatted citation.
+  - type: textarea
+    id: data_provenance
+    attributes:
+      label: Data provenance
+      description: Where did the data come from and how was it collected/annotated? (sources, speakers/annotators, consent, processing steps). This is shown on the record page.
+    validations:
+      required: true
+  - type: dropdown
+    id: relationship
+    attributes:
+      label: Your relationship to the resource
+      options: [I am a creator / maintainer, I am a user, Other]
+    validations:
+      required: true
+  - type: checkboxes
+    id: declarations
+    attributes:
+      label: Declarations
+      options:
+        - label: The information above is accurate to the best of my knowledge.
+          required: true
+        - label: I agree that this metadata is published in the Lanepal catalog under CC0.
+          required: true

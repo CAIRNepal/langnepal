@@ -1,0 +1,26 @@
+name: Correct or flag a record
+description: Report wrong metadata, a wrong language tag, a broken link, or a record that should be hidden.
+title: "[Correction]: "
+labels: ["correction"]
+body:
+  - type: input
+    id: record_id
+    attributes:
+      label: Record ID
+      description: Shown on the record page, e.g. `hf:org/name` or `lnp:my-corpus`.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of problem
+      options: [Wrong language tag, Wrong metadata, Broken link, Not relevant to Nepal's languages, Duplicate, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details and evidence
+      description: What should change, and how do you know? Links help reviewers.
+    validations:
+      required: true

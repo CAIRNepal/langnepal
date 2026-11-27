@@ -1,0 +1,48 @@
+name: Sync Hugging Face
+# Weekly harvest + enrichment (dataset cards, links, papers). Commits data changes to main with a run log.
+on:
+  schedule:
+    - cron: "17 3 * * 1" # Mondays 03:17 UTC
+  workflow_dispatch:
+    inputs:
+      force_enrich:
+        description: "Re-fetch all dataset cards and papers"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: data-writes
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Harvest
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }} # optional, raises rate limits
+        run: node scripts/fetch-hf.mjs
+      - name: Enrich (cards, links, papers)
+        env:
+          S2_API_KEY: ${{ secrets.S2_API_KEY }} # optional, adds citation counts
+        run: node scripts/enrich.mjs ${{ inputs.force_enrich && '--force' || '' }}
+      - run: node scripts/validate.mjs
+      - name: Commit
+        run: |
+          git config user.name "lanepal-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet && { echo "No changes"; exit 0; }
+          SUMMARY=$(node -e 'const r=require("./data/hf/sync-log.json").runs.at(-1);console.log(`${r.active} active, +${r.created} new, ${r.updated} updated, ${r.removed_upstream} removed upstream`)')
+          git commit -m "data: Hugging Face sync — ${SUMMARY}" -m "Run: ${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}"
+          git push

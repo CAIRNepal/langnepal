@@ -1,0 +1,56 @@
+name: Record merge provenance
+# After a PR that touches data/submissions/ is merged, stamp who merged it, when, and the merge commit
+# into each record, then push to main. deploy.yml runs after this workflow (workflow_run).
+on:
+  pull_request:
+    types: [closed]
+    branches: [main]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: data-writes
+  cancel-in-progress: false
+
+jobs:
+  stamp:
+    if: github.event.pull_request.merged == true
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Find changed submission files
+        id: files
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          gh api "repos/${GITHUB_REPOSITORY}/pulls/${PR}/files" --paginate --jq '.[].filename' \
+            | grep '^data/submissions/.*\.json$' > changed.txt || true
+          echo "count=$(wc -l < changed.txt | tr -d ' ')" >> "$GITHUB_OUTPUT"
+      - name: Stamp review provenance
+        if: steps.files.outputs.count != '0'
+        env:
+          PR_JSON: ${{ toJSON(github.event.pull_request) }}
+        run: |
+          node scripts/record-merge.mjs $(cat changed.txt)
+          node scripts/validate.mjs
+      - name: Commit
+        if: steps.files.outputs.count != '0'
+        env:
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          git config user.name "lanepal-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/submissions
+          git diff --cached --quiet && exit 0
+          git commit -m "provenance: record review and merge of #${PR}"
+          git pull --rebase origin main
+          git push origin HEAD:main

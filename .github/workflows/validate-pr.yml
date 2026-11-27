@@ -1,0 +1,23 @@
+name: Validate pull request
+# Runs on human-authored PRs (bot PRs created with GITHUB_TOKEN don't trigger workflows;
+# submission.yml validates those itself).
+on:
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/validate.mjs
+      - run: node --test tests/*.test.mjs
+      - run: node scripts/build.mjs
