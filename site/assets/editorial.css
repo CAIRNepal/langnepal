@@ -236,3 +236,12 @@ h1,h2,.display,.ch-title,.ph-title,.cat-title,.r-sec > h2 { font-family:Georgia,
 .release-channel p { font-size:.9rem; }
 .release-channels > .note { grid-column:1/-1; }
 @media(max-width:860px) { .publication-grid,.release-channels { grid-template-columns:1fr; } }
+
+/* The ambient graph uses real Nepali resource/language links, without capturing input. */
+.ambient-network { position:fixed; top:60px; right:-130px; width:min(85vw,1100px); height:auto; opacity:.075; pointer-events:none; z-index:-1; }
+.ambient-network svg { display:block; width:100%; animation:research-drift 32s ease-in-out infinite alternate; transform-origin:center; }
+body { isolation:isolate; }
+.publication-intro { position:relative; }
+@keyframes research-drift { from { transform:rotate(-8deg) scale(.96); } to { transform:rotate(8deg) scale(1.03); } }
+@media(prefers-reduced-motion:reduce) { .ambient-network svg { animation:none; } }
+@media(max-width:600px) { .ambient-network { width:700px; right:-400px; opacity:.045; } }

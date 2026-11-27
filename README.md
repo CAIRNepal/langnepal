@@ -30,7 +30,7 @@ data/submissions/*.json    community records (one file each)
 data/curation.json         maintainer overrides with reasons
 scripts/                   fetch-hf, enrich, issue-to-record, record-merge, validate, build
 site/                      static front end (vanilla JS, Leaflet, d3-force)
-.github/                   issue forms + workflows (submission → PR, merge provenance, weekly sync, Pages deploy)
+.github/                   issue forms + workflows (submission → PR, merge provenance, nightly sync, Pages deploy)
 ```
 
 ## Setting up on GitHub
@@ -38,6 +38,12 @@ site/                      static front end (vanilla JS, Leaflet, d3-force)
 2. Settings → Pages → Source: **GitHub Actions**.
 3. Settings → Actions → General → Workflow permissions: **Read and write** and **Allow GitHub Actions to create and approve pull requests**.
 4. Create labels `submission`, `needs-changes`, `correction`.
-5. If `main` is protected, allow the Actions bot to push (merge-provenance and weekly sync commit to `main`).
+5. If `main` is protected, allow the Actions bot to push (merge-provenance and nightly sync commit to `main`).
 
 See [DECISIONS.md](DECISIONS.md) for design decisions and [CONTRIBUTING.md](CONTRIBUTING.md) for the contribution flow.
+
+## Knowledge graph and releases
+
+Research data is represented in `dist/data/knowledge-graph.jsonld` using PROV-O, DCAT 3, DataCite identifiers and qualified relationship assertions. Catalog, record, language and interactive graph files are derived views. See [the schema guide](docs/knowledge-graph.md) and [release policy](docs/releases.md).
+
+Nightly refreshes are scheduled for 03:17 UTC. The first successful run each UTC month also produces a stable, semantically versioned data snapshot. Published bundles include JSON-LD, JSON/CSV views, detailed records, schema, citation metadata and checksums. Workflows become active after reaching the default branch; local preparation does not publish.

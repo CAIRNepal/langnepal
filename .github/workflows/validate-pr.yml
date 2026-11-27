@@ -15,6 +15,10 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python3 -m pip install -r requirements-graph.txt
       - uses: actions/setup-node@v4
         with:
           node-version: 20
@@ -22,3 +26,4 @@ jobs:
       - run: node --test tests/*.test.mjs
       - run: node scripts/build.mjs
       - run: node scripts/check-graph.mjs
+      - run: python3 scripts/validate-rdf.py

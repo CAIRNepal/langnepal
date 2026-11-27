@@ -12,7 +12,7 @@ The build normalizes harvested records, enrichment and reviewed submissions into
 - Dublin Core: titles, descriptions, languages, references and rights.
 - Schema.org: scholarly articles and software; SKOS: languages, families and task concepts.
 
-The versioned `schema/` directory contains a JSON-LD context, JSON Schema, vocabulary and SHACL shapes. `node scripts/check-graph.mjs` checks identity uniqueness, graph references, assertion requirements and exact projection parity. These focused dependency-free checks do not constitute full OWL inference or a SHACL engine run. External RDF tools may validate the shipped shapes.
+The versioned `schema/` directory contains a JSON-LD context, JSON Schema, vocabulary and SHACL shapes. `node scripts/check-graph.mjs` checks identity uniqueness, graph references, assertion requirements and exact projection parity. The release pipeline also runs `scripts/validate-rdf.py`: JSON Schema validation, RDF parsing of all named-graph contents and SHACL validation. This validates the application profile without claiming full OWL inference or DataCite DOI-deposit validation.
 
 ## Entities and relations
 

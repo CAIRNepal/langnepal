@@ -23,6 +23,8 @@
     S.langs = l.languages;
     S.langProv = l._provenance;
     S.stats = s;
+    S.graphReady = fetch('data/graph.json').then(r => { if (!r.ok) throw new Error('Graph unavailable'); return r.json(); }).then(g => { S.graph = g; window.LanepalNetwork.background(g, S.langs); return g; });
+    S.graphReady.catch(() => {});
     for (const x of S.langs) S.byCode[x.code] = x;
     const b = c.build;
     document.getElementById('buildInfo').innerHTML =
@@ -131,13 +133,6 @@
       </section>
 
       <div class="research-desk"><span class="eyebrow">Search the collection</span><form class="hero-search light" role="search" onsubmit="event.preventDefault(); location.hash='#/catalog?q='+encodeURIComponent(this.q.value)"><input name="q" placeholder="Search a language, dataset, model or paper…" aria-label="Search the catalog" /><button class="btn btn-primary">Search</button></form><a href="#/about">Our methodology</a></div>
-      <section class="chapter network-chapter" id="language-network">
-        ${chapter('', 'Interactive knowledge graph', 'Follow a language into its research', 'Select a language, then explore its datasets, models and linked papers. Every line represents a relationship in the catalog. Select a research node to open its evidence.')}
-          <aside class="hero-network" aria-label="Explore Nepal’s language research network">
-            <div class="network-heading"><span>THE CONNECTED RESEARCH LANDSCAPE</span><span lang="ne">भाषा · तथ्याङ्क · अनुसन्धान</span></div>
-            <div id="heroNetwork"><p class="loading">Connecting languages and research…</p></div>
-            <div class="network-legend"><span class="legend-language">Languages</span><span class="legend-dataset">Datasets</span><span class="legend-model">Models</span><span class="legend-paper">Papers</span></div>
-          </aside>      </section>
       <section class="field-story">
         <div class="field-story-language"><span class="eyebrow">A closer look · coverage gaps</span><span lang="ne">${esc(gaps[0]?.native || '')}</span><a href="#/language/${esc(gaps[0]?.code || '')}">${esc(gaps[0]?.name || '')}</a></div>
         <div><h2>A language can have many speakers<br>and very little discoverable data.</h2><p>${gaps[0]?.speakers_2021 ? `The registry lists ${fmt(gaps[0].speakers_2021)} speakers of ${esc(gaps[0].name)}.` : 'Speaker communities and digital resources do not grow at the same rate.'} Yet the current catalog records no dedicated dataset for it. The sections below examine this mismatch: who is represented, how resources connect, and what their documentation lets us verify.</p><span class="story-source">Speaker figures: curated registry, based on the 2021 census; verify primary sources before citation.</span></div>
@@ -191,17 +186,16 @@
         </div>
       </section>`;
     document.getElementById('exportCoverage').onclick = () => window.LanepalNetwork.exportCoverage(S.langs, S.catalog.build);
-    Promise.resolve(S.graph || fetch('data/graph.json').then(r => { if (!r.ok) throw new Error('Graph unavailable'); return r.json(); }).then(g => (S.graph = g))).then(g => window.LanepalNetwork.mount(document.getElementById('heroNetwork'), g, S.langs)).catch(() => { const el = document.getElementById('heroNetwork'); if (el) el.innerHTML = '<p class="notice">The network could not load. <a href="#/languages">Browse the language registry</a>.</p>'; });
     shapeChart(document.getElementById('homeShape'), { compact: true, textMetric: 'rows', speechMetric: 'rows', multi: true });
     drawMap('homeMap', { compact: true });
     Promise.all([
-      S.graph || fetch('data/graph.json').then((r) => r.json()).then((g) => (S.graph = g)),
+      S.graph || S.graphReady,
       loadScript('https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js'),
     ]).then(([g]) => {
       if (!document.getElementById('homeGraph')) return;
       const stop = drawGraph(g, { lang: '', multi: false, tasks: true, papers: true, orgs: false }, { canvas: 'homeGraph', tip: 'homeTip', info: 'homeInfo' });
       window.addEventListener('hashchange', stop, { once: true });
-    });
+    }).catch(() => { const el = document.getElementById('homeInfo'); if (el) el.textContent = 'The graph could not load. Open the data map to try again.'; });
   }
 
   // ---------- catalog ----------
@@ -944,7 +938,7 @@
     if (view) setTimeout(() => document.getElementById({ shape: 'sec-shape', graph: 'sec-graph', matrix: 'sec-matrix', geo: 'sec-geo' }[view] || 'sec-shape')?.scrollIntoView({ block: 'start' }), 50);
 
     const [graph] = await Promise.all([
-      S.graph || fetch('data/graph.json').then((r) => r.json()).then((g) => (S.graph = g)),
+      S.graph || S.graphReady,
       loadScript('https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js'),
     ]);
     if (!document.getElementById('graph')) return;

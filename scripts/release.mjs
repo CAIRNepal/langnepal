@@ -1,6 +1,6 @@
 // Prepare immutable graph snapshots; publish only when explicitly invoked with --publish.
 import { execFileSync } from 'node:child_process';
-import { cpSync, existsSync, mkdirSync, readFileSync, writeFileSync, appendFileSync, readdirSync } from 'node:fs';
+import { cpSync, mkdirSync, readFileSync, writeFileSync, appendFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { p, readJSON, writeJSON, gitHead } from './lib.mjs';
 import { SCHEMA_VERSION } from './knowledge-graph.mjs';
@@ -14,6 +14,8 @@ if(!/^[A-Za-z0-9_.-]+\/[A-Za-z0-9_.-]+$/.test(repo))throw new Error('Invalid Git
 const plans=planReleases({entries:index.releases,channel:option('--channel','auto'),bump:option('--bump','minor'),schemaVersion:SCHEMA_VERSION,run:process.env.GITHUB_RUN_ID||'0',attempt:process.env.GITHUB_RUN_ATTEMPT||'1'});
 const sha=gitHead();if(!sha)throw new Error('A committed source revision is required');
 const run=(cmd,argv,opts={})=>execFileSync(cmd,argv,{cwd:p(),encoding:'utf8',stdio:'pipe',...opts});
+const dirty=Boolean(run('git',['status','--porcelain','--untracked-files=normal']).trim());
+if(publish&&dirty)throw new Error('Publishing requires a clean committed checkout');
 const remote=publish?JSON.parse(run('gh',['api',`repos/${repo}/releases`,'--paginate','--slurp'])).flat():[];
 for(const plan of plans) {
   const tag=`v${plan.version}`,folder=p('.release',tag);mkdirSync(folder,{recursive:true});
@@ -26,10 +28,11 @@ for(const plan of plans) {
     index.releases=index.releases.filter(r=>r.version!==published.version).concat(published);
     continue;
   }
-  const release={...plan,source_commit:sha,url:`https://github.com/${repo}/releases/tag/${tag}`,metadata_license:'CC0-1.0'};
+  const release={...plan,source_commit:sha,source_dirty:dirty,url:`https://github.com/${repo}/releases/tag/${tag}`,metadata_license:'CC0-1.0'};
   const env={...process.env,LANEPAL_RELEASE:JSON.stringify(release)};
   run(process.execPath,['scripts/build.mjs'],{env,stdio:'inherit'});
   run(process.execPath,['scripts/check-graph.mjs'],{stdio:'inherit'});
+  if(publish)run('python3',['scripts/validate-rdf.py'],{stdio:'inherit'});
   release.counts=readJSON(p('dist/data/catalog.json')).build.counts;
   release.files=['catalog.json','catalog.csv','languages.json','graph.json','knowledge-graph.jsonld','stats.json','datacite.json','release.json','data.tar.gz','SHA256SUMS'];
   writeJSON(`${folder}/release.json`,release);
