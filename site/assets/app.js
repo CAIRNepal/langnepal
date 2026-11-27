@@ -93,6 +93,8 @@
     const pct = (a, n) => Math.round((100 * a) / Math.max(n, 1));
     const gaps = S.langs.filter((l) => l.stats.focused_data === 0).sort((a, b) => (b.speakers_2021 || 0) - (a.speakers_2021 || 0));
     const nepaliShare = pct(focused.filter((r) => r.languages.includes('npi')).length, focused.length);
+    const nationalTotal = S.langProv?.national_total?.count || 124;
+    const nationalSource = 'Census 2021';
     const hours = res.filter((r) => r.media === 'audio' && r.scope === 'focused' && r.hours).reduce((a, r) => a + r.hours, 0);
     const docFields = [['license', 'declare a license'], ['curators', 'name their curators'], ['collection', 'say how the data was collected'], ['uses', 'state intended uses'], ['citation', 'give a citation']];
     const fams = {};
@@ -116,7 +118,15 @@
         <div class="publication-grid">
           <div>
             <h1 class="publication-title">Nepal’s languages.<br><em>A connected<br>research landscape.</em></h1>
-            <p class="publication-deck">Explore the languages, datasets, models and publications that shape language technology in Nepal.</p><p class="opening-finding"><strong>${nepaliShare}%</strong><span>of Nepal-focused datasets and models in this catalog include Nepali.</span></p>
+            <p class="publication-deck">Nepal is home to <b>${fmt(nationalTotal)} languages</b>. Explore the datasets, models and publications that shape language technology for them, and see which communities are missing.</p>
+            <dl class="hero-facts">
+              <div><dt>${fmt(nationalTotal)}</dt><dd>languages spoken in Nepal<small>${esc(nationalSource)}</small></dd></div>
+              <div><dt>${b.counts.languages}</dt><dd>tracked in the Lanepal registry</dd></div>
+              <div><dt>${b.counts.languages_with_focused_data}</dt><dd>have a dedicated dataset</dd></div>
+              <div class="accent"><dt>${pct(b.counts.languages_with_focused_data, nationalTotal)}%</dt><dd>of Nepal’s languages covered by dedicated data</dd></div>
+            </dl>
+            <p class="opening-finding"><strong>${nepaliShare}%</strong><span>of Nepal-focused datasets and models in this catalog include Nepali.</span></p>
+            <p class="bias-note"><b>Why this matters.</b> Less representation in data means potential technological bias. Translation, speech recognition and search tools built from this data are likely to work well in Nepali, and poorly or not at all for speakers of the other ${fmt(nationalTotal - 1)} languages.</p>
             <p class="publication-summary">The current catalog brings together <a href="#/catalog">${fmt(res.length)} datasets and models</a> and <a href="#/catalog?type=paper">${fmt(b.counts.papers)} papers</a> across ${b.counts.languages} tracked languages. Every record includes its available documentation and sources.</p>
             <a class="publication-link" href="#/catalog">Browse the resource catalog</a>
           </div>
@@ -1158,6 +1168,79 @@
     });
   }
 
+
+  // ---------- methodology figure (publication-ready) ----------
+  function wrapLines(text, max) {
+    const out = [];
+    let line = '';
+    for (const w of text.split(' ')) {
+      if ((line + ' ' + w).trim().length > max) { if (line) out.push(line); line = w; } else line = (line + ' ' + w).trim();
+    }
+    if (line) out.push(line);
+    return out;
+  }
+  function methodologySvg() {
+    const b = S.catalog.build;
+    const recs = S.catalog.records;
+    const nDs = recs.filter((r) => r.type === 'dataset' && r.source === 'huggingface').length;
+    const nMd = recs.filter((r) => r.type === 'model').length;
+    const nCodes = new Set(S.langs.flatMap((l) => l.hf_codes)).size;
+    const W = 1200, H = 660, m = 24, gap = 34, top = 96, boxH = 330;
+    const bw = (W - 2 * m - 4 * gap) / 5;
+    const stages = [
+      ['Sources', ['Hugging Face Hub (datasets & models API)', 'arXiv and DOI / Crossref', 'GitHub and Zenodo landing pages', 'Community submissions (GitHub issue forms)'], `${S.langs.length} languages in registry`],
+      ['Harvest', [`Language-tag queries for ${nCodes} ISO 639 codes`, 'Name search with whole-token matching', 'Models kept only if the card declares the language', 'Removed upstream → kept and flagged'], `${fmt(nDs)} datasets · ${fmt(nMd)} models`],
+      ['Enrich', ['Dataset cards read at the pinned upstream commit', 'Extract license, curators, collection, uses, citation', 'Size from dataset_info; stated speech hours', 'Papers resolved via arXiv and doi.org'], `${fmt(b.counts.papers)} linked papers`],
+      ['Curate & validate', ['Scope: ≤10 languages → Nepal-focused', 'Documentation score (0–5)', 'Maintainer curation rules with reasons', 'Bot-validated PRs; schema & SHACL checks'], `${fmt(b.counts.focused)} Nepal-focused records`],
+      ['Publish', ['Knowledge graph (JSON-LD, PROV-O, DCAT)', 'Catalog, data map and language pages', 'Nightly refresh; monthly stable releases', 'Versioned files with checksums'], `${fmt(b.counts.records)} records released`],
+    ];
+    const ink = 'var(--text)', mu = 'var(--muted)', ac = 'var(--crimson)', bd = 'var(--border)', sf = 'var(--surface)', s2 = 'var(--surface-2)';
+    let g = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-labelledby="methTitle methDesc" font-family="Inter, Helvetica, Arial, sans-serif" style="display:block">
+      <title id="methTitle">Lanepal methodology</title><desc id="methDesc">Five-stage pipeline from sources to publication, with a provenance record kept at every stage and a nightly feedback loop.</desc>
+      <defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="${ink}"/></marker>
+      <marker id="arrA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="${ac}"/></marker></defs>
+      <rect width="${W}" height="${H}" fill="${sf}"/>`;
+    // feedback loop
+    const x0 = m + bw / 2, x4 = m + 4 * (bw + gap) + bw / 2;
+    g += `<path d="M ${x4} ${top - 8} C ${x4} ${top - 64}, ${x0} ${top - 64}, ${x0} ${top - 8}" fill="none" stroke="${ac}" stroke-width="1.6" stroke-dasharray="6 5" marker-end="url(#arrA)"/>
+      <text x="${W / 2}" y="${top - 58}" text-anchor="middle" font-size="13" fill="${ac}" font-style="italic">nightly re-sync · corrections and new submissions via GitHub</text>`;
+    stages.forEach(([title, lines, count], i) => {
+      const x = m + i * (bw + gap);
+      g += `<rect x="${x}" y="${top}" width="${bw}" height="${boxH}" rx="4" fill="${sf}" stroke="${ink}" stroke-width="1.4"/>
+        <rect x="${x}" y="${top}" width="${bw}" height="46" rx="4" fill="${s2}" stroke="${ink}" stroke-width="1.4"/>
+        <circle cx="${x + 24}" cy="${top + 23}" r="13" fill="${ink}"/><text x="${x + 24}" y="${top + 28}" text-anchor="middle" font-size="13" font-weight="700" fill="${sf}">${i + 1}</text>
+        <text x="${x + 46}" y="${top + 29}" font-size="16" font-weight="700" fill="${ink}">${esc(title)}</text>`;
+      let y = top + 74;
+      for (const line of lines) {
+        const wl = wrapLines(line, 27);
+        g += `<circle cx="${x + 16}" cy="${y - 4}" r="2.4" fill="${ac}"/>`;
+        wl.forEach((t, k) => { g += `<text x="${x + 26}" y="${y + k * 17}" font-size="13" fill="${ink}">${esc(t)}</text>`; });
+        y += wl.length * 17 + 12;
+      }
+      g += `<line x1="${x + 12}" x2="${x + bw - 12}" y1="${top + boxH - 46}" y2="${top + boxH - 46}" stroke="${bd}"/>
+        <text x="${x + bw / 2}" y="${top + boxH - 18}" text-anchor="middle" font-size="13" font-weight="700" fill="${ac}">${esc(count)}</text>`;
+      if (i < 4) g += `<line x1="${x + bw + 4}" x2="${x + bw + gap - 4}" y1="${top + boxH / 2}" y2="${top + boxH / 2}" stroke="${ink}" stroke-width="1.6" marker-end="url(#arr)"/>`;
+    });
+    // provenance spine
+    const sy = top + boxH + 54;
+    const recorded = ['source URL, query, fetch time', 'upstream commit sha, first seen, last verified', 'card commit, section, extractor, resolver URL', 'curation reason & author, reviewer, merge commit', 'release version, source commit, checksums'];
+    g += `<rect x="${m}" y="${sy}" width="${W - 2 * m}" height="128" rx="4" fill="${s2}" stroke="${bd}"/>
+      <text x="${m + 16}" y="${sy + 26}" font-size="14" font-weight="700" fill="${ink}">Provenance record (W3C PROV: entity · activity · agent) kept at every stage</text>`;
+    recorded.forEach((t, i) => {
+      const cx = m + i * (bw + gap) + bw / 2;
+      g += `<line x1="${cx}" x2="${cx}" y1="${top + boxH}" y2="${sy + 40}" stroke="${mu}" stroke-dasharray="3 3"/>
+        <circle cx="${cx}" cy="${sy + 46}" r="5" fill="${sf}" stroke="${ink}" stroke-width="1.4"/>`;
+      wrapLines(t, 30).forEach((line, k) => { g += `<text x="${cx}" y="${sy + 72 + k * 16}" text-anchor="middle" font-size="12" fill="${mu}">${esc(line)}</text>`; });
+    });
+    g += `<line x1="${m + bw / 2}" x2="${m + 4 * (bw + gap) + bw / 2}" y1="${sy + 46}" y2="${sy + 46}" stroke="${ink}" stroke-width="1.4"/>`;
+    g += `<text x="${W - m}" y="${H - 8}" text-anchor="end" font-size="11" fill="${mu}">Snapshot ${esc(date(b.built_at))} · counts generated from the catalog build</text></svg>`;
+    return g;
+  }
+  function methodologyCaption() {
+    const b = S.catalog.build;
+    return `Figure: The Lanepal pipeline. (1) Records are drawn from the Hugging Face Hub, arXiv, DOI/Crossref, GitHub, Zenodo and community submissions through GitHub issue forms. (2) Datasets and models are harvested with ISO 639 language-tag queries for ${S.langs.length} languages of Nepal; models count only when their card declares the language. (3) Dataset cards are read at the pinned upstream commit to extract license, curators, collection method, intended uses and citation, and referenced papers are resolved. (4) Records are scoped (≤10 languages = Nepal-focused), scored for documentation (0–5), curated and validated. (5) The result is published as a versioned PROV-O/DCAT knowledge graph with nightly refreshes and monthly stable releases. A W3C PROV provenance record is kept at every stage. Snapshot ${date(b.built_at)}: ${fmt(b.counts.records)} records, ${fmt(b.counts.papers)} papers.`;
+  }
+
   // ---------- about ----------
   async function about() {
     const b = S.catalog.build;
@@ -1167,9 +1250,14 @@
     const maxL = lic[0]?.[1] || 1;
     $main.innerHTML = `
       ${pageHead({ eyebrow: 'About & provenance', title: 'Every fact, traceable to its source', lead: 'Lanepal is a CAIR-Nepal initiative. It is an open catalog that helps researchers find data, helps communities see what exists for their language, and shows funders where the gaps are. It was inspired by Lanfrica for African languages, and is built for trust: each record says where it came from and who touched it.' })}
-      ${jumpNav([['ab-src', 'Sources'], ['ab-model', 'Provenance model'], ['ab-doc', 'Documentation score'], ['ab-runs', 'Sync log'], ['ab-data', 'Open data']])}
+      ${jumpNav([['ab-method', 'Methodology'], ['ab-src', 'Sources'], ['ab-model', 'Provenance model'], ['ab-doc', 'Documentation score'], ['ab-runs', 'Sync log'], ['ab-data', 'Open data']])}
+      <section class="chapter" id="ab-method">
+        ${chapter('01', 'Methodology', 'How Lanepal builds the catalog', 'Five stages turn scattered sources into a single, verifiable catalog. A provenance record follows every record through each stage, and the whole pipeline re-runs every night. You can export the figure for a paper or a presentation.')}
+        <div class="controls-row" style="justify-content:flex-end">${exportBar([['meth-svg', 'SVG'], ['meth-png', 'PNG'], ['meth-caption', 'Copy caption']])}</div>
+        <figure class="method-fig">${methodologySvg()}<figcaption id="methCaption">${esc(methodologyCaption())}</figcaption></figure>
+      </section>
       <section class="chapter" id="ab-src">
-        ${chapter('01', 'Sources', 'Where records come from', '')}
+        ${chapter('02', 'Sources', 'Where records come from', '')}
         <div class="fam-grid">
           <article class="fam-card" style="--fc:var(--c1)"><h3>Hugging Face harvest</h3><p class="small muted">Each night the Hub API is queried for every language code in the registry, plus name searches. Each record keeps the query that found it, the upstream commit, and when it was first seen and last verified. Records removed upstream are kept and marked, never silently dropped.</p></article>
           <article class="fam-card" style="--fc:var(--c3)"><h3>Dataset cards & links</h3><p class="small muted">Dataset cards are read at the exact upstream commit. License, curators, collection method, annotation, uses, limitations, citation and speech hours are extracted, and each fact links to the section it came from.</p></article>
@@ -1178,27 +1266,39 @@
         </div>
       </section>
       <section class="chapter" id="ab-model">
-        ${chapter('02', 'Model', 'How provenance is recorded', 'Each record carries a provenance block modelled on W3C PROV: the <b>entity</b> (record), the <b>activities</b> that produced or changed it (harvest, enrichment, submission, review, curation) and the <b>agents</b> responsible (a sync run, a person, a bot, a model). All of it is plain JSON in git, so the full history is auditable.')}
+        ${chapter('03', 'Model', 'How provenance is recorded', 'Each record carries a provenance block modelled on W3C PROV: the <b>entity</b> (record), the <b>activities</b> that produced or changed it (harvest, enrichment, submission, review, curation) and the <b>agents</b> responsible (a sync run, a person, a bot, a model). All of it is plain JSON in git, so the full history is auditable.')}
         <ol class="flow"><li><b>Harvested or submitted</b><span>Source URL, query or issue, timestamp</span></li><li><b>Enriched</b><span>Card at a pinned commit, papers resolved</span></li><li><b>Reviewed</b><span>Pull request, reviewer, merge commit</span></li><li><b>Re-verified nightly</b><span>Upstream changes are logged in the history</span></li></ol>
       </section>
       <section class="chapter" id="ab-doc">
-        ${chapter('03', 'Quality', 'The documentation score', `One point each for a declared <b>license</b>, named <b>curators</b>, a description of <b>how data was collected</b>, stated <b>intended uses</b>, and a <b>citation</b>. ${fmt(b.counts.no_dataset_card)} harvested datasets have no dataset card at all.`)}
+        ${chapter('04', 'Quality', 'The documentation score', `One point each for a declared <b>license</b>, named <b>curators</b>, a description of <b>how data was collected</b>, stated <b>intended uses</b>, and a <b>citation</b>. ${fmt(b.counts.no_dataset_card)} harvested datasets have no dataset card at all.`)}
         <h3 class="tl-title">Most common licenses</h3>
         <div class="bars">${lic.map(([k, n]) => `<div class="bar"><span>${esc(k)}</span><span class="track"><span class="fill" style="display:block;width:${(100 * n) / maxL}%"></span></span><span>${fmt(n)}</span></div>`).join('')}</div>
       </section>
       <section class="chapter" id="ab-runs">
-        ${chapter('04', 'Sync log', 'Recent Hugging Face sync runs', '')}
+        ${chapter('05', 'Sync log', 'Recent Hugging Face sync runs', '')}
         <div class="table-wrap"><table class="nice"><thead><tr><th>Finished</th><th class="num">Queries</th><th class="num">Active</th><th class="num">New</th><th class="num">Updated</th><th class="num">Removed upstream</th><th>Run</th></tr></thead>
           <tbody>${runs.map((r) => `<tr><td>${esc(String(r.finished_at).replace('T', ' ').slice(0, 16))}</td><td class="num">${r.queries}</td><td class="num">${fmt(r.active)}</td><td class="num">${fmt(r.created)}</td><td class="num">${fmt(r.updated)}</td><td class="num">${fmt(r.removed_upstream)}</td><td>${r.run_url ? ext(r.run_url, 'log') : esc(r.workflow)}</td></tr>`).join('') || '<tr><td colspan="7" class="muted">No runs recorded yet.</td></tr>'}</tbody></table></div>
       </section>
       <section class="chapter" id="ab-data">
-        ${chapter('05', 'Open data', 'Versioned knowledge graph releases', 'Catalog metadata is released under CC0. Each resource keeps its own license, so check it before use.')}
+        ${chapter('06', 'Open data', 'Versioned knowledge graph releases', 'Catalog metadata is released under CC0. Each resource keeps its own license, so check it before use.')}
         <div id="releaseChannels" class="release-channels"><p class="muted">Loading release history…</p></div>
         <p class="note">The files below are the current working build. For reproducible research, choose a stable release with a version, source commit and checksums.</p>
         <div class="layers">${[['knowledge-graph.jsonld', 'Canonical graph · PROV-O / DCAT'], ['releases.json', 'Release history'], ['catalog.json', 'All records'], ['catalog.csv', 'Spreadsheet'], ['languages.json', 'Language registry'], ['graph.json', 'Knowledge graph'], ['stats.json', 'Statistics']].map(([f, d], i) => `<a class="layer-card" href="data/${f}"><b>${f}</b><span>${d}</span><i>↓</i></a>`).join('')}</div>
         <p class="note"><a href="schema/v1/graph.schema.json">JSON Schema v1</a> · <a href="schema/v1/context.jsonld">JSON-LD context</a> · <a href="schema/v1/ontology.ttl">Ontology</a> · <a href="schema/v1/shapes.ttl">SHACL shapes</a> · <a href="https://github.com/${esc(CFG.repo)}/blob/main/docs/knowledge-graph.md">Schema and citation guide</a></p>
       </section>`;
     bindJump();
+    $main.querySelector('#ab-method').addEventListener('click', (e) => {
+      const k = e.target.closest('[data-export]')?.dataset.export;
+      if (!k) return;
+      const svg = $main.querySelector('.method-fig svg');
+      const name = `lanepal-methodology-${date(S.catalog.build.built_at)}`;
+      if (k === 'meth-svg') exportSvg(svg, 'Lanepal: data collection, enrichment and provenance pipeline', name);
+      if (k === 'meth-png') exportSvgPng(svg, 'Lanepal: data collection, enrichment and provenance pipeline', name, 4);
+      if (k === 'meth-caption') {
+        const btn = e.target.closest('button');
+        navigator.clipboard?.writeText(methodologyCaption()).then(() => { btn.textContent = 'Copied'; setTimeout(() => (btn.textContent = 'Copy caption'), 1500); }).catch(() => { btn.textContent = 'Select the caption below'; });
+      }
+    });
     fetch('data/releases.json').then(r => { if (!r.ok) throw new Error('Release index unavailable'); return r.json(); }).then(index => {
       const el = document.getElementById('releaseChannels'); if (!el) return;
       el.innerHTML = ['stable', 'nightly'].map(channel => {
