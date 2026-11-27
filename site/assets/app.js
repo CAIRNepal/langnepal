@@ -56,6 +56,75 @@
     if (!q.has('keepScroll')) window.scrollTo(0, 0);
   }
 
+
+  // ---------- why representation matters: data → technology figure ----------
+  const TECH = [
+    { key: 'frontier', name: 'Frontier AI models & assistants', desc: 'Learn from pretraining text, instructions and benchmarks', tasks: ['text-generation', 'fill-mask', 'question-answering', 'summarization', 'image-text-to-text'], data: ['text', 'speech', 'annot'], frontier: true },
+    { key: 'mt', name: 'Machine translation', desc: 'Access to information and services across languages', tasks: ['translation', 'text2text-generation'], data: ['parallel'] },
+    { key: 'asr', name: 'Speech recognition', desc: 'Voice interfaces, captions and transcription', tasks: ['automatic-speech-recognition'], data: ['speech'] },
+    { key: 'tts', name: 'Speech synthesis', desc: 'Screen readers, voice assistants, audio learning material', tasks: ['text-to-speech', 'text-to-audio'], data: ['speech'] },
+    { key: 'search', name: 'Search & information access', desc: 'Finding documents and answers in one’s own language', tasks: ['text-retrieval', 'sentence-similarity', 'feature-extraction', 'text-ranking'], data: ['text'] },
+    { key: 'ner', name: 'Information extraction', desc: 'Names and places in archives, news and public records', tasks: ['token-classification'], data: ['annot'] },
+    { key: 'cls', name: 'Moderation & misinformation detection', desc: 'Safety filters, sentiment and hate-speech detection', tasks: ['text-classification', 'zero-shot-classification'], data: ['annot'] },
+    { key: 'ocr', name: 'Document & script recognition (OCR)', desc: 'Digitising books and scripts such as Ranjana or Limbu', tasks: ['image-to-text', 'document-question-answering'], data: ['text', 'annot'] },
+  ];
+  const DATA_TYPES = [['text', 'Text corpora', 'web, news, books, Wikipedia'], ['speech', 'Speech recordings', 'with or without transcripts'], ['parallel', 'Parallel text', 'aligned translations'], ['annot', 'Annotated & evaluation data', 'labels, instructions, benchmarks']];
+  function techCoverage() {
+    const recs = S.catalog.records.filter((r) => r.scope === 'focused' && r.type !== 'paper');
+    return TECH.map((t) => {
+      const langs = new Set();
+      let n = 0;
+      for (const r of recs) if ((r.tasks || []).some((x) => t.tasks.includes(x))) { n++; r.languages.forEach((l) => langs.add(l)); }
+      return { ...t, langs: langs.size, resources: n };
+    });
+  }
+  function techSvg(nationalTotal) {
+    const rows = techCoverage();
+    const W = 1200, rowH = 66, top = 40, H = top + rows.length * rowH + 50;
+    const lx = 24, lw = 270, tx = 430, barX = 860, barW = 300;
+    const ink = 'var(--text)', mu = 'var(--muted)', ac = 'var(--crimson)', bd = 'var(--border)', sf = 'var(--surface)', s2 = 'var(--surface-2)', bl = 'var(--blue)';
+    const dataY = {};
+    const dh = (rows.length * rowH - 3 * 18) / 4;
+    DATA_TYPES.forEach(([k], i) => (dataY[k] = top + i * (dh + 18) + dh / 2));
+    let g = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-labelledby="techT techD" font-family="Inter, Helvetica, Arial, sans-serif" style="display:block">
+      <title id="techT">What language data makes possible</title><desc id="techD">Four kinds of language data feed eight families of language technology, including frontier AI models. Bars show how many of Nepal's ${nationalTotal} languages have at least one dedicated resource for each technology.</desc>
+      <rect width="${W}" height="${H}" fill="${sf}"/>
+      <text x="${lx}" y="24" font-size="12" font-weight="700" letter-spacing="1.5" fill="${mu}">LANGUAGE DATA</text>
+      <text x="${tx}" y="24" font-size="12" font-weight="700" letter-spacing="1.5" fill="${mu}">TECHNOLOGY IT ENABLES</text>
+      <text x="${barX}" y="24" font-size="12" font-weight="700" letter-spacing="1.5" fill="${mu}">LANGUAGES WITH DEDICATED DATA</text>`;
+    // connectors (drawn first)
+    rows.forEach((t, i) => {
+      const cy = top + i * rowH + rowH / 2;
+      for (const d of t.data) {
+        const y0 = dataY[d];
+        g += `<path d="M ${lx + lw} ${y0} C ${lx + lw + 70} ${y0}, ${tx - 80} ${cy}, ${tx - 8} ${cy}" fill="none" stroke="${t.frontier ? ac : bd}" stroke-width="${t.frontier ? 2 : 1.4}" opacity="${t.frontier ? 0.85 : 1}"/>`;
+      }
+    });
+    DATA_TYPES.forEach(([k, label, sub], i) => {
+      const y = dataY[k] - dh / 2;
+      g += `<rect x="${lx}" y="${y}" width="${lw}" height="${dh}" rx="4" fill="${s2}" stroke="${ink}" stroke-width="1.3"/>
+        <text x="${lx + 16}" y="${y + dh / 2 - 3}" font-size="15" font-weight="700" fill="${ink}">${esc(label)}</text>
+        <text x="${lx + 16}" y="${y + dh / 2 + 16}" font-size="12" fill="${mu}">${esc(sub)}</text>`;
+    });
+    rows.forEach((t, i) => {
+      const y = top + i * rowH;
+      const cy = y + rowH / 2;
+      if (t.frontier) g += `<rect x="${tx - 8}" y="${y + 4}" width="${W - tx - 16}" height="${rowH - 8}" rx="4" fill="var(--crimson-soft)" stroke="${ac}" stroke-width="1.4"/>`;
+      else if (i > 0) g += `<line x1="${tx - 8}" x2="${W - 24}" y1="${y}" y2="${y}" stroke="${bd}"/>`;
+      g += `<circle cx="${tx - 8}" cy="${cy}" r="4" fill="${t.frontier ? ac : ink}"/>
+        <text x="${tx + 8}" y="${cy - 4}" font-size="15" font-weight="700" fill="${t.frontier ? ac : ink}">${esc(t.name)}</text>`;
+      wrapLines(t.desc, 58).slice(0, 1).forEach((line) => { g += `<text x="${tx + 8}" y="${cy + 15}" font-size="12" fill="${mu}">${esc(line)}</text>`; });
+      const w = (barW * t.langs) / nationalTotal;
+      g += `<rect x="${barX}" y="${cy - 9}" width="${barW}" height="12" rx="2" fill="${s2}"/>
+        <rect x="${barX}" y="${cy - 9}" width="${Math.max(w, 1.5)}" height="12" rx="2" fill="${t.frontier ? ac : bl}"/>
+        <line x1="${barX + (barW * S.langs.length) / nationalTotal}" x2="${barX + (barW * S.langs.length) / nationalTotal}" y1="${cy - 13}" y2="${cy + 7}" stroke="${mu}" stroke-dasharray="2 2"/>
+        <text x="${barX}" y="${cy + 21}" font-size="12" fill="${ink}"><tspan font-weight="700">${t.langs}</tspan> of ${nationalTotal} languages · ${fmt(t.resources)} resources</text>`;
+    });
+    g += `<text x="${barX + (barW * S.langs.length) / nationalTotal + 4}" y="${H - 22}" font-size="11" fill="${mu}">┆ ${S.langs.length} languages tracked by Lanepal</text>
+      <text x="${W - 24}" y="${H - 6}" text-anchor="end" font-size="11" fill="${mu}">Dedicated = resources covering ≤10 languages, matched by task tag · snapshot ${esc(date(S.catalog.build.built_at))}</text></svg>`;
+    return g;
+  }
+
   // ---------- home ----------
   function insights() {
     const recs = S.catalog.records;
@@ -142,31 +211,48 @@
         </div>
       </section>
 
+      <blockquote class="heritage-quote after-hero">
+          <p lang="ne">भाषा केवल डाटा होइन, यो पहिचान र सम्पदा हो।</p>
+          <p>A language is not just data. It is how a people name their land and rivers, remember their ancestors, sing, pray, joke and argue. It is a living heritage that carries a culture. Bringing a language into technology should let its speakers be heard on their own terms. That means working <em>with</em> communities, with consent, credit and care, not treating culture as raw material.</p>
+        </blockquote>
+
       <div class="research-desk"><span class="eyebrow">Search the collection</span><form class="hero-search light" role="search" onsubmit="event.preventDefault(); location.hash='#/catalog?q='+encodeURIComponent(this.q.value)"><input name="q" placeholder="Search a language, dataset, model or paper…" aria-label="Search the catalog" /><button class="btn btn-primary">Search</button></form><a href="#/about">Our methodology</a></div>
       <section class="field-story">
         <div class="field-story-language"><span class="eyebrow">A closer look · coverage gaps</span><span lang="ne">${esc(gaps[0]?.native || '')}</span><a href="#/language/${esc(gaps[0]?.code || '')}">${esc(gaps[0]?.name || '')}</a></div>
         <div><h2>A language can have many speakers<br>and very little discoverable data.</h2><p>${gaps[0]?.speakers_2021 ? `The registry lists ${fmt(gaps[0].speakers_2021)} speakers of ${esc(gaps[0].name)}.` : 'Speaker communities and digital resources do not grow at the same rate.'} Yet the current catalog records no dedicated dataset for it. The sections below examine this mismatch: who is represented, how resources connect, and what their documentation lets us verify.</p><span class="story-source">Speaker figures: curated registry, based on the 2021 census; verify primary sources before citation.</span></div>
       </section>
+      <section class="chapter" id="why">
+        ${chapter('01', 'Why it matters', 'Every language needs to be in the data', `Language technology is only as inclusive as the data it learns from. Where a language is missing, its speakers get worse tools or none at all.`)}
+        <div class="why-grid">
+          <article><b>Access</b><p>Health information, government services, banking and education increasingly reach people through search, chatbots and voice. Without data, speakers of most of Nepal's ${fmt(nationalTotal)} languages are routed through a language that isn't their own.</p></article>
+          <article><b>Fairness</b><p>Models trained mostly on Nepali, Hindi and English work best for those speakers. Less representation means potential technological bias: more errors, weaker safety filters and lower-quality answers for everyone else.</p></article>
+          <article><b>Frontier AI</b><p>Large language and multimodal models learn from what is digitised. A language without text, speech and evaluation data is a language these systems cannot understand, generate or be checked against.</p></article>
+          <article><b>Heritage & identity</b><p>Every language holds stories, knowledge of land and medicine, songs and rituals found nowhere else. Many of Nepal's languages are endangered. Documenting them, with their communities, keeps that heritage alive and usable for future generations.</p></article>
+        </div>
+        <div class="spread" style="margin-top:26px"><h3 class="fig-title">What language data makes possible, and how much of Nepal it reaches today</h3>${exportBar([['tech-svg', 'SVG'], ['tech-png', 'PNG']])}</div>
+        <figure class="method-fig" id="techFig">${techSvg(nationalTotal)}<figcaption>Four kinds of language data (left) feed eight families of language technology (middle). Bars (right) show how many of Nepal's ${fmt(nationalTotal)} languages (2021 census) have at least one dedicated resource for that technology in this catalog. The dashed tick marks the ${S.langs.length} languages Lanepal currently tracks. Missing records are not proof that no resource exists.</figcaption></figure>
+      </section>
+
       <section class="chapter">
-        ${chapter('01', 'Language registry', 'The languages behind the records', `From Nepali, spoken across all seven provinces, to Kusunda, a language isolate related to no other language on Earth. Explore the languages in our registry, sized by speaker population and coloured by family.`)}
+        ${chapter('02', 'Language registry', 'The languages behind the records', `From Nepali, spoken across all seven provinces, to Kusunda, a language isolate related to no other language on Earth. Explore the languages in our registry, sized by speaker population and coloured by family.`)}
         <div class="cloud">${cloud}</div>
         <div class="map-legend" style="justify-content:center">${FAMILY_ORDER.filter((f) => fams[f]).map((f) => `<span><i style="background:var(${FAMILY_TINT[f]})"></i>${esc(f)} (${fams[f].length})</span>`).join('')}</div>
       </section>
 
       <section class="chapter">
-        ${chapter('02', 'Resource distribution', `${nepaliShare}% of Nepal-focused resources are for Nepali`, `Each dot below is a dataset, placed by its size on a log scale: text in rows (sentences, documents or pairs) on the left axis, speech in audio clips on the right. Look at the steep cliff after the first few columns. Most languages have a few small datasets or none at all.`)}
+        ${chapter('03', 'Resource distribution', `${nepaliShare}% of Nepal-focused resources are for Nepali`, `Each dot below is a dataset, placed by its size on a log scale: text in rows (sentences, documents or pairs) on the left axis, speech in audio clips on the right. Look at the steep cliff after the first few columns. Most languages have a few small datasets or none at all.`)}
         <div id="homeShape" class="shape-box"></div>
         <div class="spread"><div class="map-legend"><span><i style="background:var(--c3)"></i>text · rows</span><span><i style="background:var(--crimson)"></i>speech · audio clips</span><span>faded: slice of a multilingual corpus</span></div><a href="#/map?view=shape" class="more">Explore the chart</a></div>
       </section>
 
       <section class="chapter">
-        ${chapter('03', 'Research connections', 'From datasets to models and publications', `Nepali is the hub. The other languages ring it, grouped by family. Datasets, models and papers settle between the languages and tasks they serve. Green edges show which data a model was trained on; amber edges show which paper describes a resource.`)}
+        ${chapter('04', 'Research connections', 'From datasets to models and publications', `Nepali is the hub. The other languages ring it, grouped by family. Datasets, models and papers settle between the languages and tasks they serve. Green edges show which data a model was trained on; amber edges show which paper describes a resource.`)}
         <div class="graph-wrap" style="height:min(72vh,640px)"><canvas id="homeGraph" aria-label="Knowledge graph of Nepal language resources"></canvas><div id="homeTip" class="graph-tip" hidden></div><div id="homeInfo" class="graph-info muted small"></div></div>
         <div class="spread"><div class="map-legend">${Object.entries(KIND_COLORS).filter(([k]) => k !== 'creator').map(([k, v]) => `<span><i style="background:var(${v})"></i>${k}</span>`).join('')}</div><a href="#/map?view=graph" class="more">Open the interactive data map</a></div>
       </section>
 
       <section class="chapter">
-        ${chapter('04', 'Coverage gaps', `${gaps.length} languages without a dedicated dataset in the catalog`, `These languages have no dedicated dataset in the current catalog. Absence here does not mean none exists: it marks an opportunity to discover, document and contribute.`)}
+        ${chapter('05', 'Coverage gaps', `${gaps.length} languages without a dedicated dataset in the catalog`, `These languages have no dedicated dataset in the current catalog. Absence here does not mean none exists: it marks an opportunity to discover, document and contribute.`)}
         <div class="two-col">
           <div class="gap-grid">${gaps.slice(0, 12).map((l) => `<a class="gap-card" href="#/language/${esc(l.code)}"><span class="native">${esc(l.native)}</span><b>${esc(l.name)}</b><small>${l.speakers_2021 ? fmt(l.speakers_2021) + ' speakers' : esc(l.family)}${l.vitality && l.vitality !== 'national' ? ' · ' + esc(l.vitality) : ''}</small></a>`).join('')}</div>
           <div><div id="homeMap" class="map" style="height:100%;min-height:360px"></div></div>
@@ -175,14 +261,14 @@
       </section>
 
       <section class="chapter">
-        ${chapter('05', 'Documentation', 'What can a researcher verify?', `Reuse needs a license, named curators, and an account of how the data was collected and what it is for. Here is how many of the ${fmt(ds.length)} datasets provide each.${hours ? ` Only ${fmt(Math.round(hours))} hours of speech are documented by duration.` : ''}`)}
+        ${chapter('06', 'Documentation', 'What can a researcher verify?', `Reuse needs a license, named curators, and an account of how the data was collected and what it is for. Here is how many of the ${fmt(ds.length)} datasets provide each.${hours ? ` Only ${fmt(Math.round(hours))} hours of speech are documented by duration.` : ''}`)}
         <div class="doc-bars">${docFields.map(([k, label]) => { const p = pct(ds.filter((r) => !(r.dm || []).includes(k)).length, ds.length);
           return `<div class="doc-bar"><b>${p}%</b><div><div class="track"><span style="width:${p}%"></span></div><span>${label}</span></div></div>`; }).join('')}</div>
         <p class="muted small" style="margin-top:12px">Every record page shows these five facts. Each one links to the exact dataset-card section, issue or API response it came from, so you can check it yourself.</p>
       </section>
 
       <section class="chapter">
-        ${chapter('06', 'Browse', 'The collection', '')}
+        ${chapter('07', 'Browse', 'The collection', '')}
         <div class="layers">${layers.map(([t, n, href], i) => `<a class="layer-card" href="${href}"><b>${esc(t)}</b><span>${esc(n)}</span></a>`).join('')}</div>
         <div class="sources">Built from open sources and scheduled for nightly updates: <span>Hugging Face Hub</span><span>arXiv</span><span>DOI / Crossref</span><span>GitHub</span><span>Zenodo</span><span>community submissions</span></div>
       </section>
@@ -195,6 +281,15 @@
           <a class="btn btn-primary btn-lg" href="#/submit">Submit a resource</a> <a class="btn btn-ghost btn-lg" href="#/about">How provenance works</a>
         </div>
       </section>`;
+    document.getElementById('techFig').parentElement.addEventListener('click', (e) => {
+      const k = e.target.closest('[data-export]')?.dataset.export;
+      if (!k) return;
+      const svg = document.querySelector('#techFig svg');
+      const t = "What language data makes possible, and how much of Nepal it reaches";
+      const name = `lanepal-technology-coverage-${date(b.built_at)}`;
+      if (k === 'tech-svg') exportSvg(svg, t, name);
+      if (k === 'tech-png') exportSvgPng(svg, t, name, 3);
+    });
     document.getElementById('exportCoverage').onclick = () => window.LanepalNetwork.exportCoverage(S.langs, S.catalog.build);
     shapeChart(document.getElementById('homeShape'), { compact: true, textMetric: 'rows', speechMetric: 'rows', multi: true });
     drawMap('homeMap', { compact: true });
@@ -1212,7 +1307,7 @@
         <text x="${x + 46}" y="${top + 29}" font-size="16" font-weight="700" fill="${ink}">${esc(title)}</text>`;
       let y = top + 74;
       for (const line of lines) {
-        const wl = wrapLines(line, 27);
+        const wl = wrapLines(line, 24);
         g += `<circle cx="${x + 16}" cy="${y - 4}" r="2.4" fill="${ac}"/>`;
         wl.forEach((t, k) => { g += `<text x="${x + 26}" y="${y + k * 17}" font-size="13" fill="${ink}">${esc(t)}</text>`; });
         y += wl.length * 17 + 12;
@@ -1224,15 +1319,15 @@
     // provenance spine
     const sy = top + boxH + 54;
     const recorded = ['source URL, query, fetch time', 'upstream commit sha, first seen, last verified', 'card commit, section, extractor, resolver URL', 'curation reason & author, reviewer, merge commit', 'release version, source commit, checksums'];
-    g += `<rect x="${m}" y="${sy}" width="${W - 2 * m}" height="128" rx="4" fill="${s2}" stroke="${bd}"/>
-      <text x="${m + 16}" y="${sy + 26}" font-size="14" font-weight="700" fill="${ink}">Provenance record (W3C PROV: entity · activity · agent) kept at every stage</text>`;
+    g += `<rect x="${m}" y="${sy}" width="${W - 2 * m}" height="128" rx="4" fill="${s2}" stroke="${bd}"/><!--spine-->
+      <text x="${W / 2}" y="${sy + 114}" text-anchor="middle" font-size="14" font-weight="700" fill="${ink}">Provenance record (W3C PROV: entity · activity · agent) kept at every stage</text>`;
     recorded.forEach((t, i) => {
       const cx = m + i * (bw + gap) + bw / 2;
-      g += `<line x1="${cx}" x2="${cx}" y1="${top + boxH}" y2="${sy + 40}" stroke="${mu}" stroke-dasharray="3 3"/>
-        <circle cx="${cx}" cy="${sy + 46}" r="5" fill="${sf}" stroke="${ink}" stroke-width="1.4"/>`;
-      wrapLines(t, 30).forEach((line, k) => { g += `<text x="${cx}" y="${sy + 72 + k * 16}" text-anchor="middle" font-size="12" fill="${mu}">${esc(line)}</text>`; });
+      g += `<line x1="${cx}" x2="${cx}" y1="${top + boxH}" y2="${sy + 22}" stroke="${mu}" stroke-dasharray="3 3"/>
+        <circle cx="${cx}" cy="${sy + 28}" r="5" fill="${sf}" stroke="${ink}" stroke-width="1.4"/>`;
+      wrapLines(t, 28).forEach((line, k) => { g += `<text x="${cx}" y="${sy + 54 + k * 16}" text-anchor="middle" font-size="12" fill="${mu}">${esc(line)}</text>`; });
     });
-    g += `<line x1="${m + bw / 2}" x2="${m + 4 * (bw + gap) + bw / 2}" y1="${sy + 46}" y2="${sy + 46}" stroke="${ink}" stroke-width="1.4"/>`;
+    g = g.replace('<!--spine-->', `<line x1="${m + bw / 2}" x2="${m + 4 * (bw + gap) + bw / 2}" y1="${sy + 28}" y2="${sy + 28}" stroke="${ink}" stroke-width="1.4"/>`);
     g += `<text x="${W - m}" y="${H - 8}" text-anchor="end" font-size="11" fill="${mu}">Snapshot ${esc(date(b.built_at))} · counts generated from the catalog build</text></svg>`;
     return g;
   }

@@ -261,3 +261,19 @@ body { isolation:isolate; }
 /* methodology figure */
 .method-fig { margin:0; background:var(--surface); border:1px solid var(--border); padding:16px; overflow:hidden; }
 .method-fig figcaption { margin-top:14px; padding-top:12px; border-top:1px solid var(--border); font-size:.86rem; line-height:1.65; color:var(--muted); max-width:70em; }
+
+/* why it matters */
+.why-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:0; border-top:2px solid var(--ink); }
+.why-grid article { padding:18px 18px 18px 0; }
+.why-grid article + article { padding-left:18px; border-left:1px solid var(--border); }
+.why-grid b { font:400 1.35rem/1.2 Georgia,serif; color:var(--crimson); }
+.why-grid p { font-size:.9rem; line-height:1.65; color:var(--muted); margin:8px 0 0; }
+@media(max-width:900px) { .why-grid { grid-template-columns:1fr 1fr; } .why-grid article:nth-child(3) { border-left:0; padding-left:0; } .why-grid article:nth-child(n+3) { border-top:1px solid var(--border); } }
+@media(max-width:560px) { .why-grid { grid-template-columns:1fr; } .why-grid article + article { border-left:0; padding-left:0; border-top:1px solid var(--border); } }
+.fig-title { font:400 1.2rem/1.3 Georgia,serif; margin:0 0 12px; }
+.heritage-quote { margin:0 0 28px; padding:28px 32px; background:var(--surface); border:1px solid var(--border); border-left:4px solid var(--crimson); }
+.heritage-quote p { margin:0; }
+.heritage-quote p[lang="ne"] { font:600 clamp(1.4rem,2.6vw,2rem)/1.4 "Noto Sans Devanagari",serif; color:var(--crimson); margin-bottom:12px; }
+.heritage-quote p + p { font:400 clamp(1.05rem,1.6vw,1.22rem)/1.7 Georgia,serif; color:var(--text); max-width:46em; }
+.heritage-quote em { font-style:italic; color:var(--crimson); }
+.heritage-quote.after-hero { margin:8px 0 28px; }
