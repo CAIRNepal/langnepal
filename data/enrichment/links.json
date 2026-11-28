@@ -1,12 +1,12 @@
 {
   "_provenance": {
     "description": "Facts extracted from record URLs and Hugging Face dataset cards. Each entry records the exact URL fetched (cards pinned to the upstream commit sha), HTTP status, time, and extractor.",
-    "generated_by": "scripts/enrich.mjs",
-    "updated_at": "2026-11-27T06:28:09.633Z",
-    "workflow": "local",
-    "run_url": null,
+    "generated_by": "langnepal.enrich",
+    "updated_at": "2026-11-28T11:49:05.037Z",
+    "workflow": "Sync Hugging Face",
+    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/46141522818",
     "actor": "tekrajchhetri",
-    "code_version": null
+    "code_version": "122fe27d570b8518940727885edad8ad6416ca0f"
   },
   "records": {
     "hf:syraxzzz/maithili_data": {
@@ -700,11 +700,11 @@
     },
     "hf:thegauravgiri/nepali-news-dataset": {
       "card": {
-        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/9ebddbce839ca28edaefe8be74506ef4e7ccd433/README.md",
-        "fetched_at": "2026-11-27T06:14:23.324Z",
+        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/20dbc688ab6644a359960ced6968b07268da12e8/README.md",
+        "fetched_at": "2026-11-28T11:49:01.737Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "9ebddbce839ca28edaefe8be74506ef4e7ccd433",
+        "upstream_sha": "20dbc688ab6644a359960ced6968b07268da12e8",
         "facts": {
           "pretty_name": "Nepali News Dataset & Corpus",
           "source_datasets": [
@@ -722,7 +722,12 @@
           "license_link": null,
           "card_length": 5844,
           "has_citation": false,
-          "sections": {}
+          "sections": {},
+          "hours": {
+            "value": 4,
+            "snippet": "ning**, automatically aggregated from 17 leading news portals and updated every 4 hours. - **Repository**: [thegauravgiri/nepali-news-dataset](https://huggingface.co/",
+            "mentions": 3
+          }
         },
         "refs": {
           "arxiv": [],
@@ -3245,25 +3250,29 @@
     },
     "hf:Nandan007/NepFakeV2": {
       "card": {
-        "url": "https://huggingface.co/datasets/Nandan007/NepFakeV2/raw/93dc12ca8eb8b17b437a026c4b210c51e608abba/README.md",
-        "fetched_at": "2026-11-27T06:14:39.179Z",
+        "url": "https://huggingface.co/datasets/Nandan007/NepFakeV2/raw/8ffde1f149597d33903d6cffff6b910069b47a9b/README.md",
+        "fetched_at": "2026-11-28T11:49:01.985Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "93dc12ca8eb8b17b437a026c4b210c51e608abba",
+        "upstream_sha": "8ffde1f149597d33903d6cffff6b910069b47a9b",
         "facts": {
           "pretty_name": "NepFakeV2",
           "source_datasets": [
             "original"
           ],
-          "annotations_creators": [],
-          "language_creators": [],
+          "annotations_creators": [
+            "expert-generated"
+          ],
+          "language_creators": [
+            "found"
+          ],
           "multilinguality": [
             "monolingual"
           ],
           "license": "cc-by-4.0",
           "license_name": null,
           "license_link": null,
-          "card_length": 5622,
+          "card_length": 16246,
           "has_citation": true,
           "sections": {
             "collection": {
@@ -3272,17 +3281,22 @@
             },
             "limitations": {
               "heading": "Limitations",
-              "text": "- **Label imbalance** — fact-checkers publish mostly debunks by design. 90%+ FALSE_MISLEADING reflects real-world distribution, not a collection error.\n- **claim_text is the article headline** — not an atomically extracted claim. Future versions will improve atomic claim extraction.\n- **Cross-source duplicates** — the same claim may be fact-checked by both sources independently. Both records are retained. Cross-source deduplication requires Nepali NER and is documented as future work."
+              "text": "- **Label imbalance** — fact-checkers publish mostly debunks by design. 90%+ FALSE_MISLEADING reflects real-world distribution, not a collection error.\n- **claim_text**: on the benchmark, 524 rows come from NepalFactCheck's summary box and 49 from its `के … हो?` headlines. The other 257 (all TechPana rows, mostly 2020 NepalFactCheck rows) are being checked by hand. Until then, treat `claim_caption` and the fallback sources as weaker.\n- **Splits are provisional** until frozen in `data/splits_v2.0.csv`. Do not report numbers on provisional splits.\n- **Cross-source duplicates** — the same claim may be fact-checked by both sources independently. Both records are retained and share `claim_group_id`; the splits never separate a group. The grouping is a heuristic (shared rare words within 30 days)."
+            },
+            "personal_info": {
+              "heading": "Personal and sensitive information",
+              "text": "Rows quote public fact-checks. They name public figures (mostly politicians) and link to the social-media posts and accounts that spread a claim, some of them private people. The `claimant` column repeats the names the fact-checker gives for who spread a claim (pages, accounts, sometimes private users). Do not use the data to profile or target anyone named or linked. To have a row removed, open an issue on GitHub with its `source_url`."
             },
             "citation": {
               "heading": "Citation",
-              "text": "```bibtex\n@dataset{singh2026nepfakev2,\n  author    = {Singh, Nandan},\n  title     = {NepFakeV2: A Live auto-updating Dataset for Nepali Misinformation Detection},\n  year      = {2026},\n  publisher = {Hugging Face},\n  url       = {https://huggingface.co/datasets/Nandan007/NepFakeV2},\n  note      = {Schema v1.1. Auto-updated weekly.}\n}\n```"
+              "text": "Cite the release tag you used (`v2.0`), not the download date. `CITATION.cff` in the repo has the same metadata.\n\n```bibtex\n@dataset{singh2026nepfakev2,\n  author    = {Singh, Nandan},\n  title     = {NepFakeV2: A Live, auto-updating Dataset for Nepali Misinformation Detection},\n  version   = {v2.0},\n  year      = {2026},\n  publisher = {Hugging Face},\n  url       = {https://huggingface.co/datasets/Nandan007/NepFakeV2},\n  note      = {Benchmark release v2.0. For live data, give the run-YYYY-MM-DD tag instead.}\n}\n```"
             },
             "licensing": {
               "heading": "License",
-              "text": "- **Data**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)\n- **Code**: [MIT](https://github.com/Nandansingh007/NepFakeV2/blob/main/LICENSE)"
+              "text": "- **Data**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)\n- **Code**: [MIT](https://github.com/Nandansingh007/NepFakeV2/blob/main/LICENSE)\n\nThe CC BY 4.0 licence covers the labels, the metadata and the dataset's structure. The article text in `claim_text`, `evidence_text`, `headline` and `conclusion_text` is quoted from TechPana and NepalFactCheck, who keep its copyright; every row links to the original article. Rights holders can ask for removal through a GitHub issue."
             }
-          }
+          },
+          "hours": null
         },
         "refs": {
           "arxiv": [],
@@ -3292,7 +3306,7 @@
             "Nandansingh007/NepFakeV2"
           ],
           "zenodo": [],
-          "bibtex": "@dataset{singh2026nepfakev2,\n  author    = {Singh, Nandan},\n  title     = {NepFakeV2: A Live auto-updating Dataset for Nepali Misinformation Detection},\n  year      = {2026},\n  publisher = {Hugging Face},\n  url       = {https://huggingface.co/datasets/Nandan007/NepFakeV2},\n  note      = {Schema v1.1. Auto-updated weekly.}\n}"
+          "bibtex": "@dataset{singh2026nepfakev2,\n  author    = {Singh, Nandan},\n  title     = {NepFakeV2: A Live, auto-updating Dataset for Nepali Misinformation Detection},\n  version   = {v2.0},\n  year      = {2026},\n  publisher = {Hugging Face},\n  url       = {https://huggingface.co/datasets/Nandan007/NepFakeV2},\n  note      = {Benchmark release v2.0. For live data, give the run-YYYY-MM-DD tag instead.}\n}"
         }
       }
     },
@@ -8443,11 +8457,11 @@
     },
     "hf:itsmeanshu/nepali_pronoun_reference": {
       "card": {
-        "url": "https://huggingface.co/datasets/itsmeanshu/nepali_pronoun_reference/raw/5db95ffe8924251dd78e068af9388f49b3225296/README.md",
-        "fetched_at": "2026-11-27T06:24:18.255Z",
+        "url": "https://huggingface.co/datasets/itsmeanshu/nepali_pronoun_reference/raw/e88c84cd6a99e20a3ff49f124b6f83e48ed99b53/README.md",
+        "fetched_at": "2026-11-28T11:49:02.848Z",
         "extractor": "hf-dataset-card",
         "status": 404,
-        "upstream_sha": "5db95ffe8924251dd78e068af9388f49b3225296",
+        "upstream_sha": "e88c84cd6a99e20a3ff49f124b6f83e48ed99b53",
         "facts": {
           "missing": true
         },
@@ -26645,11 +26659,11 @@
     },
     "hf:hindi-maithili/Hindi-Maithili-Training-Data": {
       "card": {
-        "url": "https://huggingface.co/datasets/hindi-maithili/Hindi-Maithili-Training-Data/raw/544aca47fed440be724c493babe22dfe1d77b4a7/README.md",
-        "fetched_at": "2026-11-27T06:24:49.742Z",
+        "url": "https://huggingface.co/datasets/hindi-maithili/Hindi-Maithili-Training-Data/raw/c6c5adfe2b6825d47048ab12b180654efe28cc0b/README.md",
+        "fetched_at": "2026-11-28T11:49:02.228Z",
         "extractor": "hf-dataset-card",
         "status": 401,
-        "upstream_sha": "544aca47fed440be724c493babe22dfe1d77b4a7",
+        "upstream_sha": "c6c5adfe2b6825d47048ab12b180654efe28cc0b",
         "facts": {
           "missing": false
         },
@@ -27305,11 +27319,11 @@
     },
     "hf:kapturecx/bolAIndia": {
       "card": {
-        "url": "https://huggingface.co/datasets/kapturecx/bolAIndia/raw/d1ae25c61a3a351528271ff6bbebb71fc1725c6d/README.md",
-        "fetched_at": "2026-11-27T06:24:50.403Z",
+        "url": "https://huggingface.co/datasets/kapturecx/bolAIndia/raw/0b552e2d96e11b24e95159804937a8afe8db25b6/README.md",
+        "fetched_at": "2026-11-28T11:49:03.080Z",
         "extractor": "hf-dataset-card",
         "status": 401,
-        "upstream_sha": "d1ae25c61a3a351528271ff6bbebb71fc1725c6d",
+        "upstream_sha": "0b552e2d96e11b24e95159804937a8afe8db25b6",
         "facts": {
           "missing": false
         },
@@ -31405,11 +31419,11 @@
     },
     "hf:facebook/bouquet": {
       "card": {
-        "url": "https://huggingface.co/datasets/facebook/bouquet/raw/dac03947360588fd91a1c00cad074f8e717ecdc3/README.md",
-        "fetched_at": "2026-11-27T06:18:39.062Z",
+        "url": "https://huggingface.co/datasets/facebook/bouquet/raw/d94056ead369e36842c65bc44b14bd06f1e95e98/README.md",
+        "fetched_at": "2026-11-28T11:49:03.307Z",
         "extractor": "hf-dataset-card",
         "status": 401,
-        "upstream_sha": "dac03947360588fd91a1c00cad074f8e717ecdc3",
+        "upstream_sha": "d94056ead369e36842c65bc44b14bd06f1e95e98",
         "facts": {
           "missing": false
         },
@@ -37449,11 +37463,11 @@
     },
     "hf:NoeFlandre/GeoReSeT-Corpus": {
       "card": {
-        "url": "https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/raw/a65fe60c51bc3adbd5fccfce971c212ea9b548ad/README.md",
-        "fetched_at": "2026-11-27T06:19:11.346Z",
+        "url": "https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/raw/64dd22d8ed0ff3f54321bb6ccc88a49978c50e61/README.md",
+        "fetched_at": "2026-11-28T11:49:03.541Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "a65fe60c51bc3adbd5fccfce971c212ea9b548ad",
+        "upstream_sha": "64dd22d8ed0ff3f54321bb6ccc88a49978c50e61",
         "facts": {
           "pretty_name": "\"GeoReSeT Corpus\"",
           "source_datasets": [],
@@ -37463,7 +37477,7 @@
           "license": "[\"odbl\", \"cc-by-sa-4.0\", \"other\"]",
           "license_name": null,
           "license_link": null,
-          "card_length": 31519,
+          "card_length": 32809,
           "has_citation": true,
           "sections": {
             "collection": {
@@ -37474,7 +37488,8 @@
               "heading": "License",
               "text": "* OpenStreetMap data (`osm_description` text, polygons, names, tags): [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), © OpenStreetMap contributors.\n* Wikipedia and Wikivoyage text: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); `url` points to the exact revision for attribution.\n* Website text (`license = other`): © the respective site owners, included for research. To have content removed, open a discussion on this repository.\n\n* `text_en` of a `nllb` row is a machine translation of `text` and keeps `text`'s license. NLLB-200's weights are CC-BY-NC 4.0; the translations were produced for research."
             }
-          }
+          },
+          "hours": null
         },
         "refs": {
           "arxiv": [],
@@ -54198,6 +54213,59 @@
           "github": [],
           "zenodo": [],
           "bibtex": null
+        }
+      }
+    },
+    "hf:hindi-maithili/HindiMaithiliDataset": {
+      "card": {
+        "url": "https://huggingface.co/datasets/hindi-maithili/HindiMaithiliDataset/raw/5f336e3b2f531f312cce24dc2afb993f1eb327e7/README.md",
+        "fetched_at": "2026-11-28T11:49:02.465Z",
+        "extractor": "hf-dataset-card",
+        "status": 401,
+        "upstream_sha": "5f336e3b2f531f312cce24dc2afb993f1eb327e7",
+        "facts": {
+          "missing": false
+        },
+        "refs": {}
+      }
+    },
+    "hf:agentlans/universal-dependencies-parses": {
+      "card": {
+        "url": "https://huggingface.co/datasets/agentlans/universal-dependencies-parses/raw/79d68791a6aed039770a32dca09e46555d787ce5/README.md",
+        "fetched_at": "2026-11-28T11:49:03.786Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "79d68791a6aed039770a32dca09e46555d787ce5",
+        "facts": {
+          "pretty_name": "Universal Dependencies 2.19 Sentence Parses",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-sa-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 79333,
+          "has_citation": true,
+          "sections": {
+            "limitations": {
+              "heading": "Limitations and Biases",
+              "text": "* **Annotation Variance:** Universal Dependencies is a community-driven academic effort. Annotation consistency, guideline adherence, and parse quality vary across different treebanks and languages.\n* **Language Imbalance:** The dataset reflects the natural distribution of UD v2.19. No upsampling, downsampling, or rebalancing has been applied between high-resource and low-resource languages.\n* **Domain Skew:** Source texts vary widely by treebank (for example, news, web text, Wikipedia, fiction, legal documents), which may introduce domain-specific vocabulary and syntactic biases."
+            },
+            "citation": {
+              "heading": "Citation",
+              "text": "If you use this dataset in your research, please cite the official Universal Dependencies 2.19 release:\n\n```bibtex\n@misc{zeman2026ud219,\n  title     = {Universal Dependencies 2.19},\n  author    = {Zeman, Daniel and others},\n  year      = {2026},\n  url       = {[http://hdl.handle.net/11234/1-6316](http://hdl.handle.net/11234/1-6316)},\n  note      = {LINDAT/CLARIAH-CZ digital library at the Institute of Formal and Applied Linguistics (ÚFAL), Faculty of Mathematics and Physics, Charles University}\n}\n\n```"
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": "@misc{zeman2026ud219,\n  title     = {Universal Dependencies 2.19},\n  author    = {Zeman, Daniel and others},\n  year      = {2026},\n  url       = {[http://hdl.handle.net/11234/1-6316](http://hdl.handle.net/11234/1-6316)},\n  note      = {LINDAT/CLARIAH-CZ digital library at the Institute of Formal and Applied Linguistics (ÚFAL), Faculty of Mathematics and Physics, Charles University}\n}"
         }
       }
     }
