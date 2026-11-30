@@ -2,11 +2,11 @@
   "_provenance": {
     "description": "Facts extracted from record URLs and Hugging Face dataset cards. Each entry records the exact URL fetched (cards pinned to the upstream commit sha), HTTP status, time, and extractor.",
     "generated_by": "langnepal.enrich",
-    "updated_at": "2026-11-29T11:59:36.861Z",
+    "updated_at": "2026-11-30T13:44:51.007Z",
     "workflow": "Sync Hugging Face",
-    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/46259810090",
+    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/46431274653",
     "actor": "tekrajchhetri",
-    "code_version": "de1d220db896c7030f0bd3ae9bad98c8a424a6a8"
+    "code_version": "f6f927ed02176e24e73f23b5c23bb3fd8a83a969"
   },
   "records": {
     "hf:syraxzzz/maithili_data": {
@@ -700,11 +700,11 @@
     },
     "hf:thegauravgiri/nepali-news-dataset": {
       "card": {
-        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/225ee35000850fb47e35b666070c24829f66a659/README.md",
-        "fetched_at": "2026-11-29T11:59:29.576Z",
+        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/b0f601aeebd793e7849f8bede158afd374c5a18e/README.md",
+        "fetched_at": "2026-11-30T13:44:45.111Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "225ee35000850fb47e35b666070c24829f66a659",
+        "upstream_sha": "b0f601aeebd793e7849f8bede158afd374c5a18e",
         "facts": {
           "pretty_name": "Nepali News Dataset & Corpus",
           "source_datasets": [
@@ -3250,18 +3250,18 @@
     },
     "hf:Nandan007/NepFakeV2": {
       "card": {
-        "url": "https://huggingface.co/datasets/Nandan007/NepFakeV2/raw/8ffde1f149597d33903d6cffff6b910069b47a9b/README.md",
-        "fetched_at": "2026-11-28T11:49:01.985Z",
+        "url": "https://huggingface.co/datasets/Nandan007/NepFakeV2/raw/9c072b277c7cbbdcd3bec720cfdc75d8c3529b72/README.md",
+        "fetched_at": "2026-11-30T13:44:45.318Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "8ffde1f149597d33903d6cffff6b910069b47a9b",
+        "upstream_sha": "9c072b277c7cbbdcd3bec720cfdc75d8c3529b72",
         "facts": {
           "pretty_name": "NepFakeV2",
           "source_datasets": [
             "original"
           ],
           "annotations_creators": [
-            "expert-generated"
+            "found"
           ],
           "language_creators": [
             "found"
@@ -3272,16 +3272,16 @@
           "license": "cc-by-4.0",
           "license_name": null,
           "license_link": null,
-          "card_length": 16246,
+          "card_length": 17687,
           "has_citation": true,
           "sections": {
             "collection": {
               "heading": "Data Sources",
-              "text": "| Source | Type | Language | Coverage |\n|--------|------|----------|----------|\n| [TechPana](https://techpana.com/factcheck/) | IFCN-certified fact-checker | Nepali | Feb 2025 → present |\n| [NepalFactCheck](https://nepalfactcheck.org) | Non-profit fact-checker (CMR-Nepal) | Nepali | Mar 2020 → present |"
+              "text": "| Source | Type | Language | Coverage |\n|--------|------|----------|----------|\n| [TechPana](https://techpana.com/factcheck/) | Fact-check desk of the Nepali tech news site TechPana | Nepali | Feb 2025 → present (one earlier article, Jul 2024) |\n| [NepalFactCheck](https://nepalfactcheck.org) | Fact-checking project of CMR-Nepal | Nepali | Mar 2020 → present |\n\nIFCN status changes over time; check the [IFCN signatory list](https://ifcncodeofprinciples.poynter.org/signatories) before you cite it."
             },
             "limitations": {
               "heading": "Limitations",
-              "text": "- **Label imbalance** — fact-checkers publish mostly debunks by design. 90%+ FALSE_MISLEADING reflects real-world distribution, not a collection error.\n- **claim_text**: on the benchmark, 524 rows come from NepalFactCheck's summary box and 49 from its `के … हो?` headlines. The other 257 (all TechPana rows, mostly 2020 NepalFactCheck rows) are being checked by hand. Until then, treat `claim_caption` and the fallback sources as weaker.\n- **Splits are provisional** until frozen in `data/splits_v2.0.csv`. Do not report numbers on provisional splits.\n- **Cross-source duplicates** — the same claim may be fact-checked by both sources independently. Both records are retained and share `claim_group_id`; the splits never separate a group. The grouping is a heuristic (shared rare words within 30 days)."
+              "text": "- **Label imbalance** — fact-checkers publish mostly debunks by design. 90%+ FALSE_MISLEADING reflects real-world distribution, not a collection error.\n- **claim_text**: on the 868 benchmark rows, 526 come from NepalFactCheck's summary box and 49 from its `के … हो?` headlines. The other 293 (all 232 TechPana rows and 61 NepalFactCheck rows, mostly from 2020) are being checked by hand. Until then, treat `claim_caption` and the fallback sources as weaker.\n- **Splits are provisional** until frozen in `data/splits_v2.0.csv` (after the hand check). Do not report numbers on provisional splits.\n- **Cross-source duplicates** — the same claim may be fact-checked by both sources independently. Both records are retained and share `claim_group_id`; the splits never separate a group. The grouping is a heuristic (shared rare words within 30 days)."
             },
             "personal_info": {
               "heading": "Personal and sensitive information",
@@ -27248,11 +27248,11 @@
     },
     "hf:facebook/belebele": {
       "card": {
-        "url": "https://huggingface.co/datasets/facebook/belebele/raw/7899cdfa4e1e0d733fd77c848e2c273cb1d32be2/README.md",
-        "fetched_at": "2026-11-27T06:18:15.453Z",
+        "url": "https://huggingface.co/datasets/facebook/belebele/raw/c8e56b6fb6e58e7000e648ffb8828375ac7c059b/README.md",
+        "fetched_at": "2026-11-30T13:44:45.923Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "7899cdfa4e1e0d733fd77c848e2c273cb1d32be2",
+        "upstream_sha": "c8e56b6fb6e58e7000e648ffb8828375ac7c059b",
         "facts": {
           "pretty_name": "Belebele",
           "source_datasets": [],
@@ -27262,14 +27262,15 @@
           "license": "cc-by-sa-4.0",
           "license_name": null,
           "license_link": null,
-          "card_length": 25534,
+          "card_length": 25885,
           "has_citation": true,
           "sections": {
             "citation": {
               "heading": "Citation",
               "text": "If you use this data in your work, please cite:\n\n```bibtex\n@inproceedings{bandarkar-etal-2024-belebele,\n    title = \"The Belebele Benchmark: a Parallel Reading Comprehension Dataset in 122 Language Variants\",\n    author = \"Bandarkar, Lucas  and\n      Liang, Davis  and\n      Muller, Benjamin  and\n      Artetxe, Mikel  and\n      Shukla, Satya Narayan  and\n      Husa, Donald  and\n      Goyal, Naman  and\n      Krishnan, Abhinandan  and\n      Zettlemoyer, Luke  and\n      Khabsa, Madian\",\n    booktitle = \"Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)\",\n    month = aug,\n    year = \"2024\",\n    address = \"Bangkok, Thailand and virtual meeting\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2024.acl-long.44\",\n    pages = \"749--775\",\n}\n\n```"
             }
-          }
+          },
+          "hours": null
         },
         "refs": {
           "arxiv": [],
@@ -27279,8 +27280,8 @@
             "S19-1012"
           ],
           "github": [
-            "facebookresearch/flores",
-            "facebookresearch/belebele"
+            "facebookresearch/belebele",
+            "facebookresearch/flores"
           ],
           "zenodo": [],
           "bibtex": "@inproceedings{bandarkar-etal-2024-belebele,\n    title = \"The Belebele Benchmark: a Parallel Reading Comprehension Dataset in 122 Language Variants\",\n    author = \"Bandarkar, Lucas  and\n      Liang, Davis  and\n      Muller, Benjamin  and\n      Artetxe, Mikel  and\n      Shukla, Satya Narayan  and\n      Husa, Donald  and\n      Goyal, Naman  and\n      Krishnan, Abhinandan  and\n      Zettlemoyer, Luke  and\n      Khabsa, Madian\",\n    booktitle = \"Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)\",\n    month = aug,\n    year = \"2024\",\n    address = \"Bangkok, Thailand and virtual meeting\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2024.acl-long.44\",\n    pages = \"749--775\",\n}"
@@ -27320,11 +27321,11 @@
     },
     "hf:kapturecx/bolAIndia": {
       "card": {
-        "url": "https://huggingface.co/datasets/kapturecx/bolAIndia/raw/61d1533ed4781acdc841a16c68c1943575964145/README.md",
-        "fetched_at": "2026-11-29T11:59:30.585Z",
+        "url": "https://huggingface.co/datasets/kapturecx/bolAIndia/raw/59dc6fce0114200f6dab25fb3e3f05034a34e696/README.md",
+        "fetched_at": "2026-11-30T13:44:45.713Z",
         "extractor": "hf-dataset-card",
         "status": 401,
-        "upstream_sha": "61d1533ed4781acdc841a16c68c1943575964145",
+        "upstream_sha": "59dc6fce0114200f6dab25fb3e3f05034a34e696",
         "facts": {
           "missing": false
         },
@@ -36551,11 +36552,11 @@
     },
     "hf:CohereLabsCommunity/CulturalRiddles": {
       "card": {
-        "url": "https://huggingface.co/datasets/CohereLabsCommunity/CulturalRiddles/raw/da8fb7b5e2a4beb9ed4619aa6ab2f3ce81373109/README.md",
-        "fetched_at": "2026-11-27T06:19:06.337Z",
+        "url": "https://huggingface.co/datasets/CohereLabsCommunity/CulturalRiddles/raw/cc56b6d901f564e04e7cb648e94ba5369e946dbc/README.md",
+        "fetched_at": "2026-11-30T13:44:46.335Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "da8fb7b5e2a4beb9ed4619aa6ab2f3ce81373109",
+        "upstream_sha": "cc56b6d901f564e04e7cb648e94ba5369e946dbc",
         "facts": {
           "pretty_name": "Cultural Riddles",
           "source_datasets": [
@@ -36573,7 +36574,7 @@
           "license": "other",
           "license_name": "culturalriddles-evaluation-only",
           "license_link": "LICENSE",
-          "card_length": 23754,
+          "card_length": 23739,
           "has_citation": true,
           "sections": {
             "annotation": {
@@ -36586,9 +36587,10 @@
             },
             "citation": {
               "heading": "Citation",
-              "text": "If you use this dataset, please cite the paper:\n\n```bibtex\n@misc{nguyen2026culturalriddles,\n  title = {CulturalRiddles: A Multicultural Benchmark of Riddles},\n  author = {Nguyen, My Chiffon\n            and Hu, Tianyi\n            and Anbalagan, Vinod\n            and Gagnier, Henry\n            and Sadeghi, Pouya\n            and Abdou, Farah\n            and Garratt, Aston C\n            and Oliveira, Diego MMS\n            and Pricope, Tidor-Vlad\n            and Saxton-Knight, Isaac\n            and D'Arcy, Jocelyn K\n            and Smith, Madeline\n            and Ajayi, Oluwaseun A\n            and Al Ghussin, Yusser\n            and Al-Khalili, Zena\n            and Altomare, Micol\n            and Amir, Shayan\n            and Aziz, Ahanaf\n            and Chen, Bryan\n            and Dhar, Ruchira\n            and El Mekki, Abdellah\n            and Elframawy, Rawan Mohammed\n            and Eppa, Akhil\n            and Fernandez, Silvia\n            and Gimei, Alex\n            and Hariharan, Arya\n            and Hoang, Christian\n            and Kadiyala, RamMohanRao\n            and Kozachek, Diana\n            and Limkonchotiwat, Peerat\n            and Maity, Ankita\n            and Mo, Di\n            and Munot, Ayush\n            and Naebzadeh, Aylin\n            and Nikitina, Anastasiia\n            and Pisarevskaya, Dina\n            and Poudel, Divas\n            and Purbey, Jebish\n            and Rabius Sany Apu, Md\n            and Ramadhan, Ahmad Mufli\n            and Rizova, Ralitza Niko…"
+              "text": "If you use this dataset, please cite the paper:\n\n```bibtex\n@misc{nguyen2026culturalriddles,\n  title = {CulturalRiddles: A Multicultural Benchmark of Riddles},\n  author = {Nguyen, My Chiffon\n            and Hu, Tianyi\n            and Anbalagan, Vinod\n            and Gagnier, Henry\n            and Sadeghi, Pouya\n            and Abdou, Farah\n            and Pricope, Tidor-Vlad\n            and Oliveira, Diego MMS\n            and D'Arcy, Jocelyn K\n            and Smith, Madeline\n            and Ajayi, Oluwaseun A\n            and Al Ghussin, Yusser\n            and Al-Khalili, Zena\n            and Altomare, Micol\n            and Amir, Shayan\n            and Aziz, Ahanaf\n            and Chen, Bryan\n            and Dhar, Ruchira\n            and El Mekki, Abdellah\n            and Elframawy, Rawan Mohammed\n            and Eppa, Akhil\n            and Fernandez, Silvia\n            and Gimei, Alex\n            and Hariharan, Arya\n            and Hoang, Christian\n            and Kadiyala, RamMohanRao\n            and Kozachek, Diana\n            and Limkonchotiwat, Peerat\n            and Maity, Ankita\n            and Mo, Di\n            and Munot, Ayush\n            and Naebzadeh, Aylin\n            and Nikitina, Anastasiia\n            and Pisarevskaya, Dina\n            and Poudel, Divas\n            and Purbey, Jebish\n            and Rabius Sany Apu, Md\n            and Ramadhan, Ahmad Mufli\n            and Rizova, Ralitza Nikolova\n            and Serrano-Miranda, Diogo M.\n            and Silimkh…"
             }
-          }
+          },
+          "hours": null
         },
         "refs": {
           "arxiv": [
@@ -36601,7 +36603,7 @@
             "Cohere-Labs-Community/CulturalRiddles"
           ],
           "zenodo": [],
-          "bibtex": "@misc{nguyen2026culturalriddles,\n  title = {CulturalRiddles: A Multicultural Benchmark of Riddles},\n  author = {Nguyen, My Chiffon\n            and Hu, Tianyi\n            and Anbalagan, Vinod\n            and Gagnier, Henry\n            and Sadeghi, Pouya\n            and Abdou, Farah\n            and Garratt, Aston C\n            and Oliveira, Diego MMS\n            and Pricope, Tidor-Vlad\n            and Saxton-Knight, Isaac\n            and D'Arcy, Jocelyn K\n            and Smith, Madeline\n            and Ajayi, Oluwaseun A\n            and Al Ghussin, Yusser\n            and Al-Khalili, Zena\n            and Altomare, Micol\n            and Amir, Shayan\n            and Aziz, Ahanaf\n            and Chen, Bryan\n            and Dhar, Ruchira\n            and El Mekki, Abdellah\n            and Elframawy, Rawan Mohammed\n            and Eppa, Akhil\n            and Fernandez, Silvia\n            and Gimei, Alex\n            and Hariharan, Arya\n            and Hoang, Christian\n            and Kadiyala, RamMohanRao\n            and Kozachek, Diana\n            and Limkonchotiwat, Peerat\n            and Maity, Ankita\n            and Mo, Di\n            and Munot, Ayush\n            and Naebzadeh, Aylin\n            and Nikitina, Anastasiia\n            and Pisarevskaya, Dina\n            and Poudel, Divas\n            and Purbey, Jebish\n            and Rabius Sany Apu, Md\n            and Ramadhan, Ahmad Mufli\n            and Rizova, Ralitza Nikolova\n            and Serrano-Miranda, Diogo M.\n            and Silimkhan, Vivek Gopalkrishna\n            and Solis Navarro, Luis Fernando\n            and Sun, Kaiser\n            and Suneesh, Arya\n            and Sunkara, Manaswitha\n            and Sunkara, Tejaswi\n            and Swindell, Jonathan E\n            and Yukhymenko, Hanna\n            and Zheng, Jingyi\n            and Zheng, Weihua\n            and Adenuga, Esther\n            and Afanasev, Ilia\n            and Agarwal, Amit\n            and Aissa, Wafa\n            and Alazraki, Lisa\n            and Altomare, Lauren C\n            and Amuok, Priscilla Amondi\n            and Anand, Emile\n            and Anbalagan, Vivek\n            and Andrić, Milica\n            and Assis, Gabriel\n            and Avalos, José Matías\n            and Avila, Silvia Lorena\n            and Baannou, Zakaria\n            and Bafna, Niyati\n            and Bagla, Yash\n            and Bahrami, Sarah\n            and Balcha, Bontu F\n            and Bannihatti Kumar, Vanya\n            and Baucells, Irene\n            and Begmuratov, Abdumutalib\n            and Berk, Ceren\n            and Bhatia, Naman\n            and Bhattacharyya, Souvik\n            and Binte Md Johan, Nabilah\n            and Blanco Ferreiro, Isabel\n            and Bochini, Felipe\n            and Bopitiya, Sayuru\n            and Borah, Angana\n            and Bose, Tulika\n            and Bugaiova, Olena\n            and Carvalho, Juliana\n            and Chen, Nancy F\n            and Chen, Stephy\n            and Choenni, Rochelle\n            and Chundru, Jayanth Krishna\n            and Cossio, Leandro A\n            and Damnjanović, Nebojša\n            and de Gibert, Ona\n            and De Santis, Marco\n            and Delgado, Pedro\n            and Dholé, Kaustubh\n            and El Assadi, Adnan\n            and El-Sayed, Wesam\n            and Elframawy, Nadine M\n            and Essarhi, Oumayma\n            and Etori, Naome A\n            and Fernandes, Reuben Chagas\n            and Gade, Saanidhi Pravin\n            and García Gilabert, Javier\n            and González-Escapa, Álvaro\n            and Hu, Bin\n            and Huang, Kaiyu\n            and Ilasariya, Fenal Ashokbhai\n            and Issam, Abderrahmane\n            and Jokić, Danka\n            and Khalilov, Ulugbek\n            and Knežević, Toma\n            and Krishna, Indu\n            and Krishna Murali, Leema\n            and Krzemiński, Dominik\n            and Lee, Roy Ka-Wei\n            and Li, Haichang\n            and Liu, Chen Cecilia\n            and Liu, Zhengyuan\n            and Lothritz, Cedric\n            and Marin Colquichagua, Fabrizzio\n            and Mehrafarin, Houman\n            and Miranda-Escalada, Antonio\n            and Mo, Fengran\n            and Mofakhami, Mehrnaz\n            and Mohammed, Wafaa\n            and Moreno-Vera, Felipe\n            and Movva, Prahitha\n            and Nayem, Jannatul\n            and Ngo, Van\n            and Olusanya, Joy\n            and Pàmies, Marc\n            and Pandey, Avinash Kumar\n            and Paniv, Yurii\n            and Patel, Hitesh Laxmichand\n            and Philippy, Fred\n            and Poritski, Vladislav\n            and Poudel, Dikshya\n            and Quispe-Castillo, David\n            and Radoła, Joanna\n            and Rajaee, Sara\n            and Rajwal, Swati\n            and Rane, Prerana\n            and Ravi Shulthan Habibi, Muhammad\n            and Resck, Lucas\n            and Roy Dipta, Shubhashis\n            and Sahu, Ananya\n            and Sánchez, Eduardo\n            and Sánchez Clemente, Borja\n            and Sant, Aleix\n            and Sarwar, Nobin\n            and Shihab, Istiak\n            and Singaraju, Santhoshini Pranathi\n            and Smith, Jane\n            and Stap, David\n            and Su, Emily Z\n            and Suresh, Ananth K\n            and Swami, Sajag\n            and Tan, Ruiyang\n            and Tasnim, Nazia\n            and Tounoussi, Khalid\n            and Triamamornwooth, Patteera\n            and Umar, Muhammad Saad\n            and Venkitachalam, Shankar\n            and Volchek, Oksana\n            and Wang, Lingbo\n            and Yadeta, Debela Desalegn\n            and Zawar, Rushikesh\n            and Zhang, Jinghan\n            and Zhang, Mike\n            and Fadaee, Marzieh\n            and Arora, Akhil\n            and Boczka, Károly\n            and Kreutzer, Julia},\n  year = {2026},\n  eprint = {2610.29968},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.CL},\n  url = {https://arxiv.org/abs/2610.29968},\n}"
+          "bibtex": "@misc{nguyen2026culturalriddles,\n  title = {CulturalRiddles: A Multicultural Benchmark of Riddles},\n  author = {Nguyen, My Chiffon\n            and Hu, Tianyi\n            and Anbalagan, Vinod\n            and Gagnier, Henry\n            and Sadeghi, Pouya\n            and Abdou, Farah\n            and Pricope, Tidor-Vlad\n            and Oliveira, Diego MMS\n            and D'Arcy, Jocelyn K\n            and Smith, Madeline\n            and Ajayi, Oluwaseun A\n            and Al Ghussin, Yusser\n            and Al-Khalili, Zena\n            and Altomare, Micol\n            and Amir, Shayan\n            and Aziz, Ahanaf\n            and Chen, Bryan\n            and Dhar, Ruchira\n            and El Mekki, Abdellah\n            and Elframawy, Rawan Mohammed\n            and Eppa, Akhil\n            and Fernandez, Silvia\n            and Gimei, Alex\n            and Hariharan, Arya\n            and Hoang, Christian\n            and Kadiyala, RamMohanRao\n            and Kozachek, Diana\n            and Limkonchotiwat, Peerat\n            and Maity, Ankita\n            and Mo, Di\n            and Munot, Ayush\n            and Naebzadeh, Aylin\n            and Nikitina, Anastasiia\n            and Pisarevskaya, Dina\n            and Poudel, Divas\n            and Purbey, Jebish\n            and Rabius Sany Apu, Md\n            and Ramadhan, Ahmad Mufli\n            and Rizova, Ralitza Nikolova\n            and Serrano-Miranda, Diogo M.\n            and Silimkhan, Vivek Gopalkrishna\n            and Solis Navarro, Luis Fernando\n            and Sun, Kaiser\n            and Suneesh, Arya\n            and Sunkara, Manaswitha\n            and Sunkara, Tejaswi\n            and Swindell, Jonathan E\n            and Yukhymenko, Hanna\n            and Zheng, Jingyi\n            and Zheng, Weihua\n            and Adenuga, Esther\n            and Afanasev, Ilia\n            and Agarwal, Amit\n            and Aissa, Wafa\n            and Alazraki, Lisa\n            and Altomare, Lauren C\n            and Amuok, Priscilla Amondi\n            and Anand, Emile\n            and Anbalagan, Vivek\n            and Assis, Gabriel\n            and Avalos, José Matías\n            and Avila, Silvia Lorena\n            and Baannou, Zakaria\n            and Bafna, Niyati\n            and Bagla, Yash\n            and Bahrami, Sarah\n            and Balcha, Bontu F\n            and Bannihatti Kumar, Vanya\n            and Baucells, Irene\n            and Begmuratov, Abdumutalib\n            and Berk, Ceren\n            and Bhatia, Naman\n            and Bhattacharyya, Souvik\n            and Binte Md Johan, Nabilah\n            and Blanco Ferreiro, Isabel\n            and Bochini, Felipe\n            and Bopitiya, Sayuru\n            and Borah, Angana\n            and Bose, Tulika\n            and Bugaiova, Olena\n            and Carvalho, Juliana\n            and Chen, Nancy F\n            and Chen, Stephy\n            and Choenni, Rochelle\n            and Chundru, Jayanth Krishna\n            and Cossio, Leandro A\n            and Damnjanović, Nebojša\n            and de Gibert, Ona\n            and De Santis, Marco\n            and Delgado, Pedro\n            and Dholé, Kaustubh\n            and El Assadi, Adnan\n            and El-Sayed, Wesam\n            and Elframawy, Nadine M\n            and Essarhi, Oumayma\n            and Etori, Naome A\n            and Fernandes, Reuben Chagas\n            and Gade, Saanidhi Pravin\n            and García Gilabert, Javier\n            and González-Escapa, Álvaro\n            and Hu, Bin\n            and Huang, Kaiyu\n            and Ilasariya, Fenal Ashokbhai\n            and Issam, Abderrahmane\n            and Jokić, Danka\n            and Khalilov, Ulugbek\n            and Krzemiński, Dominik\n            and Lee, Roy Ka-Wei\n            and Li, Haichang\n            and Liu, Chen Cecilia\n            and Liu, Zhengyuan\n            and Lothritz, Cedric\n            and Mehrafarin, Houman\n            and Miranda-Escalada, Antonio\n            and Mo, Fengran\n            and Mofakhami, Mehrnaz\n            and Mohammed, Wafaa\n            and Moreno-Vera, Felipe\n            and Movva, Prahitha\n            and Nayem, Jannatul\n            and Ngo, Van\n            and Olusanya, Joy\n            and Pàmies, Marc\n            and Pandey, Avinash Kumar\n            and Paniv, Yurii\n            and Patel, Hitesh Laxmichand\n            and Philippy, Fred\n            and Poritski, Vladislav\n            and Poudel, Dikshya\n            and Radoła, Joanna\n            and Rajaee, Sara\n            and Rajwal, Swati\n            and Rane, Prerana\n            and Ravi Shulthan Habibi, Muhammad\n            and Resck, Lucas\n            and Roy Dipta, Shubhashis\n            and Sahu, Ananya\n            and Sánchez, Eduardo\n            and Sánchez Clemente, Borja\n            and Sant, Aleix\n            and Sarwar, Nobin\n            and Shihab, Istiak\n            and Singaraju, Santhoshini Pranathi\n            and Smith, Jane\n            and Stap, David\n            and Su, Emily Z\n            and Suresh, Ananth K\n            and Swami, Sajag\n            and Tan, Ruiyang\n            and Tasnim, Nazia\n            and Tounoussi, Khalid\n            and Triamamornwooth, Patteera\n            and Umar, Muhammad Saad\n            and Venkitachalam, Shankar\n            and Volchek, Oksana\n            and Wang, Lingbo\n            and Yadeta, Debela Desalegn\n            and Zawar, Rushikesh\n            and Zhang, Jinghan\n            and Zhang, Mike\n            and Fadaee, Marzieh\n            and Arora, Akhil\n            and Boczka, Károly\n            and Kreutzer, Julia},\n  year = {2026},\n  eprint = {2610.29968},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.CL},\n  url = {https://arxiv.org/abs/2610.29968},\n}"
         }
       }
     },
@@ -37464,11 +37466,11 @@
     },
     "hf:NoeFlandre/GeoReSeT-Corpus": {
       "card": {
-        "url": "https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/raw/890a7cc83296ee59e09e9a7e289e5811796b23cf/README.md",
-        "fetched_at": "2026-11-29T11:59:31.084Z",
+        "url": "https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/raw/618c702e603283e24d22fa878555ca36bb4b481b/README.md",
+        "fetched_at": "2026-11-30T13:44:46.128Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "890a7cc83296ee59e09e9a7e289e5811796b23cf",
+        "upstream_sha": "618c702e603283e24d22fa878555ca36bb4b481b",
         "facts": {
           "pretty_name": "\"GeoReSeT Corpus\"",
           "source_datasets": [],
@@ -37478,7 +37480,7 @@
           "license": "[\"odbl\", \"cc-by-sa-4.0\", \"other\"]",
           "license_name": null,
           "license_link": null,
-          "card_length": 32813,
+          "card_length": 32900,
           "has_citation": true,
           "sections": {
             "collection": {
@@ -54355,6 +54357,52 @@
           "doi": [],
           "acl": [],
           "github": [],
+          "zenodo": [],
+          "bibtex": null
+        }
+      }
+    },
+    "hf:aeooooppppp/maithili-progress": {
+      "card": {
+        "url": "https://huggingface.co/datasets/aeooooppppp/maithili-progress/raw/44178ace23d5cebc24831ed6d6a9292625a42660/README.md",
+        "fetched_at": "2026-11-30T13:44:45.518Z",
+        "extractor": "hf-dataset-card",
+        "status": 404,
+        "upstream_sha": "44178ace23d5cebc24831ed6d6a9292625a42660",
+        "facts": {
+          "missing": true
+        },
+        "refs": {}
+      }
+    },
+    "hf:TigreGotico/numtag-benchmark": {
+      "card": {
+        "url": "https://huggingface.co/datasets/TigreGotico/numtag-benchmark/raw/bd84c20a49ec05dd5ac1b609e383017254743422/README.md",
+        "fetched_at": "2026-11-30T13:44:46.540Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "bd84c20a49ec05dd5ac1b609e383017254743422",
+        "facts": {
+          "pretty_name": "numtag number regression set",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "apache-2.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 13028,
+          "has_citation": false,
+          "sections": {},
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [
+            "TigreGotico/numtag"
+          ],
           "zenodo": [],
           "bibtex": null
         }
