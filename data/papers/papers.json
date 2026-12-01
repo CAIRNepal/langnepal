@@ -2,11 +2,11 @@
   "_provenance": {
     "description": "Papers referenced by catalog records, resolved via the arXiv API, doi.org (CSL-JSON content negotiation) and optionally Semantic Scholar. resolved_via holds the exact request URL.",
     "generated_by": "langnepal.enrich",
-    "updated_at": "2026-11-30T13:44:51.118Z",
+    "updated_at": "2026-12-01T21:09:16.299Z",
     "workflow": "Sync Hugging Face",
-    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/46431274653",
+    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/46745413978",
     "actor": "tekrajchhetri",
-    "code_version": "f6f927ed02176e24e73f23b5c23bb3fd8a83a969"
+    "code_version": "bb96cc3b3cf92844695c0cdde2e688c21b4a956e"
   },
   "papers": {
     "arxiv:1607.01759": {
@@ -6747,7 +6747,7 @@
       "id": "doi:10.1162/tacl_a_00595/117438/miracl-a-multilingual-retrieval-dataset-covering",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.1162/tacl_a_00595/117438/miracl-a-multilingual-retrieval-dataset-covering",
-      "fetched_at": "2026-11-30T13:44:50.269Z"
+      "fetched_at": "2026-12-01T21:09:14.361Z"
     },
     "doi:10.57967/hf/6575": {
       "id": "doi:10.57967/hf/6575",
@@ -7028,7 +7028,7 @@
       "id": "doi:10.1016/j.dib.2024.109986",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.1016/j.dib.2024.109986",
-      "fetched_at": "2026-11-30T13:44:50.687Z"
+      "fetched_at": "2026-12-01T21:09:14.682Z"
     },
     "doi:10.21437/sltu.2018-11": {
       "id": "doi:10.21437/sltu.2018-11",
@@ -14579,6 +14579,50 @@
       "resolved_via": "https://export.arxiv.org/api/query?id_list=2001.09907&max_results=1",
       "status": "resolved",
       "fetched_at": "2026-11-30T13:44:50.175Z"
+    },
+    "arxiv:2312.01103": {
+      "id": "arxiv:2312.01103",
+      "arxiv": "2312.01103",
+      "title": "Code-Mixed Text to Speech Synthesis under Low-Resource Constraints",
+      "abstract": "Text-to-speech (TTS) systems are an important component in voice-based e-commerce applications. These applications include end-to-end voice assistant and customer experience (CX) voice bot. Code-mixed TTS is also relevant in these applications since the product names are commonly described in English while the surrounding text is in a regional language. In this work, we describe our approaches for production quality code-mixed Hindi-English TTS systems built for e-commerce applications. We propose a data-oriented approach by utilizing monolingual data sets in individual languages. We leverage a transliteration model to convert the Roman text into a common Devanagari script and then combine both datasets for training. We show that such single script bi-lingual training without any code-mixing works well for pure code-mixed test sets. We further present an exhaustive evaluation of single-speaker adaptation and multi-speaker training with Tacotron2 + Waveglow setup to show that the former approach works better. These approaches are also coupled with transfer learning and decoder-only fine-tuning to improve performance. We compare these approaches with the Google TTS and report a positive CMOS score of 0.02 with the proposed transfer learning approach. We also perform low-resource voice adaptation experiments to show that a new voice can be onboarded with just 3 hrs of data. This highlights the importance of our pre-trained models in resource-constrained settings. This subjective evaluation is performed on a large number of out-of-domain pure code-mixed sentences to demonstrate the high quality of the systems.",
+      "authors": [
+        "Raviraj Joshi",
+        "Nikesh Garera"
+      ],
+      "published": "2023-12-02T10:40:38Z",
+      "year": 2023,
+      "doi": "10.1007/978-3-031-48312-7_12",
+      "venue": null,
+      "categories": [
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2312.01103",
+      "pdf": "https://arxiv.org/pdf/2312.01103",
+      "resolved_via": "https://export.arxiv.org/api/query?id_list=2312.01103&max_results=1",
+      "status": "resolved",
+      "fetched_at": "2026-12-01T21:09:14.313Z"
+    },
+    "doi:10.5281/zenodo.24710413.svg": {
+      "id": "doi:10.5281/zenodo.24710413.svg",
+      "status": "http_404",
+      "resolved_via": "https://doi.org/10.5281/zenodo.24710413.svg",
+      "fetched_at": "2026-12-01T21:09:15.094Z"
+    },
+    "doi:10.5281/zenodo.24710413": {
+      "id": "doi:10.5281/zenodo.24710413",
+      "status": "resolved",
+      "resolved_via": "https://doi.org/10.5281/zenodo.24710413",
+      "title": "Nepali Calendar (Bikram Sambat) to Gregorian 2000-2090 BS (1943-2034 AD)",
+      "authors": [
+        "ToolWix"
+      ],
+      "year": 2026,
+      "venue": "Zenodo",
+      "abstract": "Every day from 1 Baisakh 2000 BS (14 April 1943) to the last day of Chaitra 2090 BS (13 April 2034) with its Gregorian (AD) date. Also included: the length of every Nepali month and year, and the AD date of each Nepali New Year (1 Baisakh). Month names are given in English and Nepali (बैशाख, जेठ, असार ...).\nSource: ToolWix, Date Converter. Dataset card, method and sources: README.md.",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.24710413",
+      "doi": "10.5281/zenodo.24710413",
+      "type": "dataset",
+      "fetched_at": "2026-12-01T21:09:15.809Z"
     }
   }
 }
