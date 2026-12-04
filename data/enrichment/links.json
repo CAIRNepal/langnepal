@@ -2,11 +2,11 @@
   "_provenance": {
     "description": "Facts extracted from record URLs and Hugging Face dataset cards. Each entry records the exact URL fetched (cards pinned to the upstream commit sha), HTTP status, time, and extractor.",
     "generated_by": "langnepal.enrich",
-    "updated_at": "2026-12-03T02:21:42.827Z",
+    "updated_at": "2026-12-04T04:20:01.823Z",
     "workflow": "Sync Hugging Face",
-    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47018902133",
+    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47265627038",
     "actor": "tekrajchhetri",
-    "code_version": "574823e74be0a205b820a03213b55fb905b12ae4"
+    "code_version": "3cfd1a9a6c441603ca211cbcad391e43b5792944"
   },
   "records": {
     "hf:syraxzzz/maithili_data": {
@@ -700,11 +700,11 @@
     },
     "hf:thegauravgiri/nepali-news-dataset": {
       "card": {
-        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/893e2e454b75af689ef304cbe7c82cdf162d6722/README.md",
-        "fetched_at": "2026-12-03T02:21:39.762Z",
+        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/9c5d0a5fc492f798c96e4fda6fc94b183bc8bcf9/README.md",
+        "fetched_at": "2026-12-04T04:19:58.925Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "893e2e454b75af689ef304cbe7c82cdf162d6722",
+        "upstream_sha": "9c5d0a5fc492f798c96e4fda6fc94b183bc8bcf9",
         "facts": {
           "pretty_name": "Nepali News Dataset & Corpus",
           "source_datasets": [
@@ -27321,11 +27321,11 @@
     },
     "hf:kapturecx/bolAIndia": {
       "card": {
-        "url": "https://huggingface.co/datasets/kapturecx/bolAIndia/raw/300004b5d236bc69d6ec624bb327f0713874021b/README.md",
-        "fetched_at": "2026-12-03T02:21:40.101Z",
+        "url": "https://huggingface.co/datasets/kapturecx/bolAIndia/raw/03859a3db8e24cf4bbb5db196a084e4db5146101/README.md",
+        "fetched_at": "2026-12-04T04:19:59.442Z",
         "extractor": "hf-dataset-card",
         "status": 401,
-        "upstream_sha": "300004b5d236bc69d6ec624bb327f0713874021b",
+        "upstream_sha": "03859a3db8e24cf4bbb5db196a084e4db5146101",
         "facts": {
           "missing": false
         },
@@ -37468,11 +37468,11 @@
     },
     "hf:NoeFlandre/GeoReSeT-Corpus": {
       "card": {
-        "url": "https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/raw/e7238bd38bb12778cadc403dcb3d64c2af8a6ea1/README.md",
-        "fetched_at": "2026-12-03T02:21:40.276Z",
+        "url": "https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/raw/dce635f7fd57ab7e96e334c9d0219d3a738ff7bc/README.md",
+        "fetched_at": "2026-12-04T04:19:59.611Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "e7238bd38bb12778cadc403dcb3d64c2af8a6ea1",
+        "upstream_sha": "dce635f7fd57ab7e96e334c9d0219d3a738ff7bc",
         "facts": {
           "pretty_name": "\"GeoReSeT Corpus\"",
           "source_datasets": [],
@@ -37482,12 +37482,12 @@
           "license": "[\"odbl\", \"cc-by-sa-4.0\", \"other\"]",
           "license_name": null,
           "license_link": null,
-          "card_length": 33406,
+          "card_length": 32226,
           "has_citation": true,
           "sections": {
             "collection": {
               "heading": "Methodology",
-              "text": "1. **Polygons.** Closed ways and multipolygon relations from the 386 regional [Geofabrik](https://download.geofabrik.de) extracts of OpenStreetMap, assembled with [osmium](https://osmcode.org/libosmium/).\n2. **Text.** Three kinds of text attached to a polygon:\n   * websites in `website` / `contact:website` tags, fetched and extracted with [Trafilatura](https://trafilatura.readthedocs.io): [`osm-polygon-website-tag`](https://huggingface.co/datasets/NoeFlandre/osm-polygon-website-tag) ([code](https://github.com/NoeFlandre/osm-polygon-website-tag));\n   * `description` and `description:*` tags: [`osm-polygon-description-tag`](https://huggingface.co/datasets/NoeFlandre/osm-polygon-description-tag) ([code](https://github.com/NoeFlandre/osm-polygon-description-tag));\n   * Wikipedia and Wikivoyage articles reached through the `wikidata` tag: [`osm-polygon-wikidata-and-wikipedia`](https://huggingface.co/datasets/NoeFlandre/osm-polygon-wikidata-and-wikipedia) ([code](https://github.com/NoeFlandre/osm-polygon-wikidata-only)).\n3. **Language.** [GlotLID v3](https://huggingface.co/cis-lmu/glotlid) for websites, [Lingua](https://github.com/pemistahl/lingua-py) with GlotLID fallback for descriptions, the language edition for Wikipedia and Wikivoyage (see [Languages](#languages)).\n4. **Sentences.** Split with [SaT `sat-3l-sm`](https://huggingface.co/segment-any-text/sat-3l-sm) in its 85 languages; text in other languages is left whole (`unsplit`).\n5. **Labels.** Each sentence is classified b…"
+              "text": "1. **Polygons.** Closed ways and multipolygon relations from the 386 regional [Geofabrik](https://download.geofabrik.de) extracts of OpenStreetMap, assembled with [osmium](https://osmcode.org/libosmium/).\n2. **Text.** Three kinds of text attached to a polygon:\n   * websites in `website` / `contact:website` tags, fetched and extracted with [Trafilatura](https://trafilatura.readthedocs.io): [`osm-polygon-website-tag`](https://huggingface.co/datasets/NoeFlandre/osm-polygon-website-tag) ([code](https://github.com/NoeFlandre/osm-polygon-website-tag));\n   * `description` and `description:*` tags: [`osm-polygon-description-tag`](https://huggingface.co/datasets/NoeFlandre/osm-polygon-description-tag) ([code](https://github.com/NoeFlandre/osm-polygon-description-tag));\n   * Wikipedia and Wikivoyage articles reached through the `wikidata` tag: [`osm-polygon-wikidata-and-wikipedia`](https://huggingface.co/datasets/NoeFlandre/osm-polygon-wikidata-and-wikipedia) ([code](https://github.com/NoeFlandre/osm-polygon-wikidata-only)).\n3. **Language.** [GlotLID v3](https://huggingface.co/cis-lmu/glotlid) for websites, [Lingua](https://github.com/pemistahl/lingua-py) with GlotLID fallback for descriptions, the language edition for Wikipedia and Wikivoyage (see [Languages](#languages)).\n4. **Sentences.** Split with [SaT `sat-3l-sm`](https://huggingface.co/segment-any-text/sat-3l-sm) in its 85 languages; text in other languages is left whole (`unsplit`).\n5. **Labels.** Each sentence is classified t…"
             },
             "licensing": {
               "heading": "License",
@@ -37757,33 +37757,15 @@
     },
     "hf:sulabhkatiyar/sravaani-eval-suite-v1": {
       "card": {
-        "url": "https://huggingface.co/datasets/sulabhkatiyar/sravaani-eval-suite-v1/raw/c76651a281eff47e2d2b1b6a3fb33afa01cae57f/README.md",
-        "fetched_at": "2026-11-27T06:25:02.820Z",
+        "url": "https://huggingface.co/datasets/sulabhkatiyar/sravaani-eval-suite-v1/raw/92b2a9a410240890eefbb5d4e5a6602c210ae956/README.md",
+        "fetched_at": "2026-12-04T04:20:00.124Z",
         "extractor": "hf-dataset-card",
-        "status": 200,
-        "upstream_sha": "c76651a281eff47e2d2b1b6a3fb33afa01cae57f",
+        "status": 401,
+        "upstream_sha": "92b2a9a410240890eefbb5d4e5a6602c210ae956",
         "facts": {
-          "pretty_name": "SraVaani eval suite v1",
-          "source_datasets": [],
-          "annotations_creators": [],
-          "language_creators": [],
-          "multilinguality": [],
-          "license": "other",
-          "license_name": "eval-only-per-config-licences",
-          "license_link": null,
-          "card_length": 11099,
-          "has_citation": false,
-          "sections": {},
-          "hours": null
+          "missing": false
         },
-        "refs": {
-          "arxiv": [],
-          "doi": [],
-          "acl": [],
-          "github": [],
-          "zenodo": [],
-          "bibtex": null
-        }
+        "refs": {}
       }
     },
     "hf:sarvamai/indivibe": {
@@ -42186,33 +42168,15 @@
     },
     "hf:sulabhkatiyar/sravaani-indic-gate-v1": {
       "card": {
-        "url": "https://huggingface.co/datasets/sulabhkatiyar/sravaani-indic-gate-v1/raw/5f97811e9bebaebc0fd24a405f9030beb28edbf4/README.md",
-        "fetched_at": "2026-11-27T06:25:06.009Z",
+        "url": "https://huggingface.co/datasets/sulabhkatiyar/sravaani-indic-gate-v1/raw/4c9c59c8b42dd287cc157649f507d7867461bf6c/README.md",
+        "fetched_at": "2026-12-04T04:19:59.957Z",
         "extractor": "hf-dataset-card",
-        "status": 200,
-        "upstream_sha": "5f97811e9bebaebc0fd24a405f9030beb28edbf4",
+        "status": 401,
+        "upstream_sha": "4c9c59c8b42dd287cc157649f507d7867461bf6c",
         "facts": {
-          "pretty_name": "SraVaani Indic gate v1",
-          "source_datasets": [],
-          "annotations_creators": [],
-          "language_creators": [],
-          "multilinguality": [],
-          "license": "other",
-          "license_name": "eval-only-per-row-licences",
-          "license_link": null,
-          "card_length": 3928,
-          "has_citation": false,
-          "sections": {},
-          "hours": null
+          "missing": false
         },
-        "refs": {
-          "arxiv": [],
-          "doi": [],
-          "acl": [],
-          "github": [],
-          "zenodo": [],
-          "bibtex": null
-        }
+        "refs": {}
       }
     },
     "hf:sundram1996/mms_ulab_v2": {
@@ -54381,11 +54345,11 @@
     },
     "hf:TigreGotico/numtag-benchmark": {
       "card": {
-        "url": "https://huggingface.co/datasets/TigreGotico/numtag-benchmark/raw/12ad2de550e356ad7bbabf062dd14d648c21408b/README.md",
-        "fetched_at": "2026-12-03T02:21:40.457Z",
+        "url": "https://huggingface.co/datasets/TigreGotico/numtag-benchmark/raw/5e6cdcb525d81274bba3d880c0357709f594f090/README.md",
+        "fetched_at": "2026-12-04T04:19:59.789Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "12ad2de550e356ad7bbabf062dd14d648c21408b",
+        "upstream_sha": "5e6cdcb525d81274bba3d880c0357709f594f090",
         "facts": {
           "pretty_name": "numtag number regression set",
           "source_datasets": [],
@@ -54395,7 +54359,7 @@
           "license": "apache-2.0",
           "license_name": null,
           "license_link": null,
-          "card_length": 13178,
+          "card_length": 14349,
           "has_citation": false,
           "sections": {},
           "hours": null
@@ -54626,11 +54590,11 @@
     },
     "hf:ranjitraut/nepali-vla": {
       "card": {
-        "url": "https://huggingface.co/datasets/ranjitraut/nepali-vla/raw/4c70e444c2a1c895d883a762077ddf2d5a8f7f33/README.md",
-        "fetched_at": "2026-12-03T02:21:39.933Z",
+        "url": "https://huggingface.co/datasets/ranjitraut/nepali-vla/raw/4cdb6e0010a35a703e00ef296e6fe9f61cdd42d3/README.md",
+        "fetched_at": "2026-12-04T04:19:59.101Z",
         "extractor": "hf-dataset-card",
         "status": 404,
-        "upstream_sha": "4c70e444c2a1c895d883a762077ddf2d5a8f7f33",
+        "upstream_sha": "4cdb6e0010a35a703e00ef296e6fe9f61cdd42d3",
         "facts": {
           "missing": true
         },
@@ -54683,11 +54647,11 @@
     },
     "hf:bosonai/Higgs-Multilingual-Eval": {
       "card": {
-        "url": "https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval/raw/f55bc7e30f164e33532d21d5137ed7ffdd9be129/README.md",
-        "fetched_at": "2026-12-03T02:21:40.800Z",
+        "url": "https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval/raw/fc99f15a340d359f769c22a23b2572db6d65364b/README.md",
+        "fetched_at": "2026-12-04T04:20:00.297Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "f55bc7e30f164e33532d21d5137ed7ffdd9be129",
+        "upstream_sha": "fc99f15a340d359f769c22a23b2572db6d65364b",
         "facts": {
           "pretty_name": "Higgs-Multilingual-Eval",
           "source_datasets": [],
@@ -54697,7 +54661,7 @@
           "license": "cc-by-sa-4.0",
           "license_name": null,
           "license_link": null,
-          "card_length": 73546,
+          "card_length": 73544,
           "has_citation": true,
           "sections": {
             "collection": {
@@ -54710,7 +54674,7 @@
             },
             "citation": {
               "heading": "Citation",
-              "text": "If you use Higgs-Multilingual in your work, please cite:\n\n```bibtex\n@misc{higgs_multilingual_2026,\n  title     = {{Higgs-Multilingual}: An Open Benchmark for Zero-Shot Voice Cloning in 110 Languages},\n  author    = {Mackey, Jonah and Bai, Ke and Manku, Ruskin Raj and Zhao, Xiling and Zhou, Huapeng and\n               Yu, Peter and Aubry, Murdock and Meng, Silin and Li, Mu and Smola, Alex},\n  year      = {2026},\n  publisher = {Boson AI},\n  url       = {https://github.com/boson-ai/Higgs-Multilingual-Eval},\n  note      = {Dataset: https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval},\n}\n```"
+              "text": "If you use Higgs-Multilingual in your work, please cite:\n\n```bibtex\n@misc{higgs_multilingual_2026,\n  title     = {{Higgs-Multilingual}: An Open Benchmark for Zero-Shot Voice Cloning in 110 Languages},\n  author    = {Mackey, Jonah and Bai, Ke and Manku, Ruskin Raj and Zhao, Xiling and Zhou, Huapeng and\n               Yu, Hao and Aubry, Murdock and Meng, Silin and Li, Mu and Smola, Alex},\n  year      = {2026},\n  publisher = {Boson AI},\n  url       = {https://github.com/boson-ai/Higgs-Multilingual-Eval},\n  note      = {Dataset: https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval},\n}\n```"
             }
           },
           "hours": null
@@ -54723,7 +54687,7 @@
             "boson-ai/Higgs-Multilingual-Eval"
           ],
           "zenodo": [],
-          "bibtex": "@misc{higgs_multilingual_2026,\n  title     = {{Higgs-Multilingual}: An Open Benchmark for Zero-Shot Voice Cloning in 110 Languages},\n  author    = {Mackey, Jonah and Bai, Ke and Manku, Ruskin Raj and Zhao, Xiling and Zhou, Huapeng and\n               Yu, Peter and Aubry, Murdock and Meng, Silin and Li, Mu and Smola, Alex},\n  year      = {2026},\n  publisher = {Boson AI},\n  url       = {https://github.com/boson-ai/Higgs-Multilingual-Eval},\n  note      = {Dataset: https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval},\n}"
+          "bibtex": "@misc{higgs_multilingual_2026,\n  title     = {{Higgs-Multilingual}: An Open Benchmark for Zero-Shot Voice Cloning in 110 Languages},\n  author    = {Mackey, Jonah and Bai, Ke and Manku, Ruskin Raj and Zhao, Xiling and Zhou, Huapeng and\n               Yu, Hao and Aubry, Murdock and Meng, Silin and Li, Mu and Smola, Alex},\n  year      = {2026},\n  publisher = {Boson AI},\n  url       = {https://github.com/boson-ai/Higgs-Multilingual-Eval},\n  note      = {Dataset: https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval},\n}"
         }
       }
     },
@@ -54883,6 +54847,82 @@
           ],
           "zenodo": [],
           "bibtex": null
+        }
+      }
+    },
+    "hf:mgks/nepali-text-corpus-976K-cleaned": {
+      "card": {
+        "url": "https://huggingface.co/datasets/mgks/nepali-text-corpus-976K-cleaned/raw/f9f184b2128406ec7188fb97bb24383dfc846189/README.md",
+        "fetched_at": "2026-12-04T04:19:59.275Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "f9f184b2128406ec7188fb97bb24383dfc846189",
+        "facts": {
+          "pretty_name": null,
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": null,
+          "license_name": null,
+          "license_link": null,
+          "card_length": 2610,
+          "has_citation": false,
+          "sections": {
+            "uses": {
+              "heading": "Use Cases",
+              "text": "- Train Nepali language models\n- Fine-tune multilingual models (mBERT, XLM-R)\n- Build text classifiers\n- Linguistic research\n- Data augmentation for NLP tasks"
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": null
+        }
+      }
+    },
+    "hf:Markiriaky/common_voice_21_0": {
+      "card": {
+        "url": "https://huggingface.co/datasets/Markiriaky/common_voice_21_0/raw/4633bccd6e83e19c22cbc04e1ed4a25e61191273/README.md",
+        "fetched_at": "2026-12-04T04:20:00.486Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "4633bccd6e83e19c22cbc04e1ed4a25e61191273",
+        "facts": {
+          "pretty_name": "Common Voice Corpus 21.0",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc0-1.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 4471,
+          "has_citation": true,
+          "sections": {
+            "licensing": {
+              "heading": "Licensing Information",
+              "text": "Public Domain, CC-0"
+            },
+            "citation": {
+              "heading": "Citation Information",
+              "text": "```\n@inproceedings{commonvoice:2020,\n  author = {Ardila, R. and Branson, M. and Davis, K. and Henretty, M. and Kohler, M. and Meyer, J. and Morais, R. and Saunders, L. and Tyers, F. M. and Weber, G.},\n  title = {Common Voice: A Massively-Multilingual Speech Corpus},\n  booktitle = {Proceedings of the 12th Conference on Language Resources and Evaluation (LREC 2020)},\n  pages = {4211--4215},\n  year = 2020\n}\n```\n---"
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": "@inproceedings{commonvoice:2020,\n  author = {Ardila, R. and Branson, M. and Davis, K. and Henretty, M. and Kohler, M. and Meyer, J. and Morais, R. and Saunders, L. and Tyers, F. M. and Weber, G.},\n  title = {Common Voice: A Massively-Multilingual Speech Corpus},\n  booktitle = {Proceedings of the 12th Conference on Language Resources and Evaluation (LREC 2020)},\n  pages = {4211--4215},\n  year = 2020\n}"
         }
       }
     }
