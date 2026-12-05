@@ -2,11 +2,11 @@
   "_provenance": {
     "description": "Facts extracted from record URLs and Hugging Face dataset cards. Each entry records the exact URL fetched (cards pinned to the upstream commit sha), HTTP status, time, and extractor.",
     "generated_by": "langnepal.enrich",
-    "updated_at": "2026-12-04T04:20:01.823Z",
+    "updated_at": "2026-12-05T12:00:16.165Z",
     "workflow": "Sync Hugging Face",
-    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47265627038",
+    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47517207492",
     "actor": "tekrajchhetri",
-    "code_version": "3cfd1a9a6c441603ca211cbcad391e43b5792944"
+    "code_version": "fb96fe93041735f2cd488c232a5fc0a9d20927e4"
   },
   "records": {
     "hf:syraxzzz/maithili_data": {
@@ -700,11 +700,11 @@
     },
     "hf:thegauravgiri/nepali-news-dataset": {
       "card": {
-        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/9c5d0a5fc492f798c96e4fda6fc94b183bc8bcf9/README.md",
-        "fetched_at": "2026-12-04T04:19:58.925Z",
+        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/cd08b7e4491956a841b6446722f7cdadaee5cdcf/README.md",
+        "fetched_at": "2026-12-05T12:00:12.999Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "9c5d0a5fc492f798c96e4fda6fc94b183bc8bcf9",
+        "upstream_sha": "cd08b7e4491956a841b6446722f7cdadaee5cdcf",
         "facts": {
           "pretty_name": "Nepali News Dataset & Corpus",
           "source_datasets": [
@@ -37468,11 +37468,11 @@
     },
     "hf:NoeFlandre/GeoReSeT-Corpus": {
       "card": {
-        "url": "https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/raw/dce635f7fd57ab7e96e334c9d0219d3a738ff7bc/README.md",
-        "fetched_at": "2026-12-04T04:19:59.611Z",
+        "url": "https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/raw/a7caa02a58f8560614d62cb4870d13ab4fc2bd8f/README.md",
+        "fetched_at": "2026-12-05T12:00:13.523Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "dce635f7fd57ab7e96e334c9d0219d3a738ff7bc",
+        "upstream_sha": "a7caa02a58f8560614d62cb4870d13ab4fc2bd8f",
         "facts": {
           "pretty_name": "\"GeoReSeT Corpus\"",
           "source_datasets": [],
@@ -37482,7 +37482,7 @@
           "license": "[\"odbl\", \"cc-by-sa-4.0\", \"other\"]",
           "license_name": null,
           "license_link": null,
-          "card_length": 32226,
+          "card_length": 33299,
           "has_citation": true,
           "sections": {
             "collection": {
@@ -37492,6 +37492,10 @@
             "licensing": {
               "heading": "License",
               "text": "* OpenStreetMap data (`osm_description` text, polygons, names, tags): [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), © OpenStreetMap contributors.\n* Wikipedia and Wikivoyage text: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); `url` points to the exact revision for attribution.\n* Website text (`license = other`): © the respective site owners, included for research. To have content removed, open a discussion on this repository.\n\n* `text_en` of a `nllb` row is a machine translation of `text` and keeps `text`'s license. NLLB-200's weights are CC-BY-NC 4.0; the translations were produced for research."
+            },
+            "citation": {
+              "heading": "Citation",
+              "text": "```bibtex\n@misc{flandre2026georesetcorpus,\n  author       = {Flandre, No{\\'e}},\n  title        = {GeoReSeT Corpus},\n  year         = {2026},\n  publisher    = {Hugging Face},\n  howpublished = {\\url{https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus}}\n}\n```"
             }
           },
           "hours": null
@@ -37513,7 +37517,7 @@
           "zenodo": [
             "16985100"
           ],
-          "bibtex": null
+          "bibtex": "@misc{flandre2026georesetcorpus,\n  author       = {Flandre, No{\\'e}},\n  title        = {GeoReSeT Corpus},\n  year         = {2026},\n  publisher    = {Hugging Face},\n  howpublished = {\\url{https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus}}\n}"
         }
       }
     },
@@ -54345,11 +54349,11 @@
     },
     "hf:TigreGotico/numtag-benchmark": {
       "card": {
-        "url": "https://huggingface.co/datasets/TigreGotico/numtag-benchmark/raw/5e6cdcb525d81274bba3d880c0357709f594f090/README.md",
-        "fetched_at": "2026-12-04T04:19:59.789Z",
+        "url": "https://huggingface.co/datasets/TigreGotico/numtag-benchmark/raw/52dd73ebd202b043bb21ba9343905c7f913abb0d/README.md",
+        "fetched_at": "2026-12-05T12:00:13.702Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "5e6cdcb525d81274bba3d880c0357709f594f090",
+        "upstream_sha": "52dd73ebd202b043bb21ba9343905c7f913abb0d",
         "facts": {
           "pretty_name": "numtag number regression set",
           "source_datasets": [],
@@ -54647,11 +54651,11 @@
     },
     "hf:bosonai/Higgs-Multilingual-Eval": {
       "card": {
-        "url": "https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval/raw/fc99f15a340d359f769c22a23b2572db6d65364b/README.md",
-        "fetched_at": "2026-12-04T04:20:00.297Z",
+        "url": "https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval/raw/7e33660b1afd192241d8ee23f16087b79b277183/README.md",
+        "fetched_at": "2026-12-05T12:00:13.877Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "fc99f15a340d359f769c22a23b2572db6d65364b",
+        "upstream_sha": "7e33660b1afd192241d8ee23f16087b79b277183",
         "facts": {
           "pretty_name": "Higgs-Multilingual-Eval",
           "source_datasets": [],
@@ -54661,7 +54665,7 @@
           "license": "cc-by-sa-4.0",
           "license_name": null,
           "license_link": null,
-          "card_length": 73544,
+          "card_length": 73842,
           "has_citation": true,
           "sections": {
             "collection": {
@@ -54672,9 +54676,13 @@
               "heading": "License",
               "text": "This dataset is released under **CC-BY-SA-4.0**. Several of the source corpora above are\nlicensed CC-BY-SA, whose ShareAlike term propagates to this redistribution; the remaining\nsources permit redistribution under their respective attribution terms, which the table\nabove satisfies."
             },
+            "curators": {
+              "heading": "Authors",
+              "text": "Jonah Mackey¹, Ke Bai¹, Ruskin Raj Manku¹, Xiling Zhao¹, Huapeng Zhou¹, Hao Yu¹,\nDavid Ifeoluwa Adelani²³⁴, Murdock Aubry¹, Silin Meng¹, Mu Li¹, Alex Smola¹\n\n¹Boson AI · ²McGill University · ³Mila-Quebec AI Institute · ⁴Canada CIFAR AI Chair"
+            },
             "citation": {
               "heading": "Citation",
-              "text": "If you use Higgs-Multilingual in your work, please cite:\n\n```bibtex\n@misc{higgs_multilingual_2026,\n  title     = {{Higgs-Multilingual}: An Open Benchmark for Zero-Shot Voice Cloning in 110 Languages},\n  author    = {Mackey, Jonah and Bai, Ke and Manku, Ruskin Raj and Zhao, Xiling and Zhou, Huapeng and\n               Yu, Hao and Aubry, Murdock and Meng, Silin and Li, Mu and Smola, Alex},\n  year      = {2026},\n  publisher = {Boson AI},\n  url       = {https://github.com/boson-ai/Higgs-Multilingual-Eval},\n  note      = {Dataset: https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval},\n}\n```"
+              "text": "If you use Higgs-Multilingual in your work, please cite:\n\n```bibtex\n@misc{higgs_multilingual_2026,\n  title     = {{Higgs-Multilingual}: An Open Benchmark for Zero-Shot Voice Cloning in 110 Languages},\n  author    = {Mackey, Jonah and Bai, Ke and Manku, Ruskin Raj and Zhao, Xiling and Zhou, Huapeng and\n               Yu, Hao and Adelani, David Ifeoluwa and Aubry, Murdock and Meng, Silin and Li, Mu and\n               Smola, Alex},\n  year      = {2026},\n  publisher = {Boson AI},\n  url       = {https://github.com/boson-ai/Higgs-Multilingual-Eval},\n  note      = {Dataset: https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval},\n}\n```"
             }
           },
           "hours": null
@@ -54687,7 +54695,7 @@
             "boson-ai/Higgs-Multilingual-Eval"
           ],
           "zenodo": [],
-          "bibtex": "@misc{higgs_multilingual_2026,\n  title     = {{Higgs-Multilingual}: An Open Benchmark for Zero-Shot Voice Cloning in 110 Languages},\n  author    = {Mackey, Jonah and Bai, Ke and Manku, Ruskin Raj and Zhao, Xiling and Zhou, Huapeng and\n               Yu, Hao and Aubry, Murdock and Meng, Silin and Li, Mu and Smola, Alex},\n  year      = {2026},\n  publisher = {Boson AI},\n  url       = {https://github.com/boson-ai/Higgs-Multilingual-Eval},\n  note      = {Dataset: https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval},\n}"
+          "bibtex": "@misc{higgs_multilingual_2026,\n  title     = {{Higgs-Multilingual}: An Open Benchmark for Zero-Shot Voice Cloning in 110 Languages},\n  author    = {Mackey, Jonah and Bai, Ke and Manku, Ruskin Raj and Zhao, Xiling and Zhou, Huapeng and\n               Yu, Hao and Adelani, David Ifeoluwa and Aubry, Murdock and Meng, Silin and Li, Mu and\n               Smola, Alex},\n  year      = {2026},\n  publisher = {Boson AI},\n  url       = {https://github.com/boson-ai/Higgs-Multilingual-Eval},\n  note      = {Dataset: https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval},\n}"
         }
       }
     },
@@ -54852,11 +54860,11 @@
     },
     "hf:mgks/nepali-text-corpus-976K-cleaned": {
       "card": {
-        "url": "https://huggingface.co/datasets/mgks/nepali-text-corpus-976K-cleaned/raw/f9f184b2128406ec7188fb97bb24383dfc846189/README.md",
-        "fetched_at": "2026-12-04T04:19:59.275Z",
+        "url": "https://huggingface.co/datasets/mgks/nepali-text-corpus-976K-cleaned/raw/f5a6655e66d89812d304916393d4f8fed381c393/README.md",
+        "fetched_at": "2026-12-05T12:00:13.175Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "f9f184b2128406ec7188fb97bb24383dfc846189",
+        "upstream_sha": "f5a6655e66d89812d304916393d4f8fed381c393",
         "facts": {
           "pretty_name": null,
           "source_datasets": [],
@@ -54866,12 +54874,12 @@
           "license": null,
           "license_name": null,
           "license_link": null,
-          "card_length": 2610,
+          "card_length": 3058,
           "has_citation": false,
           "sections": {
-            "uses": {
-              "heading": "Use Cases",
-              "text": "- Train Nepali language models\n- Fine-tune multilingual models (mBERT, XLM-R)\n- Build text classifiers\n- Linguistic research\n- Data augmentation for NLP tasks"
+            "licensing": {
+              "heading": "License",
+              "text": "CC BY-NC 4.0 — Free for research and non-commercial use."
             }
           },
           "hours": null
@@ -54923,6 +54931,209 @@
           "github": [],
           "zenodo": [],
           "bibtex": "@inproceedings{commonvoice:2020,\n  author = {Ardila, R. and Branson, M. and Davis, K. and Henretty, M. and Kohler, M. and Meyer, J. and Morais, R. and Saunders, L. and Tyers, F. M. and Weber, G.},\n  title = {Common Voice: A Massively-Multilingual Speech Corpus},\n  booktitle = {Proceedings of the 12th Conference on Language Resources and Evaluation (LREC 2020)},\n  pages = {4211--4215},\n  year = 2020\n}"
+        }
+      }
+    },
+    "hf:gaurab01/tourism-analysis-dataset": {
+      "card": {
+        "url": "https://huggingface.co/datasets/gaurab01/tourism-analysis-dataset/raw/a5224093fd2f17f1f94c8151ee146f3fa344b5b8/README.md",
+        "fetched_at": "2026-12-05T12:00:13.344Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "a5224093fd2f17f1f94c8151ee146f3fa344b5b8",
+        "facts": {
+          "pretty_name": "Nepal Tourism Reviews with ABSA Predictions",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": null,
+          "license_name": null,
+          "license_link": null,
+          "card_length": 3620,
+          "has_citation": false,
+          "sections": {
+            "uses": {
+              "heading": "Intended use and limitations",
+              "text": "This dataset is intended for research and analysis of tourism-related topics, aspects, and sentiment. It is not representative of all tourists, platforms, locations, or languages, and should not be used to make consequential decisions about individuals or businesses without independent validation."
+            },
+            "personal_info": {
+              "heading": "Privacy and source terms",
+              "text": "The released CSV does not include author-name, author-address, URL, or record-ID columns from the project's earlier unified schema. However, the free-text fields, titles, dates, and location metadata may still contain identifying or sensitive details. The filename's anonymization label is not a guarantee that every row is free of such information. Review and handle the data accordingly.\n\nThe records originate from third-party platforms and may remain subject to their terms and the rights of their authors. No license or reuse permission is asserted here. Obtain any permissions required for your intended use."
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": null
+        }
+      }
+    },
+    "hf:rawcatalog/Pornhub": {
+      "card": {
+        "url": "https://huggingface.co/datasets/rawcatalog/Pornhub/raw/7705ff252927ac5b5d8a34d1d7372691fee08552/README.md",
+        "fetched_at": "2026-12-05T12:00:14.107Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "7705ff252927ac5b5d8a34d1d7372691fee08552",
+        "facts": {
+          "pretty_name": "Pornhub",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "odc-by",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 2031,
+          "has_citation": false,
+          "sections": {},
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": null
+        }
+      }
+    },
+    "hf:neppord/wikipedia-Qwen4-35B-A3B": {
+      "card": {
+        "url": "https://huggingface.co/datasets/neppord/wikipedia-Qwen4-35B-A3B/raw/ec4e446740e3c78e70c6b5e30bee875106193a13/README.md",
+        "fetched_at": "2026-12-05T12:00:14.282Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "ec4e446740e3c78e70c6b5e30bee875106193a13",
+        "facts": {
+          "pretty_name": null,
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "- cc-by-sa-3.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 130835,
+          "has_citation": true,
+          "sections": {
+            "tasks": {
+              "heading": "Supported Tasks and Leaderboards",
+              "text": "The dataset is generally used for Language Modeling."
+            },
+            "collection": {
+              "heading": "Initial Data Collection and Normalization",
+              "text": "The dataset is built from the Wikipedia dumps: https://dumps.wikimedia.org\n\nYou can find the full list of languages and dates here: https://dumps.wikimedia.org/backup-index.html\n\nThe articles have been parsed using the [`mwparserfromhell`](https://mwparserfromhell.readthedocs.io) tool.\n\nWhen uploading the data files for the 20231101 dump, we noticed that the Wikimedia Dumps website does not contain this date dump\nfor the \"bbc\", \"dga\", nor \"zgh\" Wikipedias. We have reported the issue to the Wikimedia Phabricator: https://phabricator.wikimedia.org/T351761"
+            },
+            "licensing": {
+              "heading": "Licensing Information",
+              "text": "Copyright licensing information: https://dumps.wikimedia.org/legal.html\n\nAll original textual content is licensed under the [GNU Free Documentation License](https://www.gnu.org/licenses/fdl-1.3.html) (GFDL)\nand the [Creative Commons Attribution-Share-Alike 3.0 License](https://creativecommons.org/licenses/by-sa/3.0/).\nSome text may be available only under the Creative Commons license; see their [Terms of Use](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use) for details.\nText written by some authors may be released under additional licenses or into the public domain."
+            },
+            "citation": {
+              "heading": "Citation Information",
+              "text": "```\n@ONLINE{wikidump,\n    author = \"Wikimedia Foundation\",\n    title  = \"Wikimedia Downloads\",\n    url    = \"https://dumps.wikimedia.org\"\n}\n```"
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": "@ONLINE{wikidump,\n    author = \"Wikimedia Foundation\",\n    title  = \"Wikimedia Downloads\",\n    url    = \"https://dumps.wikimedia.org\"\n}"
+        }
+      }
+    },
+    "hf:safi-bodhan/ncert-bench": {
+      "card": {
+        "url": "https://huggingface.co/datasets/safi-bodhan/ncert-bench/raw/6fac76022367f9b6267c8fa26da62432cab0336b/README.md",
+        "fetched_at": "2026-12-05T12:00:14.495Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "6fac76022367f9b6267c8fa26da62432cab0336b",
+        "facts": {
+          "pretty_name": "NCERT-Bench",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [
+            "multilingual"
+          ],
+          "license": "mit",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 11863,
+          "has_citation": false,
+          "sections": {
+            "uses": {
+              "heading": "Intended use",
+              "text": "NCERT-Bench is intended for **evaluating** language models on curriculum-aligned school questions in English and\nIndian languages: cross-lingual consistency, subject-wise strengths and weaknesses, and multilingual reasoning. It is\nnot intended as training data for models that will later be evaluated on it."
+            },
+            "licensing": {
+              "heading": "License",
+              "text": "Released under the MIT License."
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": null
+        }
+      }
+    },
+    "hf:safi-bodhan/ncert-bench-vision": {
+      "card": {
+        "url": "https://huggingface.co/datasets/safi-bodhan/ncert-bench-vision/raw/97cfb9144e38f8936501d0cf3b04c73cad20d609/README.md",
+        "fetched_at": "2026-12-05T12:00:14.671Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "97cfb9144e38f8936501d0cf3b04c73cad20d609",
+        "facts": {
+          "pretty_name": "NCERT-Bench-Vision",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [
+            "multilingual"
+          ],
+          "license": "mit",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 6581,
+          "has_citation": false,
+          "sections": {
+            "uses": {
+              "heading": "Intended use",
+              "text": "NCERT-Bench-Vision is intended for **evaluating** vision-language models on figure-based, curriculum-aligned school\nquestions in English and Indian languages. It is not intended as training data for models that will later be\nevaluated on it."
+            },
+            "licensing": {
+              "heading": "License",
+              "text": "Released under the MIT License."
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": null
         }
       }
     }
