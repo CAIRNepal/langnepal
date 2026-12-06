@@ -2,11 +2,11 @@
   "_provenance": {
     "description": "Facts extracted from record URLs and Hugging Face dataset cards. Each entry records the exact URL fetched (cards pinned to the upstream commit sha), HTTP status, time, and extractor.",
     "generated_by": "langnepal.enrich",
-    "updated_at": "2026-12-05T12:00:16.165Z",
+    "updated_at": "2026-12-06T11:58:50.315Z",
     "workflow": "Sync Hugging Face",
-    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47517207492",
+    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47646525554",
     "actor": "tekrajchhetri",
-    "code_version": "fb96fe93041735f2cd488c232a5fc0a9d20927e4"
+    "code_version": "b452c95a8f8e0396477f74b6d46e81c61ded886a"
   },
   "records": {
     "hf:syraxzzz/maithili_data": {
@@ -700,11 +700,11 @@
     },
     "hf:thegauravgiri/nepali-news-dataset": {
       "card": {
-        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/cd08b7e4491956a841b6446722f7cdadaee5cdcf/README.md",
-        "fetched_at": "2026-12-05T12:00:12.999Z",
+        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/34e15ed3cd6077bea5aee2a38d8317e109e38596/README.md",
+        "fetched_at": "2026-12-06T11:58:43.577Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "cd08b7e4491956a841b6446722f7cdadaee5cdcf",
+        "upstream_sha": "34e15ed3cd6077bea5aee2a38d8317e109e38596",
         "facts": {
           "pretty_name": "Nepali News Dataset & Corpus",
           "source_datasets": [
@@ -7845,11 +7845,11 @@
     },
     "hf:ffatty/plaintext-wikipedia-full-nepali": {
       "card": {
-        "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-nepali/raw/252fa79deb1dd21ed99aabe824d0ec36c887b461/README.md",
-        "fetched_at": "2026-11-27T06:15:09.079Z",
+        "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-nepali/raw/771fc4f5ac94b919093c72b11bbfd2699a91e8df/README.md",
+        "fetched_at": "2026-12-06T11:58:43.847Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "252fa79deb1dd21ed99aabe824d0ec36c887b461",
+        "upstream_sha": "771fc4f5ac94b919093c72b11bbfd2699a91e8df",
         "facts": {
           "pretty_name": "Plaintext Wikipedia (Nepali)",
           "source_datasets": [],
@@ -7859,9 +7859,10 @@
           "license": "cc-by-sa-3.0",
           "license_name": null,
           "license_link": null,
-          "card_length": 3037,
+          "card_length": 3072,
           "has_citation": false,
-          "sections": {}
+          "sections": {},
+          "hours": null
         },
         "refs": {
           "arxiv": [],
@@ -38305,11 +38306,11 @@
     },
     "hf:cis-lmu/udhr": {
       "card": {
-        "url": "https://huggingface.co/datasets/cis-lmu/udhr/raw/63a3079b57cac340f4166845883d52b08b5d241f/README.md",
-        "fetched_at": "2026-11-27T06:19:16.084Z",
+        "url": "https://huggingface.co/datasets/cis-lmu/udhr/raw/7b7321912ff3a997e4fd2505de9940f021b27dc0/README.md",
+        "fetched_at": "2026-12-06T11:58:45.020Z",
         "extractor": "hf-dataset-card",
         "status": 401,
-        "upstream_sha": "63a3079b57cac340f4166845883d52b08b5d241f",
+        "upstream_sha": "7b7321912ff3a997e4fd2505de9940f021b27dc0",
         "facts": {
           "missing": false
         },
@@ -40413,11 +40414,11 @@
     },
     "hf:AMAImedia/NOESIS-1M-reasoning-router-code-math-psych-opus47-deepseek4-qwen36-gemini31-r1-gpt54": {
       "card": {
-        "url": "https://huggingface.co/datasets/AMAImedia/NOESIS-1M-reasoning-router-code-math-psych-opus47-deepseek4-qwen36-gemini31-r1-gpt54/raw/eebfa6b12787f28b933e36be88ea1eff88595295/README.md",
-        "fetched_at": "2026-11-27T06:19:27.816Z",
+        "url": "https://huggingface.co/datasets/AMAImedia/NOESIS-1M-reasoning-router-code-math-psych-opus47-deepseek4-qwen36-gemini31-r1-gpt54/raw/6cd81cb17c3c04a7129db6b99af42236cc446655/README.md",
+        "fetched_at": "2026-12-06T11:58:44.792Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "eebfa6b12787f28b933e36be88ea1eff88595295",
+        "upstream_sha": "6cd81cb17c3c04a7129db6b99af42236cc446655",
         "facts": {
           "pretty_name": null,
           "source_datasets": [],
@@ -40427,22 +40428,23 @@
           "license": "apache-2.0",
           "license_name": null,
           "license_link": null,
-          "card_length": 7158,
+          "card_length": 6788,
           "has_citation": true,
           "sections": {
             "uses": {
               "heading": "Intended use",
               "text": "This dataset is designed for:\n- DoRA SFT fine-tuning of Qwen3-based MoE models\n- Router fine-tuning (gate.weight training) for CMoE architectures\n- Multilingual instruction tuning with reasoning trace distillation\n\nPrimary target: NOESIS-QwQ-R1 pipeline (QwQ-32B + DeepSeek-R1-32B TIES merge → CMoE 16E).\n\n---"
             },
-            "licensing": {
-              "heading": "License",
-              "text": "Apache License 2.0.\n\nDataset composition includes records derived from:\n- [Aya dataset](https://huggingface.co/datasets/CohereForAI/aya_dataset) — Apache 2.0, Cohere  \n- Original NOESIS synthetic data — Apache 2.0, AMAImedia.com 2026  \n\nSee `LICENSE` file for full terms.\n\n---"
-            },
             "citation": {
               "heading": "Citation",
-              "text": "```bibtex\n@misc{noesis_dora_dataset_2026,\n  title  = {NOESIS DORA SFT Dataset — 1M multilingual instruction-tuning records},\n  author = {Bolotnikov, Ilia},\n  year   = {2026},\n  publisher = {AMAImedia},\n  url    = {https://amaimedia.com}\n}\n```"
+              "text": "```bibtex\n@misc{noesis_dora_dataset_2026,\n  title  = {NOESIS DORA SFT Dataset — 1M multilingual instruction-tuning records},\n  author = {Bolotnikov, Ilia},\n  year   = {2026},\n  publisher = {AMAImedia},\n  url    = {https://amaimedia.com}\n}\n```\n\n---"
+            },
+            "licensing": {
+              "heading": "License",
+              "text": "Apache License 2.0.\n\nDataset composition includes records derived from:\n- [Aya dataset](https://huggingface.co/datasets/CohereForAI/aya_dataset) — Apache 2.0, Cohere  \n- Original NOESIS synthetic data — Apache 2.0, AMAImedia.com 2026  \n\nSee `LICENSE` file for full terms."
             }
-          }
+          },
+          "hours": null
         },
         "refs": {
           "arxiv": [],
@@ -42054,11 +42056,11 @@
     },
     "hf:AMAImedia/NOESIS-50K-reasoning-router-code-math-psych-opus47-deepseek4-qwen36-gemini31-r1-gpt54": {
       "card": {
-        "url": "https://huggingface.co/datasets/AMAImedia/NOESIS-50K-reasoning-router-code-math-psych-opus47-deepseek4-qwen36-gemini31-r1-gpt54/raw/e7dcfd08ff49fb9708732b9cbc590782fb376909/README.md",
-        "fetched_at": "2026-11-27T06:19:37.338Z",
+        "url": "https://huggingface.co/datasets/AMAImedia/NOESIS-50K-reasoning-router-code-math-psych-opus47-deepseek4-qwen36-gemini31-r1-gpt54/raw/31b048b4048f1b45c37beccdbd39134795f28a05/README.md",
+        "fetched_at": "2026-12-06T11:58:45.244Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "e7dcfd08ff49fb9708732b9cbc590782fb376909",
+        "upstream_sha": "31b048b4048f1b45c37beccdbd39134795f28a05",
         "facts": {
           "pretty_name": null,
           "source_datasets": [],
@@ -42068,22 +42070,23 @@
           "license": "apache-2.0",
           "license_name": null,
           "license_link": null,
-          "card_length": 7157,
+          "card_length": 6788,
           "has_citation": true,
           "sections": {
             "uses": {
               "heading": "Intended use",
               "text": "This dataset is designed for:\n- DoRA SFT fine-tuning of Qwen3-based MoE models\n- Router fine-tuning (gate.weight training) for CMoE architectures\n- Multilingual instruction tuning with reasoning trace distillation\n\nPrimary target: NOESIS-QwQ-R1 pipeline (QwQ-32B + DeepSeek-R1-32B TIES merge → CMoE 16E).\n\n---"
             },
-            "licensing": {
-              "heading": "License",
-              "text": "Apache License 2.0.\n\nDataset composition includes records derived from:\n- [Aya dataset](https://huggingface.co/datasets/CohereForAI/aya_dataset) — Apache 2.0, Cohere  \n- Original NOESIS synthetic data — Apache 2.0, AMAImedia.com 2026  \n\nSee `LICENSE` file for full terms.\n\n---"
-            },
             "citation": {
               "heading": "Citation",
-              "text": "```bibtex\n@misc{noesis_dora_dataset_2026,\n  title  = {NOESIS DORA SFT Dataset — 1M multilingual instruction-tuning records},\n  author = {Bolotnikov, Ilia},\n  year   = {2026},\n  publisher = {AMAImedia},\n  url    = {https://amaimedia.com}\n}\n```"
+              "text": "```bibtex\n@misc{noesis_dora_dataset_2026,\n  title  = {NOESIS DORA SFT Dataset — 1M multilingual instruction-tuning records},\n  author = {Bolotnikov, Ilia},\n  year   = {2026},\n  publisher = {AMAImedia},\n  url    = {https://amaimedia.com}\n}\n```\n\n---"
+            },
+            "licensing": {
+              "heading": "License",
+              "text": "Apache License 2.0.\n\nDataset composition includes records derived from:\n- [Aya dataset](https://huggingface.co/datasets/CohereForAI/aya_dataset) — Apache 2.0, Cohere  \n- Original NOESIS synthetic data — Apache 2.0, AMAImedia.com 2026  \n\nSee `LICENSE` file for full terms."
             }
-          }
+          },
+          "hours": null
         },
         "refs": {
           "arxiv": [],
@@ -54349,11 +54352,11 @@
     },
     "hf:TigreGotico/numtag-benchmark": {
       "card": {
-        "url": "https://huggingface.co/datasets/TigreGotico/numtag-benchmark/raw/52dd73ebd202b043bb21ba9343905c7f913abb0d/README.md",
-        "fetched_at": "2026-12-05T12:00:13.702Z",
+        "url": "https://huggingface.co/datasets/TigreGotico/numtag-benchmark/raw/506a1c8f4935d91e9e6ec0c791728258faa5ae50/README.md",
+        "fetched_at": "2026-12-06T11:58:44.563Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "52dd73ebd202b043bb21ba9343905c7f913abb0d",
+        "upstream_sha": "506a1c8f4935d91e9e6ec0c791728258faa5ae50",
         "facts": {
           "pretty_name": "numtag number regression set",
           "source_datasets": [],
@@ -54860,11 +54863,11 @@
     },
     "hf:mgks/nepali-text-corpus-976K-cleaned": {
       "card": {
-        "url": "https://huggingface.co/datasets/mgks/nepali-text-corpus-976K-cleaned/raw/f5a6655e66d89812d304916393d4f8fed381c393/README.md",
-        "fetched_at": "2026-12-05T12:00:13.175Z",
+        "url": "https://huggingface.co/datasets/mgks/nepali-text-corpus-976K-cleaned/raw/a123d417201b8445fbab41178968a30bcbdff89b/README.md",
+        "fetched_at": "2026-12-06T11:58:44.088Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "f5a6655e66d89812d304916393d4f8fed381c393",
+        "upstream_sha": "a123d417201b8445fbab41178968a30bcbdff89b",
         "facts": {
           "pretty_name": null,
           "source_datasets": [],
@@ -55132,6 +55135,46 @@
           "doi": [],
           "acl": [],
           "github": [],
+          "zenodo": [],
+          "bibtex": null
+        }
+      }
+    },
+    "hf:techvadodara/gemma4-indicparam-all-languages": {
+      "card": {
+        "url": "https://huggingface.co/datasets/techvadodara/gemma4-indicparam-all-languages/raw/8c8befa70f389a3f9d18924ebad653179ad88b62/README.md",
+        "fetched_at": "2026-12-06T11:58:44.332Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "8c8befa70f389a3f9d18924ebad653179ad88b62",
+        "facts": {
+          "pretty_name": null,
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-nc-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 3397,
+          "has_citation": false,
+          "sections": {
+            "licensing": {
+              "heading": "License and credit",
+              "text": "Benchmark: IndicParam (BharatGen / IIM Indore), CC BY-NC 4.0. These predictions are released under the same license.\n\nEvaluation by Bhautik Kapadiya, [Tech Vadodara](https://techvadodara.com), Vadodara, India."
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [
+            "2512.00333"
+          ],
+          "doi": [],
+          "acl": [],
+          "github": [
+            "ayushbits/IndicParam"
+          ],
           "zenodo": [],
           "bibtex": null
         }
