@@ -2,11 +2,11 @@
   "_provenance": {
     "description": "Papers referenced by catalog records, resolved via the arXiv API, doi.org (CSL-JSON content negotiation) and optionally Semantic Scholar. resolved_via holds the exact request URL.",
     "generated_by": "langnepal.enrich",
-    "updated_at": "2026-12-06T11:58:50.433Z",
+    "updated_at": "2026-12-07T13:31:09.577Z",
     "workflow": "Sync Hugging Face",
-    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47646525554",
+    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47831154684",
     "actor": "tekrajchhetri",
-    "code_version": "b452c95a8f8e0396477f74b6d46e81c61ded886a"
+    "code_version": "fa2a0a8fadf706ea5a8c8dc0a7be64ce83f9a883"
   },
   "papers": {
     "arxiv:1607.01759": {
@@ -6747,7 +6747,7 @@
       "id": "doi:10.1162/tacl_a_00595/117438/miracl-a-multilingual-retrieval-dataset-covering",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.1162/tacl_a_00595/117438/miracl-a-multilingual-retrieval-dataset-covering",
-      "fetched_at": "2026-12-06T11:58:49.061Z"
+      "fetched_at": "2026-12-07T13:31:07.325Z"
     },
     "doi:10.57967/hf/6575": {
       "id": "doi:10.57967/hf/6575",
@@ -7028,7 +7028,7 @@
       "id": "doi:10.1016/j.dib.2024.109986",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.1016/j.dib.2024.109986",
-      "fetched_at": "2026-12-06T11:58:49.519Z"
+      "fetched_at": "2026-12-07T13:31:07.681Z"
     },
     "doi:10.21437/sltu.2018-11": {
       "id": "doi:10.21437/sltu.2018-11",
@@ -14606,7 +14606,7 @@
       "id": "doi:10.5281/zenodo.24710413.svg",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.5281/zenodo.24710413.svg",
-      "fetched_at": "2026-12-06T11:58:49.994Z"
+      "fetched_at": "2026-12-07T13:31:09.180Z"
     },
     "doi:10.5281/zenodo.24710413": {
       "id": "doi:10.5281/zenodo.24710413",
@@ -14647,6 +14647,132 @@
       "resolved_via": "https://export.arxiv.org/api/query?id_list=2412.06464&max_results=1",
       "status": "resolved",
       "fetched_at": "2026-12-06T11:58:48.828Z"
+    },
+    "arxiv:2612.07804": {
+      "id": "arxiv:2612.07804",
+      "arxiv": "2612.07804",
+      "title": "VoXtream3: Efficient Streaming Multilingual TTS",
+      "abstract": "We present VoXtream3, a zero-shot text-to-speech (TTS) model that speaks 80 languages and streams both its text input and its audio output. It extends the full-stream VoXtream models in two ways. First, a hybrid head generates the 32 codebooks of the Mimi codec in four steps per frame, three autoregressive steps and one mixture-of-Gaussians step that predicts the continuous latent of the remaining 28 codebooks, instead of one autoregressive step per codebook. Second, text is represented by phonemes of the International Phonetic Alphabet rather than by subwords: every phoneme is decomposed into a root and its stress, length, tone and articulation attributes, so that 157 root phonemes are shared by all languages, and a language embedding is added to every phoneme. Trained on 103.3k hours of speech, against 0.6M to more than 10M hours for comparable systems, VoXtream3 is competitive with much larger models on English, Chinese, multilingual and cross-lingual zero-shot benchmarks, and its character error rate is below 10% in 71 of the 72 FLEURS languages it was evaluated on. It generates speech 11 times faster than real time with a first-packet latency of 20 ms on a consumer GPU, runs in real time on a single CPU core, and keeps both intelligibility and the voice of the prompt over several minutes of speech. The code https://github.com/herimor/voxtream and the model https://huggingface.co/herimor/voxtream3 are available.",
+      "authors": [
+        "Nikita Torgashov",
+        "Gustav Eje Henter",
+        "Gabriel Skantze"
+      ],
+      "published": "2026-12-04T16:53:33Z",
+      "year": 2026,
+      "doi": null,
+      "venue": null,
+      "categories": [
+        "eess.AS",
+        "cs.CL",
+        "cs.LG",
+        "cs.SD"
+      ],
+      "url": "https://arxiv.org/abs/2612.07804",
+      "pdf": "https://arxiv.org/pdf/2612.07804",
+      "resolved_via": "https://export.arxiv.org/api/query?id_list=2612.07804,2603.13518,2509.15969,2503.23108&max_results=4",
+      "status": "resolved",
+      "fetched_at": "2026-12-07T13:31:07.219Z"
+    },
+    "arxiv:2603.13518": {
+      "id": "arxiv:2603.13518",
+      "arxiv": "2603.13518",
+      "title": "VoXtream2: Full-stream TTS with dynamic speaking rate control",
+      "abstract": "Full-stream text-to-speech (TTS) for interactive systems must start speaking with minimal delay while remaining controllable as text arrives incrementally. We present VoXtream2, a zero-shot full-stream TTS model with dynamic speaking-rate control that can be updated mid-utterance on the fly. VoXtream2 combines a distribution matching mechanism over duration states with classifier-free guidance across conditioning signals to improve controllability and synthesis quality. Prompt-text masking enables textless audio prompting, removing the need for prompt transcription. Across standard zero-shot benchmarks and a dedicated speaking-rate test set, VoXtream2 achieves competitive objective and subjective results against public baselines despite a smaller model and less training data. In full-stream mode, it runs 4 times faster than real time with 74 ms first-packet latency on a consumer GPU.",
+      "authors": [
+        "Nikita Torgashov",
+        "Gustav Eje Henter",
+        "Gabriel Skantze"
+      ],
+      "published": "2026-03-13T18:49:25Z",
+      "year": 2026,
+      "doi": null,
+      "venue": null,
+      "categories": [
+        "eess.AS",
+        "cs.CL",
+        "cs.HC",
+        "cs.LG",
+        "cs.SD"
+      ],
+      "url": "https://arxiv.org/abs/2603.13518",
+      "pdf": "https://arxiv.org/pdf/2603.13518",
+      "resolved_via": "https://export.arxiv.org/api/query?id_list=2612.07804,2603.13518,2509.15969,2503.23108&max_results=4",
+      "status": "resolved",
+      "fetched_at": "2026-12-07T13:31:07.219Z"
+    },
+    "arxiv:2509.15969": {
+      "id": "arxiv:2509.15969",
+      "arxiv": "2509.15969",
+      "title": "VoXtream: Full-Stream Text-to-Speech with Extremely Low Latency",
+      "abstract": "We present VoXtream, a fully autoregressive, zero-shot streaming text-to-speech (TTS) system for real-time use that begins speaking from the first word. VoXtream directly maps incoming phonemes to audio tokens using a monotonic alignment scheme and a limited look-ahead that does not delay onset. Built around an incremental phoneme transformer, a temporal transformer predicting semantic and duration tokens, and a depth transformer producing acoustic tokens, VoXtream achieves, to our knowledge, the lowest initial delay among publicly available streaming TTS: 102 ms on GPU. Despite being trained on a mid-scale 9k-hour corpus, it matches or surpasses larger baselines on several metrics, while delivering competitive quality in both output- and full-streaming settings. Demo and code are available at https://herimor.github.io/voxtream.",
+      "authors": [
+        "Nikita Torgashov",
+        "Gustav Eje Henter",
+        "Gabriel Skantze"
+      ],
+      "published": "2025-09-19T13:26:46Z",
+      "year": 2025,
+      "doi": null,
+      "venue": null,
+      "categories": [
+        "eess.AS",
+        "cs.CL",
+        "cs.HC",
+        "cs.LG",
+        "cs.SD"
+      ],
+      "url": "https://arxiv.org/abs/2509.15969",
+      "pdf": "https://arxiv.org/pdf/2509.15969",
+      "resolved_via": "https://export.arxiv.org/api/query?id_list=2612.07804,2603.13518,2509.15969,2503.23108&max_results=4",
+      "status": "resolved",
+      "fetched_at": "2026-12-07T13:31:07.219Z"
+    },
+    "arxiv:2503.23108": {
+      "id": "arxiv:2503.23108",
+      "arxiv": "2503.23108",
+      "title": "SupertonicTTS: Towards Highly Efficient and Streamlined Text-to-Speech System",
+      "abstract": "We introduce SupertonicTTS, a novel text-to-speech (TTS) system designed for efficient and streamlined speech synthesis. SupertonicTTS comprises three components: a speech autoencoder for continuous latent representation, a text-to-latent module leveraging flow-matching for text-to-latent mapping, and an utterance-level duration predictor. To enable a lightweight architecture, we employ a low-dimensional latent space, temporal compression of latents, and ConvNeXt blocks. The TTS pipeline is further simplified by operating directly on raw character-level text and employing cross-attention for text-speech alignment, thus eliminating the need for grapheme-to-phoneme (G2P) modules and external aligners. In addition, we propose context-sharing batch expansion that accelerates loss convergence and stabilizes text-speech alignment with minimal memory and I/O overhead. Experimental results demonstrate that SupertonicTTS delivers performance comparable to contemporary zero-shot TTS models with only 44M parameters, while significantly reducing architectural complexity and computational cost. Audio samples are available at: https://supertonictts.github.io/.",
+      "authors": [
+        "Hyeongju Kim",
+        "Jinhyeok Yang",
+        "Yechan Yu",
+        "Seunghun Ji",
+        "Jacob Morton",
+        "Frederik Bous",
+        "Joon Byun",
+        "Juheon Lee"
+      ],
+      "published": "2025-03-29T14:59:32Z",
+      "year": 2025,
+      "doi": null,
+      "venue": null,
+      "categories": [
+        "eess.AS",
+        "cs.LG",
+        "cs.SD"
+      ],
+      "url": "https://arxiv.org/abs/2503.23108",
+      "pdf": "https://arxiv.org/pdf/2503.23108",
+      "resolved_via": "https://export.arxiv.org/api/query?id_list=2612.07804,2603.13518,2509.15969,2503.23108&max_results=4",
+      "status": "resolved",
+      "fetched_at": "2026-12-07T13:31:07.219Z"
+    },
+    "doi:10.5281/zenodo.24195584": {
+      "id": "doi:10.5281/zenodo.24195584",
+      "status": "resolved",
+      "resolved_via": "https://doi.org/10.5281/zenodo.24195584",
+      "title": "Plaintext Wikipedia (ne) — Parquet edition",
+      "authors": [
+        "Alexander Huso"
+      ],
+      "year": 2026,
+      "venue": "Zenodo",
+      "abstract": "Plain-text Wikipedia corpus in Nepali, produced and maintained by cheeseonamonkey/PlainTextWikipedia. Clean article text extracted from Wikimedia dumps and published in Parquet format for NLP research, language modelling, and LLM training. Canonical editions: Hugging Face (https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-nepali), Kaggle (https://www.kaggle.com/datasets/ffatty/plaintext-wikipedia-full-nepali). Source code and pipeline: https://github.com/cheeseonamonkey/PlainTextWikipedia. Data: Wikimedia Wikipedia dumps, CC BY-SA. This Zenodo record is the citable DOI edition of the dataset.",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.24195584",
+      "doi": "10.5281/zenodo.24195584",
+      "type": "dataset",
+      "fetched_at": "2026-12-07T13:31:08.659Z"
     }
   }
 }

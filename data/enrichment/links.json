@@ -2,11 +2,11 @@
   "_provenance": {
     "description": "Facts extracted from record URLs and Hugging Face dataset cards. Each entry records the exact URL fetched (cards pinned to the upstream commit sha), HTTP status, time, and extractor.",
     "generated_by": "langnepal.enrich",
-    "updated_at": "2026-12-06T11:58:50.315Z",
+    "updated_at": "2026-12-07T13:31:09.497Z",
     "workflow": "Sync Hugging Face",
-    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47646525554",
+    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47831154684",
     "actor": "tekrajchhetri",
-    "code_version": "b452c95a8f8e0396477f74b6d46e81c61ded886a"
+    "code_version": "fa2a0a8fadf706ea5a8c8dc0a7be64ce83f9a883"
   },
   "records": {
     "hf:syraxzzz/maithili_data": {
@@ -700,11 +700,11 @@
     },
     "hf:thegauravgiri/nepali-news-dataset": {
       "card": {
-        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/34e15ed3cd6077bea5aee2a38d8317e109e38596/README.md",
-        "fetched_at": "2026-12-06T11:58:43.577Z",
+        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/47c7aa2b75804d937539fc38415843a285d8a2e7/README.md",
+        "fetched_at": "2026-12-07T13:31:01.747Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "34e15ed3cd6077bea5aee2a38d8317e109e38596",
+        "upstream_sha": "47c7aa2b75804d937539fc38415843a285d8a2e7",
         "facts": {
           "pretty_name": "Nepali News Dataset & Corpus",
           "source_datasets": [
@@ -3250,11 +3250,11 @@
     },
     "hf:Nandan007/NepFakeV2": {
       "card": {
-        "url": "https://huggingface.co/datasets/Nandan007/NepFakeV2/raw/9c072b277c7cbbdcd3bec720cfdc75d8c3529b72/README.md",
-        "fetched_at": "2026-11-30T13:44:45.318Z",
+        "url": "https://huggingface.co/datasets/Nandan007/NepFakeV2/raw/c1605a7c73f31d44e29b1a99a2100c8928859e8c/README.md",
+        "fetched_at": "2026-12-07T13:31:01.946Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "9c072b277c7cbbdcd3bec720cfdc75d8c3529b72",
+        "upstream_sha": "c1605a7c73f31d44e29b1a99a2100c8928859e8c",
         "facts": {
           "pretty_name": "NepFakeV2",
           "source_datasets": [
@@ -3272,7 +3272,7 @@
           "license": "cc-by-4.0",
           "license_name": null,
           "license_link": null,
-          "card_length": 17687,
+          "card_length": 19961,
           "has_citation": true,
           "sections": {
             "collection": {
@@ -3281,7 +3281,7 @@
             },
             "limitations": {
               "heading": "Limitations",
-              "text": "- **Label imbalance** — fact-checkers publish mostly debunks by design. 90%+ FALSE_MISLEADING reflects real-world distribution, not a collection error.\n- **claim_text**: on the 868 benchmark rows, 526 come from NepalFactCheck's summary box and 49 from its `के … हो?` headlines. The other 293 (all 232 TechPana rows and 61 NepalFactCheck rows, mostly from 2020) are being checked by hand. Until then, treat `claim_caption` and the fallback sources as weaker.\n- **Splits are provisional** until frozen in `data/splits_v2.0.csv` (after the hand check). Do not report numbers on provisional splits.\n- **Cross-source duplicates** — the same claim may be fact-checked by both sources independently. Both records are retained and share `claim_group_id`; the splits never separate a group. The grouping is a heuristic (shared rare words within 30 days)."
+              "text": "- **Label imbalance** — fact-checkers publish mostly debunks by design. 90%+ FALSE_MISLEADING reflects real-world distribution, not a collection error.\n- **claim_text**: on the benchmark rows, NepalFactCheck claims come mostly from its summary box and its `के … हो?` headlines. TechPana claims come mostly from its summary box (`दाबी` line, since Feb 2025). The rows on a caption or fallback rule (mostly NepalFactCheck 2020) are being checked by hand. Until then, treat `claim_caption` and the fallback sources as weaker.\n- **Splits are provisional** until frozen in `data/splits_v2.0.csv` (after the hand check). Do not report numbers on provisional splits.\n- **Cross-source duplicates** — the same claim may be fact-checked by both sources independently. Both records are retained and share `claim_group_id`; the splits never separate a group. The grouping is a heuristic (shared rare words within 30 days)."
             },
             "personal_info": {
               "heading": "Personal and sensitive information",
@@ -7845,28 +7845,35 @@
     },
     "hf:ffatty/plaintext-wikipedia-full-nepali": {
       "card": {
-        "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-nepali/raw/771fc4f5ac94b919093c72b11bbfd2699a91e8df/README.md",
-        "fetched_at": "2026-12-06T11:58:43.847Z",
+        "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-nepali/raw/9081d8ed360a4f1ef18b41ff749654cb5325c5f0/README.md",
+        "fetched_at": "2026-12-07T13:31:02.138Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "771fc4f5ac94b919093c72b11bbfd2699a91e8df",
+        "upstream_sha": "9081d8ed360a4f1ef18b41ff749654cb5325c5f0",
         "facts": {
           "pretty_name": "Plaintext Wikipedia (Nepali)",
           "source_datasets": [],
           "annotations_creators": [],
           "language_creators": [],
           "multilinguality": [],
-          "license": "cc-by-sa-3.0",
+          "license": "cc-by-sa-4.0",
           "license_name": null,
           "license_link": null,
-          "card_length": 3072,
-          "has_citation": false,
-          "sections": {},
+          "card_length": 3496,
+          "has_citation": true,
+          "sections": {
+            "curators": {
+              "heading": "Citation & maintainer",
+              "text": "- **Zenodo (archival edition):** [10.5281/zenodo.24195584](https://doi.org/10.5281/zenodo.24195584)\n- **Kaggle:** [same edition on Kaggle](https://www.kaggle.com/datasets/ffatty/plaintext-wikipedia-full-nepali)\n- **Maintainer:** Alexander Huso · ORCID [0009-0005-9369-1297](https://orcid.org/0009-0005-9369-1297) · Kaggle/HF: ffatty · GitHub: [cheeseonamonkey](https://github.com/cheeseonamonkey)"
+            }
+          },
           "hours": null
         },
         "refs": {
           "arxiv": [],
-          "doi": [],
+          "doi": [
+            "10.5281/zenodo.24195584"
+          ],
           "acl": [],
           "github": [
             "cheeseonamonkey/PlainTextWikipedia",
@@ -40615,11 +40622,11 @@
     },
     "hf:cis-lmu/udhr-lid": {
       "card": {
-        "url": "https://huggingface.co/datasets/cis-lmu/udhr-lid/raw/81060753e62de7fb42591af9e915c1b30fb6bd37/README.md",
-        "fetched_at": "2026-11-27T06:19:29.174Z",
+        "url": "https://huggingface.co/datasets/cis-lmu/udhr-lid/raw/6e8d5728721f8949e9c8fdeae2f1d8270e723867/README.md",
+        "fetched_at": "2026-12-07T13:31:02.936Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "81060753e62de7fb42591af9e915c1b30fb6bd37",
+        "upstream_sha": "6e8d5728721f8949e9c8fdeae2f1d8270e723867",
         "facts": {
           "pretty_name": "UDHR-LID",
           "source_datasets": [],
@@ -40631,7 +40638,7 @@
           "license": "cc0-1.0",
           "license_name": null,
           "license_link": null,
-          "card_length": 7248,
+          "card_length": 7691,
           "has_citation": true,
           "sections": {
             "licensing": {
@@ -40642,7 +40649,8 @@
               "heading": "Citation",
               "text": "If you use any part of this data in your research, please cite it (along with http://www.unicode.org/udhr/d/) using the following BibTeX entry.\n\n```\n@inproceedings{\n  kargaran2023glotlid,\n  title={{GlotLID}: Language Identification for Low-Resource Languages},\n  author={Kargaran, Amir Hossein and Imani, Ayyoob and Yvon, Fran{\\c{c}}ois and Sch{\\\"u}tze, Hinrich},\n  booktitle={The 2023 Conference on Empirical Methods in Natural Language Processing},\n  year={2023},\n  url={https://openreview.net/forum?id=dl4e3EBz5j}\n}\n```"
             }
-          }
+          },
+          "hours": null
         },
         "refs": {
           "arxiv": [
@@ -40652,6 +40660,7 @@
           "doi": [],
           "acl": [],
           "github": [
+            "CommonGlot/udhr",
             "cisnlp/GlotScript"
           ],
           "zenodo": [],
@@ -54352,11 +54361,11 @@
     },
     "hf:TigreGotico/numtag-benchmark": {
       "card": {
-        "url": "https://huggingface.co/datasets/TigreGotico/numtag-benchmark/raw/506a1c8f4935d91e9e6ec0c791728258faa5ae50/README.md",
-        "fetched_at": "2026-12-06T11:58:44.563Z",
+        "url": "https://huggingface.co/datasets/TigreGotico/numtag-benchmark/raw/4c25d2fe23daed48b3963d97674a8c213655d731/README.md",
+        "fetched_at": "2026-12-07T13:31:02.530Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "506a1c8f4935d91e9e6ec0c791728258faa5ae50",
+        "upstream_sha": "4c25d2fe23daed48b3963d97674a8c213655d731",
         "facts": {
           "pretty_name": "numtag number regression set",
           "source_datasets": [],
@@ -55177,6 +55186,209 @@
           ],
           "zenodo": [],
           "bibtex": null
+        }
+      }
+    },
+    "hf:cloudcastnepal-ai-labs/cloudcast-nepal-ai-music-300": {
+      "card": {
+        "url": "https://huggingface.co/datasets/cloudcastnepal-ai-labs/cloudcast-nepal-ai-music-300/raw/6c91bd1f1e1d4345c62b7bf1de2cda4f18463111/README.md",
+        "fetched_at": "2026-12-07T13:31:02.334Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "6c91bd1f1e1d4345c62b7bf1de2cda4f18463111",
+        "facts": {
+          "pretty_name": null,
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": null,
+          "license_name": null,
+          "license_link": null,
+          "card_length": 6426,
+          "has_citation": true,
+          "sections": {
+            "limitations": {
+              "heading": "Known limitations",
+              "text": "- **Not human-reviewed.** Musical quality and the pronunciation of Nepali, Hindi and Sanskrit lyrics have only been checked automatically (see the transcription scores above).\r\n- **Instrumentals run to the cap.** 54 of the 59 instrumentals stop at exactly 3:00 because the model never produced an end token; most end abruptly.\r\n- **Automated checks are coarse.** A clean set of flags means the audio is technically sound, not that the song is good.\r\n- **A single run on a single machine.** The crash figures reflect one unstable workstation."
+            },
+            "licensing": {
+              "heading": "Licence and attribution",
+              "text": "Released under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): free to use, share and adapt with credit, but **not for commercial purposes**. This matches the licence of the YuE2 model weights used to generate the audio. The lyrics and briefs were written for this project.\r\n\r\nPlease credit **CloudCast Nepal** and link to this dataset. A paper describing the generation run is in preparation; a citation will be added here when it is available."
+            }
+          },
+          "hours": {
+            "value": 16.5,
+            "snippet": "ali, Hindi and Sanskrit, plus 59 instrumentals, across 15 genre collections and 16.5 hours of audio. All songs are **AI-generated** and have **not yet been reviewed by",
+            "mentions": 1
+          }
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": null
+        }
+      }
+    },
+    "hf:CommonGlot/udhr": {
+      "card": {
+        "url": "https://huggingface.co/datasets/CommonGlot/udhr/raw/aaadbf19a33f761eee499007d2934897a6c9db0a/README.md",
+        "fetched_at": "2026-12-07T13:31:02.731Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "aaadbf19a33f761eee499007d2934897a6c9db0a",
+        "facts": {
+          "pretty_name": "GlotUDHR",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [
+            "multilingual"
+          ],
+          "license": "cc0-1.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 57849,
+          "has_citation": true,
+          "sections": {
+            "citation": {
+              "heading": "Citation",
+              "text": "```bibtex\n@misc{kargaran2026glotudhr,\n  title        = {GlotUDHR: The Most Complete Collection of the Universal Declaration of Human Rights},\n  author       = {Kargaran, Amir Hossein},\n  year         = {2026},\n  howpublished = {\\url{https://github.com/CommonGlot/udhr}}\n}\n```"
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [
+            "CommonGlot/udhr"
+          ],
+          "zenodo": [],
+          "bibtex": "@misc{kargaran2026glotudhr,\n  title        = {GlotUDHR: The Most Complete Collection of the Universal Declaration of Human Rights},\n  author       = {Kargaran, Amir Hossein},\n  year         = {2026},\n  howpublished = {\\url{https://github.com/CommonGlot/udhr}}\n}"
+        }
+      }
+    },
+    "hf:Kanjikey/jlpt-kanji": {
+      "card": {
+        "url": "https://huggingface.co/datasets/Kanjikey/jlpt-kanji/raw/27cf99041e1f055731078d290df0f9e819a3dedd/README.md",
+        "fetched_at": "2026-12-07T13:31:03.156Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "27cf99041e1f055731078d290df0f9e819a3dedd",
+        "facts": {
+          "pretty_name": "JLPT kanji N5–N1 with meanings in 44 languages",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [
+            "multilingual"
+          ],
+          "license": "cc-by-sa-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 4023,
+          "has_citation": false,
+          "sections": {},
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [
+            "davidluzgouveia/kanji-data"
+          ],
+          "zenodo": [],
+          "bibtex": null
+        }
+      }
+    },
+    "hf:herimor/voxtream3-prompts": {
+      "card": {
+        "url": "https://huggingface.co/datasets/herimor/voxtream3-prompts/raw/4a5ec4e45db13c1f0c27c9b406fbe7f96dcc82e4/README.md",
+        "fetched_at": "2026-12-07T13:31:03.351Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "4a5ec4e45db13c1f0c27c9b406fbe7f96dcc82e4",
+        "facts": {
+          "pretty_name": null,
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 6146,
+          "has_citation": false,
+          "sections": {
+            "licensing": {
+              "heading": "License",
+              "text": "The dataset is released under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/).\nIts clips are modified versions of the source recordings: silence at the edges trimmed,\nresampled to 24 kHz and loudness-normalized. When you use it, credit the sources:\n\n- FLEURS-R (CC-BY-4.0): M. Ma, Y. Koizumi, S. Karita, H. Zen, J. Riesa, H. Ishikawa and\n  M. Bacchiani, \"FLEURS-R: A Restored Multilingual Speech Corpus for Generation Tasks\",\n  Interspeech 2024; built on FLEURS: A. Conneau et al., \"FLEURS: Few-Shot Learning\n  Evaluation of Universal Representations of Speech\", IEEE SLT 2022.\n- Common Voice 22 (CC0-1.0, released here under CC-BY-4.0 with the rest): R. Ardila et\n  al., \"Common Voice: A Massively-Multilingual Speech Corpus\", LREC 2020; restored with\n  Sidon: W. Nakata, Y. Saito, Y. Ueda and H. Saruwatari, \"Sidon: Fast and Robust\n  Open-Source Multilingual Speech Restoration for Large-Scale Dataset Cleansing\",\n  ICASSP 2026.\n\nCommon Voice speakers are anonymous: do not attempt to determine their identity."
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": null
+        }
+      }
+    },
+    "hf:neppord/wikipedia": {
+      "card": {
+        "url": "https://huggingface.co/datasets/neppord/wikipedia/raw/dc7e53bcb94f16300b762ffb96358e7ff78397c8/README.md",
+        "fetched_at": "2026-12-07T13:31:03.598Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "dc7e53bcb94f16300b762ffb96358e7ff78397c8",
+        "facts": {
+          "pretty_name": null,
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "- cc-by-sa-3.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 131609,
+          "has_citation": true,
+          "sections": {
+            "tasks": {
+              "heading": "Supported Tasks and Leaderboards",
+              "text": "The dataset is generally used for Language Modeling."
+            },
+            "collection": {
+              "heading": "Initial Data Collection and Normalization",
+              "text": "The dataset is built from the Wikipedia dumps: https://dumps.wikimedia.org\n\nYou can find the full list of languages and dates here: https://dumps.wikimedia.org/backup-index.html\n\nThe articles have been parsed using the [`mwparserfromhell`](https://mwparserfromhell.readthedocs.io) tool.\n\nWhen uploading the data files for the 20231101 dump, we noticed that the Wikimedia Dumps website does not contain this date dump\nfor the \"bbc\", \"dga\", nor \"zgh\" Wikipedias. We have reported the issue to the Wikimedia Phabricator: https://phabricator.wikimedia.org/T351761"
+            },
+            "licensing": {
+              "heading": "Licensing Information",
+              "text": "Copyright licensing information: https://dumps.wikimedia.org/legal.html\n\nAll original textual content is licensed under the [GNU Free Documentation License](https://www.gnu.org/licenses/fdl-1.3.html) (GFDL)\nand the [Creative Commons Attribution-Share-Alike 3.0 License](https://creativecommons.org/licenses/by-sa/3.0/).\nSome text may be available only under the Creative Commons license; see their [Terms of Use](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use) for details.\nText written by some authors may be released under additional licenses or into the public domain."
+            },
+            "citation": {
+              "heading": "Citation Information",
+              "text": "```\n@ONLINE{wikidump,\n    author = \"Wikimedia Foundation\",\n    title  = \"Wikimedia Downloads\",\n    url    = \"https://dumps.wikimedia.org\"\n}\n```"
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": "@ONLINE{wikidump,\n    author = \"Wikimedia Foundation\",\n    title  = \"Wikimedia Downloads\",\n    url    = \"https://dumps.wikimedia.org\"\n}"
         }
       }
     }
