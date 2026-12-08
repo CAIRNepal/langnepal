@@ -2,11 +2,11 @@
   "_provenance": {
     "description": "Papers referenced by catalog records, resolved via the arXiv API, doi.org (CSL-JSON content negotiation) and optionally Semantic Scholar. resolved_via holds the exact request URL.",
     "generated_by": "langnepal.enrich",
-    "updated_at": "2026-12-07T13:31:09.577Z",
+    "updated_at": "2026-12-08T14:30:42.831Z",
     "workflow": "Sync Hugging Face",
-    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47831154684",
+    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48081896085",
     "actor": "tekrajchhetri",
-    "code_version": "fa2a0a8fadf706ea5a8c8dc0a7be64ce83f9a883"
+    "code_version": "6e49f64d25af73437c4b9e268d8d2df4c3c6b0a3"
   },
   "papers": {
     "arxiv:1607.01759": {
@@ -6747,7 +6747,7 @@
       "id": "doi:10.1162/tacl_a_00595/117438/miracl-a-multilingual-retrieval-dataset-covering",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.1162/tacl_a_00595/117438/miracl-a-multilingual-retrieval-dataset-covering",
-      "fetched_at": "2026-12-07T13:31:07.325Z"
+      "fetched_at": "2026-12-08T14:30:15.810Z"
     },
     "doi:10.57967/hf/6575": {
       "id": "doi:10.57967/hf/6575",
@@ -7028,7 +7028,7 @@
       "id": "doi:10.1016/j.dib.2024.109986",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.1016/j.dib.2024.109986",
-      "fetched_at": "2026-12-07T13:31:07.681Z"
+      "fetched_at": "2026-12-08T14:30:41.965Z"
     },
     "doi:10.21437/sltu.2018-11": {
       "id": "doi:10.21437/sltu.2018-11",
@@ -14606,7 +14606,7 @@
       "id": "doi:10.5281/zenodo.24710413.svg",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.5281/zenodo.24710413.svg",
-      "fetched_at": "2026-12-07T13:31:09.180Z"
+      "fetched_at": "2026-12-08T14:30:42.388Z"
     },
     "doi:10.5281/zenodo.24710413": {
       "id": "doi:10.5281/zenodo.24710413",
@@ -14773,6 +14773,44 @@
       "doi": "10.5281/zenodo.24195584",
       "type": "dataset",
       "fetched_at": "2026-12-07T13:31:08.659Z"
+    },
+    "arxiv:2612.05772": {
+      "id": "arxiv:2612.05772",
+      "arxiv": "2612.05772",
+      "title": "CommonsWire: A Maintained, Rights-Checked Corpus of Openly Licensed News in 50 Languages",
+      "abstract": "Research on news text often rests on articles that cannot be shared, because most publishers keep the copyright in their work. Some newsrooms release their articles under Creative Commons licenses or into the public domain, but collecting them at scale raises questions that a license tag does not answer: which license applies on a given date, which articles a publisher republished from others, whose name the credit must carry, and what happens when an article is corrected or removed after it was collected. CommonsWire is a full-text corpus of openly licensed news built around those questions. Version 0.3.0 holds 297,287 articles (141.8 million words) in 50 languages from nine publishers and 62 sources, published from 2001 to 2026. Each row carries its own license and the credit line its publisher asks for. A source enters only after its publisher's own pages are read against a four-point rule, and a registry of 151 publishers and language editions keeps the page, the date and the exact words behind every verdict. Rules applied by code hold back 44,206 articles and have left out 3,827 third-party items, and every hold and drop is counted. The corpus is maintained: weekly versions add new articles, replace corrected ones and drop removed ones, and a changes file records the history of each article. A dated comparison with two other lists of openly licensed news shows how a publisher's current pages can differ from a list's tag. The data, the code and the registry are public.",
+      "authors": [
+        "Obada Kraishan"
+      ],
+      "published": "2026-12-03T14:15:17Z",
+      "year": 2026,
+      "doi": null,
+      "venue": null,
+      "categories": [
+        "cs.CL",
+        "cs.DL"
+      ],
+      "url": "https://arxiv.org/abs/2612.05772",
+      "pdf": "https://arxiv.org/pdf/2612.05772",
+      "resolved_via": "https://export.arxiv.org/api/query?id_list=2612.05772&max_results=1",
+      "status": "resolved",
+      "fetched_at": "2026-12-08T14:30:15.754Z"
+    },
+    "doi:10.48550/arxiv.2612.05772": {
+      "id": "doi:10.48550/arxiv.2612.05772",
+      "status": "resolved",
+      "resolved_via": "https://doi.org/10.48550/arxiv.2612.05772",
+      "title": "CommonsWire: A Maintained, Rights-Checked Corpus of Openly Licensed News in 50 Languages",
+      "authors": [
+        "Obada Kraishan"
+      ],
+      "year": 2026,
+      "venue": "arXiv",
+      "abstract": "Research on news text often rests on articles that cannot be shared, because most publishers keep the copyright in their work. Some newsrooms release their articles under Creative Commons licenses or into the public domain, but collecting them at scale raises questions that a license tag does not answer: which license applies on a given date, which articles a publisher republished from others, whose name the credit must carry, and what happens when an article is corrected or removed after it was collected. CommonsWire is a full-text corpus of openly licensed news built around those questions. Version 0.3.0 holds 297,287 articles (141.8 million words) in 50 languages from nine publishers and 62 sources, published from 2001 to 2026. Each row carries its own license and the credit line its publisher asks for. A source enters only after its publisher's own pages are read against a four-point rule, and a registry of 151 publishers and language editions keeps the page, the date and the exact words behind every verdict. Rules applied by code hold back 44,206 articles and have left out 3,827 third-party items, and every hold and drop is counted. The corpus is maintained: weekly versions add new articles, replace corrected ones and drop removed ones, and a changes file records the history of each article. A dated comparison with two other lists of openly licensed news shows how a publisher's current pages can differ from a list's tag. The data, the code and the registry are public.",
+      "url": "https://arxiv.org/abs/2612.05772",
+      "doi": "10.48550/arxiv.2612.05772",
+      "type": "article",
+      "fetched_at": "2026-12-08T14:30:29.073Z"
     }
   }
 }

@@ -2,11 +2,11 @@
   "_provenance": {
     "description": "Facts extracted from record URLs and Hugging Face dataset cards. Each entry records the exact URL fetched (cards pinned to the upstream commit sha), HTTP status, time, and extractor.",
     "generated_by": "langnepal.enrich",
-    "updated_at": "2026-12-07T13:31:09.497Z",
+    "updated_at": "2026-12-08T14:30:42.711Z",
     "workflow": "Sync Hugging Face",
-    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47831154684",
+    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48081896085",
     "actor": "tekrajchhetri",
-    "code_version": "fa2a0a8fadf706ea5a8c8dc0a7be64ce83f9a883"
+    "code_version": "6e49f64d25af73437c4b9e268d8d2df4c3c6b0a3"
   },
   "records": {
     "hf:syraxzzz/maithili_data": {
@@ -700,11 +700,11 @@
     },
     "hf:thegauravgiri/nepali-news-dataset": {
       "card": {
-        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/47c7aa2b75804d937539fc38415843a285d8a2e7/README.md",
-        "fetched_at": "2026-12-07T13:31:01.747Z",
+        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/76492fbbb402082c501187b77b2b21f238cbf17b/README.md",
+        "fetched_at": "2026-12-08T14:30:10.074Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "47c7aa2b75804d937539fc38415843a285d8a2e7",
+        "upstream_sha": "76492fbbb402082c501187b77b2b21f238cbf17b",
         "facts": {
           "pretty_name": "Nepali News Dataset & Corpus",
           "source_datasets": [
@@ -14930,11 +14930,11 @@
     },
     "hf:SughamKharel/NepLRL": {
       "card": {
-        "url": "https://huggingface.co/datasets/SughamKharel/NepLRL/raw/9023b0bdd49f254ec0b5fb47e590a3a6571940b7/README.md",
-        "fetched_at": "2026-11-27T06:15:53.691Z",
+        "url": "https://huggingface.co/datasets/SughamKharel/NepLRL/raw/4ef237e04868aea159c3dcb0e02bf41f9946c9c2/README.md",
+        "fetched_at": "2026-12-08T14:30:10.251Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "9023b0bdd49f254ec0b5fb47e590a3a6571940b7",
+        "upstream_sha": "4ef237e04868aea159c3dcb0e02bf41f9946c9c2",
         "facts": {
           "pretty_name": "\"NepLRL: A Corpus of Low-Resource Languages of Nepal\"",
           "source_datasets": [],
@@ -14944,18 +14944,19 @@
           "license": "cc-by-4.0",
           "license_name": null,
           "license_link": null,
-          "card_length": 1934,
+          "card_length": 1922,
           "has_citation": false,
           "sections": {
             "collection": {
               "heading": "Data Collection",
-              "text": "The text was collected from Maithili and Newari news websites. Each document is one article, kept as collected, and exact duplicate documents were removed."
+              "text": "The text was collected from Maithili and Newari news websites. The documents are kept as collected, and exact duplicate documents were removed."
             },
             "uses": {
               "heading": "Intended Use",
               "text": "This corpus is designed to support NLP research for low-resource languages of Nepal, including but not limited to:\n\n- Language modeling and pretraining\n- Named Entity Recognition (NER)\n- Text classification\n- Tokenizer development\n- Linguistic analysis and computational typology"
             }
-          }
+          },
+          "hours": null
         },
         "refs": {
           "arxiv": [],
@@ -31430,11 +31431,11 @@
     },
     "hf:facebook/bouquet": {
       "card": {
-        "url": "https://huggingface.co/datasets/facebook/bouquet/raw/d94056ead369e36842c65bc44b14bd06f1e95e98/README.md",
-        "fetched_at": "2026-11-28T11:49:03.307Z",
+        "url": "https://huggingface.co/datasets/facebook/bouquet/raw/e2a89e71c964f91b97069dbce41c2e64447c8e92/README.md",
+        "fetched_at": "2026-12-08T14:30:10.416Z",
         "extractor": "hf-dataset-card",
         "status": 401,
-        "upstream_sha": "d94056ead369e36842c65bc44b14bd06f1e95e98",
+        "upstream_sha": "e2a89e71c964f91b97069dbce41c2e64447c8e92",
         "facts": {
           "missing": false
         },
@@ -45514,11 +45515,11 @@
     },
     "hf:obadakr/commonswire": {
       "card": {
-        "url": "https://huggingface.co/datasets/obadakr/commonswire/raw/7c52401b54c89bf1dd67aeeb13672ffefdf06b67/README.md",
-        "fetched_at": "2026-12-01T21:09:09.655Z",
+        "url": "https://huggingface.co/datasets/obadakr/commonswire/raw/2ab536a5f57840e18e33e785ccfc8307e57386b0/README.md",
+        "fetched_at": "2026-12-08T14:30:10.800Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "7c52401b54c89bf1dd67aeeb13672ffefdf06b67",
+        "upstream_sha": "2ab536a5f57840e18e33e785ccfc8307e57386b0",
         "facts": {
           "pretty_name": "CommonsWire",
           "source_datasets": [],
@@ -45528,19 +45529,22 @@
           "license": "other",
           "license_name": "per-row-open-licenses",
           "license_link": "https://huggingface.co/datasets/obadakr/commonswire/blob/main/LICENSES.md",
-          "card_length": 34135,
+          "card_length": 39289,
           "has_citation": true,
           "sections": {
             "limitations": {
               "heading": "Limitations",
-              "text": "- The publishers are a small, uneven set: Global Voices (news), Wikinews (news), Factly\n  (fact-check), SciDev.Net (news), Alt News (fact-check), The Public Record (news), Africa Is a\n  Country (news), 360info (news), and Balkan Diskurs (news). Their mix of countries and topics\n  is not that of mainstream news.\n- 33% of the Global Voices rows (33,123) have fewer than 200 characters of text: short posts of\n  a sentence or two, most of them with a link, from its first years; the median row has 50\n  words. Filter by length if you need full stories.\n- 25% of the Wikinews in Chinese rows (2,494) have fewer than 200 characters of text; the\n  median row has 5 words. Filter by length if you need full stories.\n- Global Voices' language sites are translations of its English stories: the same\n  story is often in the corpus in several languages (`other_versions` links them). Count\n  stories, not rows, when that matters.\n- Wikinews text is converted from wiki markup by rule; a few articles keep a stray bar,\n  bracket or brace where the wikitext itself has a slip.\n- Fact-check articles and Global Voices stories quote and describe posts from social media and\n  blogs. The embedded posts are removed, but the quoted words stay in the text.\n- `authors` is filled for 238,741 of 297,372 rows. Wikinews articles carry no bylines, and some\n  articles are credited to the source itself.\n- News articles name people. CommonsWire adds nothing to what was published, infers nothing\n  about anyone (no gend…"
+              "text": "- The publishers are a small, uneven set: Global Voices (news), Wikinews (news), Factly\n  (fact-check), SciDev.Net (news), Alt News (fact-check), The Public Record (news), Africa Is a\n  Country (news), 360info (news), and Balkan Diskurs (news). Their mix of countries and topics\n  is not that of mainstream news.\n- 33,123 of the 101,599 rows of Global Voices' English site (33%) have fewer than 200\n  characters of text: short posts of a sentence or two, most of them with a link, from its\n  first years; the median row has 50 words. Filter by length if you need full stories.\n- 2,494 of the 10,151 rows of Wikinews in Chinese (25%) have fewer than 200 characters of text;\n  the median row has 5 words. Filter by length if you need full stories.\n- Global Voices' language sites are translations of its English stories: the same\n  story is often in the corpus in several languages (`other_versions` links them). Count\n  stories, not rows, when that matters.\n- Wikinews text is converted from wiki markup by rule; a few articles keep a stray bar,\n  bracket or brace where the wikitext itself has a slip.\n- Fact-check articles and Global Voices stories quote and describe posts from social media and\n  blogs. The embedded posts are removed, but the quoted words stay in the text.\n- `authors` is filled for 238,826 of 297,457 rows. Wikinews articles carry no bylines, and some\n  articles are credited to the source itself.\n- News articles name people. CommonsWire adds nothing to what was published, inf…"
             }
           },
           "hours": null
         },
         "refs": {
-          "arxiv": [],
+          "arxiv": [
+            "2612.05772"
+          ],
           "doi": [
+            "10.48550/arXiv.2612.05772",
             "10.5281/zenodo.24231835"
           ],
           "acl": [],
@@ -45548,7 +45552,7 @@
             "obadaKraishan/commonswire"
           ],
           "zenodo": [],
-          "bibtex": "@misc{kraishan2026commonswire,\n  author    = {Kraishan, Obada},\n  title     = {{CommonsWire}: A full-text corpus of openly licensed news},\n  year      = {2026},\n  version   = {0.3.1},\n  publisher = {Hugging Face},\n  note      = {Data set},\n  url       = {https://huggingface.co/datasets/obadakr/commonswire}\n}"
+          "bibtex": "@misc{kraishan2026commonswirepaper,\n  author        = {Kraishan, Obada},\n  title         = {{CommonsWire}: A Maintained, Rights-Checked Corpus of Openly Licensed News in 50 Languages},\n  year          = {2026},\n  eprint        = {2612.05772},\n  archivePrefix = {arXiv},\n  primaryClass  = {cs.CL},\n  doi           = {10.48550/arXiv.2612.05772},\n  url           = {https://arxiv.org/abs/2612.05772}\n}"
         }
       }
     },
@@ -55275,11 +55279,11 @@
     },
     "hf:Kanjikey/jlpt-kanji": {
       "card": {
-        "url": "https://huggingface.co/datasets/Kanjikey/jlpt-kanji/raw/27cf99041e1f055731078d290df0f9e819a3dedd/README.md",
-        "fetched_at": "2026-12-07T13:31:03.156Z",
+        "url": "https://huggingface.co/datasets/Kanjikey/jlpt-kanji/raw/115a7065052c860b99ae7b3eff489c2f3b9c861a/README.md",
+        "fetched_at": "2026-12-08T14:30:11.340Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "27cf99041e1f055731078d290df0f9e819a3dedd",
+        "upstream_sha": "115a7065052c860b99ae7b3eff489c2f3b9c861a",
         "facts": {
           "pretty_name": "JLPT kanji N5–N1 with meanings in 44 languages",
           "source_datasets": [],
@@ -55291,7 +55295,7 @@
           "license": "cc-by-sa-4.0",
           "license_name": null,
           "license_link": null,
-          "card_length": 4023,
+          "card_length": 4911,
           "has_citation": false,
           "sections": {},
           "hours": null
@@ -55346,11 +55350,11 @@
     },
     "hf:neppord/wikipedia": {
       "card": {
-        "url": "https://huggingface.co/datasets/neppord/wikipedia/raw/dc7e53bcb94f16300b762ffb96358e7ff78397c8/README.md",
-        "fetched_at": "2026-12-07T13:31:03.598Z",
+        "url": "https://huggingface.co/datasets/neppord/wikipedia/raw/0a3b5bfb891c3a308ea8b0772e12144954eb9a9e/README.md",
+        "fetched_at": "2026-12-08T14:30:10.603Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "dc7e53bcb94f16300b762ffb96358e7ff78397c8",
+        "upstream_sha": "0a3b5bfb891c3a308ea8b0772e12144954eb9a9e",
         "facts": {
           "pretty_name": null,
           "source_datasets": [],
@@ -55389,6 +55393,226 @@
           "github": [],
           "zenodo": [],
           "bibtex": "@ONLINE{wikidump,\n    author = \"Wikimedia Foundation\",\n    title  = \"Wikimedia Downloads\",\n    url    = \"https://dumps.wikimedia.org\"\n}"
+        }
+      }
+    },
+    "hf:kernovantresearch/pansophia": {
+      "card": {
+        "url": "https://huggingface.co/datasets/kernovantresearch/pansophia/raw/16ddd40c936a00422bdea3297e74df170ea982b5/README.md",
+        "fetched_at": "2026-12-08T14:30:10.985Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "16ddd40c936a00422bdea3297e74df170ea982b5",
+        "facts": {
+          "pretty_name": "Pansophia",
+          "source_datasets": [
+            "CohereLabs/Global-MMLU",
+            "HuggingFaceH4/MATH-500",
+            "IFM/Code-Reasoning",
+            "IFM/Math-Reasoning",
+            "IFM/SFT-Reasoning",
+            "IlyaGusev/ficbook",
+            "Lite-Coder/LiteCoder-Terminal-RL-preview",
+            "SWE-bench/SWE-bench_Multilingual",
+            "ScaleAI/MCP-Atlas",
+            "adyen/DABstep",
+            "cais/mmlu",
+            "eaddario/imatrix-calibration",
+            "euclaise/writingprompts",
+            "facebook/natural_reasoning",
+            "fla-hub/pg19",
+            "gyung/LFM2-Terminal-SFT-Processed",
+            "harborframework/terminal-bench",
+            "harborframework/terminal-bench-2.1",
+            "lockon/xlam-function-calling-60k",
+            "multimodal-reasoning-lab/Maze",
+            "nvidia/Nemotron-Cascade-2-SFT-Data",
+            "nvidia/Nemotron-SFT-Instruction-Following-Chat-v3",
+            "nvidia/OpenMathInstruct-2",
+            "nvidia/OpenMathReasoning",
+            "obaydata/mcp-agent-trajectory-benchmark",
+            "open-r1/OpenR1-Math-220k",
+            "open-thoughts/OpenThoughts-114k",
+            "openai/gsm8k",
+            "openbmb/UltraData-Code",
+            "togethercomputer/CoderForge-Preview"
+          ],
+          "annotations_creators": [],
+          "language_creators": [
+            "found",
+            "machine-generated"
+          ],
+          "multilinguality": [
+            "multilingual"
+          ],
+          "license": "other",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 25710,
+          "has_citation": false,
+          "sections": {},
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [
+            "srose69/optiq"
+          ],
+          "zenodo": [],
+          "bibtex": null
+        }
+      }
+    },
+    "hf:PolyAI/EARS-bench": {
+      "card": {
+        "url": "https://huggingface.co/datasets/PolyAI/EARS-bench/raw/f05ea3213592d7b017bdae964137ac45b91a4d05/README.md",
+        "fetched_at": "2026-12-08T14:30:11.162Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "f05ea3213592d7b017bdae964137ac45b91a4d05",
+        "facts": {
+          "pretty_name": "EARS-bench",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-nc-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 25879,
+          "has_citation": true,
+          "sections": {},
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [
+            "PolyAI-LDN/EARS-bench"
+          ],
+          "zenodo": [],
+          "bibtex": "@misc{earsbench2026,\n  title        = {{EARS-bench}: Every Answer Requires Sound},\n  author       = {{PolyAI}},\n  year         = {2026},\n  howpublished = {\\url{https://github.com/PolyAI-LDN/EARS-bench}},\n  note         = {Version 1.0}\n}"
+        }
+      }
+    },
+    "hf:Coleslaw2211/WorldSpeech": {
+      "card": {
+        "url": "https://huggingface.co/datasets/Coleslaw2211/WorldSpeech/raw/5bd6941b1868dd806402b26171b9a299c1d8b351/README.md",
+        "fetched_at": "2026-12-08T14:30:11.515Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "5bd6941b1868dd806402b26171b9a299c1d8b351",
+        "facts": {
+          "pretty_name": "WorldSpeech",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-nc-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 44473,
+          "has_citation": true,
+          "sections": {
+            "citation": {
+              "heading": "Citation",
+              "text": "If you use WorldSpeech in your research, please cite:\n\n```bibtex\n@misc{asonitis2026worldspeechmultilingualspeechcorpus,\n      title={WorldSpeech: A Multilingual Speech Corpus from Around the World}, \n      author={Antonis Asonitis and Luca A. Lanzendörfer and Frédéric Berdoz and Roger Wattenhofer},\n      year={2026},\n      eprint={2605.09167},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2605.09167}, \n}\n```"
+            },
+            "licensing": {
+              "heading": "Licenses",
+              "text": "| Config | Country / Language | License | Notes |\n|---|---|---|---|\n| `af_za` | South Africa / Afrikaans | [Parliamentary Proceedings](https://www.parliament.gov.za/legal) |  |\n| `am_et` | Ethiopia / Amharic | [Public Domain (17 USC §105)](https://www.law.cornell.edu/uscode/text/17/105) | US federal agency content (VOA). |\n| `ar_bh` | Bahrain / Arabic | [Parliamentary Proceedings](https://www.nuwab.bh/) |  |\n| `ar_dz` | Algeria / Arabic | [Parliamentary Proceedings](https://www.apn.dz/) |  |\n| `ar_eg` | Egypt / Arabic | [Parliamentary Proceedings](https://www.parliament.gov.eg/) |  |\n| `ar_iq` | Iraq / Arabic | [Parliamentary Proceedings](https://parliament.iq/) |  |\n| `ar_kw` | Kuwait / Arabic | [Parliamentary Proceedings](https://www.kna.kw/) |  |\n| `ar_ma` | Morocco / Arabic | [Parliamentary Proceedings](https://www.parlement.ma/) |  |\n| `ar_sa` | Saudi Arabia / Arabic | [Government Archive (Public Record)](https://www.gph.gov.sa/) |  |\n| `ar_tn` | Tunisia / Arabic | [Parliamentary Proceedings](https://www.parliament.tn/) |  |\n| `ar_un` | United Nations / Arabic | [UN Official Records](https://www.un.org/en/about-us/copyright) | UN official records; non-commercial/research use per UN terms. Contact permissions@un.org for commercial use. |\n| `as_in` | India / Assamese | [All India Radio Archive (Prasar Bharati)](https://newsonair.gov.in/) | Prasar Bharati public broadcaster archive. |\n| `az_az` | Azerbaijan / Azerbaijani | [Public Domain (17 USC §105)](https://www.law.corn…"
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [
+            "2605.09167"
+          ],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": "@misc{asonitis2026worldspeechmultilingualspeechcorpus,\n      title={WorldSpeech: A Multilingual Speech Corpus from Around the World}, \n      author={Antonis Asonitis and Luca A. Lanzendörfer and Frédéric Berdoz and Roger Wattenhofer},\n      year={2026},\n      eprint={2605.09167},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2605.09167}, \n}"
+        }
+      }
+    },
+    "hf:altslate/indic-call-lid-bench": {
+      "card": {
+        "url": "https://huggingface.co/datasets/altslate/indic-call-lid-bench/raw/bd46cdf6258882fdc7c9549a7adb2fd3fa2c4846/README.md",
+        "fetched_at": "2026-12-08T14:30:11.697Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "bd46cdf6258882fdc7c9549a7adb2fd3fa2c4846",
+        "facts": {
+          "pretty_name": "Indic call language-ID benchmark",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 4140,
+          "has_citation": false,
+          "sections": {
+            "licensing": {
+              "heading": "Licence and attribution",
+              "text": "CC BY 4.0. Audio from [IndicVoices](https://huggingface.co/datasets/ai4bharat/IndicVoices) (© AI4Bharat, CC BY 4.0) and\n[FLEURS](https://huggingface.co/datasets/google/fleurs) (© Google, CC BY 4.0), selected, cut and re-encoded by AltSlate Labs.\nPhone simulation: 8 kHz resampling, 300-3400 Hz band-pass, G.711 μ-law, back to 16 kHz (`build/telsim.py`; uses `audioop`:\nPython ≤3.12 or `pip install audioop-lts`); selection code in\n`build/pack_lid_bench.py`."
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": null
+        }
+      }
+    },
+    "hf:altslate/indic-call-asr-bench": {
+      "card": {
+        "url": "https://huggingface.co/datasets/altslate/indic-call-asr-bench/raw/0b5e41b6af06ed7627573f3720e876510fc8daa3/README.md",
+        "fetched_at": "2026-12-08T14:30:11.877Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "0b5e41b6af06ed7627573f3720e876510fc8daa3",
+        "facts": {
+          "pretty_name": "Indic call ASR benchmark",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 4400,
+          "has_citation": false,
+          "sections": {
+            "limitations": {
+              "heading": "Limitations",
+              "text": "- 150 clips per language: differences under about 2 WER points are within noise.\n- References are IndicVoices transcripts (single annotation pass); some spellings vary.\n- Clips are single utterances cut from calls, not full conversations."
+            },
+            "licensing": {
+              "heading": "Licence and attribution",
+              "text": "CC BY 4.0. Audio and transcripts from [IndicVoices](https://huggingface.co/datasets/ai4bharat/IndicVoices) (© AI4Bharat,\nCC BY 4.0), selected and re-encoded (FLAC) by AltSlate Labs; selection code in `build/pack_asr_bench.py`."
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": null
         }
       }
     }
