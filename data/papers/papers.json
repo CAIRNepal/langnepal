@@ -2,11 +2,11 @@
   "_provenance": {
     "description": "Papers referenced by catalog records, resolved via the arXiv API, doi.org (CSL-JSON content negotiation) and optionally Semantic Scholar. resolved_via holds the exact request URL.",
     "generated_by": "langnepal.enrich",
-    "updated_at": "2026-12-08T14:30:42.831Z",
+    "updated_at": "2026-12-09T16:48:50.441Z",
     "workflow": "Sync Hugging Face",
-    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48081896085",
+    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48353458412",
     "actor": "tekrajchhetri",
-    "code_version": "6e49f64d25af73437c4b9e268d8d2df4c3c6b0a3"
+    "code_version": "f8ed38abdea2973372b907969979c83f51f1a48d"
   },
   "papers": {
     "arxiv:1607.01759": {
@@ -6747,7 +6747,7 @@
       "id": "doi:10.1162/tacl_a_00595/117438/miracl-a-multilingual-retrieval-dataset-covering",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.1162/tacl_a_00595/117438/miracl-a-multilingual-retrieval-dataset-covering",
-      "fetched_at": "2026-12-08T14:30:15.810Z"
+      "fetched_at": "2026-12-09T16:48:49.174Z"
     },
     "doi:10.57967/hf/6575": {
       "id": "doi:10.57967/hf/6575",
@@ -7028,7 +7028,7 @@
       "id": "doi:10.1016/j.dib.2024.109986",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.1016/j.dib.2024.109986",
-      "fetched_at": "2026-12-08T14:30:41.965Z"
+      "fetched_at": "2026-12-09T16:48:49.538Z"
     },
     "doi:10.21437/sltu.2018-11": {
       "id": "doi:10.21437/sltu.2018-11",
@@ -14606,7 +14606,7 @@
       "id": "doi:10.5281/zenodo.24710413.svg",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.5281/zenodo.24710413.svg",
-      "fetched_at": "2026-12-08T14:30:42.388Z"
+      "fetched_at": "2026-12-09T16:48:50.048Z"
     },
     "doi:10.5281/zenodo.24710413": {
       "id": "doi:10.5281/zenodo.24710413",
@@ -14811,6 +14811,42 @@
       "doi": "10.48550/arxiv.2612.05772",
       "type": "article",
       "fetched_at": "2026-12-08T14:30:29.073Z"
+    },
+    "arxiv:2612.02850": {
+      "id": "arxiv:2612.02850",
+      "arxiv": "2612.02850",
+      "title": "Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval",
+      "abstract": "We present Nemotron 3 Embed and Nemotron 3.5 Embed and Rerank, a family of open-weight retrieval models spanning multilingual text retrieval, visual document retrieval, and reranking. The family provides embedding and reranking models at 8B and 1B scales. Nemotron 3 Embed establishes multilingual text representations through backbone adaptation and retrieval training. Nemotron 3.5 Embed extends these models to document images while preserving their text embeddings, allowing existing text indexes to be reused. Retrieval-aware pruning and knowledge distillation produce compact models that retain strong retrieval quality while reducing model size and inference cost. Nemotron 3.5 Rerank complements the embedding models with pointwise relevance scoring over text, image, and the combined modalities. We document the architectures, training data, and training procedures, and evaluate retrieval quality and serving efficiency across the family. The family achieves state-of-the-art results on RTEB, on ViDoRe v3 among single-vector retrieval models, and on the ViDoRe v3.1 reranking evaluation (leaderboard standing as of 11-30-2026). Experiments further show that adding reranking improves retrieval accuracy while reducing agent inference token usage. We release the model weights under licenses permitting commercial use, together with recipes for domain adaptation.",
+      "authors": [
+        "Yauhen Babakhin",
+        "Jiarui Cai",
+        "Ronay Ak",
+        "Gabriel Moreira",
+        "Vinay Raman",
+        "Oliver Holworthy",
+        "Radek Osmulski",
+        "Bo Liu",
+        "Even Oldridge"
+      ],
+      "published": "2026-12-01T22:23:32Z",
+      "year": 2026,
+      "doi": null,
+      "venue": null,
+      "categories": [
+        "cs.AI"
+      ],
+      "url": "https://arxiv.org/abs/2612.02850",
+      "pdf": "https://arxiv.org/pdf/2612.02850",
+      "resolved_via": "https://export.arxiv.org/api/query?id_list=2612.02850&max_results=1",
+      "status": "resolved",
+      "fetched_at": "2026-12-09T16:48:48.989Z"
+    },
+    "acl:L18-1728": {
+      "id": "acl:L18-1728",
+      "acl": "L18-1728",
+      "status": "link_only",
+      "url": "https://aclanthology.org/L18-1728",
+      "fetched_at": "2026-12-09T16:48:50.348Z"
     }
   }
 }
