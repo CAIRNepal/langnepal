@@ -1012,7 +1012,9 @@ ${show ? `<text x="16" y="${Ht - 11}" font-size="11" fill="${mu}">${esc(CREDIT()
   // Coverage-matrix table -> SVG figure body (same geometry as the page).
   function matrixFigure(table) {
     const rows = [...table.querySelectorAll('tr')].map((tr) => [...tr.children].map((td) => ({ text: td.textContent.trim(), bg: getComputedStyle(td).backgroundColor, color: getComputedStyle(td).color })));
-    const first = 150, cw = 34, rh = 24, headH = 130;
+    const meas = document.createElement('canvas').getContext('2d');
+    meas.font = '11px Inter, sans-serif';
+    const first = 150, cw = 34, rh = 24, headH = Math.ceil(Math.max(60, ...rows[0].slice(1).map((c) => meas.measureText(c.text).width)) + 16);
     const cols = Math.max(...rows.map((r) => r.length));
     const W = first + (cols - 1) * cw + 20, H = headH + (rows.length - 1) * rh + 12;
     const border = cssVar('var(--border)'), ink = cssVar('var(--text)'), mu = cssVar('var(--muted)');
@@ -1099,10 +1101,12 @@ ${show ? `<text x="16" y="${Ht - 11}" font-size="11" fill="${mu}">${esc(CREDIT()
           <label class="check"><input type="checkbox" id="gTasks" checked /> Tasks</label>
           <label class="check"><input type="checkbox" id="gPapers" checked /> Papers</label>
           <label class="check"><input type="checkbox" id="gOrgs" /> Creators</label>
+          <label class="check"><input type="checkbox" id="gAnnot" checked /> Clusters &amp; hubs</label>
           <input id="gFind" placeholder="Highlight a name…" aria-label="Highlight nodes" class="slim" />
           <span style="margin-left:auto">${exportBar('graph')}</span>
         </div>
         <div class="graph-wrap"><canvas id="graph" aria-label="Knowledge graph of Nepal language resources"></canvas><div id="gTip" class="graph-tip" hidden></div><div id="gInfo" class="graph-info muted small"></div><p class="muted" id="gLoading" style="position:absolute;top:12px;left:16px">Loading graph…</p></div>
+        <div id="gInsights" class="graph-insights" aria-live="polite"></div>
         <div class="map-legend">${Object.entries(KIND_COLORS).map(([k, v]) => `<span><i style="background:var(${v})"></i>${k}</span>`).join('')}<span>· edges: <b style="color:var(--c1)">described in paper</b> · <b style="color:var(--crimson)">derived from</b> · <b style="color:var(--ok)">trained on</b></span></div>
       </section>
 
@@ -1146,8 +1150,10 @@ ${show ? `<text x="16" y="${Ht - 11}" font-size="11" fill="${mu}">${esc(CREDIT()
     if (!document.getElementById('graph')) return;
     document.getElementById('gLoading')?.remove();
     if (q.get('lang')) document.getElementById('gLang').value = q.get('lang');
-    let stop = drawGraph(graph, readGraphOpt());
-    ['gLang', 'gMulti', 'gTasks', 'gPapers', 'gOrgs'].forEach((id) => document.getElementById(id).addEventListener('change', () => { stop(); stop = drawGraph(graph, readGraphOpt()); }));
+    const graphEls = { canvas: 'graph', tip: 'gTip', info: 'gInfo', find: 'gFind', insights: 'gInsights' };
+    let stop = drawGraph(graph, readGraphOpt(), graphEls);
+    document.getElementById('gAnnot').addEventListener('change', (e) => document.getElementById('graph')._setAnnotate?.(e.target.checked));
+    ['gLang', 'gMulti', 'gTasks', 'gPapers', 'gOrgs'].forEach((id) => document.getElementById(id).addEventListener('change', () => { stop(); stop = drawGraph(graph, readGraphOpt(), graphEls); }));
     window.addEventListener('hashchange', () => stop(), { once: true });
   }
 
@@ -1180,9 +1186,105 @@ ${show ? `<text x="16" y="${Ht - 11}" font-size="11" fill="${mu}">${esc(CREDIT()
   const readGraphOpt = () => ({
     lang: document.getElementById('gLang').value, multi: document.getElementById('gMulti').checked,
     tasks: document.getElementById('gTasks').checked, papers: document.getElementById('gPapers').checked, orgs: document.getElementById('gOrgs').checked,
+    annotate: document.getElementById('gAnnot').checked,
   });
+  // ---------- knowledge-graph insights: clusters, hubs, language pairs ----------
+  // A cluster is a group of resources linked to exactly the same set of languages: the force layout pulls
+  // them together, so these are the dense blobs a reader sees. Hubs are nodes with the most typed links.
+  const HUB_KINDS = { derived_from: (c) => `${fmt(c)} derived resource${c === 1 ? '' : 's'}`, trained_on: (c) => `trains ${fmt(c)} model${c === 1 ? '' : 's'}`, described_in: (c) => `describes ${fmt(c)} resource${c === 1 ? '' : 's'}` };
+  const KIND_PLURAL = { dataset: 'datasets', model: 'models', paper: 'papers' };
+  const nid = (x) => (typeof x === 'object' ? x.id : x);
+  function graphInsights(nodes, links, { maxClusters = 6, minCluster = 10 } = {}) {
+    const byId = new Map(nodes.map((n) => [n.id, n]));
+    const langsOf = new Map();
+    for (const l of links) {
+      if (l.kind !== 'in_language') continue;
+      const s = nid(l.source);
+      if (!langsOf.has(s)) langsOf.set(s, []);
+      langsOf.get(s).push(nid(l.target));
+    }
+    const groups = new Map();
+    let records = 0;
+    for (const [rid, langs] of langsOf) {
+      const n = byId.get(rid);
+      if (!n || !KIND_PLURAL[n.kind]) continue;
+      records++;
+      const sorted = [...new Set(langs)].sort((a, b) => (byId.get(b)?.n || 0) - (byId.get(a)?.n || 0) || a.localeCompare(b));
+      const key = sorted.join('|');
+      if (!groups.has(key)) groups.set(key, { langs: sorted, members: [], counts: {} });
+      const g = groups.get(key);
+      g.members.push(n);
+      g.counts[n.kind] = (g.counts[n.kind] || 0) + 1;
+    }
+    const clusters = [...groups.values()].filter((g) => g.members.length >= minCluster)
+      .sort((a, b) => b.members.length - a.members.length).slice(0, maxClusters)
+      .map((g, i) => {
+        const names = g.langs.map((c) => byId.get(c)?.label || c.slice(5));
+        const name = names.length === 1 ? `${names[0]} only` : names.length <= 4 ? names.join(', ') : `${names.slice(0, 3).join(', ')} +${names.length - 3} more`;
+        const detail = ['model', 'dataset', 'paper'].filter((k) => g.counts[k]).map((k) => `${fmt(g.counts[k])} ${g.counts[k] === 1 ? k : KIND_PLURAL[k]}`).join(' · ');
+        return { ...g, id: String.fromCharCode(65 + i), name, detail, share: Math.round((100 * g.members.length) / Math.max(1, records)) };
+      });
+    const hubMap = new Map();
+    for (const l of links) {
+      if (!HUB_KINDS[l.kind]) continue;
+      const t = nid(l.target);
+      if (!hubMap.has(t)) hubMap.set(t, { node: byId.get(t), counts: {}, total: 0 });
+      const h = hubMap.get(t);
+      h.counts[l.kind] = (h.counts[l.kind] || 0) + 1;
+      h.total++;
+    }
+    const hubs = [...hubMap.values()].filter((h) => h.node && h.total >= 3).sort((a, b) => b.total - a.total).slice(0, 5)
+      .map((h, i) => ({ ...h, id: String(i + 1), detail: Object.entries(h.counts).sort((a, b) => b[1] - a[1]).map(([k, c]) => HUB_KINDS[k](c)).join(' · ') }));
+    // Language pairs, counted over resources with ≤ 10 languages so giant multilingual corpora don't dominate.
+    const pairMap = new Map();
+    for (const langs of langsOf.values()) {
+      const u = [...new Set(langs)];
+      if (u.length < 2 || u.length > 10) continue;
+      for (let i = 0; i < u.length; i++) for (let j = i + 1; j < u.length; j++) {
+        const key = [u[i], u[j]].sort().join('|');
+        pairMap.set(key, (pairMap.get(key) || 0) + 1);
+      }
+    }
+    const pairs = [...pairMap.entries()].sort((a, b) => b[1] - a[1]).slice(0, 5)
+      .map(([key, count]) => ({ names: key.split('|').map((c) => byId.get(c)?.label || c), count }));
+    return { records, clusters, hubs, pairs };
+  }
+  // Outline of a cluster: centroid, radius covering 80% of its members.
+  function clusterGeom(c) {
+    let x = 0, y = 0;
+    for (const n of c.members) { x += n.x; y += n.y; }
+    x /= c.members.length; y /= c.members.length;
+    const d = c.members.map((n) => Math.hypot(n.x - x, n.y - y)).sort((a, b) => a - b);
+    return { x, y, r: d[Math.floor(0.8 * (d.length - 1))] + 6 };
+  }
+  // Badge positions in data space for the current zoom: cluster badges at the top of their outline (bottom if the
+  // top is off-screen), hub badges to the upper right of the node; nudged so no two badges overlap on screen.
+  function badgePositions(ins, t, W, H) {
+    const placed = [], out = { clusters: [], hubs: [] };
+    const put = (x, y) => {
+      let sx = t.x + t.k * x, sy = t.y + t.k * y;
+      sx = Math.min(Math.max(sx, 14), W - 14); sy = Math.min(Math.max(sy, 14), H - 14);
+      for (let i = 0; i < 12 && placed.some(([px, py]) => Math.hypot(px - sx, py - sy) < 21); i++) sx += 21;
+      placed.push([sx, sy]);
+      return [(sx - t.x) / t.k, (sy - t.y) / t.k];
+    };
+    for (const c of ins.clusters) {
+      const g = clusterGeom(c);
+      const top = t.y + t.k * (g.y - g.r) < 14;
+      out.clusters.push({ c, g, at: put(g.x, top ? g.y + g.r : g.y - g.r) });
+    }
+    for (const h of ins.hubs) out.hubs.push({ h, at: put(h.node.x + h.node.r + 9 / t.k, h.node.y - h.node.r - 9 / t.k) });
+    return out;
+  }
+  function insightsHtml(ins) {
+    if (!ins.clusters.length && !ins.hubs.length) return '';
+    const item = (badge, cls, title, detail) => `<li><span class="gi-badge ${cls}">${badge}</span><div><b>${esc(title)}</b><small>${esc(detail)}</small></div></li>`;
+    return `<div class="gi-col"><h3>Clusters</h3><p class="muted small">Resources linked to exactly the same languages sit together.</p><ol>${ins.clusters.map((c) => item(c.id, 'c', c.name, `${c.detail} · ${c.share}% of resources shown`)).join('')}</ol></div>
+      <div class="gi-col"><h3>Major connections</h3><p class="muted small">Nodes with the most model, dataset and paper links.</p><ol>${ins.hubs.map((h) => item(h.id, 'h', h.node.label, `${h.node.kind} · ${h.detail}`)).join('')}</ol></div>
+      <div class="gi-col"><h3>Languages that share the most resources</h3><p class="muted small">Counted over resources covering ≤ 10 languages.</p><ol>${ins.pairs.map((p) => `<li><span class="gi-badge p">${fmt(p.count)}</span><div><b>${esc(p.names.join(' – '))}</b><small>${fmt(p.count)} shared resources</small></div></li>`).join('')}</ol></div>`;
+  }
   // Knowledge graph -> vector SVG of the current layout and zoom, with a legend for print.
-  function graphFigure({ nodes, links, t, W, H, edgeColor, bg }) {
+  function graphFigure({ nodes, links, t, W, H, edgeColor, bg, insights, annotate }) {
     const r1 = (v) => Math.round(v * 10) / 10;
     const strong = ['described_in', 'derived_from', 'trained_on'];
     const kinds = ['in_language', 'for_task', 'created_by', ...strong];
@@ -1213,6 +1315,15 @@ ${show ? `<text x="16" y="${Ht - 11}" font-size="11" fill="${mu}">${esc(CREDIT()
         g += `<text x="${r1(n.x + c * off)}" y="${r1(n.y + sn * off + (sn > 0.2 ? 10 : sn < -0.2 ? -2 : 4) / t.k)}" font-size="${fs}" font-weight="${w}" text-anchor="${anchor}" fill="${ink}">${label}</text>`;
       } else g += `<text x="${r1(n.x)}" y="${r1(n.y - n.r - 3 / t.k)}" font-size="${fs}" font-weight="${w}" text-anchor="middle" fill="${ink}">${label}</text>`;
     }
+    if (annotate && insights) {
+      const k = t.k, ink = cssVar('var(--text)'), hubC = cssVar('var(--crimson)');
+      const badge = (x, y, text, fill) => `<circle cx="${r1(x)}" cy="${r1(y)}" r="${r1(9 / k)}" fill="${fill}"/><text x="${r1(x)}" y="${r1(y + 3.8 / k)}" font-size="${r1(11 / k)}" font-weight="bold" text-anchor="middle" fill="#ffffff">${text}</text>`;
+      const bp = badgePositions(insights, t, W, H);
+      for (const { c, g: cg } of bp.clusters) g += `<circle cx="${r1(cg.x)}" cy="${r1(cg.y)}" r="${r1(cg.r)}" fill="none" stroke="${ink}" stroke-opacity="0.6" stroke-width="${r1(1500 / k) / 1000}" stroke-dasharray="${r1(5 / k)} ${r1(4 / k)}"/>`;
+      for (const { h } of bp.hubs) g += `<circle cx="${r1(h.node.x)}" cy="${r1(h.node.y)}" r="${r1(h.node.r + 3 / k)}" fill="none" stroke="${hubC}" stroke-width="${r1(2000 / k) / 1000}"/>`;
+      for (const { c, at } of bp.clusters) g += badge(at[0], at[1], c.id, ink);
+      for (const { h, at } of bp.hubs) g += badge(at[0], at[1], h.id, hubC);
+    }
     g += '</g>';
     // Legend strip below the plot: node kinds present, then the typed edges.
     const mu = cssVar('var(--muted)');
@@ -1232,8 +1343,27 @@ ${show ? `<text x="16" y="${Ht - 11}" font-size="11" fill="${mu}">${esc(CREDIT()
       legend += `<text x="${x + 20}" y="${y}" font-size="12" fill="${mu}">${esc(label)}</text>`;
       x += w;
     }
-    const Ht = y + 14;
-    return { body: `<defs><clipPath id="graphPlot"><rect width="${W}" height="${H}"/></clipPath></defs><g clip-path="url(#graphPlot)">${g}</g>${legend}`, W, H: Ht };
+    let Ht = y + 14, Wt = W, panel = '';
+    if (annotate && insights && (insights.clusters.length || insights.hubs.length)) {
+      // Side panel: the same clusters, hubs and language pairs as the page, so the figure stands alone.
+      const px = W + 24, pw = 372, ink = cssVar('var(--text)'), hubC = cssVar('var(--crimson)');
+      const wrap = (text, font, max) => { meas.font = font; const out = []; let line = ''; for (const w of String(text).split(' ')) { const tt = line ? line + ' ' + w : w; if (meas.measureText(tt).width > max && line) { out.push(line); line = w; } else line = tt; } if (line) out.push(line); return out; };
+      let py = 28;
+      const head = (txt) => { panel += `<text x="${px}" y="${py}" font-size="14" font-weight="600" fill="${ink}">${esc(txt)}</text>`; py += 22; };
+      const entry = (badgeText, color, title, detail) => {
+        panel += `<circle cx="${px + 9}" cy="${py - 4}" r="9" fill="${color}"/><text x="${px + 9}" y="${py}" font-size="${badgeText.length > 2 ? 8 : 11}" font-weight="bold" text-anchor="middle" fill="#ffffff">${esc(badgeText)}</text>`;
+        for (const ln of wrap(title, '600 12.5px Inter, sans-serif', pw - 28).slice(0, 2)) { panel += `<text x="${px + 26}" y="${py}" font-size="12.5" font-weight="600" fill="${ink}">${esc(ln)}</text>`; py += 16; }
+        for (const ln of wrap(detail, '11.5px Inter, sans-serif', pw - 28)) { panel += `<text x="${px + 26}" y="${py}" font-size="11.5" fill="${mu}">${esc(ln)}</text>`; py += 15; }
+        py += 8;
+      };
+      if (insights.clusters.length) { head('Clusters (resources sharing the same languages)'); for (const c of insights.clusters) entry(c.id, ink, c.name, `${c.detail} · ${c.share}% of resources shown`); py += 6; }
+      if (insights.hubs.length) { head('Major connections'); for (const h of insights.hubs) entry(h.id, hubC, h.node.label, `${h.node.kind} · ${h.detail}`); py += 6; }
+      if (insights.pairs.length) { head('Languages sharing the most resources'); for (const p of insights.pairs) entry(fmt(p.count), mu, p.names.join(' – '), 'shared resources (≤ 10 languages each)'); }
+      panel = `<line x1="${W + 8}" y1="16" x2="${W + 8}" y2="${Math.max(py, H) - 8}" stroke="${cssVar('var(--border)')}"/>` + panel;
+      Wt = W + pw + 36;
+      Ht = Math.max(Ht, py + 8);
+    }
+    return { body: `<defs><clipPath id="graphPlot"><rect width="${W}" height="${H}"/></clipPath></defs><g clip-path="url(#graphPlot)">${g}</g>${legend}${panel}`, W: Wt, H: Ht };
   }
   function drawGraph(graph, opt, els = { canvas: 'graph', tip: 'gTip', info: 'gInfo', find: 'gFind' }) {
     const canvas = document.getElementById(els.canvas);
@@ -1277,6 +1407,10 @@ ${show ? `<text x="16" y="${Ht - 11}" font-size="11" fill="${mu}">${esc(CREDIT()
     const R = Math.max(240, Math.sqrt(nodes.length) * 11);
     ring.forEach((n, i) => { const a = -Math.PI / 2 + (2 * Math.PI * i) / ring.length; n.angle = a; n.fx = R * Math.cos(a); n.fy = R * Math.sin(a); });
     if (els.info && document.getElementById(els.info)) document.getElementById(els.info).textContent = `${nodes.length.toLocaleString('en')} nodes · ${links.length.toLocaleString('en')} edges`;
+    const insights = graphInsights(nodes, links);
+    const panelEl = els.insights && document.getElementById(els.insights);
+    const renderPanel = () => { if (panelEl) { panelEl.innerHTML = opt.annotate ? insightsHtml(insights) : ''; panelEl.hidden = !opt.annotate; } };
+    renderPanel();
 
     const sim = d3.forceSimulation(nodes)
       .force('link', d3.forceLink(links).id((d) => d.id).distance((l) => (l.kind === 'in_language' ? 60 : l.kind === 'for_task' ? 45 : 30)).strength((l) => (l.kind === 'in_language' ? 0.25 : 0.15)))
@@ -1321,6 +1455,27 @@ ${show ? `<text x="16" y="${Ht - 11}" font-size="11" fill="${mu}">${esc(CREDIT()
           ctx.fillText(label, n.x + c * off, n.y + sn * off + (sn > 0.2 ? 10 : sn < -0.2 ? -2 : 4) / t.k);
           ctx.textAlign = 'center';
         } else ctx.fillText(label, n.x, n.y - n.r - 3 / t.k);
+      }
+      if (opt.annotate) {
+        const k = t.k;
+        const badge = (x, y, text, fill) => {
+          ctx.globalAlpha = 1; ctx.beginPath(); ctx.arc(x, y, 9 / k, 0, 2 * Math.PI); ctx.fillStyle = fill; ctx.fill();
+          ctx.fillStyle = '#fff'; ctx.font = `700 ${11 / k}px Inter, sans-serif`; ctx.textAlign = 'center'; ctx.fillText(text, x, y + 3.8 / k);
+        };
+        const bp = badgePositions(insights, t, W, H), hubC = cssVar('var(--crimson)');
+        ctx.setLineDash([5 / k, 4 / k]);
+        for (const { g } of bp.clusters) {
+          ctx.globalAlpha = 0.6; ctx.strokeStyle = textColor; ctx.lineWidth = 1.5 / k;
+          ctx.beginPath(); ctx.arc(g.x, g.y, g.r, 0, 2 * Math.PI); ctx.stroke();
+        }
+        ctx.setLineDash([]);
+        for (const { h } of bp.hubs) {
+          ctx.globalAlpha = 1; ctx.strokeStyle = hubC; ctx.lineWidth = 2 / k;
+          ctx.beginPath(); ctx.arc(h.node.x, h.node.y, h.node.r + 3 / k, 0, 2 * Math.PI); ctx.stroke();
+        }
+        for (const { c, at } of bp.clusters) badge(at[0], at[1], c.id, textColor);
+        for (const { h, at } of bp.hubs) badge(at[0], at[1], h.id, hubC);
+        ctx.globalAlpha = 1;
       }
     }
     sim.on('tick', draw);
@@ -1369,7 +1524,8 @@ ${show ? `<text x="16" y="${Ht - 11}" font-size="11" fill="${mu}">${esc(CREDIT()
       else location.hash = `#/record/${n.f}`;
     };
     if (els.find && document.getElementById(els.find)) document.getElementById(els.find).oninput = draw;
-    canvas._figure = () => graphFigure({ nodes, links, t, W, H, edgeColor, bg });
+    canvas._figure = () => graphFigure({ nodes, links, t, W, H, edgeColor, bg, insights, annotate: opt.annotate });
+    canvas._setAnnotate = (on) => { opt.annotate = on; renderPanel(); draw(); };
     return () => sim.stop();
   }
 
