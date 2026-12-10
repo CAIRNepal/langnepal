@@ -2,11 +2,11 @@
   "_provenance": {
     "description": "Facts extracted from record URLs and Hugging Face dataset cards. Each entry records the exact URL fetched (cards pinned to the upstream commit sha), HTTP status, time, and extractor.",
     "generated_by": "langnepal.enrich",
-    "updated_at": "2026-12-09T16:48:50.361Z",
+    "updated_at": "2026-12-10T18:16:24.050Z",
     "workflow": "Sync Hugging Face",
-    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48353458412",
+    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48613873335",
     "actor": "tekrajchhetri",
-    "code_version": "f8ed38abdea2973372b907969979c83f51f1a48d"
+    "code_version": "bb2744b86d75ab7508aba7f812fa427e251296b3"
   },
   "records": {
     "hf:syraxzzz/maithili_data": {
@@ -700,11 +700,11 @@
     },
     "hf:thegauravgiri/nepali-news-dataset": {
       "card": {
-        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/f1ea8fe282ec7f4cee0d884f400770b3d7efc735/README.md",
-        "fetched_at": "2026-12-09T16:48:38.970Z",
+        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/e19fa4f1fd370e386519adc30725ddd9d4e078e3/README.md",
+        "fetched_at": "2026-12-10T18:16:16.541Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "f1ea8fe282ec7f4cee0d884f400770b3d7efc735",
+        "upstream_sha": "e19fa4f1fd370e386519adc30725ddd9d4e078e3",
         "facts": {
           "pretty_name": "Nepali News Dataset & Corpus",
           "source_datasets": [
@@ -14478,11 +14478,11 @@
     },
     "hf:Birat-Poudel/Nepali-Sign-Language-Character-Dataset": {
       "card": {
-        "url": "https://huggingface.co/datasets/Birat-Poudel/Nepali-Sign-Language-Character-Dataset/raw/507b35b8cf1849fb20280a3677e7b35ac88b0368/README.md",
-        "fetched_at": "2026-11-27T06:15:50.663Z",
+        "url": "https://huggingface.co/datasets/Birat-Poudel/Nepali-Sign-Language-Character-Dataset/raw/64600ceef7ffe32b48d914ab2d50292880722cea/README.md",
+        "fetched_at": "2026-12-10T18:16:17.044Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "507b35b8cf1849fb20280a3677e7b35ac88b0368",
+        "upstream_sha": "64600ceef7ffe32b48d914ab2d50292880722cea",
         "facts": {
           "pretty_name": null,
           "source_datasets": [],
@@ -14492,7 +14492,7 @@
           "license": "mit",
           "license_name": null,
           "license_link": null,
-          "card_length": 3762,
+          "card_length": 3908,
           "has_citation": true,
           "sections": {
             "uses": {
@@ -14501,16 +14501,19 @@
             },
             "citation": {
               "heading": "Citation",
-              "text": "If you use this dataset in your research or projects, please cite this work as:\n```\nBirat Poudel, Satyam Ghimire, Sijan Bhattarai, Saurav Bhandari. (2025). Nepali Sign Language Character Dataset.\n```"
+              "text": "If you use this dataset in your research or projects, please cite the paper that introduces it.\n\nBirat Poudel, Satyam Ghimire, Sijan Bhattarai, Saurav Bhandari, and Suramya Sharma Dahal (2025).\n*Nepali Sign Language Characters Recognition: Dataset Development and Deep Learning Approaches*.\n[arXiv:2510.11243](https://arxiv.org/abs/2510.11243)."
             },
             "licensing": {
               "heading": "License",
               "text": "This dataset is provided under the [MIT License](LICENSE). Please ensure appropriate use and give credit when using the dataset."
             }
-          }
+          },
+          "hours": null
         },
         "refs": {
-          "arxiv": [],
+          "arxiv": [
+            "2510.11243"
+          ],
           "doi": [],
           "acl": [],
           "github": [],
@@ -37477,30 +37480,30 @@
     },
     "hf:NoeFlandre/GeoReSeT-Corpus": {
       "card": {
-        "url": "https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/raw/ff9ec8982e5a9d5fa52db48db29733185c76b189/README.md",
-        "fetched_at": "2026-12-09T16:48:41.824Z",
+        "url": "https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/raw/ee535bc9f615d08114d6a935722d723b966d7c5f/README.md",
+        "fetched_at": "2026-12-10T18:16:18.050Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "ff9ec8982e5a9d5fa52db48db29733185c76b189",
+        "upstream_sha": "ee535bc9f615d08114d6a935722d723b966d7c5f",
         "facts": {
           "pretty_name": "\"GeoReSeT Corpus\"",
           "source_datasets": [],
           "annotations_creators": [],
           "language_creators": [],
           "multilinguality": [],
-          "license": "[\"odbl\", \"cc-by-sa-4.0\", \"other\", \"cc-by-4.0\"]",
+          "license": "[\"odbl\", \"cc-by-sa-4.0\", \"other\", \"cc0-1.0\", \"cc-by-2.0\", \"cc-by-4.0\"]",
           "license_name": null,
           "license_link": null,
-          "card_length": 33941,
+          "card_length": 35753,
           "has_citation": true,
           "sections": {
             "collection": {
               "heading": "Methodology",
-              "text": "1. **Polygons.** Closed ways and multipolygon relations from the 386 regional [Geofabrik](https://download.geofabrik.de) extracts of OpenStreetMap, assembled with [osmium](https://osmcode.org/libosmium/).\n2. **Text.** Three kinds of text attached to a polygon:\n   * websites in `website` / `contact:website` tags, fetched and extracted with [Trafilatura](https://trafilatura.readthedocs.io): [`osm-polygon-website-tag`](https://huggingface.co/datasets/NoeFlandre/osm-polygon-website-tag) ([code](https://github.com/NoeFlandre/osm-polygon-website-tag));\n   * `description` and `description:*` tags: [`osm-polygon-description-tag`](https://huggingface.co/datasets/NoeFlandre/osm-polygon-description-tag) ([code](https://github.com/NoeFlandre/osm-polygon-description-tag));\n   * Wikipedia and Wikivoyage articles reached through the `wikidata` tag: [`osm-polygon-wikidata-and-wikipedia`](https://huggingface.co/datasets/NoeFlandre/osm-polygon-wikidata-and-wikipedia) ([code](https://github.com/NoeFlandre/osm-polygon-wikidata-only)).\n3. **Language.** [GlotLID v3](https://huggingface.co/cis-lmu/glotlid) for websites, [Lingua](https://github.com/pemistahl/lingua-py) with GlotLID fallback for descriptions, the language edition for Wikipedia and Wikivoyage (see [Languages](#languages)).\n4. **Sentences.** Split with [SaT `sat-3l-sm`](https://huggingface.co/segment-any-text/sat-3l-sm); text in languages it does not support is left whole (`unsplit`).\n5. **Labels.** Each sentence is classified twice, …"
+              "text": "1. **Polygons.** Closed ways and multipolygon relations from the 386 regional [Geofabrik](https://download.geofabrik.de) extracts of OpenStreetMap, assembled with [osmium](https://osmcode.org/libosmium/).\n2. **Text.** Three kinds of text attached to a polygon:\n   * websites in `website` / `contact:website` tags, fetched and extracted with [Trafilatura](https://trafilatura.readthedocs.io): [`sources/website/`](https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/tree/main/sources/website) ([code](https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/tree/main/provenance/code));\n   * `description` and `description:*` tags: [`sources/description/`](https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/tree/main/sources/description) ([code](https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/tree/main/provenance/code));\n   * Wikipedia and Wikivoyage articles reached through the `wikidata` tag: [`sources/wiki/`](https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/tree/main/sources/wiki) ([code](https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/tree/main/provenance/code)).\n3. **Language.** [GlotLID v3](https://huggingface.co/cis-lmu/glotlid) for websites, [Lingua](https://github.com/pemistahl/lingua-py) with GlotLID fallback for descriptions, the language edition for Wikipedia and Wikivoyage (see [Languages](#languages)).\n4. **Sentences.** Split with [SaT `sat-3l-sm`](https://huggingface.co/segment-any-text/sat-3l-sm); text in languages it do…"
             },
             "licensing": {
               "heading": "License",
-              "text": "* OpenStreetMap data (`osm_description` text, polygons, names, tags): [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), © OpenStreetMap contributors.\n* Wikipedia and Wikivoyage text: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); `url` points to the exact revision for attribution.\n* Website text (`license = other`): © the respective site owners, included for research. To have content removed, open a discussion on this repository.\n\n* `text_en` of a `nllb` row is a machine translation of `text` and keeps `text`'s license. NLLB-200's weights are CC-BY-NC 4.0; the translations were produced for research.\n* WorldCover labels (`polygons/worldcover`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), © ESA WorldCover project 2021, contains modified Copernicus Sentinel data (2021) processed by the ESA WorldCover consortium."
+              "text": "* OpenStreetMap data (`osm_description` text, polygons, names, tags): [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), © OpenStreetMap contributors.\n* Wikipedia and Wikivoyage text: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); `url` points to the exact revision for attribution.\n* Website text (`license = other`): © the respective site owners, included for research. To have content removed, open a discussion on this repository.\n\n* `text_en` of a `nllb` row is a machine translation of `text` and keeps `text`'s license. NLLB-200's weights are CC-BY-NC 4.0; the translations were produced for research.\n* WorldCover labels (`polygons/worldcover`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), © ESA WorldCover project 2021, contains modified Copernicus Sentinel data (2021) processed by the ESA WorldCover consortium.\n* Wikidata facts (`sources/wiki/`): [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The rest of `sources/` keeps the terms above: OpenStreetMap data ODbL, Wikipedia and Wikivoyage text CC BY-SA 4.0, website text the rights of each site.\n* `benchmarks/relevance/` holds corpus sentences, under the terms above. `benchmarks/translation/` adds benchmark text under its own licences, FLORES+ ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), Tatoeba ([CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/)), NTREX and WMT (per their dataset cards), and the models' outputs."
             },
             "citation": {
               "heading": "Citation",
@@ -37515,14 +37518,9 @@
           "acl": [],
           "github": [
             "pemistahl/lingua-py",
-            "NoeFlandre/osm-polygon-description-tag",
             "OpenNMT/CTranslate2",
             "NoeFlandre/GeoReSeT-Corpus-Assessment",
-            "NoeFlandre/osm-polygon-website-tag",
-            "NoeFlandre/osm-polygon-wikidata-only",
-            "NoeFlandre/filter-osm-datasets-llms-landuse",
-            "NoeFlandre/GeoReSeT-Corpus",
-            "NoeFlandre/llms-xx-to-en-translation"
+            "NoeFlandre/GeoReSeT-Corpus"
           ],
           "zenodo": [
             "16985100"
@@ -55351,11 +55349,11 @@
     },
     "hf:neppord/wikipedia": {
       "card": {
-        "url": "https://huggingface.co/datasets/neppord/wikipedia/raw/e27487402a561ff6d3dc76ddeaeabbbb64d0ffa4/README.md",
-        "fetched_at": "2026-12-09T16:48:42.034Z",
+        "url": "https://huggingface.co/datasets/neppord/wikipedia/raw/a7fe646c8127f4741f17d6c80642f02e50d76077/README.md",
+        "fetched_at": "2026-12-10T18:16:18.315Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "e27487402a561ff6d3dc76ddeaeabbbb64d0ffa4",
+        "upstream_sha": "a7fe646c8127f4741f17d6c80642f02e50d76077",
         "facts": {
           "pretty_name": null,
           "source_datasets": [],
@@ -56057,6 +56055,196 @@
           "zenodo": [],
           "bibtex": null
         }
+      }
+    },
+    "hf:chhatramani/NyayaLM_final_pretraning_dataset_small": {
+      "card": {
+        "url": "https://huggingface.co/datasets/chhatramani/NyayaLM_final_pretraning_dataset_small/raw/722217b80747793e26470f1d3aec9523a6a339f0/README.md",
+        "fetched_at": "2026-12-10T18:16:16.794Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "722217b80747793e26470f1d3aec9523a6a339f0",
+        "facts": {
+          "pretty_name": "NyayaLM Final Pretraining Dataset",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "other",
+          "license_name": "mixed-per-source",
+          "license_link": null,
+          "card_length": 13908,
+          "has_citation": false,
+          "sections": {
+            "limitations": {
+              "heading": "Limitations",
+              "text": "* OCR text of PDF-only rules can contain recognition errors; filter on `meta.extraction == \"ocr\"` if needed.\n* Romanized text is synthetic: real user spelling is more varied.\n* Web text can contain errors and bias; legal texts reflect the law as published on the crawl date\n  (amendments after that date are missing). Not legal advice."
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": null
+        }
+      }
+    },
+    "hf:chhatramani/nepal_legal_5_task_sft_5k": {
+      "card": {
+        "url": "https://huggingface.co/datasets/chhatramani/nepal_legal_5_task_sft_5k/raw/458f867b529ccf6f8962262e6e435ec229d835e8/README.md",
+        "fetched_at": "2026-12-10T18:16:17.297Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "458f867b529ccf6f8962262e6e435ec229d835e8",
+        "facts": {
+          "pretty_name": null,
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 8460,
+          "has_citation": true,
+          "sections": {
+            "limitations": {
+              "heading": "Limitations — read before use",
+              "text": "- **Templated answers.** Corpus-derived answers follow a fixed structure\n  (lead + key points + citation). They teach knowledge and citation\n  discipline, not free-form legal reasoning. Mix with other SFT data if\n  you need varied response styles.\n- **Not legal advice.** Procedure and definition answers are general\n  legal information. A Nepal advocate should review the procedure bank\n  before it is used in a citizen-facing product.\n- **Currency.** Statute text comes from the corpus snapshot; amendments\n  after that snapshot, including 2082 BS changes, are not reflected.\n  Regulation \"rules\" are cited as sections, following the corpus\n  `section_number` field.\n- **Fees and time limits** in procedure answers are deliberately\n  unasserted; confirm current values at the office."
+            },
+            "licensing": {
+              "heading": "Licence",
+              "text": "CC-BY-4.0 for the dataset compilation. Statute text itself is public law\ntext; the compilation, templates and curated explanations are released\nunder CC-BY-4.0 with attribution to the NyayaLM project."
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": null
+        }
+      }
+    },
+    "hf:chhatramani/nepal-legal-dictionary-pretraining-corpus": {
+      "card": {
+        "url": "https://huggingface.co/datasets/chhatramani/nepal-legal-dictionary-pretraining-corpus/raw/08c6d6d229e7743a40f7fef5c8e0d8165d124d43/README.md",
+        "fetched_at": "2026-12-10T18:16:17.551Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "08c6d6d229e7743a40f7fef5c8e0d8165d124d43",
+        "facts": {
+          "pretty_name": null,
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-sa-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 12259,
+          "has_citation": true,
+          "sections": {
+            "limitations": {
+              "heading": "Limitations — please read before use",
+              "text": "1. **Extraction errors are possible.** The count and definitions come from automated extraction of a PDF. Spot-checks were done on the first, middle, long, homonym and short entries, but every one of the 6,856 entries has not been read by a human. Report errors against `printed_page` and the book.\n2. **Template text repeats.** The explanatory scaffolding is templated. The model will see the same sentence frames thousands of times with different terms in the slots. That is deliberate (it makes the term-definition pairing easy to learn), but it is not varied human prose, and it should be mixed with other pretraining data rather than used alone.\n3. **Not reviewed by an advocate.** The book's own definitions are the commission's; the expanded explanations are generated text grounded in them and have **not** been reviewed by a Nepal advocate. Do not use this corpus, or a model trained on it, as a source of legal advice, and re-check any term, section number or citation before citizen-facing or publication use.\n4. **Snapshot in time.** The book is the 2082 BS first edition. Law changes after that snapshot are not reflected.\n5. **Copyright / reuse.** The short definitions, glosses and citations are attributed to the Nepal Law Commission, which states copyright remains with the commission. The expanded explanatory text is original template text built from those entries. Check rights before commercial redistribution; this dataset card does not grant a licence over the commission's di…"
+            },
+            "citation": {
+              "heading": "Citation",
+              "text": "```bibtex\n@dataset{nyayalm_dictionary_2026,\n  title     = {Nepal Legal Dictionary Pretraining Corpus},\n  author    = {Chhatramani Yadav},\n  year      = {2026},\n  publisher = {Hugging Face},\n  url       = {https://huggingface.co/datasets/chhatramani/nepal-legal-dictionary-pretraining-corpus},\n  note      = {6,856 dictionary entries + 16 about-dictionary rows; single train split; source: Nepal Law Commission, Kanuni Shabdakosh (Legal Dictionary), 1st ed. 2082 BS; license: other}\n}\n```"
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": "@dataset{nyayalm_dictionary_2026,\n  title     = {Nepal Legal Dictionary Pretraining Corpus},\n  author    = {Chhatramani Yadav},\n  year      = {2026},\n  publisher = {Hugging Face},\n  url       = {https://huggingface.co/datasets/chhatramani/nepal-legal-dictionary-pretraining-corpus},\n  note      = {6,856 dictionary entries + 16 about-dictionary rows; single train split; source: Nepal Law Commission, Kanuni Shabdakosh (Legal Dictionary), 1st ed. 2082 BS; license: other}\n}"
+        }
+      }
+    },
+    "hf:chhatramani/nepali-vyakaran-pretraining-corpus": {
+      "card": {
+        "url": "https://huggingface.co/datasets/chhatramani/nepali-vyakaran-pretraining-corpus/raw/c446bd75c0e42a49820c3962af119543b45940b9/README.md",
+        "fetched_at": "2026-12-10T18:16:17.800Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "c446bd75c0e42a49820c3962af119543b45940b9",
+        "facts": {
+          "pretty_name": "Nepali Vyakaran Pretraining Corpus",
+          "source_datasets": [],
+          "annotations_creators": [
+            "machine-generated"
+          ],
+          "language_creators": [
+            "machine-generated"
+          ],
+          "multilinguality": [],
+          "license": "cc-by-sa-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 6709,
+          "has_citation": true,
+          "sections": {
+            "limitations": {
+              "heading": "Limitations",
+              "text": "- **No human linguist/native-speaker validation.** AI-generated and AI-reviewed only; this is a training corpus, not a gold-standard grammar reference. A residual defect rate around the last measured ~10% (before the final sweep) should be assumed.\n- Template artefacts remain: some vacuous-but-true filler, repeated example banks, and scene-setting frames; surface diversity is below hand-written data.\n- Difficulty labels are generator-assigned and uncalibrated; concept labels are fine-grained (1,462 distinct) and not fully normalised.\n- Token lengths are estimated from character counts, not measured with a specific tokenizer — verify against your own tokenizer.\n- Aspect terminology follows the convention that -एछ forms are अज्ञात भूत पक्ष; minor orthography variants (e.g. colloquial spellings in dialogue rows) are retained deliberately in places."
+            },
+            "licensing": {
+              "heading": "Licence",
+              "text": "**CC BY-SA 4.0**"
+            },
+            "citation": {
+              "heading": "Citation",
+              "text": "```bibtex\n@misc{yadav2026nepali_vyakaran_corpus,\n  author       = {Chhatramani Yadav},\n  title        = {Nepali Vyakaran Pretraining Corpus},\n  year         = {2026},\n  howpublished = {Hugging Face Datasets}\n}\n```\n\nPlease also cite the structural reference (Bal Krishna Bal, *Structure of Nepali Grammar*, Madan Puraskar Pustakalaya) when using this corpus."
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": "@techreport{bal_structure_nepali_grammar,\n  author      = {Bal Krishna Bal},\n  title       = {Structure of Nepali Grammar},\n  institution = {Madan Puraskar Pustakalaya, Nepal},\n  series      = {Working Papers 2004--2007}\n}"
+        }
+      }
+    },
+    "hf:alibayram/identity_finetune_magibu_melez": {
+      "card": {
+        "url": "https://huggingface.co/datasets/alibayram/identity_finetune_magibu_melez/raw/5536241eecf3465f7fa38f6df788c9f8c53e58e6/README.md",
+        "fetched_at": "2026-12-10T18:16:18.576Z",
+        "extractor": "hf-dataset-card",
+        "status": 401,
+        "upstream_sha": "5536241eecf3465f7fa38f6df788c9f8c53e58e6",
+        "facts": {
+          "missing": false
+        },
+        "refs": {}
+      }
+    },
+    "hf:alibayram/magibu-melez-sft": {
+      "card": {
+        "url": "https://huggingface.co/datasets/alibayram/magibu-melez-sft/raw/b08dda123677a83cae4f600ed8a9a42883599f25/README.md",
+        "fetched_at": "2026-12-10T18:16:18.814Z",
+        "extractor": "hf-dataset-card",
+        "status": 401,
+        "upstream_sha": "b08dda123677a83cae4f600ed8a9a42883599f25",
+        "facts": {
+          "missing": false
+        },
+        "refs": {}
       }
     }
   }
