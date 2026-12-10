@@ -206,7 +206,7 @@
             <div class="print-caption"><span><i></i> Dedicated datasets cataloged</span><span>— No dedicated dataset</span></div>
             <p>${b.counts.languages_with_focused_data} languages have dedicated datasets. ${gaps.length} have none recorded here.</p>
             <small>Current catalog · ${esc(date(b.built_at))}. Missing records are not proof that no research exists.</small>
-            <button type="button" class="coverage-export" id="exportCoverage">Export PNG</button>
+            <div class="coverage-exports">${exportBar('coverage')}</div>
           </aside>
         </div>
       </section>
@@ -229,7 +229,7 @@
           <article><b>Frontier AI</b><p>Large language and multimodal models learn from what is digitised. A language without text, speech and evaluation data is a language these systems cannot understand, generate or be checked against.</p></article>
           <article><b>Heritage & identity</b><p>Every language holds stories, knowledge of land and medicine, songs and rituals found nowhere else. Many of Nepal's languages are endangered. Documenting them, with their communities, keeps that heritage alive and usable for future generations.</p></article>
         </div>
-        <div class="spread" style="margin-top:26px"><h3 class="fig-title">What language data makes possible, and how much of Nepal it reaches today</h3>${exportBar([['tech-svg', 'SVG'], ['tech-png', 'PNG']])}</div>
+        <div class="spread" style="margin-top:26px"><h3 class="fig-title">What language data makes possible, and how much of Nepal it reaches today</h3>${exportBar('tech')}</div>
         <figure class="method-fig" id="techFig">${techSvg(nationalTotal)}<figcaption>Four kinds of language data (left) feed eight families of language technology (middle). Bars (right) show how many of Nepal's ${fmt(nationalTotal)} languages (2021 census) have at least one dedicated resource for that technology in this catalog. The dashed tick marks the ${S.langs.length} languages LangNepal currently tracks. Missing records are not proof that no resource exists.</figcaption></figure>
       </section>
 
@@ -281,16 +281,8 @@
           <a class="btn btn-primary btn-lg" href="#/submit">Submit a resource</a> <a class="btn btn-ghost btn-lg" href="#/about">How provenance works</a>
         </div>
       </section>`;
-    document.getElementById('techFig').parentElement.addEventListener('click', (e) => {
-      const k = e.target.closest('[data-export]')?.dataset.export;
-      if (!k) return;
-      const svg = document.querySelector('#techFig svg');
-      const t = "What language data makes possible, and how much of Nepal it reaches";
-      const name = `lanepal-technology-coverage-${date(b.built_at)}`;
-      if (k === 'tech-svg') exportSvg(svg, t, name);
-      if (k === 'tech-png') exportSvgPng(svg, t, name, 3);
-    });
-    document.getElementById('exportCoverage').onclick = () => window.LanepalNetwork.exportCoverage(S.langs, S.catalog.build);
+    registerFigure('tech', { title: 'What language data makes possible, and how much of Nepal it reaches', name: 'lanepal-technology-coverage', src: () => fromSvg(document.querySelector('#techFig svg')) });
+    registerFigure('coverage', { title: 'Whose language becomes data?', name: 'lanepal-language-coverage', src: (withTitle) => coverageFigure(S.langs, b, withTitle) });
     shapeChart(document.getElementById('homeShape'), { compact: true, textMetric: 'rows', speechMetric: 'rows', multi: true });
     drawMap('homeMap', { compact: true });
     Promise.all([
@@ -878,95 +870,205 @@
   const statRow = (items, light = true) => `<div class="stat-row ${light ? '' : 'dark'}">${items.map(([v, l]) => `<div><b>${v}</b><span>${l}</span></div>`).join('')}</div>`;
 
 
-  // ---------- export (SVG / PNG / CSV) ----------
+  // ---------- figure export: SVG (vector), PDF (vector), PNG (600 dpi), with or without title ----------
+  // Every figure becomes one standalone SVG first, so the three formats always match.
   const CREDIT = () => `LangNepal · a CAIR-Nepal initiative · data as of ${date(S.catalog.build.built_at)} · CC0`;
+  const FIG_BG = '#ffffff';
+  const PNG_WIDTH = 4800; // px: 8 in at 600 dpi, wider than a two-column journal page
+  const PNG_DPI = 600;
+  const PNG_MAX_AREA = 80e6; // stay inside browser canvas limits
+  const FIGS = {}; // id -> { title, name, src(withTitle) -> { body, W, H, selfTitled? } }
+  const registerFigure = (id, fig) => { FIGS[id] = fig; };
+
   function download(blob, name) {
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
     a.download = name;
     document.body.appendChild(a);
     a.click();
-    setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+    setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
   }
-  // Standalone SVG: resolve CSS variables, fix size, add background, title and credit.
-  function svgForExport(svg, title) {
+  const resolveVars = (s) => s.replace(/var\((--[\w-]+)\)/g, (_, v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim() || '#888');
+  // An on-page <svg> -> figure body (inner markup) at its viewBox size.
+  function fromSvg(svg) {
     const vb = svg.viewBox.baseVal;
-    const W = vb.width, H = vb.height, top = 34, bottom = 26;
-    let src = new XMLSerializer().serializeToString(svg);
-    src = src.replace(/var\((--[\w-]+)\)/g, (_, v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim() || '#888');
-    src = src.replace(/<svg[^>]*>/, '').replace(/<\/svg>\s*$/, '');
-    const bg = cssVar('var(--surface)'), fg = cssVar('var(--text)'), mu = cssVar('var(--muted)');
-    const out = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H + top + bottom}" viewBox="0 0 ${W} ${H + top + bottom}" font-family="Inter, Helvetica, Arial, sans-serif">
-      <rect width="100%" height="100%" fill="${bg}"/>
-      <text x="16" y="22" font-size="15" font-weight="600" fill="${fg}">${esc(title)}</text>
-      <g transform="translate(0,${top})">${src}</g>
-      <text x="16" y="${H + top + 18}" font-size="11" fill="${mu}">${esc(CREDIT())}</text></svg>`;
-    return { text: out, W, H: H + top + bottom };
+    const src = resolveVars(new XMLSerializer().serializeToString(svg)).replace(/^[\s\S]*?<svg[^>]*>/, '').replace(/<\/svg>\s*$/, '');
+    return { body: src, W: vb.width, H: vb.height };
   }
-  function exportSvg(svg, title, name) {
-    download(new Blob([svgForExport(svg, title).text], { type: 'image/svg+xml' }), name + '.svg');
+  // Standalone SVG: white background; optional title above and credit line below.
+  function composeFigure({ body, W, H, selfTitled }, title, withTitle) {
+    const show = withTitle && !selfTitled;
+    const top = show ? 40 : 0, bottom = show ? 30 : 0, Ht = H + top + bottom;
+    const fg = cssVar('var(--text)'), mu = cssVar('var(--muted)');
+    const text = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${W}" height="${Ht}" viewBox="0 0 ${W} ${Ht}" font-family="Inter, Helvetica, Arial, sans-serif">
+<rect width="${W}" height="${Ht}" fill="${selfTitled ? 'none' : FIG_BG}"/>
+${show ? `<text x="16" y="26" font-size="16" font-weight="600" fill="${fg}">${esc(title)}</text>` : ''}
+<defs><clipPath id="figClip"><rect width="${W}" height="${H}"/></clipPath></defs>
+<g transform="translate(0 ${top})" clip-path="url(#figClip)">${body}</g>
+${show ? `<text x="16" y="${Ht - 11}" font-size="11" fill="${mu}">${esc(CREDIT())}</text>` : ''}
+</svg>`;
+    return { text, W, H: Ht };
   }
-  function exportSvgPng(svg, title, name, scale = 3) {
-    const { text, W, H } = svgForExport(svg, title);
-    const img = new Image();
-    img.onload = () => {
-      const c = document.createElement('canvas');
-      c.width = W * scale; c.height = H * scale;
-      const ctx = c.getContext('2d');
-      ctx.scale(scale, scale);
-      ctx.drawImage(img, 0, 0, W, H);
-      c.toBlob((b) => download(b, name + '.png'), 'image/png');
-    };
-    img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(text);
+
+  // PNG: rasterise the SVG at high resolution and record the DPI in a pHYs chunk.
+  const CRC_TABLE = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+  const crc32 = (bytes) => { let c = 0xffffffff; for (const b of bytes) c = CRC_TABLE[(c ^ b) & 0xff] ^ (c >>> 8); return (c ^ 0xffffffff) >>> 0; };
+  async function withDpi(blob, dpi) {
+    const buf = new Uint8Array(await blob.arrayBuffer());
+    if (new TextDecoder().decode(buf.subarray(0, 4096)).includes('pHYs')) return blob;
+    const ppm = Math.round(dpi / 0.0254), chunk = new Uint8Array(21), dv = new DataView(chunk.buffer);
+    dv.setUint32(0, 9); chunk.set([0x70, 0x48, 0x59, 0x73], 4); dv.setUint32(8, ppm); dv.setUint32(12, ppm); chunk[16] = 1;
+    dv.setUint32(17, crc32(chunk.subarray(4, 17)));
+    return new Blob([buf.subarray(0, 33), chunk, buf.subarray(33)], { type: 'image/png' }); // after signature + IHDR
   }
-  function exportCanvasPng(canvas, title, name) {
-    const pad = 40, footer = 28;
-    const c = document.createElement('canvas');
-    c.width = canvas.width; c.height = canvas.height + (pad + footer) * (window.devicePixelRatio || 1);
-    const k = window.devicePixelRatio || 1;
-    const ctx = c.getContext('2d');
-    ctx.fillStyle = cssVar('var(--surface)'); ctx.fillRect(0, 0, c.width, c.height);
-    ctx.fillStyle = cssVar('var(--text)'); ctx.font = `600 ${15 * k}px Inter, sans-serif`; ctx.fillText(title, 16 * k, 26 * k);
-    ctx.drawImage(canvas, 0, pad * k);
-    ctx.fillStyle = cssVar('var(--muted)'); ctx.font = `${11 * k}px Inter, sans-serif`; ctx.fillText(CREDIT(), 16 * k, c.height - 10 * k);
-    c.toBlob((b) => download(b, name + '.png'), 'image/png');
+  function svgToPng({ text, W, H }) {
+    return new Promise((resolve, reject) => {
+      const img = new Image();
+      img.onload = () => {
+        let scale = Math.max(2, PNG_WIDTH / W);
+        scale = Math.min(scale, Math.sqrt(PNG_MAX_AREA / (W * H)));
+        const c = document.createElement('canvas');
+        c.width = Math.round(W * scale); c.height = Math.round(H * scale);
+        const ctx = c.getContext('2d');
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, W, H);
+        c.toBlob((b) => (b ? withDpi(b, PNG_DPI).then(resolve) : reject(new Error('PNG encoding failed'))), 'image/png');
+      };
+      img.onerror = () => reject(new Error('SVG could not be rasterised'));
+      img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(text);
+    });
   }
-  function exportTablePng(table, title, name, scale = 2) {
-    const rows = [...table.querySelectorAll('tr')].map((tr) => [...tr.children].map((td) => ({ text: td.textContent.trim(), bg: getComputedStyle(td).backgroundColor, color: getComputedStyle(td).color, head: td.tagName === 'TH' })));
-    const first = 150, cw = 34, rh = 24, headH = 130, top = 40, footer = 30;
+
+  // PDF: vector, via jsPDF + svg2pdf with Inter embedded (loaded on first use, pinned with SRI).
+  const PDF_LIBS = [
+    ['https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js', 'sha384-en/ztfPSRkGfME4KIm05joYXynqzUgbsG5nMrj/xEFAHXkeZfO3yMK8QQ+mP7p1/'],
+    ['https://cdn.jsdelivr.net/npm/svg2pdf.js@2.2.4/dist/svg2pdf.umd.min.js', 'sha384-HoxAKaOOcVifYbcey45SDVl9ja1q3b04qwykef9f6tzQAkkmNNGH3lclNdTquUX9'],
+  ];
+  const PDF_FONTS = [ // [file, svg2pdf style key, SRI]
+    ['Inter-Regular.ttf', 'normal', 'sha384-P2Gq+rpyyB2bU3/pqo9x6dOr5W5hnyEBpWmCTKaITSJ6ZDYf2i230VrSRzQvf4Pg'],
+    ['Inter-Medium.ttf', '500normal', 'sha384-B5uYJVNcEfzjWYkXfwozT5RdmiUfTZH/vxwrQKXyOQa9y11daKqoAxvfO0lYTxYj'],
+    ['Inter-SemiBold.ttf', '600normal', 'sha384-n/G26if4w0bvDDOx9dwjUswUQB8OXZxi4NA6wNP6oF1h2kj3kpY4R+JxUQ+jEt0r'],
+    ['Inter-Bold.ttf', 'bold', 'sha384-CUZvmP26v8gKHWnd3BhEqt/lENwT+bcn3s91voyRrzfBrrOjccz9EecW8+Z/GfoK'],
+  ];
+  const FONT_BASE = 'https://cdn.jsdelivr.net/npm/inter-font@3.19.0/ttf/';
+  const loadPinnedScript = (src, integrity) => new Promise((resolve, reject) => {
+    const s = document.createElement('script');
+    Object.assign(s, { src, integrity, crossOrigin: 'anonymous', onload: resolve, onerror: () => reject(new Error(`Could not load ${src}`)) });
+    document.head.appendChild(s);
+  });
+  const toBase64 = (buf) => { const u = new Uint8Array(buf); let s = ''; for (let i = 0; i < u.length; i += 0x8000) s += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000)); return btoa(s); };
+  let pdfReady = null;
+  function loadPdf() {
+    pdfReady ||= (async () => {
+      for (const [src, sri] of PDF_LIBS) await loadPinnedScript(src, sri);
+      return Promise.all(PDF_FONTS.map(async ([file, style, sri]) => {
+        const res = await fetch(FONT_BASE + file, { integrity: sri, mode: 'cors' });
+        if (!res.ok) throw new Error(`Font ${file}: HTTP ${res.status}`);
+        return [file, style, toBase64(await res.arrayBuffer())];
+      }));
+    })().catch((e) => { pdfReady = null; throw e; });
+    return pdfReady;
+  }
+  async function svgToPdf({ text, W, H }, title) {
+    const fonts = await loadPdf();
+    const pt = 0.75; // CSS px -> PostScript points
+    const doc = new window.jspdf.jsPDF({ unit: 'pt', format: [W * pt, H * pt], orientation: W >= H ? 'landscape' : 'portrait', compress: true });
+    for (const [file, style, b64] of fonts) { doc.addFileToVFS(file, b64); doc.addFont(file, 'Inter', style, 'Identity-H'); }
+    const el = new DOMParser().parseFromString(text, 'image/svg+xml').documentElement;
+    await doc.svg(el, { x: 0, y: 0, width: W * pt, height: H * pt });
+    doc.setProperties({ title, subject: CREDIT(), creator: 'LangNepal (CAIR-Nepal)' });
+    return doc.output('blob');
+  }
+
+  async function exportFigure(id, format, withTitle, btn) {
+    const fig = FIGS[id];
+    if (!fig) return;
+    const label = btn?.textContent;
+    if (btn) { btn.disabled = true; btn.textContent = '…'; }
+    try {
+      await document.fonts.ready;
+      const out = composeFigure(fig.src(withTitle), fig.title, withTitle);
+      const name = `${fig.name}-${date(S.catalog.build.built_at)}${withTitle ? '' : '-notitle'}`;
+      if (format === 'svg') download(new Blob([out.text], { type: 'image/svg+xml' }), name + '.svg');
+      if (format === 'png') download(await svgToPng(out), name + '.png');
+      if (format === 'pdf') download(await svgToPdf(out, fig.title), name + '.pdf');
+    } catch (e) {
+      console.error(e);
+      alert(`Export failed: ${e.message}`);
+    } finally {
+      if (btn) { btn.disabled = false; btn.textContent = label; }
+    }
+  }
+  // One handler for every figure's export bar: data-export="<figure id>:<format>".
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-export]');
+    const [id, format] = (b?.dataset.export || '').split(':');
+    if (!format) return;
+    const withTitle = b.closest('.exports')?.querySelector('[data-fig-title]')?.checked ?? true;
+    exportFigure(id, format, withTitle, b);
+  });
+  const exportBar = (id, extras = []) => `<div class="exports"><span>Export</span><label class="exp-title" title="Untick for a clean figure without title or credit line, for papers"><input type="checkbox" data-fig-title checked /> Title</label>${['svg', 'png', 'pdf'].map((f) => `<button data-export="${id}:${f}" title="${{ svg: 'Vector SVG', png: `PNG, ${PNG_DPI} dpi`, pdf: 'Vector PDF, fonts embedded' }[f]}">${f.toUpperCase()}</button>`).join('')}${extras.map(([k, l]) => `<button data-export="${k}">${l}</button>`).join('')}</div>`;
+
+  // Coverage-matrix table -> SVG figure body (same geometry as the page).
+  function matrixFigure(table) {
+    const rows = [...table.querySelectorAll('tr')].map((tr) => [...tr.children].map((td) => ({ text: td.textContent.trim(), bg: getComputedStyle(td).backgroundColor, color: getComputedStyle(td).color })));
+    const first = 150, cw = 34, rh = 24, headH = 130;
     const cols = Math.max(...rows.map((r) => r.length));
-    const W = first + (cols - 1) * cw + 20, H = top + headH + (rows.length - 1) * rh + footer;
-    const c = document.createElement('canvas');
-    c.width = W * scale; c.height = H * scale;
-    const ctx = c.getContext('2d');
-    ctx.scale(scale, scale);
-    ctx.fillStyle = cssVar('var(--surface)'); ctx.fillRect(0, 0, W, H);
-    ctx.fillStyle = cssVar('var(--text)'); ctx.font = '600 15px Inter, sans-serif'; ctx.fillText(title, 12, 24);
-    const border = cssVar('var(--border)');
+    const W = first + (cols - 1) * cw + 20, H = headH + (rows.length - 1) * rh + 12;
+    const border = cssVar('var(--border)'), ink = cssVar('var(--text)'), mu = cssVar('var(--muted)');
+    let body = '';
     rows.forEach((r, i) => r.forEach((cell, j) => {
       const x = j === 0 ? 10 : first + (j - 1) * cw, w = j === 0 ? first - 10 : cw;
       if (i === 0) {
-        if (j === 0) return;
-        ctx.save(); ctx.translate(x + cw / 2 + 4, top + headH - 6); ctx.rotate(-Math.PI / 2);
-        ctx.fillStyle = cssVar('var(--muted)'); ctx.font = '11px Inter, sans-serif'; ctx.textAlign = 'left'; ctx.fillText(cell.text, 0, 0); ctx.restore();
+        if (j > 0) body += `<text transform="translate(${x + cw / 2 + 4} ${headH - 6}) rotate(-90)" font-size="11" fill="${mu}">${esc(cell.text)}</text>`;
         return;
       }
-      const y = top + headH + (i - 1) * rh;
-      if (j > 0 && cell.bg && cell.bg !== 'rgba(0, 0, 0, 0)') { ctx.fillStyle = cell.bg; ctx.fillRect(x, y, w, rh); }
-      ctx.strokeStyle = border; ctx.strokeRect(x, y, w, rh);
-      ctx.fillStyle = j === 0 ? cssVar('var(--text)') : cell.color; ctx.font = `${j === 0 ? 500 : 400} 11.5px Inter, sans-serif`;
-      ctx.textAlign = j === 0 ? 'left' : 'center';
-      ctx.fillText(cell.text === '·' ? '' : cell.text, j === 0 ? x + 6 : x + w / 2, y + 16);
+      const y = headH + (i - 1) * rh;
+      const fill = j > 0 && cell.bg && cell.bg !== 'rgba(0, 0, 0, 0)' ? cell.bg : 'none';
+      body += `<rect x="${x}" y="${y}" width="${w}" height="${rh}" fill="${fill}" stroke="${border}"/>`;
+      const t = cell.text === '·' ? '' : cell.text;
+      if (t) body += `<text x="${j === 0 ? x + 6 : x + w / 2}" y="${y + 16}" font-size="11.5" font-weight="${j === 0 ? 500 : 400}" text-anchor="${j === 0 ? 'start' : 'middle'}" fill="${j === 0 ? ink : cell.color}">${esc(t)}</text>`;
     }));
-    ctx.textAlign = 'left'; ctx.fillStyle = cssVar('var(--muted)'); ctx.font = '11px Inter, sans-serif'; ctx.fillText(CREDIT(), 12, H - 10);
-    c.toBlob((b) => download(b, name + '.png'), 'image/png');
+    return { body, W, H };
   }
   function exportTableCsv(table, name) {
     const q = (v) => (/[",\n]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v);
     const csv = [...table.querySelectorAll('tr')].map((tr) => [...tr.children].map((td) => q(td.textContent.trim().replace(/^·$/, '0'))).join(',')).join('\n');
     download(new Blob([csv + '\n'], { type: 'text/csv' }), name + '.csv');
   }
-  const exportBar = (items) => `<div class="exports"><span>Export</span>${items.map(([k, l]) => `<button data-export="${k}">${l}</button>`).join('')}</div>`;
+
+  // Home-page coverage panel -> SVG figure (it carries its own heading, so the title toggle hides that block).
+  function coverageFigure(languages, build, withTitle) {
+    const W = 1200, columns = 4, gap = 8, width = (1088 - gap * 3) / 4;
+    const rows = Math.ceil(languages.length / columns), height = Math.min(96, 1000 / rows);
+    const top = withTitle ? 292 : 56;
+    const end = top + rows * (height + gap) + 28;
+    const H = withTitle ? end + 190 : end + 40;
+    let s = `<rect width="${W}" height="${H}" fill="#20384c"/>`;
+    if (withTitle) {
+      s += `<text x="56" y="72" font-size="22" font-weight="500" fill="#bfced9" letter-spacing="1">LANGUAGE COVERAGE</text><text x="1144" y="72" font-size="22" font-weight="500" fill="#bfced9" text-anchor="end">${languages.length} in the registry</text>`;
+      s += `<text x="56" y="165" font-size="64" font-family="Georgia, Times, serif" fill="#fff8e8">Whose language</text><text x="56" y="234" font-size="64" font-family="Georgia, Times, serif" fill="#fff8e8">becomes data?</text>`;
+    }
+    const meas = document.createElement('canvas').getContext('2d');
+    meas.font = '20px Inter, sans-serif';
+    languages.forEach((l, i) => {
+      const x = 56 + (i % columns) * (width + gap), y = top + Math.floor(i / columns) * (height + gap), has = l.stats.focused_data > 0;
+      s += `<rect x="${x}" y="${y}" width="${width}" height="${height}" fill="${has ? '#e5bd7c' : '#2e4659'}" stroke="${has ? '#e5bd7c' : '#466070'}"/>`;
+      const lines = []; let line = '';
+      for (const word of l.name.split(' ')) { if (meas.measureText(line + ' ' + word).width > width - 24 && line) { lines.push(line); line = word; } else line += (line ? ' ' : '') + word; }
+      lines.push(line);
+      const ink = has ? '#182e3e' : '#ced8de';
+      lines.slice(0, 2).forEach((t, j) => { s += `<text x="${x + 12}" y="${y + 26 + j * 23}" font-size="20" fill="${ink}">${esc(t)}</text>`; });
+      s += `<text x="${x + 12}" y="${y + height - 14}" font-size="23" font-weight="500" fill="${ink}">${has ? l.stats.focused_data.toLocaleString('en') : '—'}</text>`;
+    });
+    s += `<rect x="56" y="${end}" width="14" height="14" fill="#e5bd7c"/><text x="84" y="${end + 13}" font-size="22" fill="#d9e2e7">Dedicated datasets cataloged</text><text x="660" y="${end + 13}" font-size="22" fill="#d9e2e7">— No dedicated dataset</text>`;
+    if (withTitle) {
+      const covered = languages.filter((l) => l.stats.focused_data > 0).length;
+      s += `<text x="56" y="${end + 76}" font-size="25" fill="#fff8e8">${covered} languages have dedicated datasets. ${languages.length - covered} have none recorded here.</text>`;
+      s += `<text x="56" y="${end + 126}" font-size="20" fill="#bfced9">Catalog snapshot · ${esc(String(build.built_at).slice(0, 10))} · LangNepal / CAIR-Nepal</text><text x="56" y="${end + 161}" font-size="20" fill="#bfced9">Missing records are not proof that no research exists.</text>`;
+    }
+    return { body: s, W, H, selfTitled: true };
+  }
 
   // ---------- data map: one scrolling story ----------
   async function mapPage(_, q) {
@@ -979,7 +1081,7 @@
 
       <section class="chapter" id="sec-shape">
         ${chapter('01', 'Volume', 'The shape of the data', 'Each dot is a dataset, placed by language (grouped by family) and by size on a log scale. Text, in rows, is on the left axis; speech, in audio clips or stated hours, is on the right. Dashed lines trace the largest resource for each language.')}
-        <div class="spread"><div class="controls-row" id="shapeCtl"></div>${exportBar([['shape-svg', 'SVG'], ['shape-png', 'PNG']])}</div>
+        <div class="spread"><div class="controls-row" id="shapeCtl"></div>${exportBar('shape')}</div>
         <div id="shape" class="shape-box"></div>
         <p class="note"><b>Rows</b> are the records in a text dataset: sentences, documents or translation pairs, as counted in the dataset card. <b>Audio clips</b> are individual recordings. On a log scale each gridline is 10× the one below. Faded dots are the per-language slice of a large multilingual corpus.</p>
         <div class="mini-cards">
@@ -998,7 +1100,7 @@
           <label class="check"><input type="checkbox" id="gPapers" checked /> Papers</label>
           <label class="check"><input type="checkbox" id="gOrgs" /> Creators</label>
           <input id="gFind" placeholder="Highlight a name…" aria-label="Highlight nodes" class="slim" />
-          <span style="margin-left:auto">${exportBar([['graph-png', 'PNG']])}</span>
+          <span style="margin-left:auto">${exportBar('graph')}</span>
         </div>
         <div class="graph-wrap"><canvas id="graph" aria-label="Knowledge graph of Nepal language resources"></canvas><div id="gTip" class="graph-tip" hidden></div><div id="gInfo" class="graph-info muted small"></div><p class="muted" id="gLoading" style="position:absolute;top:12px;left:16px">Loading graph…</p></div>
         <div class="map-legend">${Object.entries(KIND_COLORS).map(([k, v]) => `<span><i style="background:var(${v})"></i>${k}</span>`).join('')}<span>· edges: <b style="color:var(--c1)">described in paper</b> · <b style="color:var(--crimson)">derived from</b> · <b style="color:var(--ok)">trained on</b></span></div>
@@ -1006,7 +1108,7 @@
 
       <section class="chapter" id="sec-matrix">
         ${chapter('03', 'Coverage', 'Which language × task combinations exist?', 'Nepal-focused resources per language and task. Empty cells are gaps. Languages are ordered by speakers; click a number to see those records.')}
-        <div class="controls-row" style="justify-content:flex-end">${exportBar([['matrix-png', 'PNG'], ['matrix-csv', 'CSV']])}</div>
+        <div class="controls-row" style="justify-content:flex-end">${exportBar('matrix', [['matrix-csv', 'CSV']])}</div>
         ${matrixHtml()}
       </section>
 
@@ -1028,16 +1130,11 @@
     });
     drawShape();
     drawMap('geoMini', { compact: true });
+    registerFigure('shape', { title: "The shape of Nepal's language data", name: 'lanepal-shape', src: () => fromSvg(document.querySelector('#shape svg')) });
+    registerFigure('graph', { title: 'How Nepal’s language resources connect', name: 'lanepal-graph', src: () => document.getElementById('graph')._figure() });
+    registerFigure('matrix', { title: 'Nepal-focused resources by language × task', name: 'lanepal-coverage-matrix', src: () => matrixFigure(document.querySelector('table.matrix')) });
     $main.addEventListener('click', (e) => {
-      const b = e.target.closest('[data-export]');
-      if (!b) return;
-      const stamp = date(S.catalog.build.built_at);
-      const k = b.dataset.export;
-      if (k === 'shape-svg') exportSvg(document.querySelector('#shape svg'), "The shape of Nepal's language data", `lanepal-shape-${stamp}`);
-      if (k === 'shape-png') exportSvgPng(document.querySelector('#shape svg'), "The shape of Nepal's language data", `lanepal-shape-${stamp}`);
-      if (k === 'graph-png') exportCanvasPng(document.getElementById('graph'), 'How Nepal’s language resources connect', `lanepal-graph-${stamp}`);
-      if (k === 'matrix-png') exportTablePng(document.querySelector('table.matrix'), 'Nepal-focused resources by language × task', `lanepal-coverage-${stamp}`);
-      if (k === 'matrix-csv') exportTableCsv(document.querySelector('table.matrix'), `lanepal-coverage-${stamp}`);
+      if (e.target.closest('[data-export]')?.dataset.export === 'matrix-csv') exportTableCsv(document.querySelector('table.matrix'), `lanepal-coverage-matrix-${date(S.catalog.build.built_at)}`);
     });
     const view = q.get('view');
     if (view) setTimeout(() => document.getElementById({ shape: 'sec-shape', graph: 'sec-graph', matrix: 'sec-matrix', geo: 'sec-geo' }[view] || 'sec-shape')?.scrollIntoView({ block: 'start' }), 50);
@@ -1084,6 +1181,60 @@
     lang: document.getElementById('gLang').value, multi: document.getElementById('gMulti').checked,
     tasks: document.getElementById('gTasks').checked, papers: document.getElementById('gPapers').checked, orgs: document.getElementById('gOrgs').checked,
   });
+  // Knowledge graph -> vector SVG of the current layout and zoom, with a legend for print.
+  function graphFigure({ nodes, links, t, W, H, edgeColor, bg }) {
+    const r1 = (v) => Math.round(v * 10) / 10;
+    const strong = ['described_in', 'derived_from', 'trained_on'];
+    const kinds = ['in_language', 'for_task', 'created_by', ...strong];
+    let g = `<g transform="translate(${r1(t.x)} ${r1(t.y)}) scale(${t.k})">`;
+    for (const kind of kinds) {
+      const d = links.filter((l) => l.kind === kind).map((l) => `M${r1(l.source.x)} ${r1(l.source.y)}L${r1(l.target.x)} ${r1(l.target.y)}`).join('');
+      if (d) g += `<path d="${d}" fill="none" stroke="${edgeColor[kind]}" stroke-opacity="${strong.includes(kind) ? 0.9 : 0.35}" stroke-width="${r1(1000 * (kind === 'described_in' || kind === 'derived_from' ? 1.6 : 0.7) / Math.sqrt(t.k)) / 1000}"/>`;
+    }
+    const circle = (n) => `M${r1(n.x - n.r)} ${r1(n.y)}a${r1(n.r)} ${r1(n.r)} 0 1 0 ${r1(2 * n.r)} 0a${r1(n.r)} ${r1(n.r)} 0 1 0 ${r1(-2 * n.r)} 0`;
+    const groups = new Map();
+    for (const n of nodes) {
+      if (n.kind === 'language' && n.n === 0) continue;
+      const key = `${n.color}|${n.kind === 'dataset' && n.scope === 'multilingual' ? 0.45 : 0.9}`;
+      groups.set(key, (groups.get(key) || '') + circle(n));
+    }
+    for (const [key, d] of groups) { const [fill, op] = key.split('|'); g += `<path d="${d}" fill="${fill}" fill-opacity="${op}"/>`; }
+    const gaps = nodes.filter((n) => n.kind === 'language' && n.n === 0).map(circle).join('');
+    if (gaps) g += `<path d="${gaps}" fill="${bg}" stroke="${cssVar('var(--crimson)')}" stroke-width="${r1(2000 / t.k) / 1000}"/>`;
+    const ink = cssVar('var(--text)');
+    for (const n of nodes) {
+      if (!(n.kind === 'language' || (n.kind === 'task' && t.k > 0.7))) continue;
+      const fs = r1((n.kind === 'language' ? 12 : 10) / Math.max(t.k, 0.6));
+      const label = esc(n.label.length > 40 ? n.label.slice(0, 38) + '…' : n.label);
+      const w = n.kind === 'language' ? 600 : 400;
+      if (n.angle != null) {
+        const c = Math.cos(n.angle), sn = Math.sin(n.angle), off = n.r + 5 / t.k;
+        const anchor = Math.abs(c) < 0.2 ? 'middle' : c > 0 ? 'start' : 'end';
+        g += `<text x="${r1(n.x + c * off)}" y="${r1(n.y + sn * off + (sn > 0.2 ? 10 : sn < -0.2 ? -2 : 4) / t.k)}" font-size="${fs}" font-weight="${w}" text-anchor="${anchor}" fill="${ink}">${label}</text>`;
+      } else g += `<text x="${r1(n.x)}" y="${r1(n.y - n.r - 3 / t.k)}" font-size="${fs}" font-weight="${w}" text-anchor="middle" fill="${ink}">${label}</text>`;
+    }
+    g += '</g>';
+    // Legend strip below the plot: node kinds present, then the typed edges.
+    const mu = cssVar('var(--muted)');
+    const present = new Set(nodes.map((n) => n.kind));
+    const items = Object.entries(KIND_COLORS).filter(([k]) => present.has(k)).map(([k, v]) => ['dot', cssVar(`var(${v})`), k]);
+    items.push(['ring', cssVar('var(--crimson)'), 'language without dedicated data']);
+    for (const [k, l] of [['described_in', 'described in paper'], ['derived_from', 'derived from'], ['trained_on', 'trained on']]) if (links.some((x) => x.kind === k)) items.push(['line', edgeColor[k], l]);
+    const meas = document.createElement('canvas').getContext('2d');
+    meas.font = '12px Inter, sans-serif';
+    let x = 16, y = H + 22, legend = '';
+    for (const [type, color, label] of items) {
+      const w = 22 + meas.measureText(label).width + 18;
+      if (x + w > W - 16) { x = 16; y += 22; }
+      legend += type === 'line' ? `<line x1="${x}" y1="${y - 4}" x2="${x + 14}" y2="${y - 4}" stroke="${color}" stroke-width="2"/>`
+        : type === 'ring' ? `<circle cx="${x + 6}" cy="${y - 4}" r="5" fill="${bg}" stroke="${color}" stroke-width="2"/>`
+        : `<circle cx="${x + 6}" cy="${y - 4}" r="5" fill="${color}"/>`;
+      legend += `<text x="${x + 20}" y="${y}" font-size="12" fill="${mu}">${esc(label)}</text>`;
+      x += w;
+    }
+    const Ht = y + 14;
+    return { body: `<defs><clipPath id="graphPlot"><rect width="${W}" height="${H}"/></clipPath></defs><g clip-path="url(#graphPlot)">${g}</g>${legend}`, W, H: Ht };
+  }
   function drawGraph(graph, opt, els = { canvas: 'graph', tip: 'gTip', info: 'gInfo', find: 'gFind' }) {
     const canvas = document.getElementById(els.canvas);
     const wrap = canvas.parentElement;
@@ -1218,6 +1369,7 @@
       else location.hash = `#/record/${n.f}`;
     };
     if (els.find && document.getElementById(els.find)) document.getElementById(els.find).oninput = draw;
+    canvas._figure = () => graphFigure({ nodes, links, t, W, H, edgeColor, bg });
     return () => sim.stop();
   }
 
@@ -1348,7 +1500,7 @@
       ${jumpNav([['ab-method', 'Methodology'], ['ab-src', 'Sources'], ['ab-model', 'Provenance model'], ['ab-doc', 'Documentation score'], ['ab-runs', 'Sync log'], ['ab-data', 'Open data']])}
       <section class="chapter" id="ab-method">
         ${chapter('01', 'Methodology', 'How LangNepal builds the catalog', 'Five stages turn scattered sources into a single, verifiable catalog. A provenance record follows every record through each stage, and the whole pipeline re-runs every night. You can export the figure for a paper or a presentation.')}
-        <div class="controls-row" style="justify-content:flex-end">${exportBar([['meth-svg', 'SVG'], ['meth-png', 'PNG'], ['meth-caption', 'Copy caption']])}</div>
+        <div class="controls-row" style="justify-content:flex-end">${exportBar('method', [['meth-caption', 'Copy caption']])}</div>
         <figure class="method-fig">${methodologySvg()}<figcaption id="methCaption">${esc(methodologyCaption())}</figcaption></figure>
       </section>
       <section class="chapter" id="ab-src">
@@ -1382,13 +1534,9 @@
         <p class="note"><a href="schema/v1/graph.schema.json">JSON Schema v1</a> · <a href="schema/v1/context.jsonld">JSON-LD context</a> · <a href="schema/v1/ontology.ttl">Ontology</a> · <a href="schema/v1/shapes.ttl">SHACL shapes</a> · <a href="https://github.com/${esc(CFG.repo)}/blob/main/docs/knowledge-graph.md">Schema and citation guide</a></p>
       </section>`;
     bindJump();
+    registerFigure('method', { title: 'LangNepal: data collection, enrichment and provenance pipeline', name: 'lanepal-methodology', src: () => fromSvg($main.querySelector('.method-fig svg')) });
     $main.querySelector('#ab-method').addEventListener('click', (e) => {
       const k = e.target.closest('[data-export]')?.dataset.export;
-      if (!k) return;
-      const svg = $main.querySelector('.method-fig svg');
-      const name = `lanepal-methodology-${date(S.catalog.build.built_at)}`;
-      if (k === 'meth-svg') exportSvg(svg, 'LangNepal: data collection, enrichment and provenance pipeline', name);
-      if (k === 'meth-png') exportSvgPng(svg, 'LangNepal: data collection, enrichment and provenance pipeline', name, 4);
       if (k === 'meth-caption') {
         const btn = e.target.closest('button');
         navigator.clipboard?.writeText(methodologyCaption()).then(() => { btn.textContent = 'Copied'; setTimeout(() => (btn.textContent = 'Copy caption'), 1500); }).catch(() => { btn.textContent = 'Select the caption below'; });

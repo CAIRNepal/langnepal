@@ -524,4 +524,8 @@ table.matrix thead th { position: sticky; top: 0; background: var(--surface); z-
 .exports span { font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); font-weight: 600; margin-right: 4px; }
 .exports button { font: inherit; font-size: .8rem; font-weight: 600; padding: 5px 10px; border-radius: 8px; border: 1px solid var(--border); background: var(--surface); color: var(--text); cursor: pointer; }
 .exports button:hover { border-color: var(--blue); color: var(--blue); }
+.exports { flex-wrap: wrap; }
+.exports button:disabled { opacity: .6; cursor: progress; }
+.exp-title { display: inline-flex; align-items: center; gap: 4px; font-size: .78rem; color: var(--muted); margin-right: 4px; cursor: pointer; user-select: none; }
+.exp-title input { margin: 0; accent-color: var(--blue); }
 .graph-controls .exports { margin-bottom: 0; }
