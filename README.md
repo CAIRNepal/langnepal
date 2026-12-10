@@ -2,6 +2,12 @@
 
 An open, provenance-tracked catalog of datasets, models and papers for the languages of Nepal: harvested from Hugging Face, enriched from dataset cards and papers, and extended by the community through GitHub.
 
+## Architecture
+
+![Lanepal architecture: the Hugging Face Hub feeds the nightly harvester, which commit records to the git data store; enrichment and community submissions also commit there. The build validates the data and writes the knowledge graph, which the FastAPI app serves (GitHub Pages is a static mirror) to the web front end and its readers.](docs/architecture.svg)
+
+The main path runs top to bottom: Hugging Face Hub → harvester → git data store → validate & build → knowledge graph → FastAPI app → web front end. Enrichment (dataset cards, papers) and community submissions are branches that also commit to the data store. The production Docker host is not yet chosen (D-015). Source for the diagram: [docs/architecture.archify.json](docs/architecture.archify.json), rendered with [Archify](https://archify.si).
+
 ## Quick start
 
 Python ≥ 3.11.

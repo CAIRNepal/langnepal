@@ -1,0 +1,254 @@
+{
+ "schema_version": 1,
+ "diagram_type": "architecture",
+ "meta": {
+  "title": "Lanepal architecture: from open sources to a provenance-tracked catalog",
+  "output": "architecture.html",
+  "quality_profile": "showcase",
+  "locale": "en"
+ },
+ "layout": {
+  "mode": "grid",
+  "cols": 5
+ },
+ "components": [
+  {
+   "id": "hf",
+   "type": "external",
+   "label": "Hugging Face Hub",
+   "sublabel": "datasets & models API",
+   "explanation": "Queried by ISO 639 language tag and by language-name search. Models count only when their card declares the language.",
+   "row": 0,
+   "col": 2
+  },
+  {
+   "id": "harvest",
+   "type": "backend",
+   "label": "Harvester",
+   "sublabel": "langnepal sync",
+   "tag": "nightly",
+   "explanation": "python -m langnepal sync, run nightly by GitHub Actions. Each record keeps the query that found it, the upstream commit, first-seen and last-verified times, and an append-only history.",
+   "row": 1,
+   "col": 2
+  },
+  {
+   "id": "repo",
+   "type": "database",
+   "label": "Git data store",
+   "sublabel": "data/*.json + provenance",
+   "explanation": "Git is the source of truth and the provenance ledger: harvested records, enrichment facts, papers, relations, community submissions and curation rules, all as reviewed commits.",
+   "row": 2,
+   "col": 2
+  },
+  {
+   "id": "build",
+   "type": "backend",
+   "label": "Validate & build",
+   "sublabel": "langnepal build",
+   "explanation": "Validates the data, merges sources, applies curation rules, computes documentation scores and coverage statistics, then writes dist/.",
+   "row": 3,
+   "col": 2
+  },
+  {
+   "id": "kg",
+   "type": "database",
+   "label": "Knowledge graph",
+   "sublabel": "dist/ JSON-LD + views",
+   "explanation": "PROV-O / DCAT JSON-LD graph. The catalog, record, language and graph JSON files are projections of it. Monthly stable releases snapshot it.",
+   "row": 4,
+   "col": 2
+  },
+  {
+   "id": "api",
+   "type": "backend",
+   "label": "FastAPI app",
+   "sublabel": "site + /api, Docker",
+   "tag": "host: not chosen",
+   "explanation": "Serves the built site and a read-only REST API. Runs in Docker; the production host is not yet decided (DECISIONS.md D-015).",
+   "row": 5,
+   "col": 2
+  },
+  {
+   "id": "pages",
+   "type": "cloud",
+   "label": "GitHub Pages",
+   "sublabel": "static mirror",
+   "explanation": "The same dist/ deployed as static files. Works without the API because the front end reads static JSON.",
+   "row": 5,
+   "col": 3
+  },
+  {
+   "id": "spa",
+   "type": "frontend",
+   "label": "Web front end",
+   "sublabel": "catalog · data map · records",
+   "explanation": "Vanilla-JS single-page app: catalog, record pages with per-fact sources, languages map, data map, figure export.",
+   "row": 6,
+   "col": 2
+  },
+  {
+   "id": "readers",
+   "type": "external",
+   "label": "Researchers",
+   "sublabel": "browser or API clients",
+   "icon": "person",
+   "row": 7,
+   "col": 2
+  },
+  {
+   "id": "enrich",
+   "type": "backend",
+   "label": "Enrichment",
+   "sublabel": "langnepal enrich",
+   "explanation": "Reads dataset cards pinned to the upstream commit and landing pages; resolves papers. Every fact is stored with its source.",
+   "row": 2,
+   "col": 1
+  },
+  {
+   "id": "refs",
+   "type": "external",
+   "label": "Cards & papers",
+   "sublabel": "HF cards · arXiv · DOI · Zenodo",
+   "row": 2,
+   "col": 0
+  },
+  {
+   "id": "contrib",
+   "type": "external",
+   "label": "Contributors",
+   "sublabel": "GitHub issue form",
+   "icon": "person",
+   "row": 2,
+   "col": 4
+  },
+  {
+   "id": "subbot",
+   "type": "backend",
+   "label": "Submission bot",
+   "sublabel": "issue → PR → merge",
+   "explanation": "GitHub Actions parse and validate the issue, open a pull request, and stamp reviewer and merge commit into the record when a maintainer merges.",
+   "row": 2,
+   "col": 3
+  }
+ ],
+ "boundaries": [
+  {
+   "kind": "region",
+   "label": "GitHub repository & Actions",
+   "wraps": [
+    "harvest",
+    "repo",
+    "enrich",
+    "subbot",
+    "build"
+   ]
+  }
+ ],
+ "connections": [
+  {
+   "id": "hf-harvest",
+   "from": "hf",
+   "to": "harvest",
+   "label": "metadata",
+   "variant": "emphasis"
+  },
+  {
+   "id": "harvest-repo",
+   "from": "harvest",
+   "to": "repo",
+   "label": "commit records",
+   "variant": "emphasis"
+  },
+  {
+   "id": "repo-build",
+   "from": "repo",
+   "to": "build",
+   "label": "read data",
+   "variant": "emphasis"
+  },
+  {
+   "id": "build-kg",
+   "from": "build",
+   "to": "kg",
+   "label": "write graph",
+   "variant": "emphasis"
+  },
+  {
+   "id": "kg-api",
+   "from": "kg",
+   "to": "api",
+   "label": "serve",
+   "variant": "emphasis"
+  },
+  {
+   "id": "kg-pages",
+   "from": "kg",
+   "to": "pages",
+   "label": "deploy",
+   "variant": "dashed"
+  },
+  {
+   "id": "api-spa",
+   "from": "api",
+   "to": "spa",
+   "label": "HTTPS",
+   "variant": "emphasis"
+  },
+  {
+   "id": "pages-spa",
+   "from": "pages",
+   "to": "spa",
+   "label": "mirror",
+   "variant": "dashed"
+  },
+  {
+   "id": "spa-readers",
+   "from": "spa",
+   "to": "readers",
+   "label": "browse & export",
+   "variant": "emphasis"
+  },
+  {
+   "id": "refs-enrich",
+   "from": "refs",
+   "to": "enrich",
+   "label": "facts"
+  },
+  {
+   "id": "enrich-repo",
+   "from": "enrich",
+   "to": "repo",
+   "label": "commit facts"
+  },
+  {
+   "id": "contrib-subbot",
+   "from": "contrib",
+   "to": "subbot",
+   "label": "submit"
+  },
+  {
+   "id": "subbot-repo",
+   "from": "subbot",
+   "to": "repo",
+   "label": "merged PR"
+  }
+ ],
+ "cards": [
+  {
+   "dot": "cyan",
+   "title": "Provenance",
+   "items": [
+    "Every record keeps source, query, upstream version and history",
+    "Every displayed fact links to where it came from"
+   ]
+  },
+  {
+   "dot": "amber",
+   "title": "Unknowns",
+   "items": [
+    "Production Docker host not yet chosen",
+    "Semantic Scholar citation counts only with an API key"
+   ]
+  }
+ ]
+}
