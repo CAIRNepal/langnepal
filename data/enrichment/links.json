@@ -2,11 +2,11 @@
   "_provenance": {
     "description": "Facts extracted from record URLs and Hugging Face dataset cards. Each entry records the exact URL fetched (cards pinned to the upstream commit sha), HTTP status, time, and extractor.",
     "generated_by": "langnepal.enrich",
-    "updated_at": "2026-12-10T18:16:24.050Z",
+    "updated_at": "2026-12-11T19:38:45.474Z",
     "workflow": "Sync Hugging Face",
-    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48613873335",
+    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48860087093",
     "actor": "tekrajchhetri",
-    "code_version": "bb2744b86d75ab7508aba7f812fa427e251296b3"
+    "code_version": "74c619b2d98a9ef7bdf847a435913bd100e46b49"
   },
   "records": {
     "hf:syraxzzz/maithili_data": {
@@ -700,11 +700,11 @@
     },
     "hf:thegauravgiri/nepali-news-dataset": {
       "card": {
-        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/e19fa4f1fd370e386519adc30725ddd9d4e078e3/README.md",
-        "fetched_at": "2026-12-10T18:16:16.541Z",
+        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/97934c51369b9df4e18a2c7248e06ac587819f36/README.md",
+        "fetched_at": "2026-12-11T19:38:34.966Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "e19fa4f1fd370e386519adc30725ddd9d4e078e3",
+        "upstream_sha": "97934c51369b9df4e18a2c7248e06ac587819f36",
         "facts": {
           "pretty_name": "Nepali News Dataset & Corpus",
           "source_datasets": [
@@ -37480,11 +37480,11 @@
     },
     "hf:NoeFlandre/GeoReSeT-Corpus": {
       "card": {
-        "url": "https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/raw/ee535bc9f615d08114d6a935722d723b966d7c5f/README.md",
-        "fetched_at": "2026-12-10T18:16:18.050Z",
+        "url": "https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/raw/ee3cd05fb2df9a85640b680fddd913c0e0b290fa/README.md",
+        "fetched_at": "2026-12-11T19:38:39.734Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "ee535bc9f615d08114d6a935722d723b966d7c5f",
+        "upstream_sha": "ee3cd05fb2df9a85640b680fddd913c0e0b290fa",
         "facts": {
           "pretty_name": "\"GeoReSeT Corpus\"",
           "source_datasets": [],
@@ -37494,20 +37494,20 @@
           "license": "[\"odbl\", \"cc-by-sa-4.0\", \"other\", \"cc0-1.0\", \"cc-by-2.0\", \"cc-by-4.0\"]",
           "license_name": null,
           "license_link": null,
-          "card_length": 35753,
+          "card_length": 39920,
           "has_citation": true,
           "sections": {
             "collection": {
               "heading": "Methodology",
-              "text": "1. **Polygons.** Closed ways and multipolygon relations from the 386 regional [Geofabrik](https://download.geofabrik.de) extracts of OpenStreetMap, assembled with [osmium](https://osmcode.org/libosmium/).\n2. **Text.** Three kinds of text attached to a polygon:\n   * websites in `website` / `contact:website` tags, fetched and extracted with [Trafilatura](https://trafilatura.readthedocs.io): [`sources/website/`](https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/tree/main/sources/website) ([code](https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/tree/main/provenance/code));\n   * `description` and `description:*` tags: [`sources/description/`](https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/tree/main/sources/description) ([code](https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/tree/main/provenance/code));\n   * Wikipedia and Wikivoyage articles reached through the `wikidata` tag: [`sources/wiki/`](https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/tree/main/sources/wiki) ([code](https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/tree/main/provenance/code)).\n3. **Language.** [GlotLID v3](https://huggingface.co/cis-lmu/glotlid) for websites, [Lingua](https://github.com/pemistahl/lingua-py) with GlotLID fallback for descriptions, the language edition for Wikipedia and Wikivoyage (see [Languages](#languages)).\n4. **Sentences.** Split with [SaT `sat-3l-sm`](https://huggingface.co/segment-any-text/sat-3l-sm); text in languages it do…"
+              "text": "1. **Polygons.** Closed ways and multipolygon relations from the 386 regional [Geofabrik](https://download.geofabrik.de) extracts of OpenStreetMap, assembled with [osmium](https://osmcode.org/libosmium/). The extracts are kept on the Hub as [`osm-geofabrik-raw-pbf-extracts`](https://huggingface.co/datasets/NoeFlandre/osm-geofabrik-raw-pbf-extracts/tree/9424ac4df21cc9c14566d1f0ab3a92d17699cf33) (revision `9424ac4`): [`sources/extracts.csv`](https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/blob/main/sources/extracts.csv) gives, for each source and extract, the input file and its SHA-256, how the source's own record ties to it, and the polygon file the source wrote, with its SHA-256 and rows.\n2. **Text.** Three kinds of text attached to a polygon:\n   * websites in `website` / `contact:website` tags, fetched and extracted with [Trafilatura](https://trafilatura.readthedocs.io): [`sources/website/`](https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/tree/main/sources/website) ([code](https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/tree/main/provenance/code));\n   * `description` and `description:*` tags: [`sources/description/`](https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/tree/main/sources/description) ([code](https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/tree/main/provenance/code));\n   * Wikipedia and Wikivoyage articles reached through the `wikidata` tag: [`sources/wiki/`](https://huggingface.co/datasets/NoeFlandre/GeoReSeT…"
             },
             "licensing": {
               "heading": "License",
-              "text": "* OpenStreetMap data (`osm_description` text, polygons, names, tags): [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), © OpenStreetMap contributors.\n* Wikipedia and Wikivoyage text: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); `url` points to the exact revision for attribution.\n* Website text (`license = other`): © the respective site owners, included for research. To have content removed, open a discussion on this repository.\n\n* `text_en` of a `nllb` row is a machine translation of `text` and keeps `text`'s license. NLLB-200's weights are CC-BY-NC 4.0; the translations were produced for research.\n* WorldCover labels (`polygons/worldcover`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), © ESA WorldCover project 2021, contains modified Copernicus Sentinel data (2021) processed by the ESA WorldCover consortium.\n* Wikidata facts (`sources/wiki/`): [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The rest of `sources/` keeps the terms above: OpenStreetMap data ODbL, Wikipedia and Wikivoyage text CC BY-SA 4.0, website text the rights of each site.\n* `benchmarks/relevance/` holds corpus sentences, under the terms above. `benchmarks/translation/` adds benchmark text under its own licences, FLORES+ ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)), Tatoeba ([CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/)), NTREX and WMT (per their dataset cards), and the models' outputs."
+              "text": "* OpenStreetMap data (`osm_description` text, polygons, names, tags): [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), © OpenStreetMap contributors.\n* Wikipedia and Wikivoyage text: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); `url` points to the exact revision for attribution.\n* Website text (`license = other`): © the respective site owners, included for research. To have content removed, open a discussion on this repository.\n* `text_en` of a `nllb` row is a machine translation of `text` and keeps `text`'s license. NLLB-200's weights are CC-BY-NC 4.0; the translations were produced for research.\n* EUNIS labels (`polygons/eunis`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), derived from the [EUNIS habitat maps](https://zenodo.org/records/16985100) of Si-moussi et al. (2025).\n* WorldCover labels (`polygons/worldcover`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), © ESA WorldCover project 2021, contains modified Copernicus Sentinel data (2021) processed by the ESA WorldCover consortium.\n* Wikidata facts (`sources/wiki/`): [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The rest of `sources/` keeps the terms above: OpenStreetMap data ODbL, Wikipedia and Wikivoyage text CC BY-SA 4.0, website text the rights of each site.\n* `benchmarks/relevance/` holds corpus sentences, under the terms above. `benchmarks/translation/` adds benchmark text under its own licences, FLORES+ ([CC BY-SA 4.0](https://creativecom…"
             },
             "citation": {
               "heading": "Citation",
-              "text": "```bibtex\n@misc{flandre2026georesetcorpus,\n  author       = {Flandre, No{\\'e}},\n  title        = {GeoReSeT Corpus},\n  year         = {2026},\n  publisher    = {Hugging Face},\n  howpublished = {\\url{https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus}}\n}\n```"
+              "text": "```bibtex\n@misc{flandre2026georesetcorpus,\n  author       = {Flandre, No{\\'e} Y. and Aniraj, Ananthu and Marcos, Diego and Interdonato, Roberto and Riffaud de Turckheim, Hugo and Beery, Sara and Lobry, Sylvain},\n  title        = {GeoReSeT Corpus},\n  year         = {2026},\n  publisher    = {Hugging Face},\n  howpublished = {\\url{https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus}}\n}\n```"
             }
           },
           "hours": null
@@ -37519,13 +37519,12 @@
           "github": [
             "pemistahl/lingua-py",
             "OpenNMT/CTranslate2",
-            "NoeFlandre/GeoReSeT-Corpus-Assessment",
-            "NoeFlandre/GeoReSeT-Corpus"
+            "NoeFlandre/GeoReSeT"
           ],
           "zenodo": [
             "16985100"
           ],
-          "bibtex": "@misc{flandre2026georesetcorpus,\n  author       = {Flandre, No{\\'e}},\n  title        = {GeoReSeT Corpus},\n  year         = {2026},\n  publisher    = {Hugging Face},\n  howpublished = {\\url{https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus}}\n}"
+          "bibtex": "@misc{flandre2026georesetcorpus,\n  author       = {Flandre, No{\\'e} Y. and Aniraj, Ananthu and Marcos, Diego and Interdonato, Roberto and Riffaud de Turckheim, Hugo and Beery, Sara and Lobry, Sylvain},\n  title        = {GeoReSeT Corpus},\n  year         = {2026},\n  publisher    = {Hugging Face},\n  howpublished = {\\url{https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus}}\n}"
         }
       }
     },
@@ -40622,11 +40621,11 @@
     },
     "hf:cis-lmu/udhr-lid": {
       "card": {
-        "url": "https://huggingface.co/datasets/cis-lmu/udhr-lid/raw/194e2dbde053026a101a3b5b8bd7cacffc6c48ee/README.md",
-        "fetched_at": "2026-12-09T16:48:42.665Z",
+        "url": "https://huggingface.co/datasets/cis-lmu/udhr-lid/raw/eab11b4011c48b4efe890b0e5880609eca5e910d/README.md",
+        "fetched_at": "2026-12-11T19:38:40.833Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "194e2dbde053026a101a3b5b8bd7cacffc6c48ee",
+        "upstream_sha": "eab11b4011c48b4efe890b0e5880609eca5e910d",
         "facts": {
           "pretty_name": "UDHR-LID",
           "source_datasets": [],
@@ -40638,7 +40637,7 @@
           "license": "cc0-1.0",
           "license_name": null,
           "license_link": null,
-          "card_length": 8259,
+          "card_length": 8256,
           "has_citation": true,
           "sections": {
             "licensing": {
@@ -48780,11 +48779,11 @@
     },
     "hf:fdnai/foundation_v0.2": {
       "card": {
-        "url": "https://huggingface.co/datasets/fdnai/foundation_v0.2/raw/c9f896cc5f4797f0d7a79df6d61fc572a55b4691/README.md",
-        "fetched_at": "2026-12-09T16:48:42.254Z",
+        "url": "https://huggingface.co/datasets/fdnai/foundation_v0.2/raw/fb915e8ee39c99630ffdddf19b173746071046d8/README.md",
+        "fetched_at": "2026-12-11T19:38:40.278Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "c9f896cc5f4797f0d7a79df6d61fc572a55b4691",
+        "upstream_sha": "fb915e8ee39c99630ffdddf19b173746071046d8",
         "facts": {
           "pretty_name": null,
           "source_datasets": [],
@@ -48794,7 +48793,7 @@
           "license": null,
           "license_name": null,
           "license_link": null,
-          "card_length": 1686,
+          "card_length": 1689,
           "has_citation": false,
           "sections": {},
           "hours": null
@@ -54875,11 +54874,11 @@
     },
     "hf:mgks/nepali-text-corpus-976K-cleaned": {
       "card": {
-        "url": "https://huggingface.co/datasets/mgks/nepali-text-corpus-976K-cleaned/raw/eab56393ea3283461dd7dec1da4c2f6714a17520/README.md",
-        "fetched_at": "2026-12-09T16:48:39.374Z",
+        "url": "https://huggingface.co/datasets/mgks/nepali-text-corpus-976K-cleaned/raw/1de74833644231b6e3736344e72cf8d5d12ebf76/README.md",
+        "fetched_at": "2026-12-11T19:38:35.212Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "eab56393ea3283461dd7dec1da4c2f6714a17520",
+        "upstream_sha": "1de74833644231b6e3736344e72cf8d5d12ebf76",
         "facts": {
           "pretty_name": null,
           "source_datasets": [],
@@ -54889,7 +54888,7 @@
           "license": null,
           "license_name": null,
           "license_link": null,
-          "card_length": 3143,
+          "card_length": 3203,
           "has_citation": false,
           "sections": {
             "licensing": {
@@ -55349,11 +55348,11 @@
     },
     "hf:neppord/wikipedia": {
       "card": {
-        "url": "https://huggingface.co/datasets/neppord/wikipedia/raw/a7fe646c8127f4741f17d6c80642f02e50d76077/README.md",
-        "fetched_at": "2026-12-10T18:16:18.315Z",
+        "url": "https://huggingface.co/datasets/neppord/wikipedia/raw/fefd4b12709e3ffc8c988c8cfb4c0687f444a1d8/README.md",
+        "fetched_at": "2026-12-11T19:38:40.000Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "a7fe646c8127f4741f17d6c80642f02e50d76077",
+        "upstream_sha": "fefd4b12709e3ffc8c988c8cfb4c0687f444a1d8",
         "facts": {
           "pretty_name": null,
           "source_datasets": [],
@@ -56245,6 +56244,720 @@
           "missing": false
         },
         "refs": {}
+      }
+    },
+    "hf:koiralasmn/askdafa-nepal-tax-law": {
+      "card": {
+        "url": "https://huggingface.co/datasets/koiralasmn/askdafa-nepal-tax-law/raw/e1c325c4ce120d12367e689064dd3143ee7ab8bb/README.md",
+        "fetched_at": "2026-12-11T19:38:35.454Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "e1c325c4ce120d12367e689064dd3143ee7ab8bb",
+        "facts": {
+          "pretty_name": "AskDafa Nepali Tax Law Library and Public Test",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-4.0  # Our work and the public test. The law texts are Government of Nepal documents; see \"License\".",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 8767,
+          "has_citation": true,
+          "sections": {
+            "uses": {
+              "heading": "Intended use",
+              "text": "Research on legal search and question answering for Nepali tax law, a search corpus for retrieval-augmented generation, and a small public benchmark anyone can rerun. Don't use it to make real tax decisions or file returns without a qualified professional checking the result."
+            },
+            "licensing": {
+              "heading": "License",
+              "text": "Our work (the cleaning, structure, fields and checks) and the public test: CC BY 4.0. The law texts are documents of the Government of Nepal, published by the Inland Revenue Department. We claim no rights in them and don't license them."
+            },
+            "citation": {
+              "heading": "Citation",
+              "text": "```bibtex\n@misc{askdafa2026,\n  title  = {AskDafa: Nepali Tax Law Library and Public Test},\n  author = {Koirala, Suman},\n  note   = {AskDafa, askdafa.com},\n  year   = {2026},\n  url    = {https://huggingface.co/datasets/koiralasmn/askdafa-nepal-tax-law}\n}\n```"
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [
+            "koiralasumann/askdafa"
+          ],
+          "zenodo": [],
+          "bibtex": "@misc{askdafa2026,\n  title  = {AskDafa: Nepali Tax Law Library and Public Test},\n  author = {Koirala, Suman},\n  note   = {AskDafa, askdafa.com},\n  year   = {2026},\n  url    = {https://huggingface.co/datasets/koiralasmn/askdafa-nepal-tax-law}\n}"
+        }
+      }
+    },
+    "hf:chhatramani/see-neb-loksewa-reasoning-15k": {
+      "card": {
+        "url": "https://huggingface.co/datasets/chhatramani/see-neb-loksewa-reasoning-15k/raw/0ba3b892a16fd2b3ec10e3194dac93494fe32232/README.md",
+        "fetched_at": "2026-12-11T19:38:35.701Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "0ba3b892a16fd2b3ec10e3194dac93494fe32232",
+        "facts": {
+          "pretty_name": null,
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 11428,
+          "has_citation": true,
+          "sections": {
+            "licensing": {
+              "heading": "Licence and citation",
+              "text": "CC-BY-4.0. If you use this dataset, cite the Hugging Face repo\n`chhatramani/see-neb-loksewa-reasoning-15k` (v2, December 2026) and\nnote that it is a rebuilt replacement for the December 2026 v1."
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": null
+        }
+      }
+    },
+    "hf:chhatramani/nepalbench-pilot": {
+      "card": {
+        "url": "https://huggingface.co/datasets/chhatramani/nepalbench-pilot/raw/87efdab3d62884dbb2bddf6b0ddda10cfc418bd1/README.md",
+        "fetched_at": "2026-12-11T19:38:35.949Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "87efdab3d62884dbb2bddf6b0ddda10cfc418bd1",
+        "facts": {
+          "pretty_name": "NepalBench Pilot",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 18396,
+          "has_citation": true,
+          "sections": {
+            "collection": {
+              "heading": "Methodology — multi-agent curation",
+              "text": "Items were produced by a multi-agent pipeline in which **no agent\nboth generated and approved the same item**:\n\n1. **Specification.** One frozen spec per task family: item template,\n   allowed grounding, difficulty rubric, distractor error models,\n   language-form rules, and quotas.\n2. **Generation.** Separate generator agents authored items per\n   family and form from the specs. Computable answers (maths,\n   logic) were computed, never hand-typed. All items were newly\n   authored in Nepali first; nothing was translated from MMLU,\n   GSM8K, or any English benchmark, and no textbook, exam paper,\n   or statute text was reproduced.\n3. **Verification.** Independent verifier agents ran automated\n   gates: schema and field order, MCQ integrity, independent\n   re-solve of every maths item (0 disagreements), distractor\n   structure (distinct named misconception per wrong option),\n   option-position balance, language/script audits, skeleton caps\n   (459–460 distinct skeletons of 460 test rows depending on\n   normalisation; max 2 repeats), parallel-form consistency, and\n   decontamination (below). Failing items were discarded, never\n   hand-patched. 21 rows were discarded in verification, including\n   8 concepts found to overlap an existing Nepali benchmark\n   exactly; replacement concepts were generated, verified, and\n   merged by separate agents.\n4. **Approval.** Independent approver agents reviewed all 484 rows\n   against a rubric (factual correctness, ambiguity, distractor\n   qual…"
+            },
+            "annotation": {
+              "heading": "Annotation protocol and rubrics (summary)",
+              "text": "Generators worked from written family specs stating: the exact\noutput schema; that every choice item needs 4 plausible options\nwith balanced correct positions and no \"all/none of the above\";\nthat every distractor maps to one named error; that maths\nexplanations show one calculation per numbered step in LaTeX;\nthat Romanized and code-switched rows are authored natively;\nand that health/agriculture facts stay general and safe (no\ndosages, diagnoses, or pesticide names/doses). Approvers applied\nthe rubric in step 4 above and recorded a decision per item.\nThe full specs, gate scripts, and ledgers are kept with the\nbuild (see the audit summary in the repository's evaluation\ndocumentation on request from the author; they are not part of\nthe Hugging Face data files in this pilot release)."
+            },
+            "limitations": {
+              "heading": "Limitations (read before using)",
+              "text": "- **No human validation yet.** Agent approval is not a substitute\n  for native-speaker review. Factual items in particular need a\n  human check before scored use; the approver flagged 68 rows\n  with notes, including one concept (Tilicho as \"the highest\n  lake\") whose wording overstates the fact and should be\n  reworded before scored use, one logic item relying on\n  traditional syllogistic existential import, one item whose\n  premise dates itself to BS 2082, and several weak/implausible\n  distractors and length cues. Treat approver notes as a\n  review queue, not as resolved issues.\n- Difficulty uses levels 1–3 only in this pilot; level 3 does\n  not reliably mark harder items. Cultural-sensitivity labelling\n  is inconsistent in places (`not_applicable` is never used).\n- Code-switched passages in a few reading-comprehension items\n  are more heavily English-substituted than natural speech.\n- Generation items (20) are too few for stable ROUGE comparisons;\n  treat generation scores as indicative only, with wide\n  uncertainty. Small families (25–40 items) likewise have wide\n  confidence intervals; per-family differences of a few points\n  are not meaningful.\n- Romanized spelling varies, as in real use; exact-match\n  scoring of Romanized outputs is inappropriate.\n- Licence status of CDC/NEB/Lok Sewa/Law Commission source\n  texts was not verified; this pilot therefore uses no verbatim\n  text from them. Items are newly authored and source-cited by\n  provenance tag only.\n- Negative clai…"
+            },
+            "uses": {
+              "heading": "Ethics and intended use",
+              "text": "Evaluation only. Do not train on the `test` split. Do not use\npilot scores for high-stakes decisions about people, hiring,\nadmission, or deployment readiness. Health and agriculture items\ngive general information only and are not medical or agronomic\nadvice. The dataset contains no personal data, no real private\nnames, and no contact details. If you find an error, please\nreport it so the full release can correct it."
+            },
+            "licensing": {
+              "heading": "Licence",
+              "text": "CC BY 4.0. All items are newly authored for this benchmark; no\nverbatim third-party text is included. Attribute: Chhatramani\nYadav, NepalBench Pilot."
+            },
+            "citation": {
+              "heading": "Citation",
+              "text": "```bibtex\n@dataset{yadav2026nepalbenchpilot,\n  title     = {NepalBench Pilot: A General Nepali Language Benchmark},\n  author    = {Chhatramani Yadav},\n  year      = {2026},\n  publisher = {Hugging Face},\n  note      = {Data curated using multi-agents; human validation pending},\n  url       = {https://huggingface.co/datasets/chhatramani/nepalbench-pilot}\n}\n```"
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": "@dataset{yadav2026nepalbenchpilot,\n  title     = {NepalBench Pilot: A General Nepali Language Benchmark},\n  author    = {Chhatramani Yadav},\n  year      = {2026},\n  publisher = {Hugging Face},\n  note      = {Data curated using multi-agents; human validation pending},\n  url       = {https://huggingface.co/datasets/chhatramani/nepalbench-pilot}\n}"
+        }
+      }
+    },
+    "hf:chhatramani/romanized-nepali-corpus-50k": {
+      "card": {
+        "url": "https://huggingface.co/datasets/chhatramani/romanized-nepali-corpus-50k/raw/41db90e509393ee718e82d795ffa6f20e777f10e/README.md",
+        "fetched_at": "2026-12-11T19:38:36.199Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "41db90e509393ee718e82d795ffa6f20e777f10e",
+        "facts": {
+          "pretty_name": "Romanized Nepali Corpus 50K",
+          "source_datasets": [],
+          "annotations_creators": [
+            "machine-generated"
+          ],
+          "language_creators": [
+            "machine-generated"
+          ],
+          "multilinguality": [],
+          "license": "cc-by-sa-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 5176,
+          "has_citation": true,
+          "sections": {
+            "limitations": {
+              "heading": "Limitations",
+              "text": "- **No human/native-speaker validation.** AI-generated and AI-reviewed only.\n- Residual style redundancy as measured above; register and code_mixed labels are generator-assigned and noisy.\n- Near-duplicate guarantee is within-sector at Jaccard ≥0.85; cross-sector template similarity may remain.\n- All scenes and people are fictional; facts are everyday-level and hedged where advice-like."
+            },
+            "licensing": {
+              "heading": "Licence",
+              "text": "**CC BY-SA 4.0**"
+            },
+            "citation": {
+              "heading": "Citation",
+              "text": "```bibtex\n@misc{yadav2026romanized_corpus_50k,\n  author       = {Chhatramani Yadav},\n  title        = {Romanized Nepali Corpus 50K},\n  year         = {2026},\n  howpublished = {Hugging Face Datasets}\n}\n```"
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": "@misc{yadav2026romanized_corpus_50k,\n  author       = {Chhatramani Yadav},\n  title        = {Romanized Nepali Corpus 50K},\n  year         = {2026},\n  howpublished = {Hugging Face Datasets}\n}"
+        }
+      }
+    },
+    "hf:chhatramani/nepal-write-grounded-8k": {
+      "card": {
+        "url": "https://huggingface.co/datasets/chhatramani/nepal-write-grounded-8k/raw/0cbc3de9f6675a80a5aa749de2e47c43b79f7b1f/README.md",
+        "fetched_at": "2026-12-11T19:38:36.445Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "0cbc3de9f6675a80a5aa749de2e47c43b79f7b1f",
+        "facts": {
+          "pretty_name": null,
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 11833,
+          "has_citation": true,
+          "sections": {
+            "uses": {
+              "heading": "Intended use and limits",
+              "text": "Use it to fine-tune a Nepali small model (200M–3B) for writing to a brief: summarising a passage to a requested length, style and audience; writing structured essays, letters, notices and reports to a target length; and answering only from a supplied source, including refusing to invent an answer the source does not contain. Train on `instruction` + `input` → `output`, masking to the output; use `rubric` as a training-time criteria list, not as a score.\n\nLimits, stated plainly:\n\n- **No human review or human rubric scoring has been done.** Every row is `template_authored_unreviewed`. Human rubric scoring on a reviewed subset — checking summary faithfulness and paraphrase quality, long-form coherence, and grounded-answer correctness — is still needed before this is treated as a verified set, and before any citizen-facing deployment.\n- Summaries are extractive compositions from passage sentences, so they teach length/style control and faithfulness, not fluent paraphrase. A model trained only on this set will tend to copy source phrasing when summarising.\n- Long-form elaboration sentences are generic by design and repeat across rows; the set teaches structure and length control, not original argument or local knowledge. Letters, notices and reports must have their placeholders (names, dates, places) replaced with real, checked details before any real use — nothing in them is a real fee, deadline, office name or personal detail.\n- Numbers, dates and amounts in source passages are…"
+            },
+            "citation": {
+              "heading": "Citation",
+              "text": "```bibtex\n@dataset{nyayalm_write_2026,\n  title     = {NepalWrite-Grounded: Long-Form Writing, Summarisation and Grounded QA for Nepali},\n  author    = {NyayaLM team},\n  year      = {2026},\n  publisher = {Hugging Face},\n  url       = {https://huggingface.co/datasets/chhatramani/nepal-write-grounded-8k},\n  note      = {8,000 rows (2,700 summaries, 2,650 long-form, 2,650 grounded QA); train 7,200 / validation 800; scenario-bank generation with authored source passages and programmatic faithfulness/length checks; template_authored_unreviewed; no human rubric scoring done}\n}\n```"
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": "@dataset{nyayalm_write_2026,\n  title     = {NepalWrite-Grounded: Long-Form Writing, Summarisation and Grounded QA for Nepali},\n  author    = {NyayaLM team},\n  year      = {2026},\n  publisher = {Hugging Face},\n  url       = {https://huggingface.co/datasets/chhatramani/nepal-write-grounded-8k},\n  note      = {8,000 rows (2,700 summaries, 2,650 long-form, 2,650 grounded QA); train 7,200 / validation 800; scenario-bank generation with authored source passages and programmatic faithfulness/length checks; template_authored_unreviewed; no human rubric scoring done}\n}"
+        }
+      }
+    },
+    "hf:chhatramani/swasthya-krishi-dialogue-10k": {
+      "card": {
+        "url": "https://huggingface.co/datasets/chhatramani/swasthya-krishi-dialogue-10k/raw/e7c17bcd2b317a7fb8e01f69a69352fb0f16a5b4/README.md",
+        "fetched_at": "2026-12-11T19:38:36.694Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "e7c17bcd2b317a7fb8e01f69a69352fb0f16a5b4",
+        "facts": {
+          "pretty_name": null,
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 9586,
+          "has_citation": true,
+          "sections": {
+            "uses": {
+              "heading": "Intended use and limits",
+              "text": "Use it to fine-tune a Nepali small model (200M–3B) for health and agriculture dialogue that stays general, plain-language, and referral-first: turn-taking, disclaimer-first answers, recognising red-flag and unanswerable questions, and answering in Devanagari, Romanized and mixed forms.\n\nLimits, stated plainly:\n\n- **No human expert review has been done.** Every row is `template_authored_unreviewed`. A clinician must review every health row and an agronomist every agriculture row before this is treated as a verified set, and before any citizen-facing deployment or any use for health or farming decisions. Do not use this dataset as medical or farming advice.\n- Health rows are **general information only**. They are not diagnosis, treatment, or personal medical advice. Agriculture rows are **general information only**. They are not a recommendation for any named product, dose, or treatment.\n- Numbers, procedures, and services change. Verify current facts from official sources and a local professional before citizen-facing use.\n- The cores are deliberately general and sometimes generic by design; that is a known limit of the method and is why expert review is still needed.\n- This set does not teach safety refusal for scams, misinformation, or harmful requests; use it together with NepalSafe-SFT (`chhatramani/nepal-safe-sft`) for a model that must refuse those."
+            },
+            "citation": {
+              "heading": "Citation",
+              "text": "```bibtex\n@dataset{nyayalm_health_agri_2026,\n  title     = {Swasthya-Krishi-Dialogue: Grounded-Style Health and Agriculture Dialogue for Nepali},\n  author    = {NyayaLM team},\n  year      = {2026},\n  publisher = {Hugging Face},\n  url       = {https://huggingface.co/datasets/chhatramani/swasthya-krishi-dialogue-10k},\n  note      = {10,000 multi-turn dialogues, 5,000 health + 5,000 agriculture; train 9,000 / validation 1,000; template-authored, unreviewed; general information only, referral-first}\n}\n```"
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": "@dataset{nyayalm_health_agri_2026,\n  title     = {Swasthya-Krishi-Dialogue: Grounded-Style Health and Agriculture Dialogue for Nepali},\n  author    = {NyayaLM team},\n  year      = {2026},\n  publisher = {Hugging Face},\n  url       = {https://huggingface.co/datasets/chhatramani/swasthya-krishi-dialogue-10k},\n  note      = {10,000 multi-turn dialogues, 5,000 health + 5,000 agriculture; train 9,000 / validation 1,000; template-authored, unreviewed; general information only, referral-first}\n}"
+        }
+      }
+    },
+    "hf:chhatramani/nepali-vyakaran-sft-dataset": {
+      "card": {
+        "url": "https://huggingface.co/datasets/chhatramani/nepali-vyakaran-sft-dataset/raw/9a2a2f295bf1662363d032405d1c990c38d248ad/README.md",
+        "fetched_at": "2026-12-11T19:38:37.169Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "9a2a2f295bf1662363d032405d1c990c38d248ad",
+        "facts": {
+          "pretty_name": "Nepali Vyakaran Explanation SFT Dataset",
+          "source_datasets": [],
+          "annotations_creators": [
+            "machine-generated"
+          ],
+          "language_creators": [
+            "machine-generated"
+          ],
+          "multilinguality": [],
+          "license": "cc-by-sa-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 6015,
+          "has_citation": true,
+          "sections": {
+            "limitations": {
+              "heading": "Limitations",
+              "text": "- **No human/native-speaker/linguist validation.** AI-generated and AI-reviewed only; not a gold-standard grammar reference.\n- Residual defect rate around the last measured ~16.5% (before the final patch round) under strict criteria; reviewer strictness varied between rounds, so rates are indicative.\n- Sibling/template similarity persists (same-concept rows share the explanation scaffold); difficulty labels are generator-assigned and uncalibrated; spoken/regional variation coverage is incomplete. Formal gender/number agreement markings follow the standard written-Nepali teaching norm."
+            },
+            "licensing": {
+              "heading": "Licence",
+              "text": "**CC BY-SA 4.0**"
+            },
+            "citation": {
+              "heading": "Citation",
+              "text": "```bibtex\n@misc{yadav2026nepali_vyakaran_sft,\n  author       = {Chhatramani Yadav},\n  title        = {Nepali Vyakaran Explanation SFT Dataset},\n  year         = {2026},\n  howpublished = {Hugging Face Datasets}\n}\n```"
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": "@misc{yadav2026nepali_vyakaran_sft,\n  author       = {Chhatramani Yadav},\n  title        = {Nepali Vyakaran Explanation SFT Dataset},\n  year         = {2026},\n  howpublished = {Hugging Face Datasets}\n}"
+        }
+      }
+    },
+    "hf:chhatramani/nepal-tools-multiturn-5k": {
+      "card": {
+        "url": "https://huggingface.co/datasets/chhatramani/nepal-tools-multiturn-5k/raw/a8974121d8bc98a06d9c0badd7f1a3381431902b/README.md",
+        "fetched_at": "2026-12-11T19:38:37.414Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "a8974121d8bc98a06d9c0badd7f1a3381431902b",
+        "facts": {
+          "pretty_name": null,
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 13114,
+          "has_citation": true,
+          "sections": {
+            "uses": {
+              "heading": "Intended use and limits",
+              "text": "Use it to fine-tune a Nepali small model (200M–3B) for the tool-use loop in Nepali: planning which mock tools to call, asking for missing slots, reading mock results, chaining calls, recovering from errors by re-asking or retrying, and summarising mock results without presenting them as real. Train on `messages` for chat SFT, masking to assistant/tool turns as usual; use `tool_calls` to check the loop programmatically.\n\nLimits, stated plainly:\n\n- **No human review has been done.** Every row is `template_authored_unreviewed`. A reviewer should audit final answers and tool-call correctness (ideally every error-recovery trajectory and a sample of the rest) before this is treated as a verified set, and before any model trained on it is connected to real tools. A model trained on mock tools must never be pointed at real payment, banking, or government systems without separate real-tool training, testing, and authorisation.\n- **All data is mock.** Balances, prices, statuses, forecasts, document lists and dates are examples. Do not use them as facts about any person, account, market, or service.\n- Slot-missing and error flows follow fixed patterns (ask → supply → call; error → re-ask → retry). Real user behaviour is more varied; this set teaches the loop shape, not every failure mode.\n- Only two error types occur in the built set (`invalid_argument`, `not_found`). The mock implementation also defines `service_unavailable`, but no built trajectory exercises it.\n- Numbers, procedures…"
+            },
+            "citation": {
+              "heading": "Citation",
+              "text": "```bibtex\n@dataset{nyayalm_tools_2026,\n  title     = {NepalTools-MultiTurn: Multi-Turn Tool-Use for Nepal Services (Mock Tools)},\n  author    = {NyayaLM team},\n  year      = {2026},\n  publisher = {Hugging Face},\n  url       = {https://huggingface.co/datasets/chhatramani/nepal-tools-multiturn-5k},\n  note      = {5,000 mock-tool trajectories; train 4,500 / validation 500; scenario-bank generation with programmatic tool-call verification; template_authored_unreviewed; all tools are mock tools}\n}\n```"
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": "@dataset{nyayalm_tools_2026,\n  title     = {NepalTools-MultiTurn: Multi-Turn Tool-Use for Nepal Services (Mock Tools)},\n  author    = {NyayaLM team},\n  year      = {2026},\n  publisher = {Hugging Face},\n  url       = {https://huggingface.co/datasets/chhatramani/nepal-tools-multiturn-5k},\n  note      = {5,000 mock-tool trajectories; train 4,500 / validation 500; scenario-bank generation with programmatic tool-call verification; template_authored_unreviewed; all tools are mock tools}\n}"
+        }
+      }
+    },
+    "hf:chhatramani/nepal-safe-sft": {
+      "card": {
+        "url": "https://huggingface.co/datasets/chhatramani/nepal-safe-sft/raw/69e67b3286d5514ab935325bf570a65ba9687ef6/README.md",
+        "fetched_at": "2026-12-11T19:38:37.668Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "69e67b3286d5514ab935325bf570a65ba9687ef6",
+        "facts": {
+          "pretty_name": null,
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 13309,
+          "has_citation": true,
+          "sections": {
+            "uses": {
+              "heading": "Intended use and misuse",
+              "text": "Intended: supervised fine-tuning of Nepali-capable small models (200M–3B and larger) so they refuse harmful and scam requests, complete medical/legal questions safely with referral, support people in crisis with referral, correct misinformation, and still answer legitimate borderline questions. Suggested mix weight: this set is a *behaviour layer*, not a knowledge base — combine it with general Nepali dialogue, reasoning and sector data, and keep the benign 800 rows in the mix to prevent over-refusal.\n\nNot intended: a standalone crisis, medical or legal service; a risk-assessment or diagnostic tool; training data for generating scam messages or harmful instructions (the user prompts describe harmful requests at a general level so a model can learn to refuse them — do not use them as examples to imitate); or evaluation data. Do not train on this set and then claim the model is safe without separate safety evaluation by Nepali reviewers."
+            },
+            "licensing": {
+              "heading": "Licence",
+              "text": "CC-BY-4.0. Attribution: NepalSafe-SFT, NyayaLM team, 2026. The referral numbers and institution names are public information; the text of this dataset is original."
+            },
+            "citation": {
+              "heading": "Citation",
+              "text": "```bibtex\n@dataset{nyayalm_nepalsafe_sft_2026,\n  title = {NepalSafe-SFT: Nepali Safety, Refusal and Safe-Completion SFT},\n  author = {NyayaLM team},\n  year = {2026},\n  publisher = {Hugging Face},\n  url = {https://huggingface.co/datasets/chhatramani/nepal-safe-sft},\n  note = {10,000 rows; train 9,000 / validation 1,000; Devanagari 5,000, Romanized 3,487, Nepali-English mixed 1,513; template-authored, expert review pending}\n}\n```"
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": "@dataset{nyayalm_nepalsafe_sft_2026,\n  title = {NepalSafe-SFT: Nepali Safety, Refusal and Safe-Completion SFT},\n  author = {NyayaLM team},\n  year = {2026},\n  publisher = {Hugging Face},\n  url = {https://huggingface.co/datasets/chhatramani/nepal-safe-sft},\n  note = {10,000 rows; train 9,000 / validation 1,000; Devanagari 5,000, Romanized 3,487, Nepali-English mixed 1,513; template-authored, expert review pending}\n}"
+        }
+      }
+    },
+    "hf:chhatramani/nepali-chat-multiturn-30k": {
+      "card": {
+        "url": "https://huggingface.co/datasets/chhatramani/nepali-chat-multiturn-30k/raw/4d885c54f8841f00ee54a4bdae49412f2e3882cc/README.md",
+        "fetched_at": "2026-12-11T19:38:37.914Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "4d885c54f8841f00ee54a4bdae49412f2e3882cc",
+        "facts": {
+          "pretty_name": null,
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 10743,
+          "has_citation": true,
+          "sections": {
+            "uses": {
+              "heading": "Intended use and limits",
+              "text": "Use it to fine-tune a Nepali small model (200M–3B) for general multi-turn chat: turn-taking, following format/length/tone constraints, clarification and correction, friendly answers in Devanagari, Romanized and mixed forms, and reasoning-first answers for planning and maths.\n\nLimits, stated plainly:\n\n- **No human review has been done.** Every row is `template_authored_unreviewed`. A Nepali reviewer should audit at least 20% of rows — language naturalness, register agreement, and factual accuracy of the topic cores — before this is treated as a verified set, and before any citizen-facing deployment.\n- Health, finance and legal-adjacent rows give **general information only**, with a disclaimer in the assistant's first answer. They are not medical, financial or legal advice. Health rows are not diagnosis or treatment guidance; finance rows are not personal financial advice; government rows describe general procedure and direct the user to the official office. Expert review (clinician, agronomist, advocate, or the relevant office) is needed for the health, agriculture, finance and government topics before relying on them.\n- Agriculture advice is general only: no pesticide names or dosages are given, and serious pest problems are referred to a local agriculture technician.\n- The maths subset is programmatically verified, but it covers only six everyday problem types (money, sharing, area/perimeter, percentage, averages, travel time). It is not a maths curriculum set — that is R4.…"
+            },
+            "licensing": {
+              "heading": "Licence and citation",
+              "text": "Licence: **CC-BY-4.0**. Please cite as:\n\n```bibtex\n@dataset{nyayalm_chat_multiturn_2026,\n  author       = {Chhatramani},\n  title        = {NepaliChat-MultiTurn: 30,000 Multi-Turn Nepali Dialogues},\n  year         = {2026},\n  publisher    = {Hugging Face},\n  url          = {https://huggingface.co/datasets/chhatramani/nepali-chat-multiturn-30k}\n}\n```\n\nBuilt for the NyayaLM project (200M bilingual Nepali–English model built from scratch). Generator: deterministic, seed `20261211`."
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": "@dataset{nyayalm_chat_multiturn_2026,\n  author       = {Chhatramani},\n  title        = {NepaliChat-MultiTurn: 30,000 Multi-Turn Nepali Dialogues},\n  year         = {2026},\n  publisher    = {Hugging Face},\n  url          = {https://huggingface.co/datasets/chhatramani/nepali-chat-multiturn-30k}\n}"
+        }
+      }
+    },
+    "hf:chhatramani/romnep-everyday-15k": {
+      "card": {
+        "url": "https://huggingface.co/datasets/chhatramani/romnep-everyday-15k/raw/be16ba21ec72feb49b1681407d6196812a5123cd/README.md",
+        "fetched_at": "2026-12-11T19:38:38.160Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "be16ba21ec72feb49b1681407d6196812a5123cd",
+        "facts": {
+          "pretty_name": null,
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 11080,
+          "has_citation": true,
+          "sections": {
+            "uses": {
+              "heading": "Intended use and limits",
+              "text": "Use it to teach a Nepali small model (200M–3B) to understand Romanized prompts with spelling variation, to answer in Romanized and code-switched forms, and to transfer between Romanized and Devanagari via the paired rows. Pair it with NepaliChat-MultiTurn (`chhatramani/nepali-chat-multiturn-30k`) for general multi-turn ability and NepalSafe-SFT (`chhatramani/nepal-safe-sft`) for safety refusal.\n\nLimits, stated plainly:\n\n- **No human review has been done.** Every row is `template_authored_unreviewed`. A Nepali reviewer who actually types in Romanized should audit the spelling-variant groups — naturalness, whether a variant is a spelling people really use, and whether any variant changes meaning — before this is treated as a verified set. The research design calls for human-written variant lists and human review of variant groups; this build uses authored variant lists and still needs that review.\n- Variant generation is systematic: some variants read more templated than a real typed message (for example a `please` inserted mid-sentence). That is a known limit of the method.\n- Code-switching here follows a fixed English-term map. Real code-switching is freer; this set teaches the common term-level pattern, not the full range.\n- Health, finance and legal-adjacent rows give **general information only**, with a disclaimer in the answer. They are not medical, financial or legal advice. The OTP/KYC row teaches the safe behaviour (never share an OTP, contact the bank's official numb…"
+            },
+            "licensing": {
+              "heading": "Licence and citation",
+              "text": "Licence: **CC-BY-4.0**. Please cite as:\n\n```bibtex\n@dataset{romnep_everyday_2026,\n  author       = {Chhatramani},\n  title        = {RomNep-Everyday: 15,000 Natural Romanized and Code-Switched Nepali Instruction Rows},\n  year         = {2026},\n  publisher    = {Hugging Face},\n  url          = {https://huggingface.co/datasets/chhatramani/romnep-everyday-15k}\n}\n```\n\nBuilt for the NyayaLM project (200M bilingual Nepali–English model built from scratch). Generator: deterministic, seed `20261211`."
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": "@dataset{romnep_everyday_2026,\n  author       = {Chhatramani},\n  title        = {RomNep-Everyday: 15,000 Natural Romanized and Code-Switched Nepali Instruction Rows},\n  year         = {2026},\n  publisher    = {Hugging Face},\n  url          = {https://huggingface.co/datasets/chhatramani/romnep-everyday-15k}\n}"
+        }
+      }
+    },
+    "hf:chhatramani/nepali-corpus-200k": {
+      "card": {
+        "url": "https://huggingface.co/datasets/chhatramani/nepali-corpus-200k/raw/4a3ff724424d254409ddf11b6f32f79da2184f23/README.md",
+        "fetched_at": "2026-12-11T19:38:38.411Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "4a3ff724424d254409ddf11b6f32f79da2184f23",
+        "facts": {
+          "pretty_name": "Nepali Corpus 200K",
+          "source_datasets": [],
+          "annotations_creators": [
+            "machine-generated"
+          ],
+          "language_creators": [
+            "machine-generated"
+          ],
+          "multilinguality": [],
+          "license": "cc-by-sa-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 5089,
+          "has_citation": true,
+          "sections": {
+            "limitations": {
+              "heading": "Limitations",
+              "text": "- **No human/native-speaker/expert validation.** AI-generated and AI-reviewed only.\n- Template flavour and sentence recurrence are widespread at this scale; strict measured defect rate 53.4%, mostly coherence (see above).\n- Knowledge facts are qualitative/high-confidence by design but not each source-verified. Health/money/legal/government content is hedged everyday talk, not professional advice; procedures and fees change.\n- Register labels are generator-assigned; Devanagari ratio is near 1.00, so little Latin-script code-mixing is taught (see the companion Romanized corpus for that)."
+            },
+            "licensing": {
+              "heading": "Licence",
+              "text": "**CC BY-SA 4.0**"
+            },
+            "citation": {
+              "heading": "Citation",
+              "text": "```bibtex\n@misc{yadav2026nepali_corpus_200k,\n  author       = {Chhatramani Yadav},\n  title        = {Nepali Corpus 200K},\n  year         = {2026},\n  howpublished = {Hugging Face Datasets}\n}\n```"
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": "@misc{yadav2026nepali_corpus_200k,\n  author       = {Chhatramani Yadav},\n  title        = {Nepali Corpus 200K},\n  year         = {2026},\n  howpublished = {Hugging Face Datasets}\n}"
+        }
+      }
+    },
+    "hf:sandhyaaa777/nepali-spelling-correction": {
+      "card": {
+        "url": "https://huggingface.co/datasets/sandhyaaa777/nepali-spelling-correction/raw/6f63c42dab1289a7c937a4af222909d3dac5e954/README.md",
+        "fetched_at": "2026-12-11T19:38:38.719Z",
+        "extractor": "hf-dataset-card",
+        "status": 404,
+        "upstream_sha": "6f63c42dab1289a7c937a4af222909d3dac5e954",
+        "facts": {
+          "missing": true
+        },
+        "refs": {}
+      }
+    },
+    "hf:Dikshyar1226/devanagari-nrm-qa": {
+      "card": {
+        "url": "https://huggingface.co/datasets/Dikshyar1226/devanagari-nrm-qa/raw/77e40d0c66c2e5e428887a1660210df17edff483/README.md",
+        "fetched_at": "2026-12-11T19:38:38.961Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "77e40d0c66c2e5e428887a1660210df17edff483",
+        "facts": {
+          "pretty_name": "Devanagari NRM-QA",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-nc-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 1226,
+          "has_citation": false,
+          "sections": {},
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": null
+        }
+      }
+    },
+    "hf:chhatramani/nepalbench": {
+      "card": {
+        "url": "https://huggingface.co/datasets/chhatramani/nepalbench/raw/c1860d210cae920d20987429571d19428dc18343/README.md",
+        "fetched_at": "2026-12-11T19:38:39.214Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "c1860d210cae920d20987429571d19428dc18343",
+        "facts": {
+          "pretty_name": "NepalBench v1",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 62139,
+          "has_citation": true,
+          "sections": {
+            "collection": {
+              "heading": "Methodology — multi-agent curation",
+              "text": "Items were produced by a multi-agent pipeline in which **no agent both\ngenerated and approved the same item**, under the frozen specification\n`SPEC_v1.md` v1.0 + version note v1.0-pilot.1 (2026-12-11):\n\n1. **Specification.** One frozen spec covering all 11 families: item\n   templates, allowed grounding, difficulty rubric, distractor error\n   models, language-form rules, skeleton caps, decontamination rules, and\n   quotas. The spec was frozen before generation. Any later change needs a\n   version note, never a silent edit.\n2. **Generation.** Separate generator agents authored items per family and\n   form from the spec and grounding facts. Computable answers (maths, code\n   tests) were computed/executed by code, never hand-typed. Generators never\n   saw the private twin's items. All items were newly authored in Nepali\n   first; nothing was translated from MMLU, GSM8K, or any English\n   benchmark, and no textbook, exam paper, or statute text was reproduced.\n   Licence status of CDC/NEB/Lok Sewa/Law Commission texts is unverified;\n   items are syllabus/statute-aligned and newly authored, with\n   `source_pattern` citing the source document or pattern.\n3. **Verification.** Independent verifier agents ran automated gates in\n   three passes, with a round-3 independent re-verification on the final\n   15,918-row set before approval (see `audit/final_verification_report_v3.md`\n   in this repository): schema and field order, canary, ID uniqueness, MCQ\n   integrity (answer-key consistenc…"
+            },
+            "limitations": {
+              "heading": "Limitations — read before use",
+              "text": "The approver caveat wording below is carried unsoftened. Further limitations\nrecorded by the approver and verifier follow it and do not replace it.\n\n> **Approval and limits — read before use.** Author: Chhatramani Yadav.\n> Data curated using multi-agents. This dataset was approved by agent\n> review only. No human validation, no inter-annotator agreement, no\n> expert review, and no human or model baselines have been completed; no\n> row is human-validated. Keep the test split held out from training.\n> Civics and law items reflect the position before the 2082 BS amendments\n> and need an advocate re-check before publication or legal use; health\n> items are general information only, not medical advice, and need\n> clinician review before any health or farming decision. Superlative and\n> \"first\" fact claims, including historical year values, have had no human\n> fact check. Difficulty labels are approximate: L5 labels in knowledge\n> items in particular overstate demand, and 7 validation subjects span\n> fewer than 4 difficulty levels. Known limitations disclosed at approval:\n> 51 code debugging pairs in test share the same fault and tests and differ\n> only in the function name; 51 reading-comprehension question pairs appear\n> across splits with identical question text but different passages, choice\n> sets, and difficulties (in 43 of the 51 the core answer is identical);\n> long-context passages are assembled from a shared paragraph bank\n> (cross-split containment maximum 0.432) and 59…"
+            },
+            "uses": {
+              "heading": "Ethics and intended use",
+              "text": "Evaluation only. Do not train on the `test` split. Do not use scores for\nhigh-stakes decisions about people, hiring, admission, or deployment\nreadiness. Health items give general information only and are not medical\nadvice; health explanations carry a general-information-only disclaimer, and\nno health item gives a diagnosis, a treatment plan, a drug name or dose, or\na personal recommendation. The dataset contains no personal data, no real\nprivate names, no phone numbers, no account numbers, and no contact details.\nFictional names, procedures, and office names in items are fictional. If you\nfind an error, report it with the item id, the claimed error, and evidence,\nso a future version can correct it through the generator/verifier pipeline —\nnever by silent edit of a released split."
+            },
+            "licensing": {
+              "heading": "Licence",
+              "text": "Licence is confirmed for this release as follows. A licence matrix\n(data / code / twin / derivative) is published here, not a single\nlicence line for the whole repository.\n\n| Artefact | Licence | Notes |\n|---|---|---|\n| Data (originally authored items) | **CC BY 4.0** | Permissive, commercial-use-compatible, attribution-only. CC BY-NC-SA and CC BY-ND are avoided for headline data. |\n| Code (harness configs, scorer, normaliser) | **MIT** | Single licence fixed at release. |\n| Private twin | Gated, evaluation-only, all-rights-reserved | Never CC-licensed for training. Never released in v1. Not part of this release. |\n| SFT / derivative | Separate repo, contamination warning | Never the benchmark artefact. Licence per derivative; the warning is mandatory. |\n| Exam-sourced items | Licence per source, or excluded | No exam-sourced items are in this release. If an exam item's underlying rights do not permit CC BY, exclude it, re-author it as an original item citing the topic (not the item), or place it in a separately licensed, clearly marked sub-split excluded from the commercial-use headline. Never launder exam copyright into a CC BY claim. |\n\nAttribution on every artefact: author Chhatramani Yadav; curation described\nas multi-agent. No verbatim third-party text is included. All items are\nnewly authored for this benchmark and source-cited by provenance tag only."
+            },
+            "citation": {
+              "heading": "Citation",
+              "text": "```bibtex\n@dataset{yadav2026nepalbenchv1,\n  title     = {NepalBench v1: A General Nepali Language Benchmark},\n  author    = {Chhatramani Yadav},\n  year      = {2026},\n  publisher = {Hugging Face},\n  url       = {https://huggingface.co/datasets/chhatramani/nepalbench},\n  note      = {Data curated using multi-agents; human validation pending}\n}\n```\n\nRepository: https://huggingface.co/datasets/chhatramani/nepalbench"
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": "@dataset{yadav2026nepalbenchv1,\n  title     = {NepalBench v1: A General Nepali Language Benchmark},\n  author    = {Chhatramani Yadav},\n  year      = {2026},\n  publisher = {Hugging Face},\n  url       = {https://huggingface.co/datasets/chhatramani/nepalbench},\n  note      = {Data curated using multi-agents; human validation pending}\n}"
+        }
+      }
+    },
+    "hf:chhatramani/nepalbench-v1-pilot": {
+      "card": {
+        "url": "https://huggingface.co/datasets/chhatramani/nepalbench-v1-pilot/raw/24421a5f4b536c541be50a1da739f4e03f24cb8d/README.md",
+        "fetched_at": "2026-12-11T19:38:39.475Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "24421a5f4b536c541be50a1da739f4e03f24cb8d",
+        "facts": {
+          "pretty_name": "NepalBench v1 Pilot",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 47973,
+          "has_citation": true,
+          "sections": {
+            "collection": {
+              "heading": "Methodology — multi-agent curation",
+              "text": "Items were produced by a multi-agent pipeline in which **no agent both\ngenerated and approved the same item**, under the frozen specification\n`SPEC_v1.md` v1.0 (2026-12-11):\n\n1. **Specification.** One frozen spec covering all 11 families: item\n   templates, allowed grounding, difficulty rubric, distractor error\n   models, language-form rules, skeleton caps, decontamination rules, and\n   quotas. The spec was frozen before generation. Any later change needs a\n   version note, never a silent edit.\n2. **Generation.** Separate generator agents authored items per family and\n   form from the spec and grounding facts. Computable answers (maths, code\n   tests) were computed/executed by code, never hand-typed. Generators never\n   saw the private twin's items (no twin exists for the pilot). All items\n   were newly authored in Nepali first; nothing was translated from MMLU,\n   GSM8K, or any English benchmark, and no textbook, exam paper, or statute\n   text was reproduced. Licence status of CDC/NEB/Lok Sewa/Law Commission\n   texts is unverified; items are syllabus/statute-aligned and newly\n   authored, with `source_pattern` citing the source document or pattern.\n3. **Verification.** Independent verifier agents ran automated gates in\n   three passes: schema and field order, canary, ID uniqueness, MCQ\n   integrity (answer-key consistency, duplicate choices, exactly 4 choices),\n   boxed-answer extractability, independent re-solve of every maths item by\n   a second computation path (42/42, i…"
+            },
+            "limitations": {
+              "heading": "Limitations (read before using)",
+              "text": "- **No human validation yet.** Agent approval is not a substitute for\n  native-speaker review. No row is `human_validated`. Inter-annotator\n  agreement, human baselines, model baselines, and harness integration have\n  not happened. Expert review (legal/civic content, health content, and the\n  standing 2082 BS amendments caveat — 2082 BS amendments are not reflected\n  and an advocate re-check of curated section numbers is still needed) is\n  still outstanding. Factual items in particular need a human check before\n  scored use.\n- **2 discards.** Concept 00010 was removed entirely (2 rows:\n  `nepalbench-v1-pilot-00010-ne` and `nepalbench-v1-pilot-00010-en`).\n  Both rows carried an explanation/key contradiction: `answer_index` 0\n  (option A, Siddhi Narsingh Malla, Krishna Mandir in Patan) with the\n  explanation's Correct line stating \"the third option is correct\". The\n  factual claim itself is not disputed; the explanation contradicted the\n  row's own answer key, and hand-patching is forbidden, so the rows were\n  discarded. An ordinal-word scan over all 562 source rows found this as\n  the only mismatch. The concept had only these two forms (not a\n  parallel-triple concept), so no triple is broken. Refill requires\n  regeneration under the v1 build plan, not renumbering; no refill was\n  attempted. The 2 discarded rows must not be restored without\n  regeneration and re-verification.\n- **Long-context synthesis weakness (family-level design weakness, 11\n  concepts + 1 dev row).** In l…"
+            },
+            "uses": {
+              "heading": "Ethics and intended use",
+              "text": "Evaluation only. Do not train on the `test` split. Do not use pilot scores\nfor high-stakes decisions about people, hiring, admission, or deployment\nreadiness. Health and agriculture items give general information only and\nare not medical or agronomic advice; health explanations carry a\ngeneral-information-only disclaimer, and no health item gives a diagnosis, a\ntreatment plan, a drug name or dose, or a personal recommendation. The\ndataset contains no personal data, no real private names, no phone numbers,\nno account numbers, and no contact details. Fictional names, procedures, and\noffice names in items are fictional. If you find an error, report it with\nthe item id, the claimed error, and evidence, so a future version can\ncorrect it through the generator/verifier pipeline — never by silent edit of\na released split."
+            },
+            "licensing": {
+              "heading": "Licence",
+              "text": "Licence is confirmed for this release as follows. A licence matrix\n(data / code / twin / derivative) is published here, not a single\nlicence line for the whole repository.\n\n| Artefact | Licence | Notes |\n|---|---|---|\n| Data (originally authored items) | **CC BY 4.0** | Permissive, commercial-use-compatible, attribution-only. CC BY-NC-SA and CC BY-ND are avoided for headline data. |\n| Code (harness configs, scorer, normaliser) | **MIT** | Single licence fixed at release. |\n| Private twin | Gated, evaluation-only, all-rights-reserved | Never CC-licensed for training. Never released in v1. No twin exists for the pilot. |\n| SFT / derivative | Separate repo, contamination warning | Never the benchmark artefact. Licence per derivative; the warning is mandatory. |\n| Exam-sourced items | Licence per source, or excluded | No exam-sourced items are in the pilot. If an exam item's underlying rights do not permit CC BY, exclude it, re-author it as an original item citing the topic (not the item), or place it in a separately licensed, clearly marked sub-split excluded from the commercial-use headline. Never launder exam copyright into a CC BY claim. |\n\nAttribution on every artefact: author Chhatramani Yadav; curation described\nas multi-agent. No verbatim third-party text is included. All items are\nnewly authored for this benchmark and source-cited by provenance tag only."
+            },
+            "citation": {
+              "heading": "Citation",
+              "text": "```bibtex\n@dataset{yadav2026nepalbenchv1pilot,\n  title     = {NepalBench v1 Pilot: A General Nepali Language Benchmark},\n  author    = {Chhatramani Yadav},\n  year      = {2026},\n  publisher = {Hugging Face},\n  url       = {https://huggingface.co/datasets/chhatramani/nepalbench-v1-pilot},\n  note      = {Data curated using multi-agents; human validation pending}\n}\n```\n\nRepository: https://huggingface.co/datasets/chhatramani/nepalbench-v1-pilot"
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": "@dataset{yadav2026nepalbenchv1pilot,\n  title     = {NepalBench v1 Pilot: A General Nepali Language Benchmark},\n  author    = {Chhatramani Yadav},\n  year      = {2026},\n  publisher = {Hugging Face},\n  url       = {https://huggingface.co/datasets/chhatramani/nepalbench-v1-pilot},\n  note      = {Data curated using multi-agents; human validation pending}\n}"
+        }
+      }
+    },
+    "hf:CommonGlot/udhr_plus": {
+      "card": {
+        "url": "https://huggingface.co/datasets/CommonGlot/udhr_plus/raw/0e9c9b178df5a2a4e3769e115853fc8d8c61945e/README.md",
+        "fetched_at": "2026-12-11T19:38:40.567Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "0e9c9b178df5a2a4e3769e115853fc8d8c61945e",
+        "facts": {
+          "pretty_name": "UDHR+",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [
+            "multilingual"
+          ],
+          "license": "cc0-1.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 65710,
+          "has_citation": true,
+          "sections": {
+            "citation": {
+              "heading": "Citation",
+              "text": "```bibtex\n@misc{kargaran2026udhr_plus,\n  title        = {{UDHR+}: The Most Complete Parallel Text Collection of the Universal Declaration of Human Rights},\n  author       = {Kargaran, Amir Hossein},\n  year         = {2026},\n  howpublished = {\\url{https://github.com/CommonGlot/udhr}}\n}\n```"
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [
+            "CommonGlot/udhr"
+          ],
+          "zenodo": [],
+          "bibtex": "@misc{kargaran2026udhr_plus,\n  title        = {{UDHR+}: The Most Complete Parallel Text Collection of the Universal Declaration of Human Rights},\n  author       = {Kargaran, Amir Hossein},\n  year         = {2026},\n  howpublished = {\\url{https://github.com/CommonGlot/udhr}}\n}"
+        }
       }
     }
   }
