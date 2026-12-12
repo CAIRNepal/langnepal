@@ -2,11 +2,11 @@
   "_provenance": {
     "description": "Facts extracted from record URLs and Hugging Face dataset cards. Each entry records the exact URL fetched (cards pinned to the upstream commit sha), HTTP status, time, and extractor.",
     "generated_by": "langnepal.enrich",
-    "updated_at": "2026-12-11T19:38:45.474Z",
+    "updated_at": "2026-12-12T18:17:51.486Z",
     "workflow": "Sync Hugging Face",
-    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48860087093",
+    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49008890092",
     "actor": "tekrajchhetri",
-    "code_version": "74c619b2d98a9ef7bdf847a435913bd100e46b49"
+    "code_version": "08a4135052503a591cdeb4cf9af557ea5ebdb48b"
   },
   "records": {
     "hf:syraxzzz/maithili_data": {
@@ -700,11 +700,11 @@
     },
     "hf:thegauravgiri/nepali-news-dataset": {
       "card": {
-        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/97934c51369b9df4e18a2c7248e06ac587819f36/README.md",
-        "fetched_at": "2026-12-11T19:38:34.966Z",
+        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/67f8b6a85b9a5850f1fe1c4af33836eb9b9308ae/README.md",
+        "fetched_at": "2026-12-12T18:17:48.375Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "97934c51369b9df4e18a2c7248e06ac587819f36",
+        "upstream_sha": "67f8b6a85b9a5850f1fe1c4af33836eb9b9308ae",
         "facts": {
           "pretty_name": "Nepali News Dataset & Corpus",
           "source_datasets": [
@@ -37480,30 +37480,30 @@
     },
     "hf:NoeFlandre/GeoReSeT-Corpus": {
       "card": {
-        "url": "https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/raw/ee3cd05fb2df9a85640b680fddd913c0e0b290fa/README.md",
-        "fetched_at": "2026-12-11T19:38:39.734Z",
+        "url": "https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/raw/cd890ea6149130dc77725e20a1942fb812cbd625/README.md",
+        "fetched_at": "2026-12-12T18:17:49.635Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "ee3cd05fb2df9a85640b680fddd913c0e0b290fa",
+        "upstream_sha": "cd890ea6149130dc77725e20a1942fb812cbd625",
         "facts": {
-          "pretty_name": "\"GeoReSeT Corpus\"",
+          "pretty_name": "GeoReSeT Corpus",
           "source_datasets": [],
           "annotations_creators": [],
           "language_creators": [],
           "multilinguality": [],
-          "license": "[\"odbl\", \"cc-by-sa-4.0\", \"other\", \"cc0-1.0\", \"cc-by-2.0\", \"cc-by-4.0\"]",
+          "license": "- odbl",
           "license_name": null,
           "license_link": null,
-          "card_length": 39920,
+          "card_length": 41264,
           "has_citation": true,
           "sections": {
             "collection": {
               "heading": "Methodology",
-              "text": "1. **Polygons.** Closed ways and multipolygon relations from the 386 regional [Geofabrik](https://download.geofabrik.de) extracts of OpenStreetMap, assembled with [osmium](https://osmcode.org/libosmium/). The extracts are kept on the Hub as [`osm-geofabrik-raw-pbf-extracts`](https://huggingface.co/datasets/NoeFlandre/osm-geofabrik-raw-pbf-extracts/tree/9424ac4df21cc9c14566d1f0ab3a92d17699cf33) (revision `9424ac4`): [`sources/extracts.csv`](https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/blob/main/sources/extracts.csv) gives, for each source and extract, the input file and its SHA-256, how the source's own record ties to it, and the polygon file the source wrote, with its SHA-256 and rows.\n2. **Text.** Three kinds of text attached to a polygon:\n   * websites in `website` / `contact:website` tags, fetched and extracted with [Trafilatura](https://trafilatura.readthedocs.io): [`sources/website/`](https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/tree/main/sources/website) ([code](https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/tree/main/provenance/code));\n   * `description` and `description:*` tags: [`sources/description/`](https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/tree/main/sources/description) ([code](https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/tree/main/provenance/code));\n   * Wikipedia and Wikivoyage articles reached through the `wikidata` tag: [`sources/wiki/`](https://huggingface.co/datasets/NoeFlandre/GeoReSeT…"
+              "text": "1. **Polygons.** Closed ways and multipolygon relations from the 386 regional [Geofabrik](https://download.geofabrik.de) extracts of OpenStreetMap, assembled with [osmium](https://osmcode.org/libosmium/). The extracts are kept on the Hub as [`osm-geofabrik-raw-pbf-extracts`](https://huggingface.co/datasets/NoeFlandre/osm-geofabrik-raw-pbf-extracts/tree/9424ac4df21cc9c14566d1f0ab3a92d17699cf33) (revision `9424ac4`). Since v5.0 the polygons, their places and the links to their text are taken from the extracts themselves by [`georeset extract` and `georeset rebuild`](https://github.com/NoeFlandre/GeoReSeT/tree/main/packages/corpus): one `osmium export` per extract applies the three sources' selection rules, and every polygon's centroid and area come from one rule, an equal-area plane centred on its bounding box. [`provenance/sources/extracts.csv`](https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/blob/main/provenance/sources/extracts.csv) records, for each source and extract, the input file the upstream read and its SHA-256. One exception: 79 website pages (2,399 sentences) keep the 81 polygons they had in v4.0.2, mostly multipolygon relations that the website rule, which keeps closed ways only, does not select; [`provenance/v5/rebuild.json`](https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/blob/main/provenance/v5/rebuild.json) lists them under `carried`, and [#307](https://github.com/NoeFlandre/GeoReSeT/issues/307) tracks taking them from the extracts too.\n2…"
             },
             "licensing": {
               "heading": "License",
-              "text": "* OpenStreetMap data (`osm_description` text, polygons, names, tags): [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), © OpenStreetMap contributors.\n* Wikipedia and Wikivoyage text: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); `url` points to the exact revision for attribution.\n* Website text (`license = other`): © the respective site owners, included for research. To have content removed, open a discussion on this repository.\n* `text_en` of a `nllb` row is a machine translation of `text` and keeps `text`'s license. NLLB-200's weights are CC-BY-NC 4.0; the translations were produced for research.\n* EUNIS labels (`polygons/eunis`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), derived from the [EUNIS habitat maps](https://zenodo.org/records/16985100) of Si-moussi et al. (2025).\n* WorldCover labels (`polygons/worldcover`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), © ESA WorldCover project 2021, contains modified Copernicus Sentinel data (2021) processed by the ESA WorldCover consortium.\n* Wikidata facts (`sources/wiki/`): [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The rest of `sources/` keeps the terms above: OpenStreetMap data ODbL, Wikipedia and Wikivoyage text CC BY-SA 4.0, website text the rights of each site.\n* `benchmarks/relevance/` holds corpus sentences, under the terms above. `benchmarks/translation/` adds benchmark text under its own licences, FLORES+ ([CC BY-SA 4.0](https://creativecom…"
+              "text": "* OpenStreetMap data (`osm_description` text, polygons, names, tags): [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), © OpenStreetMap contributors.\n* Wikipedia and Wikivoyage text: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); `url` points to the exact revision for attribution.\n* Website text (`license = other`): © the respective site owners, included for research. To have content removed, open a discussion on this repository.\n* `text_en` of a `nllb` row is a machine translation of `text` and keeps `text`'s license. NLLB-200's weights are CC-BY-NC 4.0; the translations were produced for research.\n* EUNIS labels (`polygons/eunis`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), derived from the [EUNIS habitat maps](https://zenodo.org/records/16985100) of Si-moussi et al. (2025).\n* WorldCover labels (`polygons/worldcover`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), © ESA WorldCover project 2021, contains modified Copernicus Sentinel data (2021) processed by the ESA WorldCover consortium.\n* Wikidata facts (`texts/wikidata/`): [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The rest of `texts/` keeps the terms above: OpenStreetMap data ODbL, Wikipedia and Wikivoyage text CC BY-SA 4.0, website text the rights of each site.\n* `benchmarks/relevance/` holds corpus sentences, under the terms above. `benchmarks/translation/` adds benchmark text under its own licences, FLORES+ ([CC BY-SA 4.0](https://creativecom…"
             },
             "citation": {
               "heading": "Citation",
@@ -40621,11 +40621,11 @@
     },
     "hf:cis-lmu/udhr-lid": {
       "card": {
-        "url": "https://huggingface.co/datasets/cis-lmu/udhr-lid/raw/eab11b4011c48b4efe890b0e5880609eca5e910d/README.md",
-        "fetched_at": "2026-12-11T19:38:40.833Z",
+        "url": "https://huggingface.co/datasets/cis-lmu/udhr-lid/raw/797b5d6fb28b5139fb3579cd2b90d5ae67b46b21/README.md",
+        "fetched_at": "2026-12-12T18:17:49.997Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "eab11b4011c48b4efe890b0e5880609eca5e910d",
+        "upstream_sha": "797b5d6fb28b5139fb3579cd2b90d5ae67b46b21",
         "facts": {
           "pretty_name": "UDHR-LID",
           "source_datasets": [],
@@ -40637,7 +40637,7 @@
           "license": "cc0-1.0",
           "license_name": null,
           "license_link": null,
-          "card_length": 8256,
+          "card_length": 9689,
           "has_citation": true,
           "sections": {
             "licensing": {
@@ -56922,11 +56922,11 @@
     },
     "hf:CommonGlot/udhr_plus": {
       "card": {
-        "url": "https://huggingface.co/datasets/CommonGlot/udhr_plus/raw/0e9c9b178df5a2a4e3769e115853fc8d8c61945e/README.md",
-        "fetched_at": "2026-12-11T19:38:40.567Z",
+        "url": "https://huggingface.co/datasets/CommonGlot/udhr_plus/raw/74dd351716c733c8dfd344a078ab6f15477b76e7/README.md",
+        "fetched_at": "2026-12-12T18:17:49.816Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "0e9c9b178df5a2a4e3769e115853fc8d8c61945e",
+        "upstream_sha": "74dd351716c733c8dfd344a078ab6f15477b76e7",
         "facts": {
           "pretty_name": "UDHR+",
           "source_datasets": [],
@@ -56938,7 +56938,7 @@
           "license": "cc0-1.0",
           "license_name": null,
           "license_link": null,
-          "card_length": 65710,
+          "card_length": 66317,
           "has_citation": true,
           "sections": {
             "citation": {
@@ -56957,6 +56957,240 @@
           ],
           "zenodo": [],
           "bibtex": "@misc{kargaran2026udhr_plus,\n  title        = {{UDHR+}: The Most Complete Parallel Text Collection of the Universal Declaration of Human Rights},\n  author       = {Kargaran, Amir Hossein},\n  year         = {2026},\n  howpublished = {\\url{https://github.com/CommonGlot/udhr}}\n}"
+        }
+      }
+    },
+    "hf:chhatramani/nepal-bench": {
+      "card": {
+        "url": "https://huggingface.co/datasets/chhatramani/nepal-bench/raw/8db2a7fc8c7266a18bc3124a6e8367c1417818b2/README.md",
+        "fetched_at": "2026-12-12T18:17:48.546Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "8db2a7fc8c7266a18bc3124a6e8367c1417818b2",
+        "facts": {
+          "pretty_name": "NepalBench",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 11494,
+          "has_citation": true,
+          "sections": {
+            "limitations": {
+              "heading": "Limitations",
+              "text": "| Area | Limitation |\n|---|---|\n| Human review | No human validation, inter-annotator agreement, expert review, or human baselines. No row is human-validated. |\n| Held-out test | The test split must not be used for training. |\n| Civics and law | Content reflects the position before the 2082 BS amendments; advocate re-check is needed before publication or use in formal proceedings. |\n| Review scope | Review was carried out by reviewer agents only, under a unanimous-correctness keep rule with adjudication. Review scores are agent judgements, not human judgements. |\n| Difficulty | Difficulty labels are approximate and were not calibrated against human or model performance. |\n| Overlap checks | Overlap checks were run against public evaluation sets and training corpora; no overlapping items were retained. Past-paper and embedding-based overlap checks were not run. |\n| Templated wording | Explanations and distractors are substantially templated; wording repeats across items with different content. |\n| Health | Health items are general information only, not medical advice; clinician review is needed before health decisions. 50 of 322 health rows lack disclaimer phrasing under the scan's phrase list (knowledge 10 of 121, truthfulness 40 of 201). |\n| Factual claims | Superlative and \"first\" claims, including historical years, had no human fact check. |\n| Validation shortfall | Long-context validation holds 49 of 50 concepts. |"
+            },
+            "licensing": {
+              "heading": "Licence",
+              "text": "Data: CC BY 4.0. Code: MIT."
+            },
+            "citation": {
+              "heading": "Citation",
+              "text": "```bibtex\n@dataset{yadav2026nepalbench,\n  title = {NepalBench},\n  author = {Chhatramani Yadav},\n  year = {2026},\n  publisher = {Hugging Face},\n  url = {https://huggingface.co/datasets/chhatramani/nepal-bench},\n  note = {Data curated using multi-agents; human validation pending}\n}\n```"
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": "@dataset{yadav2026nepalbench,\n  title = {NepalBench},\n  author = {Chhatramani Yadav},\n  year = {2026},\n  publisher = {Hugging Face},\n  url = {https://huggingface.co/datasets/chhatramani/nepal-bench},\n  note = {Data curated using multi-agents; human validation pending}\n}"
+        }
+      }
+    },
+    "hf:Aarnov-05/nepali-civic-qa": {
+      "card": {
+        "url": "https://huggingface.co/datasets/Aarnov-05/nepali-civic-qa/raw/32881d8f57bd6a78f2cb54fd89a8b2d99fba2533/README.md",
+        "fetched_at": "2026-12-12T18:17:48.719Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "32881d8f57bd6a78f2cb54fd89a8b2d99fba2533",
+        "facts": {
+          "pretty_name": "Nepali Civic Services Multi-Script QA & Discourse Corpus",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-nc-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 4667,
+          "has_citation": true,
+          "sections": {
+            "personal_info": {
+              "heading": "Privacy and anonymization",
+              "text": "The raw corpus is anonymized. Personal names and channel identifiers were removed. Recognized sensitive values are replaced with the following markers:\n\n- `[PHONE_REDACTED]`\n- `[ID_REDACTED]`\n- `[NUMBER_REDACTED]`\n- `[EMAIL_REDACTED]`\n\nPlease treat the corpus as public-discussion data and avoid attempting to re-identify individuals."
+            },
+            "licensing": {
+              "heading": "License",
+              "text": "This dataset is released under **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**. See the [license](https://creativecommons.org/licenses/by-nc/4.0/) for the terms."
+            },
+            "citation": {
+              "heading": "Citation",
+              "text": "```bibtex\n@misc{adhikari2026nepalicivicqa,\n  title={Nepali Civic Services Multi-Script QA & Discourse Corpus},\n  author={Adhikari, Aarnov},\n  year={2026},\n  note={Human-verified multi-script benchmark for Citizenship, Driving Licence, and Social Security Allowance QA}\n}\n```"
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": "@misc{adhikari2026nepalicivicqa,\n  title={Nepali Civic Services Multi-Script QA & Discourse Corpus},\n  author={Adhikari, Aarnov},\n  year={2026},\n  note={Human-verified multi-script benchmark for Citizenship, Driving Licence, and Social Security Allowance QA}\n}"
+        }
+      }
+    },
+    "hf:biranlimbu/limbu": {
+      "card": {
+        "url": "https://huggingface.co/datasets/biranlimbu/limbu/raw/0b8a2896c4b4d863590971892617d6dce450a4ed/README.md",
+        "fetched_at": "2026-12-12T18:17:48.940Z",
+        "extractor": "hf-dataset-card",
+        "status": 404,
+        "upstream_sha": "0b8a2896c4b4d863590971892617d6dce450a4ed",
+        "facts": {
+          "missing": true
+        },
+        "refs": {}
+      }
+    },
+    "hf:chhatramani/nepal-bench-v1": {
+      "card": {
+        "url": "https://huggingface.co/datasets/chhatramani/nepal-bench-v1/raw/0a23a3025c2ac9aeff1c8ece5830e94b8b1d8d48/README.md",
+        "fetched_at": "2026-12-12T18:17:49.118Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "0a23a3025c2ac9aeff1c8ece5830e94b8b1d8d48",
+        "facts": {
+          "pretty_name": "NepalBench v1",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 12199,
+          "has_citation": true,
+          "sections": {
+            "limitations": {
+              "heading": "Limitations",
+              "text": "| Area | Limitation |\n|---|---|\n| Human review | No human validation, inter-annotator agreement, expert review, or human baselines. No row is human-validated. |\n| Held-out test | The test split must not be used for training. |\n| Civics and law | Content reflects the position before the 2082 BS amendments; advocate re-check is needed before publication or legal use. |\n| Health | Health items are general information only, not medical advice; clinician review is needed before health or farming decisions. |\n| Factual claims | Superlative and \"first\" claims, including historical years, had no human fact check. |\n| Code | 51 code debugging pairs share fault and tests, differing only in function name. |\n| Reading comprehension | 51 question pairs appear across splits with identical question text; the core answer is identical in 43. |\n| Long context | Passages are assembled from a shared paragraph bank; cross-split containment maximum 0.432. |\n| Placeholders | 118 language rows contain the literal `{name}` placeholder in options; keys are unaffected. |\n| Repetition | Explanations and distractors are substantially templated; 31 knowledge near-duplicate pairs. |\n| Difficulty | Difficulty labels are approximate; knowledge level-5 labels overstate demand, and 7 validation subjects span fewer than 4 levels. |\n| Decontamination | Past-paper and embedding decontamination were not run. |\n| Review scope | Approval rested on verification gates plus sampled review, not row-by-row certification…"
+            },
+            "citation": {
+              "heading": "Citation",
+              "text": "```bibtex\n@dataset{yadav2026nepalbenchv1,\n  title     = {NepalBench v1: A General Nepali Language Benchmark},\n  author    = {Chhatramani Yadav},\n  year      = {2026},\n  publisher = {Hugging Face},\n  url       = {https://huggingface.co/datasets/chhatramani/nepalbench},\n  note      = {Data curated using multi-agents; human validation pending}\n}\n```\n\nLicence: data CC BY 4.0; code (harness configurations, scorer, normaliser) MIT."
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": "@dataset{yadav2026nepalbenchv1,\n  title     = {NepalBench v1: A General Nepali Language Benchmark},\n  author    = {Chhatramani Yadav},\n  year      = {2026},\n  publisher = {Hugging Face},\n  url       = {https://huggingface.co/datasets/chhatramani/nepalbench},\n  note      = {Data curated using multi-agents; human validation pending}\n}"
+        }
+      }
+    },
+    "hf:brograrnmer/nepali-fineweb2-pretraining-90k": {
+      "card": {
+        "url": "https://huggingface.co/datasets/brograrnmer/nepali-fineweb2-pretraining-90k/raw/98c80bdd19490973da8fb82b6a31409a8e355ef3/README.md",
+        "fetched_at": "2026-12-12T18:17:49.292Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "98c80bdd19490973da8fb82b6a31409a8e355ef3",
+        "facts": {
+          "pretty_name": "Nepali FineWeb2 Pretraining Corpus (90K)",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "odc-by",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 2761,
+          "has_citation": true,
+          "sections": {},
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": null
+        }
+      }
+    },
+    "hf:nassimjp/pashto-nepali-sft-4ways": {
+      "card": {
+        "url": "https://huggingface.co/datasets/nassimjp/pashto-nepali-sft-4ways/raw/a5471134e05034b09afb182f820e536215087d30/README.md",
+        "fetched_at": "2026-12-12T18:17:49.467Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "a5471134e05034b09afb182f820e536215087d30",
+        "facts": {
+          "pretty_name": null,
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 4146,
+          "has_citation": true,
+          "sections": {},
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": null
+        }
+      }
+    },
+    "hf:kundeshwar20/plain-bpe-tokenizer-data": {
+      "card": {
+        "url": "https://huggingface.co/datasets/kundeshwar20/plain-bpe-tokenizer-data/raw/ba424627138d391cdb015fc40ccee74f2278aac4/README.md",
+        "fetched_at": "2026-12-12T18:17:50.179Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "ba424627138d391cdb015fc40ccee74f2278aac4",
+        "facts": {
+          "pretty_name": null,
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "other",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 687,
+          "has_citation": false,
+          "sections": {},
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": null
         }
       }
     }
