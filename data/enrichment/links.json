@@ -2,11 +2,11 @@
   "_provenance": {
     "description": "Facts extracted from record URLs and Hugging Face dataset cards. Each entry records the exact URL fetched (cards pinned to the upstream commit sha), HTTP status, time, and extractor.",
     "generated_by": "langnepal.enrich",
-    "updated_at": "2026-12-12T18:17:51.486Z",
+    "updated_at": "2026-12-13T17:48:21.297Z",
     "workflow": "Sync Hugging Face",
-    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49008890092",
+    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49142602529",
     "actor": "tekrajchhetri",
-    "code_version": "08a4135052503a591cdeb4cf9af557ea5ebdb48b"
+    "code_version": "4fcd006b27e916b01d21ec28d99a9c58bc89d768"
   },
   "records": {
     "hf:syraxzzz/maithili_data": {
@@ -700,11 +700,11 @@
     },
     "hf:thegauravgiri/nepali-news-dataset": {
       "card": {
-        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/67f8b6a85b9a5850f1fe1c4af33836eb9b9308ae/README.md",
-        "fetched_at": "2026-12-12T18:17:48.375Z",
+        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/8aa3ba0992c19685b87770db0cb0df395e89f315/README.md",
+        "fetched_at": "2026-12-13T17:48:17.623Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "67f8b6a85b9a5850f1fe1c4af33836eb9b9308ae",
+        "upstream_sha": "8aa3ba0992c19685b87770db0cb0df395e89f315",
         "facts": {
           "pretty_name": "Nepali News Dataset & Corpus",
           "source_datasets": [
@@ -30500,11 +30500,11 @@
     },
     "hf:QCRI/MMCQA-SemEval27": {
       "card": {
-        "url": "https://huggingface.co/datasets/QCRI/MMCQA-SemEval27/raw/41c0b5b285778c1bbefceb14bacae683fcacfe9b/README.md",
-        "fetched_at": "2026-11-27T06:24:55.488Z",
+        "url": "https://huggingface.co/datasets/QCRI/MMCQA-SemEval27/raw/d40756dc4a559f88cd522c49a100bf33da41f68f/README.md",
+        "fetched_at": "2026-12-13T17:48:19.414Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "41c0b5b285778c1bbefceb14bacae683fcacfe9b",
+        "upstream_sha": "d40756dc4a559f88cd522c49a100bf33da41f68f",
         "facts": {
           "pretty_name": "MMCultureQA-SemEval27",
           "source_datasets": [],
@@ -30514,7 +30514,7 @@
           "license": "cc-by-nc-4.0",
           "license_name": null,
           "license_link": null,
-          "card_length": 19345,
+          "card_length": 20006,
           "has_citation": true,
           "sections": {
             "licensing": {
@@ -41746,11 +41746,11 @@
     },
     "hf:legexbenchmark/goldensets": {
       "card": {
-        "url": "https://huggingface.co/datasets/legexbenchmark/goldensets/raw/8a0e6623e0954481976d6a30ffe46a1c9230f395/README.md",
-        "fetched_at": "2026-11-27T06:19:35.422Z",
+        "url": "https://huggingface.co/datasets/legexbenchmark/goldensets/raw/4489a12de36167d58cd355233094caa40cf07beb/README.md",
+        "fetched_at": "2026-12-13T17:48:19.692Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "8a0e6623e0954481976d6a30ffe46a1c9230f395",
+        "upstream_sha": "4489a12de36167d58cd355233094caa40cf07beb",
         "facts": {
           "pretty_name": "\"LEGEX Goldensets: Expert-Coded Review-Table Annotations\"",
           "source_datasets": [],
@@ -41760,16 +41760,16 @@
           "license": "mit",
           "license_name": null,
           "license_link": null,
-          "card_length": 15843,
+          "card_length": 18086,
           "has_citation": true,
           "sections": {
             "annotation": {
               "heading": "LEGEX Goldensets: Expert-Coded Review-Table Annotations",
-              "text": "This repository contains the expert-coded gold annotations for the LEGEX\nbenchmark of civil-judgment review-table extraction. 1,548 judgments across\n19 jurisdictions have been annotated by hand against a shared 14-field schema\ncovering monetary outcomes, cost allocation, party structure, and industry\nclassification. Including independent secondary re-annotations, the release\nholds 1,974 annotation rows."
+              "text": "This repository contains the expert-coded gold annotations for the LEGEX\nbenchmark of civil-judgment review-table extraction\n([paper](https://proceedings.mlr.press/v356/konig26a.html)). 1,542 judgments across\n19 jurisdictions have been annotated by hand against a shared schema of ten\nscored fields plus one free-text field, covering monetary outcomes, cost\nallocation, party structure, and industry\nclassification. Including independent secondary re-annotations, the release\nholds 1,974 annotation rows."
             },
             "collection": {
               "heading": "Data sources, judgment counts and annotation rows",
-              "text": "`# judgments` counts unique expert-coded cases, `# rows` additionally counts\nindependent secondary re-annotations of the same cases.\n\n| Jurisdiction | Data source | Time span | # judgments | # rows | Annotators |\n|-----|-----|-----|-----|-----|-----|\n| Armenia | [cassationcourt.am](https://www.cassationcourt.am) | 2024 – 2026 | 58 | 58 | 1 |\n| Australia | [HF isaacus/high-court-of-australia-cases](https://huggingface.co/datasets/isaacus/high-court-of-australia-cases) | 2015 – 2025 | 30 | 30 | 1 |\n| Belgium | [juportal.be](https://juportal.be) | 2015 – 2025 | 55 | 55 | 1 |\n| Brazil | [scon.stj.jus.br](https://scon.stj.jus.br) | 2002 – 2026 | 130 | 179 | 3 |\n| France | [Judilibre (PISTE) API](https://api.piste.gouv.fr/cassation/judilibre) | 2015 – 2025 | 30 | 30 | 1 |\n| Georgia | [supremecourt.ge](https://www.supremecourt.ge) | 2026 only | 112 | 161 | 3 |\n| Germany | [HF openlegaldata/court-decisions-germany](https://huggingface.co/datasets/openlegaldata/court-decisions-germany) | 2015 – 2022 | 130 | 180 | 3 |\n| Hong Kong | [legalref.judiciary.hk](https://legalref.judiciary.hk) | 2015 – 2026 | 10 | 10 | 1 |\n| India | [AWS Open Data Indian Supreme Court](https://registry.opendata.aws/indian-supreme-court-judgments) | 2017 – 2023 | 24 | 24 | 1 |\n| Nepal | [nkp.gov.np](https://nkp.gov.np) | 2021 – 2025 | 130 | 130 | 1 |\n| New Zealand | [justice.govt.nz JDO API](https://www.justice.govt.nz/jdo-search-api) | 2015 – 2025 | 29 | 29 | 1 |\n| Philippines | [elibrary.judiciary.gov.ph](ht…"
+              "text": "`# judgments` counts unique expert-coded cases, `# rows` additionally counts\nindependent secondary re-annotations of the same cases and six rows without\na legal subject (France 5, Spain 1).\n\n| Jurisdiction | Data source | Time span | # judgments | # rows | Annotators |\n|-----|-----|-----|-----|-----|-----|\n| Armenia | [cassationcourt.am](https://www.cassationcourt.am) | 2024 – 2026 | 58 | 58 | 1 |\n| Australia | [HF isaacus/high-court-of-australia-cases](https://huggingface.co/datasets/isaacus/high-court-of-australia-cases) | 2015 – 2025 | 30 | 30 | 1 |\n| Belgium | [juportal.be](https://juportal.be) | 2015 – 2025 | 55 | 55 | 1 |\n| Brazil | [scon.stj.jus.br](https://scon.stj.jus.br) | 2002 – 2026 | 130 | 179 | 3 |\n| France | [Judilibre (PISTE) API](https://api.piste.gouv.fr/cassation/judilibre) | 2015 – 2025 | 25 | 30 | 1 |\n| Georgia | [supremecourt.ge](https://www.supremecourt.ge) | 2026 only | 112 | 161 | 3 |\n| Germany | [HF openlegaldata/court-decisions-germany](https://huggingface.co/datasets/openlegaldata/court-decisions-germany) | 2015 – 2022 | 130 | 180 | 3 |\n| Hong Kong | [legalref.judiciary.hk](https://legalref.judiciary.hk) | 2015 – 2026 | 10 | 10 | 1 |\n| India | [AWS Open Data Indian Supreme Court](https://registry.opendata.aws/indian-supreme-court-judgments) | 2017 – 2023 | 24 | 24 | 1 |\n| Nepal | [nkp.gov.np](https://nkp.gov.np) | 2021 – 2025 | 130 | 130 | 1 |\n| New Zealand | [justice.govt.nz JDO API](https://www.justice.govt.nz/jdo-search-api) | 2015 – 2025 | 29 …"
             },
             "limitations": {
               "heading": "Limitations",
@@ -41777,9 +41777,10 @@
             },
             "citation": {
               "heading": "Citation",
-              "text": "Anonymous submission to the ICML 2026 AI for Law workshop. Citation block\nwill be added after the camera-ready release."
+              "text": "```bibtex\n@InProceedings{pmlr-v356-konig26a,\n  title = \t {{LEGEX}: An Eight-Jurisdiction Benchmark for Legal Review-Table Extraction},\n  author =       {K\\\"{o}nig, Adrian and Tscheraghsepehr, Daniel and Pawlowsky, Philip and Holicki, Arne and Hauser, Maximilian Louis and Xavier, Thiago and Zemp, Raphael and Hess, Aram Antoine and Wenger, Luc and Chen, Li-Cheng and Berkowitsch, Benjamin and Marjanidze, Vakhtang and Jhanwar, Shruti and Garcia Moran, Nerea and Nuener, Enzo and Begeyn, Jelle and Mitrakovic, Andjelija and Vermeulen, Antoine and Danai, Sapana and Catalan, Caleb and Wixinger, Roman},\n  booktitle = \t {Proceedings of the AI for Law Workshop at ICML 2026},\n  pages = \t {242--257},\n  year = \t {2026},\n  editor = \t {Fan, Yu and Nyarko, Julian and Tian, Yang and Ash, Elliott and Chen, Benjamin and Fehr, Fabio J. and Feng, Yansong and Tamò-Larrieux, Aurelia},\n  volume = \t {356},\n  series = \t {Proceedings of Machine Learning Research},\n  month = \t {10 Jul},\n  publisher =    {PMLR},\n  pdf = \t {https://raw.githubusercontent.com/mlresearch/v356/main/assets/konig26a/konig26a.pdf},\n  url = \t {https://proceedings.mlr.press/v356/konig26a.html},\n  abstract = \t {Legal review-table systems convert documents into structured records, but their extraction quality is difficult to assess without expert-labeled test data. We introduce LEGEX, an expert-coded benchmark for information extraction from civil judgments. Eight core jurisdictions contribute at least 100 annotated judgments each, t…"
             }
-          }
+          },
+          "hours": null
         },
         "refs": {
           "arxiv": [],
@@ -41787,7 +41788,7 @@
           "acl": [],
           "github": [],
           "zenodo": [],
-          "bibtex": null
+          "bibtex": "@InProceedings{pmlr-v356-konig26a,\n  title = \t {{LEGEX}: An Eight-Jurisdiction Benchmark for Legal Review-Table Extraction},\n  author =       {K\\\"{o}nig, Adrian and Tscheraghsepehr, Daniel and Pawlowsky, Philip and Holicki, Arne and Hauser, Maximilian Louis and Xavier, Thiago and Zemp, Raphael and Hess, Aram Antoine and Wenger, Luc and Chen, Li-Cheng and Berkowitsch, Benjamin and Marjanidze, Vakhtang and Jhanwar, Shruti and Garcia Moran, Nerea and Nuener, Enzo and Begeyn, Jelle and Mitrakovic, Andjelija and Vermeulen, Antoine and Danai, Sapana and Catalan, Caleb and Wixinger, Roman},\n  booktitle = \t {Proceedings of the AI for Law Workshop at ICML 2026},\n  pages = \t {242--257},\n  year = \t {2026},\n  editor = \t {Fan, Yu and Nyarko, Julian and Tian, Yang and Ash, Elliott and Chen, Benjamin and Fehr, Fabio J. and Feng, Yansong and Tamò-Larrieux, Aurelia},\n  volume = \t {356},\n  series = \t {Proceedings of Machine Learning Research},\n  month = \t {10 Jul},\n  publisher =    {PMLR},\n  pdf = \t {https://raw.githubusercontent.com/mlresearch/v356/main/assets/konig26a/konig26a.pdf},\n  url = \t {https://proceedings.mlr.press/v356/konig26a.html},\n  abstract = \t {Legal review-table systems convert documents into structured records, but their extraction quality is difficult to assess without expert-labeled test data. We introduce LEGEX, an expert-coded benchmark for information extraction from civil judgments. Eight core jurisdictions contribute at least 100 annotated judgments each, together with independently reannotated subsets. The release includes 1,542 judgments and a shared schema with ten scored structured fields plus one free-text metadata field. To establish baselines, we evaluate Harvey Review Tables, Legora Tabular Review, and two schema-constrained LLM pipelines using recall, precision, F1, and false-fill rate. The systems recover at most two-thirds of expert-filled values, while false-fill rates range from 8.7% to 41.8%. Inter-annotator agreement varies substantially by field, showing that the benchmark also captures meaningful label uncertainty. LEGEX contributes expert labels, coding rules, and a reproducible evaluation harness for measuring and optimizing future systems. The code and datasets are available at huggingface.co/legexbenchmark.}\n}"
         }
       }
     },
@@ -55348,11 +55349,11 @@
     },
     "hf:neppord/wikipedia": {
       "card": {
-        "url": "https://huggingface.co/datasets/neppord/wikipedia/raw/fefd4b12709e3ffc8c988c8cfb4c0687f444a1d8/README.md",
-        "fetched_at": "2026-12-11T19:38:40.000Z",
+        "url": "https://huggingface.co/datasets/neppord/wikipedia/raw/f398170f56591ad1849756a9215190e8e11ecb43/README.md",
+        "fetched_at": "2026-12-13T17:48:19.188Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "fefd4b12709e3ffc8c988c8cfb4c0687f444a1d8",
+        "upstream_sha": "f398170f56591ad1849756a9215190e8e11ecb43",
         "facts": {
           "pretty_name": null,
           "source_datasets": [],
@@ -56248,11 +56249,11 @@
     },
     "hf:koiralasmn/askdafa-nepal-tax-law": {
       "card": {
-        "url": "https://huggingface.co/datasets/koiralasmn/askdafa-nepal-tax-law/raw/e1c325c4ce120d12367e689064dd3143ee7ab8bb/README.md",
-        "fetched_at": "2026-12-11T19:38:35.454Z",
+        "url": "https://huggingface.co/datasets/koiralasmn/askdafa-nepal-tax-law/raw/493415949ffcbba6b99d8369fa40c5429b28a5f5/README.md",
+        "fetched_at": "2026-12-13T17:48:17.833Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "e1c325c4ce120d12367e689064dd3143ee7ab8bb",
+        "upstream_sha": "493415949ffcbba6b99d8369fa40c5429b28a5f5",
         "facts": {
           "pretty_name": "AskDafa Nepali Tax Law Library and Public Test",
           "source_datasets": [],
@@ -56262,7 +56263,7 @@
           "license": "cc-by-4.0  # Our work and the public test. The law texts are Government of Nepal documents; see \"License\".",
           "license_name": null,
           "license_link": null,
-          "card_length": 8767,
+          "card_length": 9655,
           "has_citation": true,
           "sections": {
             "uses": {
@@ -57134,11 +57135,11 @@
     },
     "hf:nassimjp/pashto-nepali-sft-4ways": {
       "card": {
-        "url": "https://huggingface.co/datasets/nassimjp/pashto-nepali-sft-4ways/raw/a5471134e05034b09afb182f820e536215087d30/README.md",
-        "fetched_at": "2026-12-12T18:17:49.467Z",
+        "url": "https://huggingface.co/datasets/nassimjp/pashto-nepali-sft-4ways/raw/3c5bd2b3d955fe2f6f02a14e804b36d8c5024290/README.md",
+        "fetched_at": "2026-12-13T17:48:18.046Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "a5471134e05034b09afb182f820e536215087d30",
+        "upstream_sha": "3c5bd2b3d955fe2f6f02a14e804b36d8c5024290",
         "facts": {
           "pretty_name": null,
           "source_datasets": [],
@@ -57180,6 +57181,112 @@
           "license_name": null,
           "license_link": null,
           "card_length": 687,
+          "has_citation": false,
+          "sections": {},
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": null
+        }
+      }
+    },
+    "hf:Viraj-Sawad/nepspoof-v0.3": {
+      "card": {
+        "url": "https://huggingface.co/datasets/Viraj-Sawad/nepspoof-v0.3/raw/12a720a3e5b022c4cc9c1c738c90a333ad7985c7/README.md",
+        "fetched_at": "2026-12-13T17:48:18.252Z",
+        "extractor": "hf-dataset-card",
+        "status": 401,
+        "upstream_sha": "12a720a3e5b022c4cc9c1c738c90a333ad7985c7",
+        "facts": {
+          "missing": false
+        },
+        "refs": {}
+      }
+    },
+    "hf:nepalgetonline/nepali-business-bench-250": {
+      "card": {
+        "url": "https://huggingface.co/datasets/nepalgetonline/nepali-business-bench-250/raw/850dd94582794327a5882cc3043695d20192869d/README.md",
+        "fetched_at": "2026-12-13T17:48:18.476Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "850dd94582794327a5882cc3043695d20192869d",
+        "facts": {
+          "pretty_name": "Nepali Business Bench 250",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "apache-2.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 3097,
+          "has_citation": false,
+          "sections": {},
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": null
+        }
+      }
+    },
+    "hf:nepalgetonline/nepali-ocr-bills-40": {
+      "card": {
+        "url": "https://huggingface.co/datasets/nepalgetonline/nepali-ocr-bills-40/raw/048ee7c9ad8bd683cef8b57437f3193547b2bd9f/README.md",
+        "fetched_at": "2026-12-13T17:48:18.771Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "048ee7c9ad8bd683cef8b57437f3193547b2bd9f",
+        "facts": {
+          "pretty_name": "Nepali OCR Bills & Documents 40 (Synthetic)",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "apache-2.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 3196,
+          "has_citation": false,
+          "sections": {},
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": null
+        }
+      }
+    },
+    "hf:nepalgetonline/nepali-tts-bench-50": {
+      "card": {
+        "url": "https://huggingface.co/datasets/nepalgetonline/nepali-tts-bench-50/raw/7d7ab3cfb4bf593a654b43abb7cc5a9dccd2164d/README.md",
+        "fetched_at": "2026-12-13T17:48:18.981Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "7d7ab3cfb4bf593a654b43abb7cc5a9dccd2164d",
+        "facts": {
+          "pretty_name": "Nepali TTS Bench 50",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 2484,
           "has_citation": false,
           "sections": {},
           "hours": null
