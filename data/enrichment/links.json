@@ -2,11 +2,11 @@
   "_provenance": {
     "description": "Facts extracted from record URLs and Hugging Face dataset cards. Each entry records the exact URL fetched (cards pinned to the upstream commit sha), HTTP status, time, and extractor.",
     "generated_by": "langnepal.enrich",
-    "updated_at": "2026-12-13T17:48:21.297Z",
+    "updated_at": "2026-12-14T19:20:37.858Z",
     "workflow": "Sync Hugging Face",
-    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49142602529",
+    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49371011821",
     "actor": "tekrajchhetri",
-    "code_version": "4fcd006b27e916b01d21ec28d99a9c58bc89d768"
+    "code_version": "9668208b0959e5dcdc9cb37ed26295543edd7c12"
   },
   "records": {
     "hf:syraxzzz/maithili_data": {
@@ -700,11 +700,11 @@
     },
     "hf:thegauravgiri/nepali-news-dataset": {
       "card": {
-        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/8aa3ba0992c19685b87770db0cb0df395e89f315/README.md",
-        "fetched_at": "2026-12-13T17:48:17.623Z",
+        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/38592581ee6a92c46a0b33f477a52768982fbcbe/README.md",
+        "fetched_at": "2026-12-14T19:20:30.620Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "8aa3ba0992c19685b87770db0cb0df395e89f315",
+        "upstream_sha": "38592581ee6a92c46a0b33f477a52768982fbcbe",
         "facts": {
           "pretty_name": "Nepali News Dataset & Corpus",
           "source_datasets": [
@@ -3250,11 +3250,11 @@
     },
     "hf:Nandan007/NepFakeV2": {
       "card": {
-        "url": "https://huggingface.co/datasets/Nandan007/NepFakeV2/raw/c1605a7c73f31d44e29b1a99a2100c8928859e8c/README.md",
-        "fetched_at": "2026-12-07T13:31:01.946Z",
+        "url": "https://huggingface.co/datasets/Nandan007/NepFakeV2/raw/d6ac48ed36eb5984ab00fe69667f1c04c0de4db9/README.md",
+        "fetched_at": "2026-12-14T19:20:30.846Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "c1605a7c73f31d44e29b1a99a2100c8928859e8c",
+        "upstream_sha": "d6ac48ed36eb5984ab00fe69667f1c04c0de4db9",
         "facts": {
           "pretty_name": "NepFakeV2",
           "source_datasets": [
@@ -3272,28 +3272,24 @@
           "license": "cc-by-4.0",
           "license_name": null,
           "license_link": null,
-          "card_length": 19961,
+          "card_length": 12145,
           "has_citation": true,
           "sections": {
-            "collection": {
-              "heading": "Data Sources",
-              "text": "| Source | Type | Language | Coverage |\n|--------|------|----------|----------|\n| [TechPana](https://techpana.com/factcheck/) | Fact-check desk of the Nepali tech news site TechPana | Nepali | Feb 2025 → present (one earlier article, Jul 2024) |\n| [NepalFactCheck](https://nepalfactcheck.org) | Fact-checking project of CMR-Nepal | Nepali | Mar 2020 → present |\n\nIFCN status changes over time; check the [IFCN signatory list](https://ifcncodeofprinciples.poynter.org/signatories) before you cite it."
-            },
             "limitations": {
               "heading": "Limitations",
-              "text": "- **Label imbalance** — fact-checkers publish mostly debunks by design. 90%+ FALSE_MISLEADING reflects real-world distribution, not a collection error.\n- **claim_text**: on the benchmark rows, NepalFactCheck claims come mostly from its summary box and its `के … हो?` headlines. TechPana claims come mostly from its summary box (`दाबी` line, since Feb 2025). The rows on a caption or fallback rule (mostly NepalFactCheck 2020) are being checked by hand. Until then, treat `claim_caption` and the fallback sources as weaker.\n- **Splits are provisional** until frozen in `data/splits_v2.0.csv` (after the hand check). Do not report numbers on provisional splits.\n- **Cross-source duplicates** — the same claim may be fact-checked by both sources independently. Both records are retained and share `claim_group_id`; the splits never separate a group. The grouping is a heuristic (shared rare words within 30 days)."
+              "text": "- **Mostly debunks.** Fact-checkers publish few TRUE verdicts, so almost every row is FALSE or MISLEADING. This is the source, not a collection error.\n- **The evidence still hints at the label.** Verdict sentences are removed, but the investigation itself (\"old video\", \"AI-made\", \"different context\") stays, and each outlet's convention maps these types to FALSE or MISLEADING. Always report a keyword baseline and the majority baseline next to a model.\n- **Some evidence still states the answer.** The rules and a separate check catch every case FIELD_RULES.md describes, but articles state their answer in more ways than the rules list. A random hand check (9 Dec 2026) found it in about 12% of benchmark rows (95% upper bound 25%). Report evidence-only and claim-only scores next to claim+evidence. Details: [DATASHEET.md](https://github.com/Nandansingh007/NepFakeV2/blob/main/DATASHEET.md), Known problems, item 8.\n- **One row, one verdict.** An article that checks several claims gets one row with the outlet's overall verdict.\n- **Weaker claims.** `claim_text` from the fallback sources (`lead`, `claim_section`, `headline`; mostly NepalFactCheck 2020) is weaker than `claim_box`.\n- **Claim groups are a heuristic** (shared rare words within 30 days). They miss some cross-outlet pairs and join some unrelated claims.\n- **Provisional splits.** Do not report numbers before the v2.0 freeze."
             },
             "personal_info": {
               "heading": "Personal and sensitive information",
-              "text": "Rows quote public fact-checks. They name public figures (mostly politicians) and link to the social-media posts and accounts that spread a claim, some of them private people. The `claimant` column repeats the names the fact-checker gives for who spread a claim (pages, accounts, sometimes private users). Do not use the data to profile or target anyone named or linked. To have a row removed, open an issue on GitHub with its `source_url`."
+              "text": "Rows quote public fact-checks. They name public figures (mostly politicians) and link to the posts and accounts that spread a claim, some of them private people. `claimant` repeats the names the fact-checker gives. Do not use the data to profile or target anyone named or linked. To have a row removed, open a GitHub issue with its `source_url`."
             },
             "citation": {
               "heading": "Citation",
-              "text": "Cite the release tag you used (`v2.0`), not the download date. `CITATION.cff` in the repo has the same metadata.\n\n```bibtex\n@dataset{singh2026nepfakev2,\n  author    = {Singh, Nandan},\n  title     = {NepFakeV2: A Live, auto-updating Dataset for Nepali Misinformation Detection},\n  version   = {v2.0},\n  year      = {2026},\n  publisher = {Hugging Face},\n  url       = {https://huggingface.co/datasets/Nandan007/NepFakeV2},\n  note      = {Benchmark release v2.0. For live data, give the run-YYYY-MM-DD tag instead.}\n}\n```"
+              "text": "Cite the release tag you used (`v2.0`, or a `run-` tag for live data), not the download date.\n\n```bibtex\n@dataset{singh2026nepfakev2,\n  author    = {Singh, Nandan},\n  title     = {NepFakeV2: A Live, auto-updating Dataset for Nepali Misinformation Detection},\n  version   = {v2.0},\n  year      = {2026},\n  publisher = {Hugging Face},\n  url       = {https://huggingface.co/datasets/Nandan007/NepFakeV2},\n  note      = {Benchmark release v2.0. For live data, give the run-YYYY-MM-DD tag instead.}\n}\n```"
             },
             "licensing": {
               "heading": "License",
-              "text": "- **Data**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)\n- **Code**: [MIT](https://github.com/Nandansingh007/NepFakeV2/blob/main/LICENSE)\n\nThe CC BY 4.0 licence covers the labels, the metadata and the dataset's structure. The article text in `claim_text`, `evidence_text`, `headline` and `conclusion_text` is quoted from TechPana and NepalFactCheck, who keep its copyright; every row links to the original article. Rights holders can ask for removal through a GitHub issue."
+              "text": "- **Data**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)\n- **Code**: [MIT](https://github.com/Nandansingh007/NepFakeV2/blob/main/LICENSE)\n\nThe CC BY 4.0 licence covers the labels, the metadata and the dataset's structure. The article text in `claim_text`, `evidence_text`, `headline` and `conclusion_text` is quoted from TechPana and NepalFactCheck, who keep its copyright; every row links to the original article. Rights holders can ask for removal through a GitHub issue.\n\nGitHub: [github.com/Nandansingh007/NepFakeV2](https://github.com/Nandansingh007/NepFakeV2)"
             }
           },
           "hours": null
@@ -27697,11 +27693,11 @@
     },
     "hf:openlanguagedata/flores_plus": {
       "card": {
-        "url": "https://huggingface.co/datasets/openlanguagedata/flores_plus/raw/286d1e920e5ad8cf3a5bbbb5baac111d13d082de/README.md",
-        "fetched_at": "2026-11-27T06:18:18.218Z",
+        "url": "https://huggingface.co/datasets/openlanguagedata/flores_plus/raw/cc95975e3c0cf80679291780d5f9ce9eb73ba2de/README.md",
+        "fetched_at": "2026-12-14T19:20:31.067Z",
         "extractor": "hf-dataset-card",
         "status": 401,
-        "upstream_sha": "286d1e920e5ad8cf3a5bbbb5baac111d13d082de",
+        "upstream_sha": "cc95975e3c0cf80679291780d5f9ce9eb73ba2de",
         "facts": {
           "missing": false
         },
@@ -30500,11 +30496,11 @@
     },
     "hf:QCRI/MMCQA-SemEval27": {
       "card": {
-        "url": "https://huggingface.co/datasets/QCRI/MMCQA-SemEval27/raw/d40756dc4a559f88cd522c49a100bf33da41f68f/README.md",
-        "fetched_at": "2026-12-13T17:48:19.414Z",
+        "url": "https://huggingface.co/datasets/QCRI/MMCQA-SemEval27/raw/d381d1d63c1926c3f86dcd67a51c3437b888296c/README.md",
+        "fetched_at": "2026-12-14T19:20:31.772Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "d40756dc4a559f88cd522c49a100bf33da41f68f",
+        "upstream_sha": "d381d1d63c1926c3f86dcd67a51c3437b888296c",
         "facts": {
           "pretty_name": "MMCultureQA-SemEval27",
           "source_datasets": [],
@@ -30514,7 +30510,7 @@
           "license": "cc-by-nc-4.0",
           "license_name": null,
           "license_link": null,
-          "card_length": 20006,
+          "card_length": 20182,
           "has_citation": true,
           "sections": {
             "licensing": {
@@ -37480,11 +37476,11 @@
     },
     "hf:NoeFlandre/GeoReSeT-Corpus": {
       "card": {
-        "url": "https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/raw/cd890ea6149130dc77725e20a1942fb812cbd625/README.md",
-        "fetched_at": "2026-12-12T18:17:49.635Z",
+        "url": "https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/raw/f5cb8acbc6704f60dfc81c5a12129a7875db15e9/README.md",
+        "fetched_at": "2026-12-14T19:20:31.544Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "cd890ea6149130dc77725e20a1942fb812cbd625",
+        "upstream_sha": "f5cb8acbc6704f60dfc81c5a12129a7875db15e9",
         "facts": {
           "pretty_name": "GeoReSeT Corpus",
           "source_datasets": [],
@@ -37494,16 +37490,12 @@
           "license": "- odbl",
           "license_name": null,
           "license_link": null,
-          "card_length": 41264,
+          "card_length": 24718,
           "has_citation": true,
           "sections": {
-            "collection": {
-              "heading": "Methodology",
-              "text": "1. **Polygons.** Closed ways and multipolygon relations from the 386 regional [Geofabrik](https://download.geofabrik.de) extracts of OpenStreetMap, assembled with [osmium](https://osmcode.org/libosmium/). The extracts are kept on the Hub as [`osm-geofabrik-raw-pbf-extracts`](https://huggingface.co/datasets/NoeFlandre/osm-geofabrik-raw-pbf-extracts/tree/9424ac4df21cc9c14566d1f0ab3a92d17699cf33) (revision `9424ac4`). Since v5.0 the polygons, their places and the links to their text are taken from the extracts themselves by [`georeset extract` and `georeset rebuild`](https://github.com/NoeFlandre/GeoReSeT/tree/main/packages/corpus): one `osmium export` per extract applies the three sources' selection rules, and every polygon's centroid and area come from one rule, an equal-area plane centred on its bounding box. [`provenance/sources/extracts.csv`](https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/blob/main/provenance/sources/extracts.csv) records, for each source and extract, the input file the upstream read and its SHA-256. One exception: 79 website pages (2,399 sentences) keep the 81 polygons they had in v4.0.2, mostly multipolygon relations that the website rule, which keeps closed ways only, does not select; [`provenance/v5/rebuild.json`](https://huggingface.co/datasets/NoeFlandre/GeoReSeT-Corpus/blob/main/provenance/v5/rebuild.json) lists them under `carried`, and [#307](https://github.com/NoeFlandre/GeoReSeT/issues/307) tracks taking them from the extracts too.\n2…"
-            },
             "licensing": {
               "heading": "License",
-              "text": "* OpenStreetMap data (`osm_description` text, polygons, names, tags): [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), © OpenStreetMap contributors.\n* Wikipedia and Wikivoyage text: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); `url` points to the exact revision for attribution.\n* Website text (`license = other`): © the respective site owners, included for research. To have content removed, open a discussion on this repository.\n* `text_en` of a `nllb` row is a machine translation of `text` and keeps `text`'s license. NLLB-200's weights are CC-BY-NC 4.0; the translations were produced for research.\n* EUNIS labels (`polygons/eunis`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), derived from the [EUNIS habitat maps](https://zenodo.org/records/16985100) of Si-moussi et al. (2025).\n* WorldCover labels (`polygons/worldcover`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), © ESA WorldCover project 2021, contains modified Copernicus Sentinel data (2021) processed by the ESA WorldCover consortium.\n* Wikidata facts (`texts/wikidata/`): [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The rest of `texts/` keeps the terms above: OpenStreetMap data ODbL, Wikipedia and Wikivoyage text CC BY-SA 4.0, website text the rights of each site.\n* `benchmarks/relevance/` holds corpus sentences, under the terms above. `benchmarks/translation/` adds benchmark text under its own licences, FLORES+ ([CC BY-SA 4.0](https://creativecom…"
+              "text": "* OpenStreetMap data (polygons, tags and `osm_description` text): [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), © OpenStreetMap contributors.\n* Wikipedia and Wikivoyage text: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). `url` gives the exact revision.\n* Web text (`license = other`): © the owners of each site, for research only. To remove content, open a discussion on this repository.\n* `text_en`: a machine translation, with the license of `text`. The NLLB-200 weights are CC BY-NC 4.0.\n* EUNIS labels (`polygons/eunis`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), from the [EUNIS habitat maps](https://zenodo.org/records/16985100) of Si-moussi et al. (2025).\n* WorldCover labels (`polygons/worldcover`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), © ESA WorldCover project 2021. Contains modified Copernicus Sentinel data (2021) processed by the ESA WorldCover consortium.\n* Wikidata facts in `texts/wikidata/`: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The rest of `texts/` has the terms above.\n* `benchmarks/`: the terms above, and the licenses of FLORES+, Tatoeba, NTREX and WMT for their text."
             },
             "citation": {
               "heading": "Citation",
@@ -55349,11 +55341,11 @@
     },
     "hf:neppord/wikipedia": {
       "card": {
-        "url": "https://huggingface.co/datasets/neppord/wikipedia/raw/f398170f56591ad1849756a9215190e8e11ecb43/README.md",
-        "fetched_at": "2026-12-13T17:48:19.188Z",
+        "url": "https://huggingface.co/datasets/neppord/wikipedia/raw/8137b3a06d1312a8856b3ded5d8d0ec89a49b988/README.md",
+        "fetched_at": "2026-12-14T19:20:31.294Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "f398170f56591ad1849756a9215190e8e11ecb43",
+        "upstream_sha": "8137b3a06d1312a8856b3ded5d8d0ec89a49b988",
         "facts": {
           "pretty_name": null,
           "source_datasets": [],

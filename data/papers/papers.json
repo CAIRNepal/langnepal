@@ -2,11 +2,11 @@
   "_provenance": {
     "description": "Papers referenced by catalog records, resolved via the arXiv API, doi.org (CSL-JSON content negotiation) and optionally Semantic Scholar. resolved_via holds the exact request URL.",
     "generated_by": "langnepal.enrich",
-    "updated_at": "2026-12-13T17:48:21.385Z",
+    "updated_at": "2026-12-14T19:20:37.973Z",
     "workflow": "Sync Hugging Face",
-    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49142602529",
+    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49371011821",
     "actor": "tekrajchhetri",
-    "code_version": "4fcd006b27e916b01d21ec28d99a9c58bc89d768"
+    "code_version": "9668208b0959e5dcdc9cb37ed26295543edd7c12"
   },
   "papers": {
     "arxiv:1607.01759": {
@@ -6747,7 +6747,7 @@
       "id": "doi:10.1162/tacl_a_00595/117438/miracl-a-multilingual-retrieval-dataset-covering",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.1162/tacl_a_00595/117438/miracl-a-multilingual-retrieval-dataset-covering",
-      "fetched_at": "2026-12-13T17:48:20.050Z"
+      "fetched_at": "2026-12-14T19:20:36.566Z"
     },
     "doi:10.57967/hf/6575": {
       "id": "doi:10.57967/hf/6575",
@@ -7028,7 +7028,7 @@
       "id": "doi:10.1016/j.dib.2024.109986",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.1016/j.dib.2024.109986",
-      "fetched_at": "2026-12-13T17:48:20.470Z"
+      "fetched_at": "2026-12-14T19:20:37.040Z"
     },
     "doi:10.21437/sltu.2018-11": {
       "id": "doi:10.21437/sltu.2018-11",
@@ -14606,7 +14606,7 @@
       "id": "doi:10.5281/zenodo.24710413.svg",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.5281/zenodo.24710413.svg",
-      "fetched_at": "2026-12-13T17:48:20.983Z"
+      "fetched_at": "2026-12-14T19:20:37.541Z"
     },
     "doi:10.5281/zenodo.24710413": {
       "id": "doi:10.5281/zenodo.24710413",
@@ -14873,6 +14873,45 @@
       "resolved_via": "https://export.arxiv.org/api/query?id_list=2510.11243&max_results=1",
       "status": "resolved",
       "fetched_at": "2026-12-10T18:16:22.449Z"
+    },
+    "arxiv:2612.10975": {
+      "id": "arxiv:2612.10975",
+      "arxiv": "2612.10975",
+      "title": "From Raw Text to Universal Dependencies Revisited: Monolingual Versus Multilingual Models Using Parameter-Efficient Training",
+      "abstract": "This paper revisits raw text processing to Universal Dependencies (UD) by evaluating DeBERTa-v3-large combined with parameter-efficient fine-tuning (PEFT). We implement an end-to-end pipeline, featuring a custom tokenizer, POS tagger, lemmatizer, and a biaffine dependency parser-enhanced by adapter modules. We investigate two core questions: (1) how effectively DeBERTa-v3-large performs with adapters on monolingual UD treebanks, and (2) whether adapter-based tuning enables unconditioned, fully automated language identification and cross-lingual annotation. While frameworks like Trankit lack DeBERTa-v3 integration and systems like Udify rely on full parameter fine-tuning, our modular architecture isolates task- and language-specific representations within frozen base models. Empirical results on UD benchmarks show that adapter-tuned DeBERTa-v3-large yields strong monolingual accuracy across all processing stages while providing an efficient, scalable structure for multilingual transfer.",
+      "authors": [
+        "Tiberiu Boros",
+        "Radu Chivereanu"
+      ],
+      "published": "2026-12-07T12:40:54Z",
+      "year": 2026,
+      "doi": null,
+      "venue": null,
+      "categories": [
+        "cs.CL",
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2612.10975",
+      "pdf": "https://arxiv.org/pdf/2612.10975",
+      "resolved_via": "https://export.arxiv.org/api/query?id_list=2612.10975&max_results=1",
+      "status": "resolved",
+      "fetched_at": "2026-12-14T19:20:35.415Z"
+    },
+    "doi:10.57967/hf/12429": {
+      "id": "doi:10.57967/hf/12429",
+      "status": "resolved",
+      "resolved_via": "https://doi.org/10.57967/hf/12429",
+      "title": "devanagari-nrm-qa",
+      "authors": [
+        "Dikshya"
+      ],
+      "year": 2026,
+      "venue": "Hugging Face",
+      "abstract": null,
+      "url": "https://huggingface.co/datasets/Dikshyar1226/devanagari-nrm-qa",
+      "doi": "10.57967/hf/12429",
+      "type": "dataset",
+      "fetched_at": "2026-12-14T19:20:36.132Z"
     }
   }
 }
