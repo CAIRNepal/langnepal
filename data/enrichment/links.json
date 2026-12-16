@@ -2,11 +2,11 @@
   "_provenance": {
     "description": "Facts extracted from record URLs and Hugging Face dataset cards. Each entry records the exact URL fetched (cards pinned to the upstream commit sha), HTTP status, time, and extractor.",
     "generated_by": "langnepal.enrich",
-    "updated_at": "2026-12-15T23:10:44.506Z",
+    "updated_at": "2026-12-16T14:27:04.345Z",
     "workflow": "Sync Hugging Face",
-    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49670749021",
+    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49819322498",
     "actor": "tekrajchhetri",
-    "code_version": "ab6577ed3558e0e1346ded48a8731a943909945d"
+    "code_version": "00741d1b95da99c7fc01a301981b1e954e0a6df4"
   },
   "records": {
     "hf:syraxzzz/maithili_data": {
@@ -700,11 +700,11 @@
     },
     "hf:thegauravgiri/nepali-news-dataset": {
       "card": {
-        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/376bb835181e49a8ee3b279b93eac44108d803f6/README.md",
-        "fetched_at": "2026-12-15T23:10:39.504Z",
+        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/0dd5eb90281eddd4023ef021e1f6536ca2737eec/README.md",
+        "fetched_at": "2026-12-16T14:26:54.852Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "376bb835181e49a8ee3b279b93eac44108d803f6",
+        "upstream_sha": "0dd5eb90281eddd4023ef021e1f6536ca2737eec",
         "facts": {
           "pretty_name": "Nepali News Dataset & Corpus",
           "source_datasets": [
@@ -27492,11 +27492,11 @@
     },
     "hf:ARTPARK-IISc/Vaani": {
       "card": {
-        "url": "https://huggingface.co/datasets/ARTPARK-IISc/Vaani/raw/17de05123beeb24edb8cc9dc9ef47e784533f24e/README.md",
-        "fetched_at": "2026-12-15T23:10:41.108Z",
+        "url": "https://huggingface.co/datasets/ARTPARK-IISc/Vaani/raw/1beac5fa6a7105d17a3da1995c649a9be0e50c2e/README.md",
+        "fetched_at": "2026-12-16T14:26:56.873Z",
         "extractor": "hf-dataset-card",
         "status": 401,
-        "upstream_sha": "17de05123beeb24edb8cc9dc9ef47e784533f24e",
+        "upstream_sha": "1beac5fa6a7105d17a3da1995c649a9be0e50c2e",
         "facts": {
           "missing": false
         },
@@ -28502,21 +28502,21 @@
     },
     "hf:lab260/LRLspoof": {
       "card": {
-        "url": "https://huggingface.co/datasets/lab260/LRLspoof/raw/d39a2ab6bc0b81514115da3d48c6396b3182ddb0/README.md",
-        "fetched_at": "2026-12-09T16:48:41.619Z",
+        "url": "https://huggingface.co/datasets/lab260/LRLspoof/raw/cbc96ae6d84ceacd7311ead3e4adeef3caa1aaeb/README.md",
+        "fetched_at": "2026-12-16T14:26:57.171Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "d39a2ab6bc0b81514115da3d48c6396b3182ddb0",
+        "upstream_sha": "cbc96ae6d84ceacd7311ead3e4adeef3caa1aaeb",
         "facts": {
           "pretty_name": "LRL spoof",
           "source_datasets": [],
           "annotations_creators": [],
           "language_creators": [],
           "multilinguality": [],
-          "license": "mit",
+          "license": "cc-by-nc-4.0",
           "license_name": null,
           "license_link": null,
-          "card_length": 4896,
+          "card_length": 4905,
           "has_citation": true,
           "sections": {
             "citation": {
@@ -30496,11 +30496,11 @@
     },
     "hf:QCRI/MMCQA-SemEval27": {
       "card": {
-        "url": "https://huggingface.co/datasets/QCRI/MMCQA-SemEval27/raw/d381d1d63c1926c3f86dcd67a51c3437b888296c/README.md",
-        "fetched_at": "2026-12-14T19:20:31.772Z",
+        "url": "https://huggingface.co/datasets/QCRI/MMCQA-SemEval27/raw/a8c42b92caf8106fb0ce797102239403af28bed0/README.md",
+        "fetched_at": "2026-12-16T14:26:57.775Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "d381d1d63c1926c3f86dcd67a51c3437b888296c",
+        "upstream_sha": "a8c42b92caf8106fb0ce797102239403af28bed0",
         "facts": {
           "pretty_name": "MMCultureQA-SemEval27",
           "source_datasets": [],
@@ -30510,12 +30510,12 @@
           "license": "cc-by-nc-4.0",
           "license_name": null,
           "license_link": null,
-          "card_length": 20182,
+          "card_length": 20185,
           "has_citation": true,
           "sections": {
             "licensing": {
               "heading": "License and citation",
-              "text": "Released under CC BY-NC 4.0, for non-commercial research. This data builds on the OASIS dataset. If you use it, please cite:\n\n```bibtex\n@article{alam2025everydaymmqa,\n  title = {{OASIS}: A Multilingual and Multimodal Dataset for Culturally Grounded Spoken Visual QA},\n  author = {Alam, Firoj and Shahroor, Ali Ezzat and Hasan, Md. Arid and Ali, Zien Sheikh and Bhatti, Hunzalah Hassan and Kmainasi, Mohamed Bayan and Chowdhury, Shammur Absar and Mousi, Basel and Dalvi, Fahim and Durrani, Nadir and Milic-Frayling, Natasa},\n  journal = {arXiv preprint arXiv:2510.06371},\n  year = {2025},\n}\n```"
+              "text": "Released under CC BY-NC-SA 4.0, for non-commercial research. This data builds on the OASIS dataset. If you use it, please cite:\n\n```bibtex\n@article{alam2025everydaymmqa,\n  title = {{OASIS}: A Multilingual and Multimodal Dataset for Culturally Grounded Spoken Visual QA},\n  author = {Alam, Firoj and Shahroor, Ali Ezzat and Hasan, Md. Arid and Ali, Zien Sheikh and Bhatti, Hunzalah Hassan and Kmainasi, Mohamed Bayan and Chowdhury, Shammur Absar and Mousi, Basel and Dalvi, Fahim and Durrani, Nadir and Milic-Frayling, Natasa},\n  journal = {arXiv preprint arXiv:2510.06371},\n  year = {2025},\n}\n```"
             }
           },
           "hours": null
@@ -55341,11 +55341,11 @@
     },
     "hf:neppord/wikipedia": {
       "card": {
-        "url": "https://huggingface.co/datasets/neppord/wikipedia/raw/6830fb054e1428eafe5c046ff2133e162575c918/README.md",
-        "fetched_at": "2026-12-15T23:10:41.354Z",
+        "url": "https://huggingface.co/datasets/neppord/wikipedia/raw/b30d55b5f7afb602d65acc88ebd8e2fda45dd416/README.md",
+        "fetched_at": "2026-12-16T14:26:57.428Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "6830fb054e1428eafe5c046ff2133e162575c918",
+        "upstream_sha": "b30d55b5f7afb602d65acc88ebd8e2fda45dd416",
         "facts": {
           "pretty_name": null,
           "source_datasets": [],
@@ -57528,6 +57528,305 @@
           "github": [],
           "zenodo": [],
           "bibtex": "@misc{d0rj2026wordle,\n  author       = {{d0rj}},\n  title        = {{wordle}},\n  year         = {2026},\n  howpublished = {Hugging Face Datasets},\n  url          = {https://huggingface.co/datasets/d0rj/wordle}\n}"
+        }
+      }
+    },
+    "hf:chhatramani/nepal-legal-pretraining-corpus": {
+      "card": {
+        "url": "https://huggingface.co/datasets/chhatramani/nepal-legal-pretraining-corpus/raw/fcb24ccc59882143c81fdc76b3a1b6e630d3f0df/README.md",
+        "fetched_at": "2026-12-16T14:26:55.105Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "fcb24ccc59882143c81fdc76b3a1b6e630d3f0df",
+        "facts": {
+          "pretty_name": null,
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "other",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 8510,
+          "has_citation": true,
+          "sections": {
+            "limitations": {
+              "heading": "Licensing and limitations",
+              "text": "Dataset license is `other` (mixed). Every row carries a `license` field and source attribution (`source_name`, `source_url`, `author` where known); `license_url` is present where the source publishes one. Bases include CC BY/BY-SA open-access journals, public-domain historical texts, and official government/institutional/university-repository publications — some of the latter have no explicit open license. **Get legal review/permissions before commercial redistribution.** This corpus is for research and model pretraining; it is **not legal advice**, and historical texts may not reflect current law. Quality review was automated/AI-based only, with measured audits — there has been no human legal validation of the full corpus.\n\nKnown gaps: federal Rajpatra (gazette) archive OCR (site unreachable during collection), ~286 provincial scanned PDFs still awaiting OCR, and official writ/rajinama/sapath-patra formats (not found on official sources)."
+            },
+            "citation": {
+              "heading": "Citation",
+              "text": "```bibtex\n@dataset{yadav2026nepallegal,\n  author = {Chhatramani Yadav},\n  title  = {Nepal Legal Pretraining Corpus (NyayaLM) — 31.5M Tokens of Nepal Law, Legal Scholarship, History and Formats},\n  year   = {2026},\n  url    = {https://huggingface.co/datasets/chhatramani/nepal-legal-pretraining-corpus}\n}\n```\n\nCompiled by Chhatramani Yadav; underlying texts remain © their respective authors/publishers as recorded per row."
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": "@dataset{yadav2026nepallegal,\n  author = {Chhatramani Yadav},\n  title  = {Nepal Legal Pretraining Corpus (NyayaLM) — 31.5M Tokens of Nepal Law, Legal Scholarship, History and Formats},\n  year   = {2026},\n  url    = {https://huggingface.co/datasets/chhatramani/nepal-legal-pretraining-corpus}\n}"
+        }
+      }
+    },
+    "hf:ailabnepal/nepali-tts-model-comparison": {
+      "card": {
+        "url": "https://huggingface.co/datasets/ailabnepal/nepali-tts-model-comparison/raw/0802e68bc280b32371e3dd92e12cc2aee22655d0/README.md",
+        "fetched_at": "2026-12-16T14:26:55.357Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "0802e68bc280b32371e3dd92e12cc2aee22655d0",
+        "facts": {
+          "pretty_name": null,
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": null,
+          "license_name": null,
+          "license_link": null,
+          "card_length": 7878,
+          "has_citation": false,
+          "sections": {},
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": null
+        }
+      }
+    },
+    "hf:chhatramani/nyayalm-pretraining-corpus-500m": {
+      "card": {
+        "url": "https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-500m/raw/857cf111e0f5f3e5d14e1b5d8424afdc9c218a9a/README.md",
+        "fetched_at": "2026-12-16T14:26:55.607Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "857cf111e0f5f3e5d14e1b5d8424afdc9c218a9a",
+        "facts": {
+          "pretty_name": "NyayaLM Pretraining Corpus 500M",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "other",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 12871,
+          "has_citation": true,
+          "sections": {
+            "collection": {
+              "heading": "By source dataset",
+              "text": "| Group | Rows | Est. tokens | % of split tokens |\n|---|---:|---:|---:|\n| HuggingFaceFW/fineweb-2 | 218,554 | 173,430,259 (173.43M) | 34.9% |\n| HuggingFaceFW/fineweb-edu | 35,753 | 40,000,714 (40.00M) | 8.0% |\n| ai4bharat/sangraha | 55,478 | 44,767,922 (44.77M) | 9.0% |\n| asal10/nepal-supremecourt-judgments-cleaned | 60,945 | 60,076,203 (60.08M) | 12.1% |\n| chhatramani/Nepal_Legal_Acts_Regulation_Corpus_Structured | 23,558 | 20,584,446 (20.58M) | 4.1% |\n| chhatramani/NyayaLM_final_pretraning_dataset_medium | 10,164 | 8,777,900 (8.78M) | 1.8% |\n| chhatramani/foreign-legal-pretraining-corpus | 6,357 | 6,612,332 (6.61M) | 1.3% |\n| chhatramani/nepal-legal-dictionary-pretraining-corpus | 8,756 | 11,308,644 (11.31M) | 2.3% |\n| chhatramani/nepal-legal-pretraining-corpus | 52,116 | 60,839,500 (60.84M) | 12.2% |\n| chhatramani/romanized-nepali-corpus-50k | 10,482 | 10,897,890 (10.90M) | 2.2% |\n| gahann/Nepali_law_articles_corpus | 2,126 | 2,191,304 (2.19M) | 0.4% |\n| therajasekhar/india-public-supreme-court-judgments | 39,931 | 47,730,756 (47.73M) | 9.6% |\n| wikimedia/wikipedia | 18,917 | 9,802,495 (9.80M) | 2.0% |"
+            },
+            "licensing": {
+              "heading": "Licenses",
+              "text": "Dataset-level license is `other` (mixed). Per-row `license` values govern.\nSummary by source:\n\n- **FineWeb-2 (Nepali) & FineWeb-Edu:** ODC-By-1.0 — attribution required.\n- **Sangraha (verified Nepali):** CC-BY-4.0.\n- **Nepali Wikipedia:** CC-BY-SA-3.0 / GFDL — share-alike applies to that\n  portion; keep attribution and share-alike notices if you redistribute it.\n- **Nepal legal dictionary** (Nepal Law Commission, *Kanuni Shabdakosh*):\n  CC-BY-SA-4.0 as labelled in the source dataset — share-alike applies.\n- **Romanized Nepali corpus 50K:** CC-BY-SA-4.0 (synthetic); the\n  final-medium Romanized slice is synthetic-derived, labelled `other`.\n- **Indian Supreme Court judgments:** CC-BY-4.0 via AWS Open Data / public\n  court judgments (source repo `therajasekhar/india-public-supreme-court-judgments`);\n  OCR text of Supreme Court Reports, English judgments 1950–1997.\n- **Nepal flagship / foreign flagship corpora:** mixed per-row bases, mostly\n  Government of Nepal / public official publications with no explicit open\n  licence stated on the source site; see per-row `license`.\n- Some foreign-flagship rows carry explicit flags in their per-row\n  `license` (e.g. Law Commission of India permission-by-mail; India Code\n  commercial-reproduction restriction) — review those rows before commercial\n  redistribution.\n- ⚠️ **`asal10/nepal-supremecourt-judgments-cleaned` and\n  `gahann/Nepali_law_articles_corpus` carry no explicit license** in their\n  source repos (`other`). They are included he…"
+            },
+            "limitations": {
+              "heading": "Limitations",
+              "text": "- Token counts are estimator-based, not tokenizer-exact; true counts under\n  your tokenizer will differ, especially for Devanagari.\n- Indian Supreme Court text is OCR of Supreme Court Reports (1950–1997\n  English judgments); residual OCR noise remains despite filtering.\n- Web slices (FineWeb-2/Edu, Sangraha) retain some web noise after filtering.\n- A slice of the Nepal flagship corpus derives from legacy-font documents;\n  some garbled text may remain.\n- Romanized Nepali is largely synthetic.\n- No human validation of the assembled corpus; quality numbers are automated.\n- This is pretraining text, **not legal advice** and not an authoritative\n  source of law. Verify legal content against official sources."
+            },
+            "citation": {
+              "heading": "Citation",
+              "text": "```bibtex\n@misc{yadav2026nyayalm500m,\n  author = {Chhatramani Yadav},\n  title  = {NyayaLM Pretraining Corpus 500M},\n  year   = {2026},\n  howpublished = {Hugging Face dataset},\n  url    = {https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-500m}\n}\n```\n\nFull build numbers (pool inputs, dedup removals by pair, contamination,\nselection, audit) are in `build_report.json` in this repo."
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": "@misc{yadav2026nyayalm500m,\n  author = {Chhatramani Yadav},\n  title  = {NyayaLM Pretraining Corpus 500M},\n  year   = {2026},\n  howpublished = {Hugging Face dataset},\n  url    = {https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-500m}\n}"
+        }
+      }
+    },
+    "hf:chhatramani/ankascan-bench": {
+      "card": {
+        "url": "https://huggingface.co/datasets/chhatramani/ankascan-bench/raw/e3107122f849177ec8b15a6a1a9b79c59961cd8a/README.md",
+        "fetched_at": "2026-12-16T14:26:55.914Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "e3107122f849177ec8b15a6a1a9b79c59961cd8a",
+        "facts": {
+          "pretty_name": null,
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "mit",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 1516,
+          "has_citation": false,
+          "sections": {},
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [
+            "10.24432/C5XS53"
+          ],
+          "acl": [],
+          "github": [
+            "chhatramani01/ankascan-onnx"
+          ],
+          "zenodo": [],
+          "bibtex": null
+        }
+      }
+    },
+    "hf:chhatramani/byapar-orders": {
+      "card": {
+        "url": "https://huggingface.co/datasets/chhatramani/byapar-orders/raw/f66ef0dc8e36d986359c3427cad4d8b30f6af1a8/README.md",
+        "fetched_at": "2026-12-16T14:26:56.152Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "f66ef0dc8e36d986359c3427cad4d8b30f6af1a8",
+        "facts": {
+          "pretty_name": null,
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "mit",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 1213,
+          "has_citation": false,
+          "sections": {},
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [
+            "chhatramani01/byapar-ai"
+          ],
+          "zenodo": [],
+          "bibtex": null
+        }
+      }
+    },
+    "hf:chhatramani/gopaniya-bench": {
+      "card": {
+        "url": "https://huggingface.co/datasets/chhatramani/gopaniya-bench/raw/8b98ab18861c1960f1af6c0e9facc3a02699e7d8/README.md",
+        "fetched_at": "2026-12-16T14:26:56.393Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "8b98ab18861c1960f1af6c0e9facc3a02699e7d8",
+        "facts": {
+          "pretty_name": null,
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 639,
+          "has_citation": false,
+          "sections": {},
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": null
+        }
+      }
+    },
+    "hf:chhatramani/gopaniya-corpus": {
+      "card": {
+        "url": "https://huggingface.co/datasets/chhatramani/gopaniya-corpus/raw/a49470301cde995bff66066764a565a7f79a262d/README.md",
+        "fetched_at": "2026-12-16T14:26:56.634Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "a49470301cde995bff66066764a565a7f79a262d",
+        "facts": {
+          "pretty_name": null,
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 608,
+          "has_citation": false,
+          "sections": {},
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [
+            "chhatramani01/gopaniya-onnx"
+          ],
+          "zenodo": [],
+          "bibtex": null
+        }
+      }
+    },
+    "hf:Supriya35/IndicKLAR": {
+      "card": {
+        "url": "https://huggingface.co/datasets/Supriya35/IndicKLAR/raw/7362a8b3beadfbdb88999dc56d79b3774baa9141/README.md",
+        "fetched_at": "2026-12-16T14:26:58.034Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "7362a8b3beadfbdb88999dc56d79b3774baa9141",
+        "facts": {
+          "pretty_name": "IndicKLAR",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 6445,
+          "has_citation": true,
+          "sections": {
+            "uses": {
+              "heading": "Intended Uses",
+              "text": "Evaluating factual accuracy and cross-lingual consistency of multilingual LLMs; studying\nprompting strategy (direct, code-mixed, transliterated, translated, latent reasoning)\neffects on Indic-language factual QA; benchmarking low-resource language understanding."
+            },
+            "licensing": {
+              "heading": "License",
+              "text": "[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Evaluation code is released\nseparately under MIT at\n[IndicKLAR_EMNLP_2026](https://github.com/debajyotimaz/IndicKLAR_EMNLP_2026)."
+            },
+            "citation": {
+              "heading": "Citation",
+              "text": "Preprint citation (will be updated once the EMNLP 2026 proceedings version is published):\n\n```bibtex\n@article{mazumder2026evaluating,\n  title={Evaluating Cross-lingual Knowledge Consistency in Code-Mixed vis-a-vis Indian Languages using IndicKLAR},\n  author={Mazumder, Debajyoti and Pathak, Divyansh and Kodali, Prashant and Joshi, Aditya and Agarwal, Akshay and Patro, Jasabanta},\n  journal={arXiv preprint arXiv:2605.29637},\n  year={2026}\n}\n```"
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [
+            "2605.29637"
+          ],
+          "doi": [],
+          "acl": [],
+          "github": [
+            "debajyotimaz/IndicKLAR_EMNLP_2026"
+          ],
+          "zenodo": [],
+          "bibtex": "@article{mazumder2026evaluating,\n  title={Evaluating Cross-lingual Knowledge Consistency in Code-Mixed vis-a-vis Indian Languages using IndicKLAR},\n  author={Mazumder, Debajyoti and Pathak, Divyansh and Kodali, Prashant and Joshi, Aditya and Agarwal, Akshay and Patro, Jasabanta},\n  journal={arXiv preprint arXiv:2605.29637},\n  year={2026}\n}"
         }
       }
     }
