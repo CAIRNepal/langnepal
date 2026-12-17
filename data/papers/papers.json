@@ -2,11 +2,11 @@
   "_provenance": {
     "description": "Papers referenced by catalog records, resolved via the arXiv API, doi.org (CSL-JSON content negotiation) and optionally Semantic Scholar. resolved_via holds the exact request URL.",
     "generated_by": "langnepal.enrich",
-    "updated_at": "2026-12-16T14:27:04.457Z",
+    "updated_at": "2026-12-17T09:54:21.217Z",
     "workflow": "Sync Hugging Face",
-    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49819322498",
+    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50025189087",
     "actor": "tekrajchhetri",
-    "code_version": "00741d1b95da99c7fc01a301981b1e954e0a6df4"
+    "code_version": "41101f9df33bf191be66ace3cdf4f409d88c58c9"
   },
   "papers": {
     "arxiv:1607.01759": {
@@ -6747,7 +6747,7 @@
       "id": "doi:10.1162/tacl_a_00595/117438/miracl-a-multilingual-retrieval-dataset-covering",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.1162/tacl_a_00595/117438/miracl-a-multilingual-retrieval-dataset-covering",
-      "fetched_at": "2026-12-16T14:27:01.874Z"
+      "fetched_at": "2026-12-17T09:54:20.020Z"
     },
     "doi:10.57967/hf/6575": {
       "id": "doi:10.57967/hf/6575",
@@ -7028,7 +7028,7 @@
       "id": "doi:10.1016/j.dib.2024.109986",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.1016/j.dib.2024.109986",
-      "fetched_at": "2026-12-16T14:27:02.323Z"
+      "fetched_at": "2026-12-17T09:54:20.370Z"
     },
     "doi:10.21437/sltu.2018-11": {
       "id": "doi:10.21437/sltu.2018-11",
@@ -14606,7 +14606,7 @@
       "id": "doi:10.5281/zenodo.24710413.svg",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.5281/zenodo.24710413.svg",
-      "fetched_at": "2026-12-16T14:27:02.792Z"
+      "fetched_at": "2026-12-17T09:54:20.811Z"
     },
     "doi:10.5281/zenodo.24710413": {
       "id": "doi:10.5281/zenodo.24710413",
@@ -15096,6 +15096,237 @@
       "doi": "10.24432/c5xs53",
       "type": "dataset",
       "fetched_at": "2026-12-16T14:27:04.029Z"
+    },
+    "arxiv:2003.04807": {
+      "id": "arxiv:2003.04807",
+      "arxiv": "2003.04807",
+      "title": "Efficient Intent Detection with Dual Sentence Encoders",
+      "abstract": "Building conversational systems in new domains and with added functionality requires resource-efficient models that work under low-data regimes (i.e., in few-shot setups). Motivated by these requirements, we introduce intent detection methods backed by pretrained dual sentence encoders such as USE and ConveRT. We demonstrate the usefulness and wide applicability of the proposed intent detectors, showing that: 1) they outperform intent detectors based on fine-tuning the full BERT-Large model or using BERT as a fixed black-box encoder on three diverse intent detection data sets; 2) the gains are especially pronounced in few-shot setups (i.e., with only 10 or 30 annotated examples per intent); 3) our intent detectors can be trained in a matter of minutes on a single CPU; and 4) they are stable across different hyperparameter settings. In hope of facilitating and democratizing research focused on intention detection, we release our code, as well as a new challenging single-domain intent detection dataset comprising 13,083 annotated examples over 77 intents.",
+      "authors": [
+        "Iñigo Casanueva",
+        "Tadas Temčinas",
+        "Daniela Gerz",
+        "Matthew Henderson",
+        "Ivan Vulić"
+      ],
+      "published": "2020-03-10T15:33:54Z",
+      "year": 2020,
+      "doi": null,
+      "venue": null,
+      "categories": [
+        "cs.CL"
+      ],
+      "url": "https://arxiv.org/abs/2003.04807",
+      "pdf": "https://arxiv.org/pdf/2003.04807",
+      "resolved_via": "https://export.arxiv.org/api/query?id_list=2003.04807,2206.06588,2501.07927,2505.11475,1511.08060,2306.09237,2612.23279&max_results=7",
+      "status": "resolved",
+      "fetched_at": "2026-12-17T09:54:18.976Z"
+    },
+    "arxiv:2206.06588": {
+      "id": "arxiv:2206.06588",
+      "arxiv": "2206.06588",
+      "title": "Shopping Queries Dataset: A Large-Scale ESCI Benchmark for Improving Product Search",
+      "abstract": "Improving the quality of search results can significantly enhance users experience and engagement with search engines. In spite of several recent advancements in the fields of machine learning and data mining, correctly classifying items for a particular user search query has been a long-standing challenge, which still has a large room for improvement. This paper introduces the \"Shopping Queries Dataset\", a large dataset of difficult Amazon search queries and results, publicly released with the aim of fostering research in improving the quality of search results. The dataset contains around 130 thousand unique queries and 2.6 million manually labeled (query,product) relevance judgements. The dataset is multilingual with queries in English, Japanese, and Spanish. The Shopping Queries Dataset is being used in one of the KDDCup'22 challenges. In this paper, we describe the dataset and present three evaluation tasks along with baseline results: (i) ranking the results list, (ii) classifying product results into relevance categories, and (iii) identifying substitute products for a given query. We anticipate that this data will become the gold standard for future research in the topic of product search.",
+      "authors": [
+        "Chandan K. Reddy",
+        "Lluís Màrquez",
+        "Fran Valero",
+        "Nikhil Rao",
+        "Hugo Zaragoza",
+        "Sambaran Bandyopadhyay",
+        "Arnab Biswas",
+        "Anlu Xing",
+        "Karthik Subbian"
+      ],
+      "published": "2022-06-14T04:25:26Z",
+      "year": 2022,
+      "doi": null,
+      "venue": null,
+      "categories": [
+        "cs.IR",
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2206.06588",
+      "pdf": "https://arxiv.org/pdf/2206.06588",
+      "resolved_via": "https://export.arxiv.org/api/query?id_list=2003.04807,2206.06588,2501.07927,2505.11475,1511.08060,2306.09237,2612.23279&max_results=7",
+      "status": "resolved",
+      "fetched_at": "2026-12-17T09:54:18.976Z"
+    },
+    "arxiv:2501.07927": {
+      "id": "arxiv:2501.07927",
+      "arxiv": "2501.07927",
+      "title": "Gandalf the Red: Adaptive Security for LLMs",
+      "abstract": "Current evaluations of defenses against prompt attacks in large language model (LLM) applications often overlook two critical factors: the dynamic nature of adversarial behavior and the usability penalties imposed on legitimate users by restrictive defenses. We propose D-SEC (Dynamic Security Utility Threat Model), which explicitly separates attackers from legitimate users, models multi-step interactions, and expresses the security-utility in an optimizable form. We further address the shortcomings in existing evaluations by introducing Gandalf, a crowd-sourced, gamified red-teaming platform designed to generate realistic, adaptive attack. Using Gandalf, we collect and release a dataset of 279k prompt attacks. Complemented by benign user data, our analysis reveals the interplay between security and utility, showing that defenses integrated in the LLM (e.g., system prompts) can degrade usability even without blocking requests. We demonstrate that restricted application domains, defense-in-depth, and adaptive defenses are effective strategies for building secure and useful LLM applications.",
+      "authors": [
+        "Niklas Pfister",
+        "Václav Volhejn",
+        "Manuel Knott",
+        "Santiago Arias",
+        "Julia Bazińska",
+        "Mykhailo Bichurin",
+        "Alan Commike",
+        "Janet Darling",
+        "Peter Dienes",
+        "Matthew Fiedler",
+        "David Haber",
+        "Matthias Kraft",
+        "Marco Lancini",
+        "Max Mathys",
+        "Damián Pascual-Ortiz",
+        "Jakub Podolak",
+        "Adrià Romero-López",
+        "Kyriacos Shiarlis",
+        "Andreas Signer",
+        "Zsolt Terek",
+        "Athanasios Theocharis",
+        "Daniel Timbrell",
+        "Samuel Trautwein",
+        "Samuel Watts",
+        "Yun-Han Wu",
+        "Mateo Rojas-Carulla"
+      ],
+      "published": "2025-01-14T08:30:49Z",
+      "year": 2025,
+      "doi": null,
+      "venue": null,
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CL",
+        "cs.CR"
+      ],
+      "url": "https://arxiv.org/abs/2501.07927",
+      "pdf": "https://arxiv.org/pdf/2501.07927",
+      "resolved_via": "https://export.arxiv.org/api/query?id_list=2003.04807,2206.06588,2501.07927,2505.11475,1511.08060,2306.09237,2612.23279&max_results=7",
+      "status": "resolved",
+      "fetched_at": "2026-12-17T09:54:18.976Z"
+    },
+    "arxiv:2505.11475": {
+      "id": "arxiv:2505.11475",
+      "arxiv": "2505.11475",
+      "title": "HelpSteer3-Preference: Open Human-Annotated Preference Data across Diverse Tasks and Languages",
+      "abstract": "Preference datasets are essential for training general-domain, instruction-following language models with Reinforcement Learning from Human Feedback (RLHF). Each subsequent data release raises expectations for future data collection, meaning there is a constant need to advance the quality and diversity of openly available preference data. To address this need, we introduce HelpSteer3-Preference, a permissively licensed (CC-BY-4.0), high-quality, human-annotated preference dataset comprising of over 40,000 samples. These samples span diverse real-world applications of large language models (LLMs), including tasks relating to STEM, coding and multilingual scenarios. Using HelpSteer3-Preference, we train Reward Models (RMs) that achieve top performance on RM-Bench (82.4%) and JudgeBench (73.7%). This represents a substantial improvement (~10% absolute) over the previously best-reported results from existing RMs. We demonstrate HelpSteer3-Preference can also be applied to train Generative RMs and how policy models can be aligned with RLHF using our RMs. Dataset (CC-BY-4.0): https://huggingface.co/datasets/nvidia/HelpSteer3#preference Models (NVIDIA Open Model): https://huggingface.co/collections/nvidia/reward-models-68377c5955575f71fcc7a2a3",
+      "authors": [
+        "Zhilin Wang",
+        "Jiaqi Zeng",
+        "Olivier Delalleau",
+        "Hoo-Chang Shin",
+        "Felipe Soares",
+        "Alexander Bukharin",
+        "Ellie Evans",
+        "Yi Dong",
+        "Oleksii Kuchaiev"
+      ],
+      "published": "2025-05-16T17:31:19Z",
+      "year": 2025,
+      "doi": null,
+      "venue": null,
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2505.11475",
+      "pdf": "https://arxiv.org/pdf/2505.11475",
+      "resolved_via": "https://export.arxiv.org/api/query?id_list=2003.04807,2206.06588,2501.07927,2505.11475,1511.08060,2306.09237,2612.23279&max_results=7",
+      "status": "resolved",
+      "fetched_at": "2026-12-17T09:54:18.976Z"
+    },
+    "arxiv:1511.08060": {
+      "id": "arxiv:1511.08060",
+      "arxiv": "1511.08060",
+      "title": "An open access repository of images on plant health to enable the development of mobile disease diagnostics",
+      "abstract": "Human society needs to increase food production by an estimated 70% by 2050 to feed an expected population size that is predicted to be over 9 billion people. Currently, infectious diseases reduce the potential yield by an average of 40% with many farmers in the developing world experiencing yield losses as high as 100%. The widespread distribution of smartphones among crop growers around the world with an expected 5 billion smartphones by 2020 offers the potential of turning the smartphone into a valuable tool for diverse communities growing food. One potential application is the development of mobile disease diagnostics through machine learning and crowdsourcing. Here we announce the release of over 50,000 expertly curated images on healthy and infected leaves of crops plants through the existing online platform PlantVillage. We describe both the data and the platform. These data are the beginning of an on-going, crowdsourcing effort to enable computer vision approaches to help solve the problem of yield losses in crop plants due to infectious diseases.",
+      "authors": [
+        "David. P. Hughes",
+        "Marcel Salathe"
+      ],
+      "published": "2015-11-25T13:51:29Z",
+      "year": 2015,
+      "doi": null,
+      "venue": null,
+      "categories": [
+        "cs.CY"
+      ],
+      "url": "https://arxiv.org/abs/1511.08060",
+      "pdf": "https://arxiv.org/pdf/1511.08060",
+      "resolved_via": "https://export.arxiv.org/api/query?id_list=2003.04807,2206.06588,2501.07927,2505.11475,1511.08060,2306.09237,2612.23279&max_results=7",
+      "status": "resolved",
+      "fetched_at": "2026-12-17T09:54:18.976Z"
+    },
+    "arxiv:2306.09237": {
+      "id": "arxiv:2306.09237",
+      "arxiv": "2306.09237",
+      "title": "One Law, Many Languages: Benchmarking Multilingual Legal Reasoning for Judicial Support",
+      "abstract": "Recent strides in Large Language Models (LLMs) have saturated many Natural Language Processing (NLP) benchmarks, emphasizing the need for more challenging ones to properly assess LLM capabilities. However, domain-specific and multilingual benchmarks are rare because they require in-depth expertise to develop. Still, most public models are trained predominantly on English corpora, while other languages remain understudied, particularly for practical domain-specific NLP tasks. In this work, we introduce a novel NLP benchmark for the legal domain that challenges LLMs in five key dimensions: processing \\emph{long documents} (up to 50K tokens), using \\emph{domain-specific knowledge} (embodied in legal texts), \\emph{multilingual} understanding (covering five languages), \\emph{multitasking} (comprising legal document-to-document Information Retrieval, Court View Generation, Leading Decision Summarization, Citation Extraction, and eight challenging Text Classification tasks) and \\emph{reasoning} (comprising especially Court View Generation, but also the Text Classification tasks). Our benchmark contains diverse datasets from the Swiss legal system, allowing for a comprehensive study of the underlying non-English, inherently multilingual legal system. Despite the large size of our datasets (some with hundreds of thousands of examples), existing publicly available multilingual models struggle with most tasks, even after extensive in-domain pre-training and fine-tuning. We publish all resources (benchmark suite, pre-trained models, code) under permissive open CC BY-SA licenses.",
+      "authors": [
+        "Ronja Stern",
+        "Vishvaksenan Rasiah",
+        "Veton Matoshi",
+        "Srinanda Brügger Bose",
+        "Matthias Stürmer",
+        "Ilias Chalkidis",
+        "Daniel E. Ho",
+        "Joel Niklaus"
+      ],
+      "published": "2023-06-15T16:19:15Z",
+      "year": 2023,
+      "doi": null,
+      "venue": null,
+      "categories": [
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2306.09237",
+      "pdf": "https://arxiv.org/pdf/2306.09237",
+      "resolved_via": "https://export.arxiv.org/api/query?id_list=2003.04807,2206.06588,2501.07927,2505.11475,1511.08060,2306.09237,2612.23279&max_results=7",
+      "status": "resolved",
+      "fetched_at": "2026-12-17T09:54:18.976Z"
+    },
+    "arxiv:2612.23279": {
+      "id": "arxiv:2612.23279",
+      "arxiv": "2612.23279",
+      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+      "abstract": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a pooled EER of 4.05%, four times lower than the best released detector scored on all of them (16.3%), and it is the best system on 16 of the 20 test sets. It stays below 1% EER on ten benchmarks, and even under strong noise and time stretching it is more accurate than any released system on clean audio. A study of more than 80 trained models explains why: the front-end matters most; training data, not architecture, accounts for the gap to released systems; augmentation is essential (without it, pooled EER rises by 59%); and KAN layers do not help at scale. Transfer experiments and failure analysis locate what remains hard: unseen generator families, adversarial filtering, unit selection and commercial voices. To make progress measurable, we introduce the Speech Anti-Spoofing Arena, an open leaderboard of 76 systems on 34 datasets, and three new benchmarks: LRLspoof (66 languages), EchoOfDysarthria (dysarthric speech) and RuASD (Russian under realistic channels). We release the model, code, data and the Arena.",
+      "authors": [
+        "Kirill Borodin",
+        "Maxim Maslov",
+        "Vasilii Kudryavtsev",
+        "German Berezin",
+        "Ksenia Lysikova",
+        "Nikita Vasiliev",
+        "Ivan Viakhirev",
+        "Grach Mkrtchian"
+      ],
+      "published": "2026-12-14T20:15:31Z",
+      "year": 2026,
+      "doi": null,
+      "venue": null,
+      "categories": [
+        "cs.SD"
+      ],
+      "url": "https://arxiv.org/abs/2612.23279",
+      "pdf": "https://arxiv.org/pdf/2612.23279",
+      "resolved_via": "https://export.arxiv.org/api/query?id_list=2003.04807,2206.06588,2501.07927,2505.11475,1511.08060,2306.09237,2612.23279&max_results=7",
+      "status": "resolved",
+      "fetched_at": "2026-12-17T09:54:18.976Z"
+    },
+    "doi:10.57967/hf/10860": {
+      "id": "doi:10.57967/hf/10860",
+      "status": "resolved",
+      "resolved_via": "https://doi.org/10.57967/hf/10860",
+      "title": "LDM-Bench",
+      "authors": [
+        "AE"
+      ],
+      "year": 2026,
+      "venue": "Hugging Face",
+      "abstract": null,
+      "url": "https://huggingface.co/datasets/esube-ai/LDM-Bench",
+      "doi": "10.57967/hf/10860",
+      "type": "dataset",
+      "fetched_at": "2026-12-17T09:54:19.658Z"
     }
   }
 }
