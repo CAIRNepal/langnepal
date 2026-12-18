@@ -2,11 +2,11 @@
   "_provenance": {
     "description": "Facts extracted from record URLs and Hugging Face dataset cards. Each entry records the exact URL fetched (cards pinned to the upstream commit sha), HTTP status, time, and extractor.",
     "generated_by": "langnepal.enrich",
-    "updated_at": "2026-12-17T09:54:21.124Z",
+    "updated_at": "2026-12-18T09:40:18.165Z",
     "workflow": "Sync Hugging Face",
-    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50025189087",
+    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50268160170",
     "actor": "tekrajchhetri",
-    "code_version": "41101f9df33bf191be66ace3cdf4f409d88c58c9"
+    "code_version": "8ceb723355366130d4ee3ea788e32c2713e0a7dc"
   },
   "records": {
     "hf:syraxzzz/maithili_data": {
@@ -700,11 +700,11 @@
     },
     "hf:thegauravgiri/nepali-news-dataset": {
       "card": {
-        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/aa7703ef737511ec31e1bca5bf909e24d0d34719/README.md",
-        "fetched_at": "2026-12-17T09:54:14.242Z",
+        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/e2f164bfd3ec581bcebf3ab168d80733e353c038/README.md",
+        "fetched_at": "2026-12-18T09:40:08.452Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "aa7703ef737511ec31e1bca5bf909e24d0d34719",
+        "upstream_sha": "e2f164bfd3ec581bcebf3ab168d80733e353c038",
         "facts": {
           "pretty_name": "Nepali News Dataset & Corpus",
           "source_datasets": [
@@ -27693,11 +27693,11 @@
     },
     "hf:openlanguagedata/flores_plus": {
       "card": {
-        "url": "https://huggingface.co/datasets/openlanguagedata/flores_plus/raw/cc95975e3c0cf80679291780d5f9ce9eb73ba2de/README.md",
-        "fetched_at": "2026-12-14T19:20:31.067Z",
+        "url": "https://huggingface.co/datasets/openlanguagedata/flores_plus/raw/678db6d442be1fba659c835c24dffb50e079ce38/README.md",
+        "fetched_at": "2026-12-18T09:40:08.862Z",
         "extractor": "hf-dataset-card",
         "status": 401,
-        "upstream_sha": "cc95975e3c0cf80679291780d5f9ce9eb73ba2de",
+        "upstream_sha": "678db6d442be1fba659c835c24dffb50e079ce38",
         "facts": {
           "missing": false
         },
@@ -28502,11 +28502,11 @@
     },
     "hf:lab260/LRLspoof": {
       "card": {
-        "url": "https://huggingface.co/datasets/lab260/LRLspoof/raw/3330de01e1fa278780babca8473e547d2aaee3c3/README.md",
-        "fetched_at": "2026-12-17T09:54:14.649Z",
+        "url": "https://huggingface.co/datasets/lab260/LRLspoof/raw/7e24d1220f11c1cb38266981ead4f047432e9884/README.md",
+        "fetched_at": "2026-12-18T09:40:09.034Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "3330de01e1fa278780babca8473e547d2aaee3c3",
+        "upstream_sha": "7e24d1220f11c1cb38266981ead4f047432e9884",
         "facts": {
           "pretty_name": "LRL spoof",
           "source_datasets": [],
@@ -28516,12 +28516,16 @@
           "license": "cc-by-nc-4.0",
           "license_name": null,
           "license_link": null,
-          "card_length": 5620,
+          "card_length": 5868,
           "has_citation": true,
           "sections": {
             "citation": {
               "heading": "Citation",
               "text": "If you use LRLspoof, please cite our INTERSPEECH 2026 paper:\n\n```bibtex\n@inproceedings{borodin2026lrlspoof,\n  title     = {When Spoof Detectors Travel: Evaluation Across 66 Languages\n               in the Low-Resource Language Spoofing Corpus},\n  author    = {Borodin, Kirill and Kudryavtsev, Vasiliy and Maslov, Maxim\n               and Gorodnichev, Mikhail and Mkrtchian, Grach},\n  booktitle = {Proc. INTERSPEECH 2026},\n  year      = {2026},\n  note      = {arXiv:2603.02364},\n  url       = {https://arxiv.org/abs/2603.02364}\n}\n```\n\nLRLspoof is also presented in the AASIST4 technical report. Please also cite:\n\n```bibtex\n@misc{borodin2026aasist4largescalestudyspeech,\n      title={AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks}, \n      author={Kirill Borodin and Maxim Maslov and Vasilii Kudryavtsev and German Berezin and Ksenia Lysikova and Nikita Vasiliev and Ivan Viakhirev and Grach Mkrtchian},\n      year={2026},\n      eprint={2612.23279},\n      archivePrefix={arXiv},\n      primaryClass={cs.SD},\n      url={https://arxiv.org/abs/2612.23279}, \n}\n```"
+            },
+            "licensing": {
+              "heading": "License",
+              "text": "This dataset is licensed under the\n[Creative Commons Attribution-NonCommercial 4.0 International License](https://creativecommons.org/licenses/by-nc/4.0/) (CC BY-NC 4.0).\n\nCopyright © 2026 lab260."
             }
           },
           "hours": null
@@ -55342,11 +55346,11 @@
     },
     "hf:neppord/wikipedia": {
       "card": {
-        "url": "https://huggingface.co/datasets/neppord/wikipedia/raw/e34e938e87e39279fc5e2dbd9bc0f1e46bcc029a/README.md",
-        "fetched_at": "2026-12-17T09:54:14.853Z",
+        "url": "https://huggingface.co/datasets/neppord/wikipedia/raw/03c0553c8f4ef82e781ad52d2412fc4f6add2401/README.md",
+        "fetched_at": "2026-12-18T09:40:09.205Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "e34e938e87e39279fc5e2dbd9bc0f1e46bcc029a",
+        "upstream_sha": "03c0553c8f4ef82e781ad52d2412fc4f6add2401",
         "facts": {
           "pretty_name": null,
           "source_datasets": [],
@@ -55356,7 +55360,7 @@
           "license": "- cc-by-sa-3.0",
           "license_name": null,
           "license_link": null,
-          "card_length": 131609,
+          "card_length": 132047,
           "has_citation": true,
           "sections": {
             "tasks": {
@@ -57452,11 +57456,11 @@
     },
     "hf:NoeFlandre/PAMPA-Corpus": {
       "card": {
-        "url": "https://huggingface.co/datasets/NoeFlandre/PAMPA-Corpus/raw/396be4d0b296826b521e31adf38b500c236342d8/README.md",
-        "fetched_at": "2026-12-17T09:54:15.069Z",
+        "url": "https://huggingface.co/datasets/NoeFlandre/PAMPA-Corpus/raw/96ceed8ceaaaf58e50061e1779a31f55af1d0d21/README.md",
+        "fetched_at": "2026-12-18T09:40:09.399Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "396be4d0b296826b521e31adf38b500c236342d8",
+        "upstream_sha": "96ceed8ceaaaf58e50061e1779a31f55af1d0d21",
         "facts": {
           "pretty_name": "PAMPA Corpus",
           "source_datasets": [],
@@ -57882,6 +57886,141 @@
           "missing": false
         },
         "refs": {}
+      }
+    },
+    "hf:chhatramani/nyayalm-pretraining-corpus-4b": {
+      "card": {
+        "url": "https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-4b/raw/2b1066cedb7a39082ac636fd474e309b5fdfbc3e/README.md",
+        "fetched_at": "2026-12-18T09:40:08.691Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "2b1066cedb7a39082ac636fd474e309b5fdfbc3e",
+        "facts": {
+          "pretty_name": null,
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "other",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 22611,
+          "has_citation": true,
+          "sections": {
+            "licensing": {
+              "heading": "Licences (train, tokens seen)",
+              "text": "Dataset licence is `other` (mixed). Per-row `license` and `source_dataset` columns carry provenance — filter on them if you need a single-licence subset.\n\n| Licence | Rows | Tokens seen |\n|---|---:|---:|\n| ODC-By-1.0 | 2,236,569 | 1975.0M |\n| CC-BY-4.0 | 1,413,392 | 1208.3M |\n| CC-BY-SA-3.0 | 203,400 | 230.5M |\n| other (Nepal Supreme Court judgments, public court text; no explicit license) | 166,347 | 164.0M |\n| CC-BY-4.0 (AWS open data) / public court judgments | 121,132 | 144.8M |\n| CC BY 4.0 (Dattam Labs / eCourts, AWS Open Data Registry Indian High Court Judgments) | 60,749 | 75.9M |\n| Public Domain | 46,898 | 59.9M |\n| Reproduction of Federal Law Order SI/97-5 (federal court decisions); A2AJ packaging MIT; unofficial reproduction | 45,591 | 55.8M |\n| cc-by-sa-4.0 | 40,993 | 48.7M |\n| CC0-1.0 | 38,851 | 47.0M |\n| Open Government Licence v3.0 (legislation.gov.uk); contains public sector information licensed under OGL v3.0 | 35,572 | 42.9M |\n| CC BY 4.0 (Commonwealth of Australia, Federal Register of Legislation); attribution: © Commonwealth of Australia | 32,891 | 39.2M |\n| CC-BY-3.0 | 31,066 | 38.9M |\n| cc-by-4.0 | 35,481 | 31.0M |\n| EU reuse policy Decision 2011/833/EU; editorial content CC BY 4.0 (EUR-Lex) | 26,410 | 30.3M |\n| CC-BY-SA-4.0 | 27,111 | 29.5M |\n| Official publication of a Government of Nepal / provincial / local government body; no explicit open licence stated on source site — public official legal text, reuse subject to Nepal Copyright Act provisions on …"
+            },
+            "limitations": {
+              "heading": "Limitations",
+              "text": "- Token counts are estimates; Devanagari is overstated ~27% vs a real ~64k BPE (one comparable measurement).\n- Nepali general text is web/news-heavy (FineWeb-2/Sangraha); diversity saturates and some boilerplate/OCR noise survives automated cleaning. No human validation.\n- English share (~37% of unique) is higher than a Nepali-only corpus would be, because clean unique Nepali supply saturates; facts/educational English is the quality donor.\n- Legal unique is supply-limited (~9.6% of unique); the anneal epochs are disclosed repeats, not new text.\n- Mixed licences (see flags above); some sources have no explicit licence or permission-by-mail terms. Legal review before commercial redistribution.\n- Benchmark decontamination covers GNLB/NepalBench/legal benchmark Q/A fields with a 13-gram rule; it cannot guarantee zero overlap with other evaluations."
+            },
+            "citation": {
+              "heading": "Citation",
+              "text": "```bibtex\n@misc{yadav2026nyayalm4b,\n  author = {Chhatramani Yadav},\n  title = {NyayaLM Pretraining Corpus 4B: General + Facts + Legal (Nepali \\& English)},\n  year = {2026},\n  publisher = {Hugging Face},\n  url = {https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-4b}\n}\n```"
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": "@misc{yadav2026nyayalm4b,\n  author = {Chhatramani Yadav},\n  title = {NyayaLM Pretraining Corpus 4B: General + Facts + Legal (Nepali \\& English)},\n  year = {2026},\n  publisher = {Hugging Face},\n  url = {https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-4b}\n}"
+        }
+      }
+    },
+    "hf:Schtumpfnagel/tenegram-multilingual-ui": {
+      "card": {
+        "url": "https://huggingface.co/datasets/Schtumpfnagel/tenegram-multilingual-ui/raw/33db160f725e40086ec6cc50c47094b50ceb9404/README.md",
+        "fetched_at": "2026-12-18T09:40:09.574Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "33db160f725e40086ec6cc50c47094b50ceb9404",
+        "facts": {
+          "pretty_name": "Tenegram Multilingual UI Corpus",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 6169,
+          "has_citation": true,
+          "sections": {
+            "collection": {
+              "heading": "Methodology & Quality Assurance",
+              "text": "1. **Minimalist Source Design:** Tenegram's interface is written in concise, low-clutter English designed for single-column mobile and desktop cards without avatars, photos, or videos.\n2. **Context-Aware Localization:** Each key is paired with structural UI role hints (button action verbs vs. state labels vs. pluralized counters) and translated idiomatically rather than word-for-word, preserving locked product constants (`Tenegram`, `Reten`, `Pro`, `Free`, `RSS`, `IDEA`, `TRIM`).\n3. **Mechanical Placeholder & Entity Verification:** Every exported translation passes deterministic post-validation confirming that all `{placeholder}` variables, `@tenegram` / `#tenegram` entities, and support addresses survive intact, and that Serbian (`sr-Latn`) contains zero residual Cyrillic characters."
+            },
+            "citation": {
+              "heading": "Citation",
+              "text": "If you use this dataset in research, evaluation benchmarks, or localization tools, please cite:\n\n```bibtex\n@dataset{tenegram_multilingual_ui_2026,\n  author       = {Tenegram},\n  title        = {Tenegram Multilingual UI Corpus: Parallel Microblog Interface Strings Across 192 Languages},\n  year         = {2026},\n  version      = {1.0.0},\n  publisher    = {Tenegram},\n  url          = {https://www.tenegram.com}\n}\n```"
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": "@dataset{tenegram_multilingual_ui_2026,\n  author       = {Tenegram},\n  title        = {Tenegram Multilingual UI Corpus: Parallel Microblog Interface Strings Across 192 Languages},\n  year         = {2026},\n  version      = {1.0.0},\n  publisher    = {Tenegram},\n  url          = {https://www.tenegram.com}\n}"
+        }
+      }
+    },
+    "hf:Schtumpfnagel/tenegram-daily-ten": {
+      "card": {
+        "url": "https://huggingface.co/datasets/Schtumpfnagel/tenegram-daily-ten/raw/38f7ee5d9ec3e9b0b618110e20e679204771c9c7/README.md",
+        "fetched_at": "2026-12-18T09:40:09.751Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "38f7ee5d9ec3e9b0b618110e20e679204771c9c7",
+        "facts": {
+          "pretty_name": "\"Tenegram Daily Ten: Multilingual 10-Word Knowledge Corpus\"",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 13520,
+          "has_citation": true,
+          "sections": {
+            "uses": {
+              "heading": "Research & NLP Benchmark Applications",
+              "text": "1. **Extreme Compression & Constrained Generation:** Training and evaluating LLMs on hard lexical budgets (`<= 10` words) across morphologically diverse languages (isolating, agglutinative, fusional, and polysynthetic).\n2. **Multilingual Micro-Factuality & Dense Retrieval:** Compact standalone factual statements across history, physics, biology, mathematics, psychology, economics, and architecture.\n3. **Cross-Lingual Register & Idiom Modeling:** Native-language idioms, word origins, and classical Latin maxims paired with ultra-concise translations across high- and low-resource languages."
+            },
+            "citation": {
+              "heading": "Citation",
+              "text": "```bibtex\n@dataset{bergstrom_2026_tenegram_daily_ten,\n  author       = {Bergstr{\\\"o}m, Mattias},\n  title        = {{Tenegram Daily Ten: Multilingual 10-Word Knowledge Corpus}},\n  year         = {2026},\n  version      = {1.0.0},\n  publisher    = {Zenodo},\n  doi          = {10.5281/zenodo.25332013},\n  url          = {https://doi.org/10.5281/zenodo.25332013}\n}\n```"
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [
+            "10.5281/zenodo.25332013`",
+            "10.5281/zenodo.25332013",
+            "10.6084/m9.figshare.35360467`",
+            "10.6084/m9.figshare.35360467",
+            "10.5281/zenodo.25324084",
+            "10.6084/m9.figshare.35358232",
+            "10.7910/DVN/CXQC77"
+          ],
+          "acl": [],
+          "github": [
+            "Schtumpfnagel/tenegram-daily-ten",
+            "Schtumpfnagel/tenegram-multilingual-ui"
+          ],
+          "zenodo": [],
+          "bibtex": "@dataset{bergstrom_2026_tenegram_daily_ten,\n  author       = {Bergstr{\\\"o}m, Mattias},\n  title        = {{Tenegram Daily Ten: Multilingual 10-Word Knowledge Corpus}},\n  year         = {2026},\n  version      = {1.0.0},\n  publisher    = {Zenodo},\n  doi          = {10.5281/zenodo.25332013},\n  url          = {https://doi.org/10.5281/zenodo.25332013}\n}"
+        }
       }
     }
   }
