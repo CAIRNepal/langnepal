@@ -2,11 +2,11 @@
   "_provenance": {
     "description": "Papers referenced by catalog records, resolved via the arXiv API, doi.org (CSL-JSON content negotiation) and optionally Semantic Scholar. resolved_via holds the exact request URL.",
     "generated_by": "langnepal.enrich",
-    "updated_at": "2026-12-18T09:40:18.290Z",
+    "updated_at": "2026-12-19T09:16:41.585Z",
     "workflow": "Sync Hugging Face",
-    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50268160170",
+    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50469582805",
     "actor": "tekrajchhetri",
-    "code_version": "8ceb723355366130d4ee3ea788e32c2713e0a7dc"
+    "code_version": "8abd3f363bc7c294834daa32baabe7c4c5fb6326"
   },
   "papers": {
     "arxiv:1607.01759": {
@@ -6747,7 +6747,7 @@
       "id": "doi:10.1162/tacl_a_00595/117438/miracl-a-multilingual-retrieval-dataset-covering",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.1162/tacl_a_00595/117438/miracl-a-multilingual-retrieval-dataset-covering",
-      "fetched_at": "2026-12-18T09:40:13.367Z"
+      "fetched_at": "2026-12-19T09:16:38.274Z"
     },
     "doi:10.57967/hf/6575": {
       "id": "doi:10.57967/hf/6575",
@@ -7028,7 +7028,7 @@
       "id": "doi:10.1016/j.dib.2024.109986",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.1016/j.dib.2024.109986",
-      "fetched_at": "2026-12-18T09:40:13.682Z"
+      "fetched_at": "2026-12-19T09:16:38.665Z"
     },
     "doi:10.21437/sltu.2018-11": {
       "id": "doi:10.21437/sltu.2018-11",
@@ -14606,7 +14606,7 @@
       "id": "doi:10.5281/zenodo.24710413.svg",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.5281/zenodo.24710413.svg",
-      "fetched_at": "2026-12-18T09:40:14.154Z"
+      "fetched_at": "2026-12-19T09:16:39.255Z"
     },
     "doi:10.5281/zenodo.24710413": {
       "id": "doi:10.5281/zenodo.24710413",
@@ -15356,7 +15356,7 @@
       "id": "doi:10.5281/zenodo.25332013`",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.5281/zenodo.25332013%60",
-      "fetched_at": "2026-12-18T09:40:14.650Z"
+      "fetched_at": "2026-12-19T09:16:39.730Z"
     },
     "doi:10.5281/zenodo.25332013": {
       "id": "doi:10.5281/zenodo.25332013",
@@ -15378,7 +15378,7 @@
       "id": "doi:10.6084/m9.figshare.35360467`",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.6084/m9.figshare.35360467%60",
-      "fetched_at": "2026-12-18T09:40:15.991Z"
+      "fetched_at": "2026-12-19T09:16:40.344Z"
     },
     "doi:10.6084/m9.figshare.35360467": {
       "id": "doi:10.6084/m9.figshare.35360467",
@@ -15432,7 +15432,55 @@
       "id": "doi:10.7910/dvn/cxqc77",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.7910/dvn/cxqc77",
-      "fetched_at": "2026-12-18T09:40:17.847Z"
+      "fetched_at": "2026-12-19T09:16:41.144Z"
+    },
+    "arxiv:2606.21408": {
+      "id": "arxiv:2606.21408",
+      "arxiv": "2606.21408",
+      "title": "Vaani Benchmark V1.0: An Inclusive Multimodal Benchmark Dataset for Hindi",
+      "abstract": "Benchmarking is critical for the systematic evaluation of machine learning systems. While several open-source datasets are available for Hindi, existing benchmarks remain limited in terms of modality, geographic diversity, demographic representation, and transcription robustness. We introduce an inclusive, multimodal Hindi benchmark dataset collected from 102 districts across India. The dataset consists of spontaneous speech elicited using image prompts and recorded under real-world acoustic conditions across diverse demographic groups. Each audio segment is associated with the image prompt that elicited it and is annotated with three independent transcriptions, enabling multi-reference evaluation that accounts for permissible orthographic and lexical variations. We show that single-reference evaluation overstates errors, while multi-reference evaluation provides a more robust, inclusive, and realistic assessment of automatic speech recognition (ASR) systems. The pairing of each utterance with its eliciting image further enables image retrieval evaluation using both speech and text queries. We evaluate multiple multimodal embedding models for image retrieval and report their performance on the combined speech--image and text--image retrieval tasks. The results reveal a performance gap between text-based and audio-based retrieval, with text-based retrieval consistently achieving higher performance.",
+      "authors": [
+        "Sujith Pulikodan",
+        "Agneedh Basu",
+        "Saurabh Kumar",
+        "Pranav Bhat",
+        "Pavan Kumar J",
+        "Nihar Desai",
+        "Prasanta Kumar Ghosh"
+      ],
+      "published": "2026-06-19T13:20:16Z",
+      "year": 2026,
+      "doi": null,
+      "venue": null,
+      "categories": [
+        "eess.AS"
+      ],
+      "url": "https://arxiv.org/abs/2606.21408",
+      "pdf": "https://arxiv.org/pdf/2606.21408",
+      "resolved_via": "https://export.arxiv.org/api/query?id_list=2606.21408,2611.26157&max_results=2",
+      "status": "resolved",
+      "fetched_at": "2026-12-19T09:16:38.092Z"
+    },
+    "arxiv:2611.26157": {
+      "id": "arxiv:2611.26157",
+      "arxiv": "2611.26157",
+      "title": "NariQ: Sub-3-Bit Quantization for Long-Horizon Agentic Tasks",
+      "abstract": "Long-horizon agentic tasks require a model to call tools over many steps at contexts of 100K tokens or more, yet many low-bit quantization methods are calibrated on short web text and judged on perplexity. This mismatch is costly: existing quantizations of Qwen3.8-27B at or below 3 bits per weight match BF16 on shorter tasks like AIME, yet in published results solve at most 72% as many tasks as BF16 on DeepSWE, a long-horizon agentic benchmark. We propose NariQ, a trellis-coded post-training quantization method that calibrates on tokens generated by the BF16 model in agent sessions. On Qwen3.8-27B, NariQ at 3.0 and 2.5 bits per weight stays level with BF16 on two long-horizon agentic benchmarks, DeepSWE and Terminal Bench, as well as on AIME and RealWorldQA. Our checkpoint at 2.0 bits per weight trails this performance. To our knowledge, these are the first quantizations at or below 3 bits per weight shown to match their full-precision version on long-horizon agentic tasks. We release the files as Qwen3.8-27B-NariQ-GGUF (https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF), with inference available through our llama.cpp fork at https://github.com/nari-labs/nari-llama.cpp.",
+      "authors": [
+        "Doyeob Kim"
+      ],
+      "published": "2026-11-19T14:13:27Z",
+      "year": 2026,
+      "doi": null,
+      "venue": null,
+      "categories": [
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2611.26157",
+      "pdf": "https://arxiv.org/pdf/2611.26157",
+      "resolved_via": "https://export.arxiv.org/api/query?id_list=2606.21408,2611.26157&max_results=2",
+      "status": "resolved",
+      "fetched_at": "2026-12-19T09:16:38.092Z"
     }
   }
 }
