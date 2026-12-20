@@ -2,11 +2,11 @@
   "_provenance": {
     "description": "Facts extracted from record URLs and Hugging Face dataset cards. Each entry records the exact URL fetched (cards pinned to the upstream commit sha), HTTP status, time, and extractor.",
     "generated_by": "langnepal.enrich",
-    "updated_at": "2026-12-19T09:16:41.468Z",
+    "updated_at": "2026-12-20T09:26:09.222Z",
     "workflow": "Sync Hugging Face",
-    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50469582805",
+    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50607284075",
     "actor": "tekrajchhetri",
-    "code_version": "8abd3f363bc7c294834daa32baabe7c4c5fb6326"
+    "code_version": "0483de3b5fcff17dfb45dcbb42f9485e0781c4bd"
   },
   "records": {
     "hf:syraxzzz/maithili_data": {
@@ -700,11 +700,11 @@
     },
     "hf:thegauravgiri/nepali-news-dataset": {
       "card": {
-        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/babc1cb29e11448f3321836bc8cd89cdd98d4e77/README.md",
-        "fetched_at": "2026-12-19T09:16:33.320Z",
+        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/2462acab876a3a7c58c93fa9568fac0c2c6d6734/README.md",
+        "fetched_at": "2026-12-20T09:26:05.192Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "babc1cb29e11448f3321836bc8cd89cdd98d4e77",
+        "upstream_sha": "2462acab876a3a7c58c93fa9568fac0c2c6d6734",
         "facts": {
           "pretty_name": "Nepali News Dataset & Corpus",
           "source_datasets": [
@@ -28502,11 +28502,11 @@
     },
     "hf:lab260/LRLspoof": {
       "card": {
-        "url": "https://huggingface.co/datasets/lab260/LRLspoof/raw/7e24d1220f11c1cb38266981ead4f047432e9884/README.md",
-        "fetched_at": "2026-12-18T09:40:09.034Z",
+        "url": "https://huggingface.co/datasets/lab260/LRLspoof/raw/1618b53ce6eb74c253c543e00bc2f2ed9f242626/README.md",
+        "fetched_at": "2026-12-20T09:26:05.843Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "7e24d1220f11c1cb38266981ead4f047432e9884",
+        "upstream_sha": "1618b53ce6eb74c253c543e00bc2f2ed9f242626",
         "facts": {
           "pretty_name": "LRL spoof",
           "source_datasets": [],
@@ -57456,11 +57456,11 @@
     },
     "hf:NoeFlandre/PAMPA-Corpus": {
       "card": {
-        "url": "https://huggingface.co/datasets/NoeFlandre/PAMPA-Corpus/raw/e8da4e56f4cf2503d17559b0db7236aa6104361d/README.md",
-        "fetched_at": "2026-12-19T09:16:33.553Z",
+        "url": "https://huggingface.co/datasets/NoeFlandre/PAMPA-Corpus/raw/2b84dee42278cc951a083423b65cac8389f9cd71/README.md",
+        "fetched_at": "2026-12-20T09:26:06.040Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "e8da4e56f4cf2503d17559b0db7236aa6104361d",
+        "upstream_sha": "2b84dee42278cc951a083423b65cac8389f9cd71",
         "facts": {
           "pretty_name": "PAMPA Corpus",
           "source_datasets": [],
@@ -57470,7 +57470,7 @@
           "license": "- odbl",
           "license_name": null,
           "license_link": null,
-          "card_length": 25432,
+          "card_length": 25981,
           "has_citation": true,
           "sections": {
             "licensing": {
@@ -58047,6 +58047,109 @@
               "text": "The original sentences are by Tatoeba contributors under [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/). The translations are released\nunder CC BY 2.0 as well. To reuse a sentence, credit its `author` and link its `url`. User names are from the Tatoeba export of December 2026."
             }
           },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": null
+        }
+      }
+    },
+    "hf:Ujwal112233/asr-04-indic-transcribe-pilot": {
+      "card": {
+        "url": "https://huggingface.co/datasets/Ujwal112233/asr-04-indic-transcribe-pilot/raw/f15d52732b678bb84ff0bfae48fe50049b35621f/README.md",
+        "fetched_at": "2026-12-20T09:26:05.392Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "f15d52732b678bb84ff0bfae48fe50049b35621f",
+        "facts": {
+          "pretty_name": null,
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "mit",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 1306,
+          "has_citation": false,
+          "sections": {
+            "licensing": {
+              "heading": "License",
+              "text": "MIT - Generated for Tilicho Voice Platform (ASR-04)"
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": null
+        }
+      }
+    },
+    "hf:chhatramani/Nepal_Constitution_Corpus_Structured": {
+      "card": {
+        "url": "https://huggingface.co/datasets/chhatramani/Nepal_Constitution_Corpus_Structured/raw/a02db2c7fcc5b6862bf52d6e65a4208f10a17926/README.md",
+        "fetched_at": "2026-12-20T09:26:05.594Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "a02db2c7fcc5b6862bf52d6e65a4208f10a17926",
+        "facts": {
+          "pretty_name": null,
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 4464,
+          "has_citation": true,
+          "sections": {
+            "citation": {
+              "heading": "Citation",
+              "text": "```bibtex\n@dataset{yadav_nepal_constitution_corpus_2026,\n  title  = {Nepal Constitution Corpus Structured},\n  author = {Chhatramani Yadav},\n  year   = {2026},\n  url    = {https://huggingface.co/datasets/chhatramani/Nepal_Constitution_Corpus_Structured}\n}\n```"
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": "@dataset{yadav_nepal_constitution_corpus_2026,\n  title  = {Nepal Constitution Corpus Structured},\n  author = {Chhatramani Yadav},\n  year   = {2026},\n  url    = {https://huggingface.co/datasets/chhatramani/Nepal_Constitution_Corpus_Structured}\n}"
+        }
+      }
+    },
+    "hf:agentlans/multilingual-digits": {
+      "card": {
+        "url": "https://huggingface.co/datasets/agentlans/multilingual-digits/raw/de6e26f721718b150da5e9161fbdb8bafc534422/README.md",
+        "fetched_at": "2026-12-20T09:26:06.293Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "de6e26f721718b150da5e9161fbdb8bafc534422",
+        "facts": {
+          "pretty_name": null,
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-sa-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 734,
+          "has_citation": false,
+          "sections": {},
           "hours": null
         },
         "refs": {
