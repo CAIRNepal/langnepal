@@ -2,11 +2,11 @@
   "_provenance": {
     "description": "Papers referenced by catalog records, resolved via the arXiv API, doi.org (CSL-JSON content negotiation) and optionally Semantic Scholar. resolved_via holds the exact request URL.",
     "generated_by": "langnepal.enrich",
-    "updated_at": "2026-12-20T09:26:09.304Z",
+    "updated_at": "2026-12-21T10:39:17.549Z",
     "workflow": "Sync Hugging Face",
-    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50607284075",
+    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50782055557",
     "actor": "tekrajchhetri",
-    "code_version": "0483de3b5fcff17dfb45dcbb42f9485e0781c4bd"
+    "code_version": "bb9709934b94b82fbaa63b217ef337555c3ea80b"
   },
   "papers": {
     "arxiv:1607.01759": {
@@ -6747,7 +6747,7 @@
       "id": "doi:10.1162/tacl_a_00595/117438/miracl-a-multilingual-retrieval-dataset-covering",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.1162/tacl_a_00595/117438/miracl-a-multilingual-retrieval-dataset-covering",
-      "fetched_at": "2026-12-20T09:26:06.657Z"
+      "fetched_at": "2026-12-21T10:39:14.744Z"
     },
     "doi:10.57967/hf/6575": {
       "id": "doi:10.57967/hf/6575",
@@ -7028,7 +7028,7 @@
       "id": "doi:10.1016/j.dib.2024.109986",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.1016/j.dib.2024.109986",
-      "fetched_at": "2026-12-20T09:26:07.012Z"
+      "fetched_at": "2026-12-21T10:39:15.095Z"
     },
     "doi:10.21437/sltu.2018-11": {
       "id": "doi:10.21437/sltu.2018-11",
@@ -14606,7 +14606,7 @@
       "id": "doi:10.5281/zenodo.24710413.svg",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.5281/zenodo.24710413.svg",
-      "fetched_at": "2026-12-20T09:26:07.524Z"
+      "fetched_at": "2026-12-21T10:39:15.624Z"
     },
     "doi:10.5281/zenodo.24710413": {
       "id": "doi:10.5281/zenodo.24710413",
@@ -15356,7 +15356,7 @@
       "id": "doi:10.5281/zenodo.25332013`",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.5281/zenodo.25332013%60",
-      "fetched_at": "2026-12-20T09:26:07.967Z"
+      "fetched_at": "2026-12-21T10:39:16.124Z"
     },
     "doi:10.5281/zenodo.25332013": {
       "id": "doi:10.5281/zenodo.25332013",
@@ -15378,7 +15378,7 @@
       "id": "doi:10.6084/m9.figshare.35360467`",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.6084/m9.figshare.35360467%60",
-      "fetched_at": "2026-12-20T09:26:08.411Z"
+      "fetched_at": "2026-12-21T10:39:16.629Z"
     },
     "doi:10.6084/m9.figshare.35360467": {
       "id": "doi:10.6084/m9.figshare.35360467",
@@ -15432,7 +15432,7 @@
       "id": "doi:10.7910/dvn/cxqc77",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.7910/dvn/cxqc77",
-      "fetched_at": "2026-12-20T09:26:08.909Z"
+      "fetched_at": "2026-12-21T10:39:17.147Z"
     },
     "arxiv:2606.21408": {
       "id": "arxiv:2606.21408",
@@ -15481,6 +15481,29 @@
       "resolved_via": "https://export.arxiv.org/api/query?id_list=2606.21408,2611.26157&max_results=2",
       "status": "resolved",
       "fetched_at": "2026-12-19T09:16:38.092Z"
+    },
+    "arxiv:2609.05661": {
+      "id": "arxiv:2609.05661",
+      "arxiv": "2609.05661",
+      "title": "Srijika: OpenType-Layout-Reusing Font Restyling for Nine Indic Scripts",
+      "abstract": "We present Srijika, a system for producing installable OpenType fonts for nine Brahmic scripts: Devanagari, Tamil, Bengali, Telugu, Kannada, Malayalam, Gujarati, Gurmukhi, and Odia. Rather than generating fonts from scratch, Srijika restyles glyph outlines from shaping-complete template fonts. It preserves the template's cmap and GSUB closure and its GPOS data under a documented metric policy, making every output a complete font by construction. This addresses a central challenge of Indic font generation: hundreds to thousands of conjuncts, half forms, and matra variants must remain mutually consistent under OpenType shaping. Srijika produces 66 TTFs: 57 curated presets and nine open-vocabulary showcase fonts. All pass the OpenType Sanitizer, while HarfBuzz and CoreText reproduce the template glyph-ID sequences on conjunct-heavy probes. A full-closure audit covering 80,915 glyphs and 54,812 anchors quantifies metric changes. Natural-language style selection uses Lipika, a retrieval index over approximately 650 open-license font families. A reference-conditioned latent diffusion model redraws template glyphs in the selected style, followed by content gating, harmonization, and shaped-cluster verification with fallback to template outlines. We evaluate against no-learning baselines. On diffusion-training-family-held-out SSIM gates, template copying outperforms generation on 50 of 56 faces. Style movement is measurable only with an internal same-model embedding whose training corpus includes the held-out families, so these results require caution. A learned baseline, independent style metric, and human study are outside this report's scope. Our contributions are the layout-reusing formulation and pipeline, its nine-script audit and benchmark, and a negative-results catalogue covering failed conditioning, objective choices, and data-hull limits of reference-guided restyling.",
+      "authors": [
+        "Anil Pai"
+      ],
+      "published": "2026-09-04T18:46:52Z",
+      "year": 2026,
+      "doi": null,
+      "venue": null,
+      "categories": [
+        "cs.CV",
+        "cs.GR",
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2609.05661",
+      "pdf": "https://arxiv.org/pdf/2609.05661",
+      "resolved_via": "https://export.arxiv.org/api/query?id_list=2609.05661&max_results=1",
+      "status": "resolved",
+      "fetched_at": "2026-12-21T10:39:14.633Z"
     }
   }
 }
