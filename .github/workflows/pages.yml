@@ -1,0 +1,115 @@
+name: Deploy to GitHub Pages
+
+# Builds the static site (python -m langnepal build → dist/) and publishes it on GitHub Pages: on every push to
+# main, and after the nightly sync, a release or a merge-provenance commit (those push with GITHUB_TOKEN, which
+# does not trigger `push` workflows, hence workflow_run). Heavy jobs run locally and arrive as commits (D-021).
+#
+# The site is the gh-pages branch, which also holds pull request previews under pr-preview/
+# (.github/workflows/preview.yml). A deploy replaces everything on that branch except the previews of open pull
+# requests, so a preview goes away at the first deploy after its pull request closes. Each deploy is a single
+# commit (history is not kept), so nightly data rebuilds do not grow the branch (D-022).
+#
+# One-time setup: Settings → Pages → Source: "Deploy from a branch", branch gh-pages, folder / (root), once this
+# workflow has created the branch. While the Source is still "GitHub Actions", this workflow also publishes the
+# site that way, and previews are not served. The site uses relative URLs only, so it needs no base path.
+
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: ["Sync Hugging Face", "Release knowledge graph", "Record merge provenance"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# One deploy at a time; a newer run replaces a queued one, but a running deploy finishes.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write # push to gh-pages
+      pages: read
+      pull-requests: read
+    outputs:
+      build-type: ${{ steps.pages.outputs.build-type }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0 # full history: the build attaches git commits to record provenance
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install ".[graph,dev]"
+      - run: python -m pytest -q
+      - run: python -m langnepal build
+      - run: python -m langnepal check-graph
+      # A git branch cannot hold files over 100 MB; Pages serves knowledge-graph.jsonld.gz and each GitHub
+      # Release carries the uncompressed graph (D-021).
+      - name: Drop the uncompressed knowledge graph
+        run: rm -f dist/data/knowledge-graph.jsonld
+      # build_type is "legacy" when Pages serves a branch and "workflow" when it serves Actions deployments.
+      - name: Read the Pages settings
+        id: pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! TYPE=$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq '.build_type'); then
+            echo "::warning::GitHub Pages is not enabled yet; publishing the gh-pages branch so it can be selected."
+            TYPE=none
+          fi
+          echo "Pages build type: $TYPE"
+          echo "build-type=$TYPE" >> "$GITHUB_OUTPUT"
+      # Keep the previews of open pull requests. If the list can't be read, keep them all.
+      - name: List the previews to keep
+        id: keep
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if PRS=$(gh api "repos/$GITHUB_REPOSITORY/pulls?state=open&per_page=100" --paginate --jq '.[].number'); then
+            KEEP=""
+            for n in $PRS; do KEEP+="pr-preview/pr-$n"$'\n'; done
+          else
+            echo "::warning::Could not list open pull requests; keeping every preview."
+            KEEP=pr-preview
+          fi
+          echo "Keeping: ${KEEP:-no previews}"
+          { echo "paths<<EOF"; echo "$KEEP"; echo "EOF"; } >> "$GITHUB_OUTPUT"
+      - name: Publish to gh-pages
+        uses: JamesIves/github-pages-deploy-action@v4
+        with:
+          folder: dist
+          branch: gh-pages
+          clean-exclude: ${{ steps.keep.outputs.paths }}
+          # One commit, no history: the data changes nightly and old builds are not needed. The kept preview
+          # folders are part of that commit. A preview pushed while this runs may be dropped; its next push restores it.
+          single-commit: true
+          commit-message: Deploy ${{ github.sha }}
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.pages.outputs.build-type == 'workflow'
+        with:
+          path: dist
+
+  # Only while Settings → Pages → Source is "GitHub Actions".
+  deploy:
+    needs: build
+    if: needs.build.outputs.build-type == 'workflow'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

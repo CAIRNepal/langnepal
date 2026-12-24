@@ -1,9 +1,11 @@
 import json
 
 import pytest
-from fastapi.testclient import TestClient
 
-from langnepal.api.app import create_app
+pytest.importorskip("fastapi", reason='local API: install with ".[local]"')
+from fastapi.testclient import TestClient  # noqa: E402
+
+from langnepal.api.app import create_app  # noqa: E402
 
 RECORDS = [
     {"id": "hf:org/newar-asr", "f": "hf__org__newar-asr", "type": "dataset", "source": "huggingface", "title": "Newar ASR", "author": "org",
