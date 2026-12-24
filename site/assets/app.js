@@ -872,7 +872,15 @@
 
   // ---------- figure export: SVG (vector), PDF (vector), PNG (600 dpi), with or without title ----------
   // Every figure becomes one standalone SVG first, so the three formats always match.
-  const CREDIT = () => `LangNepal · a CAIR-Nepal initiative · data as of ${date(S.catalog.build.built_at)} · CC0`;
+  // Exported figures are CC BY 4.0: reuse is free, attribution is required. (Catalog metadata stays CC0.)
+  const FIG_LICENSE = { name: 'CC BY 4.0', full: 'Creative Commons Attribution 4.0 International', url: 'https://creativecommons.org/licenses/by/4.0/' };
+  const SITE_URL = 'https://cairnepal.github.io/langnepal/';
+  const builtAt = () => S.catalog.build.built_at;
+  const CREDIT = () => `© CAIR-Nepal · LangNepal, data as of ${date(builtAt())} · ${FIG_LICENSE.name}: cite when reusing · ${SITE_URL.replace(/^https:\/\//, '').replace(/\/$/, '')}`;
+  const figCitation = (title) => `CAIR-Nepal. (${String(builtAt()).slice(0, 4)}). ${title} [Figure]. LangNepal, data as of ${date(builtAt())}. ${SITE_URL}. Licensed under ${FIG_LICENSE.name} (${FIG_LICENSE.url}).`;
+  // Embedded in every SVG, so license and citation travel with the file even without the visible credit line.
+  const figMetadata = (title) => `<title>${esc(title)}</title><desc>${esc(figCitation(title))}</desc>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#"><cc:Work rdf:about=""><dc:title>${esc(title)}</dc:title><dc:creator>CAIR-Nepal</dc:creator><dc:publisher>LangNepal</dc:publisher><dc:date>${esc(String(builtAt()).slice(0, 10))}</dc:date><dc:source>${SITE_URL}</dc:source><dc:rights>${esc(FIG_LICENSE.full)}. Cite as: ${esc(figCitation(title))}</dc:rights><cc:license rdf:resource="${FIG_LICENSE.url}"/><cc:attributionName>CAIR-Nepal (LangNepal)</cc:attributionName><cc:attributionURL rdf:resource="${SITE_URL}"/></cc:Work></rdf:RDF></metadata>`;
   const FIG_BG = '#ffffff';
   const PNG_WIDTH = 4800; // px: 8 in at 600 dpi, wider than a two-column journal page
   const PNG_DPI = 600;
@@ -898,14 +906,18 @@
   // Standalone SVG: white background; optional title above and credit line below.
   function composeFigure({ body, W, H, selfTitled }, title, withTitle) {
     const show = withTitle && !selfTitled;
-    const top = show ? 40 : 0, bottom = show ? 30 : 0, Ht = H + top + bottom;
+    // Credit line: one line, or two (split before the license) when the figure is narrower than ~5.4 px per character at 11 px.
+    const credit = CREDIT(), cut = credit.indexOf(` · ${FIG_LICENSE.name}`);
+    const creditLines = credit.length * 5.4 > W - 32 && cut > 0 ? [credit.slice(0, cut), credit.slice(cut + 3)] : [credit];
+    const top = show ? 40 : 0, bottom = show ? 16 + 14 * creditLines.length : 0, Ht = H + top + bottom;
     const fg = cssVar('var(--text)'), mu = cssVar('var(--muted)');
     const text = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${W}" height="${Ht}" viewBox="0 0 ${W} ${Ht}" font-family="Inter, Helvetica, Arial, sans-serif">
+${figMetadata(title)}
 <rect width="${W}" height="${Ht}" fill="${selfTitled ? 'none' : FIG_BG}"/>
 ${show ? `<text x="16" y="26" font-size="16" font-weight="600" fill="${fg}">${esc(title)}</text>` : ''}
 <defs><clipPath id="figClip"><rect width="${W}" height="${H}"/></clipPath></defs>
 <g transform="translate(0 ${top})" clip-path="url(#figClip)">${body}</g>
-${show ? `<text x="16" y="${Ht - 11}" font-size="11" fill="${mu}">${esc(CREDIT())}</text>` : ''}
+${show ? creditLines.map((t, i) => `<text x="16" y="${Ht - 11 - 14 * (creditLines.length - 1 - i)}" font-size="11" fill="${mu}">${esc(t)}</text>`).join('') : ''}
 </svg>`;
     return { text, W, H: Ht };
   }
@@ -913,15 +925,33 @@ ${show ? `<text x="16" y="${Ht - 11}" font-size="11" fill="${mu}">${esc(CREDIT()
   // PNG: rasterise the SVG at high resolution and record the DPI in a pHYs chunk.
   const CRC_TABLE = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
   const crc32 = (bytes) => { let c = 0xffffffff; for (const b of bytes) c = CRC_TABLE[(c ^ b) & 0xff] ^ (c >>> 8); return (c ^ 0xffffffff) >>> 0; };
-  async function withDpi(blob, dpi) {
-    const buf = new Uint8Array(await blob.arrayBuffer());
-    if (new TextDecoder().decode(buf.subarray(0, 4096)).includes('pHYs')) return blob;
-    const ppm = Math.round(dpi / 0.0254), chunk = new Uint8Array(21), dv = new DataView(chunk.buffer);
-    dv.setUint32(0, 9); chunk.set([0x70, 0x48, 0x59, 0x73], 4); dv.setUint32(8, ppm); dv.setUint32(12, ppm); chunk[16] = 1;
-    dv.setUint32(17, crc32(chunk.subarray(4, 17)));
-    return new Blob([buf.subarray(0, 33), chunk, buf.subarray(33)], { type: 'image/png' }); // after signature + IHDR
+  // One PNG chunk: length, type, data, CRC over type + data.
+  function pngChunk(type, data) {
+    const chunk = new Uint8Array(12 + data.length), dv = new DataView(chunk.buffer);
+    dv.setUint32(0, data.length);
+    chunk.set([...type].map((ch) => ch.charCodeAt(0)), 4);
+    chunk.set(data, 8);
+    dv.setUint32(8 + data.length, crc32(chunk.subarray(4, 8 + data.length)));
+    return chunk;
   }
-  function svgToPng({ text, W, H }) {
+  // iTXt (UTF-8): keyword \0, compression flag 0, method 0, language \0, translated keyword \0, text.
+  const iTXt = (key, text) => pngChunk('iTXt', new Uint8Array([...new TextEncoder().encode(key), 0, 0, 0, 0, 0, ...new TextEncoder().encode(text)]));
+  // Add DPI (pHYs, if missing) and title / author / license / citation text chunks, after signature + IHDR.
+  async function withPngMeta(blob, dpi, title) {
+    const buf = new Uint8Array(await blob.arrayBuffer());
+    const extra = [];
+    if (!new TextDecoder().decode(buf.subarray(0, 4096)).includes('pHYs')) {
+      const ppm = Math.round(dpi / 0.0254), d = new Uint8Array(9), dv = new DataView(d.buffer);
+      dv.setUint32(0, ppm); dv.setUint32(4, ppm); d[8] = 1;
+      extra.push(pngChunk('pHYs', d));
+    }
+    extra.push(iTXt('Title', title), iTXt('Author', 'CAIR-Nepal'), iTXt('Source', SITE_URL),
+      iTXt('Copyright', `© CAIR-Nepal. ${FIG_LICENSE.full} (${FIG_LICENSE.name}), ${FIG_LICENSE.url}`),
+      iTXt('Disclaimer', 'Attribution required: cite this figure when reusing it.'),
+      iTXt('Description', figCitation(title)));
+    return new Blob([buf.subarray(0, 33), ...extra, buf.subarray(33)], { type: 'image/png' });
+  }
+  function svgToPng({ text, W, H }, title) {
     return new Promise((resolve, reject) => {
       const img = new Image();
       img.onload = () => {
@@ -932,7 +962,7 @@ ${show ? `<text x="16" y="${Ht - 11}" font-size="11" fill="${mu}">${esc(CREDIT()
         const ctx = c.getContext('2d');
         ctx.scale(scale, scale);
         ctx.drawImage(img, 0, 0, W, H);
-        c.toBlob((b) => (b ? withDpi(b, PNG_DPI).then(resolve) : reject(new Error('PNG encoding failed'))), 'image/png');
+        c.toBlob((b) => (b ? withPngMeta(b, PNG_DPI, title).then(resolve) : reject(new Error('PNG encoding failed'))), 'image/png');
       };
       img.onerror = () => reject(new Error('SVG could not be rasterised'));
       img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(text);
@@ -976,7 +1006,7 @@ ${show ? `<text x="16" y="${Ht - 11}" font-size="11" fill="${mu}">${esc(CREDIT()
     for (const [file, style, b64] of fonts) { doc.addFileToVFS(file, b64); doc.addFont(file, 'Inter', style, 'Identity-H'); }
     const el = new DOMParser().parseFromString(text, 'image/svg+xml').documentElement;
     await doc.svg(el, { x: 0, y: 0, width: W * pt, height: H * pt });
-    doc.setProperties({ title, subject: CREDIT(), creator: 'LangNepal (CAIR-Nepal)' });
+    doc.setProperties({ title, author: 'CAIR-Nepal', subject: figCitation(title), keywords: `${FIG_LICENSE.name}, ${FIG_LICENSE.url}, attribution required, LangNepal`, creator: 'LangNepal (CAIR-Nepal)' });
     return doc.output('blob');
   }
 
@@ -990,7 +1020,7 @@ ${show ? `<text x="16" y="${Ht - 11}" font-size="11" fill="${mu}">${esc(CREDIT()
       const out = composeFigure(fig.src(withTitle), fig.title, withTitle);
       const name = `${fig.name}-${date(S.catalog.build.built_at)}${withTitle ? '' : '-notitle'}`;
       if (format === 'svg') download(new Blob([out.text], { type: 'image/svg+xml' }), name + '.svg');
-      if (format === 'png') download(await svgToPng(out), name + '.png');
+      if (format === 'png') download(await svgToPng(out, fig.title), name + '.png');
       if (format === 'pdf') download(await svgToPdf(out, fig.title), name + '.pdf');
     } catch (e) {
       console.error(e);
@@ -1007,7 +1037,16 @@ ${show ? `<text x="16" y="${Ht - 11}" font-size="11" fill="${mu}">${esc(CREDIT()
     const withTitle = b.closest('.exports')?.querySelector('[data-fig-title]')?.checked ?? true;
     exportFigure(id, format, withTitle, b);
   });
-  const exportBar = (id, extras = []) => `<div class="exports"><span>Export</span><label class="exp-title" title="Untick for a clean figure without title or credit line, for papers"><input type="checkbox" data-fig-title checked /> Title</label>${['svg', 'png', 'pdf'].map((f) => `<button data-export="${id}:${f}" title="${{ svg: 'Vector SVG', png: `PNG, ${PNG_DPI} dpi`, pdf: 'Vector PDF, fonts embedded' }[f]}">${f.toUpperCase()}</button>`).join('')}${extras.map(([k, l]) => `<button data-export="${k}">${l}</button>`).join('')}</div>`;
+  // "Cite" copies the figure's citation (CC BY 4.0 requires attribution).
+  document.addEventListener('click', async (e) => {
+    const b = e.target.closest('[data-cite]');
+    const fig = b && FIGS[b.dataset.cite];
+    if (!fig) return;
+    const text = figCitation(fig.title);
+    try { await navigator.clipboard.writeText(text); b.textContent = 'Copied'; setTimeout(() => { b.textContent = 'Cite'; }, 1600); }
+    catch { prompt('Cite this figure:', text); }
+  });
+  const exportBar = (id, extras = []) => `<div class="exports"><span>Export</span><label class="exp-title" title="Untick for a clean figure without title or credit line, for papers. The license and citation stay embedded in the file; cite the figure in your caption."><input type="checkbox" data-fig-title checked /> Title</label>${['svg', 'png', 'pdf'].map((f) => `<button data-export="${id}:${f}" title="${{ svg: 'Vector SVG', png: `PNG, ${PNG_DPI} dpi`, pdf: 'Vector PDF, fonts embedded' }[f]}">${f.toUpperCase()}</button>`).join('')}${extras.map(([k, l]) => `<button data-export="${k}">${l}</button>`).join('')}<button data-cite="${id}" title="Copy a citation for this figure">Cite</button><a class="exp-lic" href="${FIG_LICENSE.url}" target="_blank" rel="license noopener" title="Figures are licensed ${FIG_LICENSE.full}: free to reuse with attribution. Please cite LangNepal / CAIR-Nepal.">${FIG_LICENSE.name}</a></div>`;
 
   // Coverage-matrix table -> SVG figure body (same geometry as the page).
   function matrixFigure(table) {
@@ -1067,7 +1106,7 @@ ${show ? `<text x="16" y="${Ht - 11}" font-size="11" fill="${mu}">${esc(CREDIT()
     if (withTitle) {
       const covered = languages.filter((l) => l.stats.focused_data > 0).length;
       s += `<text x="56" y="${end + 76}" font-size="25" fill="#fff8e8">${covered} languages have dedicated datasets. ${languages.length - covered} have none recorded here.</text>`;
-      s += `<text x="56" y="${end + 126}" font-size="20" fill="#bfced9">Catalog snapshot · ${esc(String(build.built_at).slice(0, 10))} · LangNepal / CAIR-Nepal</text><text x="56" y="${end + 161}" font-size="20" fill="#bfced9">Missing records are not proof that no research exists.</text>`;
+      s += `<text x="56" y="${end + 126}" font-size="20" fill="#bfced9">Catalog snapshot · ${esc(String(build.built_at).slice(0, 10))} · LangNepal / CAIR-Nepal · ${FIG_LICENSE.name}, cite when reusing</text><text x="56" y="${end + 161}" font-size="20" fill="#bfced9">Missing records are not proof that no research exists.</text>`;
     }
     return { body: s, W, H, selfTitled: true };
   }
@@ -1683,7 +1722,7 @@ ${show ? `<text x="16" y="${Ht - 11}" font-size="11" fill="${mu}">${esc(CREDIT()
           <tbody>${runs.map((r) => `<tr><td>${esc(String(r.finished_at).replace('T', ' ').slice(0, 16))}</td><td class="num">${r.queries}</td><td class="num">${fmt(r.active)}</td><td class="num">${fmt(r.created)}</td><td class="num">${fmt(r.updated)}</td><td class="num">${fmt(r.removed_upstream)}</td><td>${r.run_url ? ext(r.run_url, 'log') : esc(r.workflow)}</td></tr>`).join('') || '<tr><td colspan="7" class="muted">No runs recorded yet.</td></tr>'}</tbody></table></div>
       </section>
       <section class="chapter" id="ab-data">
-        ${chapter('06', 'Open data', 'Versioned knowledge graph releases', 'Catalog metadata is released under CC0. Each resource keeps its own license, so check it before use.')}
+        ${chapter('06', 'Open data', 'Versioned knowledge graph releases', 'Catalog metadata is released under CC0. Figures exported from this site are licensed CC BY 4.0: reuse them freely, with a citation (each export bar has a Cite button). Each resource keeps its own license, so check it before use.')}
         <div id="releaseChannels" class="release-channels"><p class="muted">Loading release history…</p></div>
         <p class="note">The files below are the current working build. For reproducible research, choose a stable release with a version, source commit and checksums.</p>
         <div class="layers">${[['knowledge-graph.jsonld', 'Canonical graph · PROV-O / DCAT'], ['releases.json', 'Release history'], ['catalog.json', 'All records'], ['catalog.csv', 'Spreadsheet'], ['languages.json', 'Language registry'], ['graph.json', 'Knowledge graph'], ['stats.json', 'Statistics']].map(([f, d], i) => `<a class="layer-card" href="data/${f}"><b>${f}</b><span>${d}</span><i>↓</i></a>`).join('')}</div>

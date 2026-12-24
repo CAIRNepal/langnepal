@@ -42,7 +42,7 @@ The namespace is `https://cairnepal.github.io/langnepal/`; local entity IRIs liv
 
 Resource IDs are stable across releases. Catalog-record IDs hash their full metadata, so a changed description or provenance history creates a new record version. Build activities identify the actual source commit and build time. A release bundles the graph with all detailed record files, preserving its evidence even when live sources change.
 
-CC0 applies to **Lanepal metadata**, not the referenced corpora, models or papers. Source licenses are retained separately. Release metadata does not assign CAIR-Nepal authorship to third-party resources.
+CC0 applies to **Lanepal metadata**, not the referenced corpora, models or papers. Figures exported from the site (SVG, PNG, PDF) are licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): reuse requires attribution. Each file carries its license and a ready-made citation in its metadata, and the site's **Cite** button copies it. Source licenses are retained separately. Release metadata does not assign CAIR-Nepal authorship to third-party resources.
 
 ## DataCite and citation
 

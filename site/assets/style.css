@@ -537,4 +537,6 @@ table.matrix thead th { position: sticky; top: 0; background: var(--surface); z-
 .exports button:disabled { opacity: .6; cursor: progress; }
 .exp-title { display: inline-flex; align-items: center; gap: 4px; font-size: .78rem; color: var(--muted); margin-right: 4px; cursor: pointer; user-select: none; }
 .exp-title input { margin: 0; accent-color: var(--blue); }
+.exp-lic { font-size: .74rem; font-weight: 600; color: var(--muted); margin-left: 6px; text-decoration: none; border-bottom: 1px dotted currentColor; }
+.exp-lic:hover { color: var(--blue); }
 .graph-controls .exports { margin-bottom: 0; }
