@@ -206,7 +206,7 @@
             <div class="print-caption"><span><i></i> Dedicated datasets cataloged</span><span>— No dedicated dataset</span></div>
             <p>${b.counts.languages_with_focused_data} languages have dedicated datasets. ${gaps.length} have none recorded here.</p>
             <small>Current catalog · ${esc(date(b.built_at))}. Missing records are not proof that no research exists.</small>
-            <button type="button" class="coverage-export" id="exportCoverage">Export PNG</button>
+            <div class="coverage-exports">${exportBar('coverage')}</div>
           </aside>
         </div>
       </section>
@@ -229,7 +229,7 @@
           <article><b>Frontier AI</b><p>Large language and multimodal models learn from what is digitised. A language without text, speech and evaluation data is a language these systems cannot understand, generate or be checked against.</p></article>
           <article><b>Heritage & identity</b><p>Every language holds stories, knowledge of land and medicine, songs and rituals found nowhere else. Many of Nepal's languages are endangered. Documenting them, with their communities, keeps that heritage alive and usable for future generations.</p></article>
         </div>
-        <div class="spread" style="margin-top:26px"><h3 class="fig-title">What language data makes possible, and how much of Nepal it reaches today</h3>${exportBar([['tech-svg', 'SVG'], ['tech-png', 'PNG']])}</div>
+        <div class="spread" style="margin-top:26px"><h3 class="fig-title">What language data makes possible, and how much of Nepal it reaches today</h3>${exportBar('tech')}</div>
         <figure class="method-fig" id="techFig">${techSvg(nationalTotal)}<figcaption>Four kinds of language data (left) feed eight families of language technology (middle). Bars (right) show how many of Nepal's ${fmt(nationalTotal)} languages (2021 census) have at least one dedicated resource for that technology in this catalog. The dashed tick marks the ${S.langs.length} languages LangNepal currently tracks. Missing records are not proof that no resource exists.</figcaption></figure>
       </section>
 
@@ -281,16 +281,8 @@
           <a class="btn btn-primary btn-lg" href="#/submit">Submit a resource</a> <a class="btn btn-ghost btn-lg" href="#/about">How provenance works</a>
         </div>
       </section>`;
-    document.getElementById('techFig').parentElement.addEventListener('click', (e) => {
-      const k = e.target.closest('[data-export]')?.dataset.export;
-      if (!k) return;
-      const svg = document.querySelector('#techFig svg');
-      const t = "What language data makes possible, and how much of Nepal it reaches";
-      const name = `lanepal-technology-coverage-${date(b.built_at)}`;
-      if (k === 'tech-svg') exportSvg(svg, t, name);
-      if (k === 'tech-png') exportSvgPng(svg, t, name, 3);
-    });
-    document.getElementById('exportCoverage').onclick = () => window.LanepalNetwork.exportCoverage(S.langs, S.catalog.build);
+    registerFigure('tech', { title: 'What language data makes possible, and how much of Nepal it reaches', name: 'lanepal-technology-coverage', src: () => fromSvg(document.querySelector('#techFig svg')) });
+    registerFigure('coverage', { title: 'Whose language becomes data?', name: 'lanepal-language-coverage', src: (withTitle) => coverageFigure(S.langs, b, withTitle) });
     shapeChart(document.getElementById('homeShape'), { compact: true, textMetric: 'rows', speechMetric: 'rows', multi: true });
     drawMap('homeMap', { compact: true });
     Promise.all([
@@ -878,95 +870,246 @@
   const statRow = (items, light = true) => `<div class="stat-row ${light ? '' : 'dark'}">${items.map(([v, l]) => `<div><b>${v}</b><span>${l}</span></div>`).join('')}</div>`;
 
 
-  // ---------- export (SVG / PNG / CSV) ----------
-  const CREDIT = () => `LangNepal · a CAIR-Nepal initiative · data as of ${date(S.catalog.build.built_at)} · CC0`;
+  // ---------- figure export: SVG (vector), PDF (vector), PNG (600 dpi), with or without title ----------
+  // Every figure becomes one standalone SVG first, so the three formats always match.
+  // Exported figures are CC BY 4.0: reuse is free, attribution is required. (Catalog metadata stays CC0.)
+  const FIG_LICENSE = { name: 'CC BY 4.0', full: 'Creative Commons Attribution 4.0 International', url: 'https://creativecommons.org/licenses/by/4.0/' };
+  const SITE_URL = 'https://cairnepal.github.io/langnepal/';
+  const builtAt = () => S.catalog.build.built_at;
+  const CREDIT = () => `© CAIR-Nepal · LangNepal, data as of ${date(builtAt())} · ${FIG_LICENSE.name}: cite when reusing · ${SITE_URL.replace(/^https:\/\//, '').replace(/\/$/, '')}`;
+  const figCitation = (title) => `CAIR-Nepal. (${String(builtAt()).slice(0, 4)}). ${title} [Figure]. LangNepal, data as of ${date(builtAt())}. ${SITE_URL}. Licensed under ${FIG_LICENSE.name} (${FIG_LICENSE.url}).`;
+  // Embedded in every SVG, so license and citation travel with the file even without the visible credit line.
+  const figMetadata = (title) => `<title>${esc(title)}</title><desc>${esc(figCitation(title))}</desc>
+<metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#"><cc:Work rdf:about=""><dc:title>${esc(title)}</dc:title><dc:creator>CAIR-Nepal</dc:creator><dc:publisher>LangNepal</dc:publisher><dc:date>${esc(String(builtAt()).slice(0, 10))}</dc:date><dc:source>${SITE_URL}</dc:source><dc:rights>${esc(FIG_LICENSE.full)}. Cite as: ${esc(figCitation(title))}</dc:rights><cc:license rdf:resource="${FIG_LICENSE.url}"/><cc:attributionName>CAIR-Nepal (LangNepal)</cc:attributionName><cc:attributionURL rdf:resource="${SITE_URL}"/></cc:Work></rdf:RDF></metadata>`;
+  const FIG_BG = '#ffffff';
+  const PNG_WIDTH = 4800; // px: 8 in at 600 dpi, wider than a two-column journal page
+  const PNG_DPI = 600;
+  const PNG_MAX_AREA = 80e6; // stay inside browser canvas limits
+  const FIGS = {}; // id -> { title, name, src(withTitle) -> { body, W, H, selfTitled? } }
+  const registerFigure = (id, fig) => { FIGS[id] = fig; };
+
   function download(blob, name) {
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
     a.download = name;
     document.body.appendChild(a);
     a.click();
-    setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+    setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
   }
-  // Standalone SVG: resolve CSS variables, fix size, add background, title and credit.
-  function svgForExport(svg, title) {
+  const resolveVars = (s) => s.replace(/var\((--[\w-]+)\)/g, (_, v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim() || '#888');
+  // An on-page <svg> -> figure body (inner markup) at its viewBox size.
+  function fromSvg(svg) {
     const vb = svg.viewBox.baseVal;
-    const W = vb.width, H = vb.height, top = 34, bottom = 26;
-    let src = new XMLSerializer().serializeToString(svg);
-    src = src.replace(/var\((--[\w-]+)\)/g, (_, v) => getComputedStyle(document.documentElement).getPropertyValue(v).trim() || '#888');
-    src = src.replace(/<svg[^>]*>/, '').replace(/<\/svg>\s*$/, '');
-    const bg = cssVar('var(--surface)'), fg = cssVar('var(--text)'), mu = cssVar('var(--muted)');
-    const out = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H + top + bottom}" viewBox="0 0 ${W} ${H + top + bottom}" font-family="Inter, Helvetica, Arial, sans-serif">
-      <rect width="100%" height="100%" fill="${bg}"/>
-      <text x="16" y="22" font-size="15" font-weight="600" fill="${fg}">${esc(title)}</text>
-      <g transform="translate(0,${top})">${src}</g>
-      <text x="16" y="${H + top + 18}" font-size="11" fill="${mu}">${esc(CREDIT())}</text></svg>`;
-    return { text: out, W, H: H + top + bottom };
+    const src = resolveVars(new XMLSerializer().serializeToString(svg)).replace(/^[\s\S]*?<svg[^>]*>/, '').replace(/<\/svg>\s*$/, '');
+    return { body: src, W: vb.width, H: vb.height };
   }
-  function exportSvg(svg, title, name) {
-    download(new Blob([svgForExport(svg, title).text], { type: 'image/svg+xml' }), name + '.svg');
+  // Standalone SVG: white background; optional title above and credit line below.
+  function composeFigure({ body, W, H, selfTitled }, title, withTitle) {
+    const show = withTitle && !selfTitled;
+    // Credit line: one line, or two (split before the license) when the figure is narrower than ~5.4 px per character at 11 px.
+    const credit = CREDIT(), cut = credit.indexOf(` · ${FIG_LICENSE.name}`);
+    const creditLines = credit.length * 5.4 > W - 32 && cut > 0 ? [credit.slice(0, cut), credit.slice(cut + 3)] : [credit];
+    const top = show ? 40 : 0, bottom = show ? 16 + 14 * creditLines.length : 0, Ht = H + top + bottom;
+    const fg = cssVar('var(--text)'), mu = cssVar('var(--muted)');
+    const text = `<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="${W}" height="${Ht}" viewBox="0 0 ${W} ${Ht}" font-family="Inter, Helvetica, Arial, sans-serif">
+${figMetadata(title)}
+<rect width="${W}" height="${Ht}" fill="${selfTitled ? 'none' : FIG_BG}"/>
+${show ? `<text x="16" y="26" font-size="16" font-weight="600" fill="${fg}">${esc(title)}</text>` : ''}
+<defs><clipPath id="figClip"><rect width="${W}" height="${H}"/></clipPath></defs>
+<g transform="translate(0 ${top})" clip-path="url(#figClip)">${body}</g>
+${show ? creditLines.map((t, i) => `<text x="16" y="${Ht - 11 - 14 * (creditLines.length - 1 - i)}" font-size="11" fill="${mu}">${esc(t)}</text>`).join('') : ''}
+</svg>`;
+    return { text, W, H: Ht };
   }
-  function exportSvgPng(svg, title, name, scale = 3) {
-    const { text, W, H } = svgForExport(svg, title);
-    const img = new Image();
-    img.onload = () => {
-      const c = document.createElement('canvas');
-      c.width = W * scale; c.height = H * scale;
-      const ctx = c.getContext('2d');
-      ctx.scale(scale, scale);
-      ctx.drawImage(img, 0, 0, W, H);
-      c.toBlob((b) => download(b, name + '.png'), 'image/png');
-    };
-    img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(text);
+
+  // PNG: rasterise the SVG at high resolution and record the DPI in a pHYs chunk.
+  const CRC_TABLE = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xedb88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+  const crc32 = (bytes) => { let c = 0xffffffff; for (const b of bytes) c = CRC_TABLE[(c ^ b) & 0xff] ^ (c >>> 8); return (c ^ 0xffffffff) >>> 0; };
+  // One PNG chunk: length, type, data, CRC over type + data.
+  function pngChunk(type, data) {
+    const chunk = new Uint8Array(12 + data.length), dv = new DataView(chunk.buffer);
+    dv.setUint32(0, data.length);
+    chunk.set([...type].map((ch) => ch.charCodeAt(0)), 4);
+    chunk.set(data, 8);
+    dv.setUint32(8 + data.length, crc32(chunk.subarray(4, 8 + data.length)));
+    return chunk;
   }
-  function exportCanvasPng(canvas, title, name) {
-    const pad = 40, footer = 28;
-    const c = document.createElement('canvas');
-    c.width = canvas.width; c.height = canvas.height + (pad + footer) * (window.devicePixelRatio || 1);
-    const k = window.devicePixelRatio || 1;
-    const ctx = c.getContext('2d');
-    ctx.fillStyle = cssVar('var(--surface)'); ctx.fillRect(0, 0, c.width, c.height);
-    ctx.fillStyle = cssVar('var(--text)'); ctx.font = `600 ${15 * k}px Inter, sans-serif`; ctx.fillText(title, 16 * k, 26 * k);
-    ctx.drawImage(canvas, 0, pad * k);
-    ctx.fillStyle = cssVar('var(--muted)'); ctx.font = `${11 * k}px Inter, sans-serif`; ctx.fillText(CREDIT(), 16 * k, c.height - 10 * k);
-    c.toBlob((b) => download(b, name + '.png'), 'image/png');
+  // iTXt (UTF-8): keyword \0, compression flag 0, method 0, language \0, translated keyword \0, text.
+  const iTXt = (key, text) => pngChunk('iTXt', new Uint8Array([...new TextEncoder().encode(key), 0, 0, 0, 0, 0, ...new TextEncoder().encode(text)]));
+  // Add DPI (pHYs, if missing) and title / author / license / citation text chunks, after signature + IHDR.
+  async function withPngMeta(blob, dpi, title) {
+    const buf = new Uint8Array(await blob.arrayBuffer());
+    const extra = [];
+    if (!new TextDecoder().decode(buf.subarray(0, 4096)).includes('pHYs')) {
+      const ppm = Math.round(dpi / 0.0254), d = new Uint8Array(9), dv = new DataView(d.buffer);
+      dv.setUint32(0, ppm); dv.setUint32(4, ppm); d[8] = 1;
+      extra.push(pngChunk('pHYs', d));
+    }
+    extra.push(iTXt('Title', title), iTXt('Author', 'CAIR-Nepal'), iTXt('Source', SITE_URL),
+      iTXt('Copyright', `© CAIR-Nepal. ${FIG_LICENSE.full} (${FIG_LICENSE.name}), ${FIG_LICENSE.url}`),
+      iTXt('Disclaimer', 'Attribution required: cite this figure when reusing it.'),
+      iTXt('Description', figCitation(title)));
+    return new Blob([buf.subarray(0, 33), ...extra, buf.subarray(33)], { type: 'image/png' });
   }
-  function exportTablePng(table, title, name, scale = 2) {
-    const rows = [...table.querySelectorAll('tr')].map((tr) => [...tr.children].map((td) => ({ text: td.textContent.trim(), bg: getComputedStyle(td).backgroundColor, color: getComputedStyle(td).color, head: td.tagName === 'TH' })));
-    const first = 150, cw = 34, rh = 24, headH = 130, top = 40, footer = 30;
+  function svgToPng({ text, W, H }, title) {
+    return new Promise((resolve, reject) => {
+      const img = new Image();
+      img.onload = () => {
+        let scale = Math.max(2, PNG_WIDTH / W);
+        scale = Math.min(scale, Math.sqrt(PNG_MAX_AREA / (W * H)));
+        const c = document.createElement('canvas');
+        c.width = Math.round(W * scale); c.height = Math.round(H * scale);
+        const ctx = c.getContext('2d');
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, W, H);
+        c.toBlob((b) => (b ? withPngMeta(b, PNG_DPI, title).then(resolve) : reject(new Error('PNG encoding failed'))), 'image/png');
+      };
+      img.onerror = () => reject(new Error('SVG could not be rasterised'));
+      img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(text);
+    });
+  }
+
+  // PDF: vector, via jsPDF + svg2pdf with Inter embedded (loaded on first use, pinned with SRI).
+  const PDF_LIBS = [
+    ['https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js', 'sha384-en/ztfPSRkGfME4KIm05joYXynqzUgbsG5nMrj/xEFAHXkeZfO3yMK8QQ+mP7p1/'],
+    ['https://cdn.jsdelivr.net/npm/svg2pdf.js@2.2.4/dist/svg2pdf.umd.min.js', 'sha384-HoxAKaOOcVifYbcey45SDVl9ja1q3b04qwykef9f6tzQAkkmNNGH3lclNdTquUX9'],
+  ];
+  const PDF_FONTS = [ // [file, svg2pdf style key, SRI]
+    ['Inter-Regular.ttf', 'normal', 'sha384-P2Gq+rpyyB2bU3/pqo9x6dOr5W5hnyEBpWmCTKaITSJ6ZDYf2i230VrSRzQvf4Pg'],
+    ['Inter-Medium.ttf', '500normal', 'sha384-B5uYJVNcEfzjWYkXfwozT5RdmiUfTZH/vxwrQKXyOQa9y11daKqoAxvfO0lYTxYj'],
+    ['Inter-SemiBold.ttf', '600normal', 'sha384-n/G26if4w0bvDDOx9dwjUswUQB8OXZxi4NA6wNP6oF1h2kj3kpY4R+JxUQ+jEt0r'],
+    ['Inter-Bold.ttf', 'bold', 'sha384-CUZvmP26v8gKHWnd3BhEqt/lENwT+bcn3s91voyRrzfBrrOjccz9EecW8+Z/GfoK'],
+  ];
+  const FONT_BASE = 'https://cdn.jsdelivr.net/npm/inter-font@3.19.0/ttf/';
+  const loadPinnedScript = (src, integrity) => new Promise((resolve, reject) => {
+    const s = document.createElement('script');
+    Object.assign(s, { src, integrity, crossOrigin: 'anonymous', onload: resolve, onerror: () => reject(new Error(`Could not load ${src}`)) });
+    document.head.appendChild(s);
+  });
+  const toBase64 = (buf) => { const u = new Uint8Array(buf); let s = ''; for (let i = 0; i < u.length; i += 0x8000) s += String.fromCharCode.apply(null, u.subarray(i, i + 0x8000)); return btoa(s); };
+  let pdfReady = null;
+  function loadPdf() {
+    pdfReady ||= (async () => {
+      for (const [src, sri] of PDF_LIBS) await loadPinnedScript(src, sri);
+      return Promise.all(PDF_FONTS.map(async ([file, style, sri]) => {
+        const res = await fetch(FONT_BASE + file, { integrity: sri, mode: 'cors' });
+        if (!res.ok) throw new Error(`Font ${file}: HTTP ${res.status}`);
+        return [file, style, toBase64(await res.arrayBuffer())];
+      }));
+    })().catch((e) => { pdfReady = null; throw e; });
+    return pdfReady;
+  }
+  async function svgToPdf({ text, W, H }, title) {
+    const fonts = await loadPdf();
+    const pt = 0.75; // CSS px -> PostScript points
+    const doc = new window.jspdf.jsPDF({ unit: 'pt', format: [W * pt, H * pt], orientation: W >= H ? 'landscape' : 'portrait', compress: true });
+    for (const [file, style, b64] of fonts) { doc.addFileToVFS(file, b64); doc.addFont(file, 'Inter', style, 'Identity-H'); }
+    const el = new DOMParser().parseFromString(text, 'image/svg+xml').documentElement;
+    await doc.svg(el, { x: 0, y: 0, width: W * pt, height: H * pt });
+    doc.setProperties({ title, author: 'CAIR-Nepal', subject: figCitation(title), keywords: `${FIG_LICENSE.name}, ${FIG_LICENSE.url}, attribution required, LangNepal`, creator: 'LangNepal (CAIR-Nepal)' });
+    return doc.output('blob');
+  }
+
+  async function exportFigure(id, format, withTitle, btn) {
+    const fig = FIGS[id];
+    if (!fig) return;
+    const label = btn?.textContent;
+    if (btn) { btn.disabled = true; btn.textContent = '…'; }
+    try {
+      await document.fonts.ready;
+      const out = composeFigure(fig.src(withTitle), fig.title, withTitle);
+      const name = `${fig.name}-${date(S.catalog.build.built_at)}${withTitle ? '' : '-notitle'}`;
+      if (format === 'svg') download(new Blob([out.text], { type: 'image/svg+xml' }), name + '.svg');
+      if (format === 'png') download(await svgToPng(out, fig.title), name + '.png');
+      if (format === 'pdf') download(await svgToPdf(out, fig.title), name + '.pdf');
+    } catch (e) {
+      console.error(e);
+      alert(`Export failed: ${e.message}`);
+    } finally {
+      if (btn) { btn.disabled = false; btn.textContent = label; }
+    }
+  }
+  // One handler for every figure's export bar: data-export="<figure id>:<format>".
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-export]');
+    const [id, format] = (b?.dataset.export || '').split(':');
+    if (!format) return;
+    const withTitle = b.closest('.exports')?.querySelector('[data-fig-title]')?.checked ?? true;
+    exportFigure(id, format, withTitle, b);
+  });
+  // "Cite" copies the figure's citation (CC BY 4.0 requires attribution).
+  document.addEventListener('click', async (e) => {
+    const b = e.target.closest('[data-cite]');
+    const fig = b && FIGS[b.dataset.cite];
+    if (!fig) return;
+    const text = figCitation(fig.title);
+    try { await navigator.clipboard.writeText(text); b.textContent = 'Copied'; setTimeout(() => { b.textContent = 'Cite'; }, 1600); }
+    catch { prompt('Cite this figure:', text); }
+  });
+  const exportBar = (id, extras = []) => `<div class="exports"><span>Export</span><label class="exp-title" title="Untick for a clean figure without title or credit line, for papers. The license and citation stay embedded in the file; cite the figure in your caption."><input type="checkbox" data-fig-title checked /> Title</label>${['svg', 'png', 'pdf'].map((f) => `<button data-export="${id}:${f}" title="${{ svg: 'Vector SVG', png: `PNG, ${PNG_DPI} dpi`, pdf: 'Vector PDF, fonts embedded' }[f]}">${f.toUpperCase()}</button>`).join('')}${extras.map(([k, l]) => `<button data-export="${k}">${l}</button>`).join('')}<button data-cite="${id}" title="Copy a citation for this figure">Cite</button><a class="exp-lic" href="${FIG_LICENSE.url}" target="_blank" rel="license noopener" title="Figures are licensed ${FIG_LICENSE.full}: free to reuse with attribution. Please cite LangNepal / CAIR-Nepal.">${FIG_LICENSE.name}</a></div>`;
+
+  // Coverage-matrix table -> SVG figure body (same geometry as the page).
+  function matrixFigure(table) {
+    const rows = [...table.querySelectorAll('tr')].map((tr) => [...tr.children].map((td) => ({ text: td.textContent.trim(), bg: getComputedStyle(td).backgroundColor, color: getComputedStyle(td).color })));
+    const meas = document.createElement('canvas').getContext('2d');
+    meas.font = '11px Inter, sans-serif';
+    const first = 150, cw = 34, rh = 24, headH = Math.ceil(Math.max(60, ...rows[0].slice(1).map((c) => meas.measureText(c.text).width)) + 16);
     const cols = Math.max(...rows.map((r) => r.length));
-    const W = first + (cols - 1) * cw + 20, H = top + headH + (rows.length - 1) * rh + footer;
-    const c = document.createElement('canvas');
-    c.width = W * scale; c.height = H * scale;
-    const ctx = c.getContext('2d');
-    ctx.scale(scale, scale);
-    ctx.fillStyle = cssVar('var(--surface)'); ctx.fillRect(0, 0, W, H);
-    ctx.fillStyle = cssVar('var(--text)'); ctx.font = '600 15px Inter, sans-serif'; ctx.fillText(title, 12, 24);
-    const border = cssVar('var(--border)');
+    const W = first + (cols - 1) * cw + 20, H = headH + (rows.length - 1) * rh + 12;
+    const border = cssVar('var(--border)'), ink = cssVar('var(--text)'), mu = cssVar('var(--muted)');
+    let body = '';
     rows.forEach((r, i) => r.forEach((cell, j) => {
       const x = j === 0 ? 10 : first + (j - 1) * cw, w = j === 0 ? first - 10 : cw;
       if (i === 0) {
-        if (j === 0) return;
-        ctx.save(); ctx.translate(x + cw / 2 + 4, top + headH - 6); ctx.rotate(-Math.PI / 2);
-        ctx.fillStyle = cssVar('var(--muted)'); ctx.font = '11px Inter, sans-serif'; ctx.textAlign = 'left'; ctx.fillText(cell.text, 0, 0); ctx.restore();
+        if (j > 0) body += `<text transform="translate(${x + cw / 2 + 4} ${headH - 6}) rotate(-90)" font-size="11" fill="${mu}">${esc(cell.text)}</text>`;
         return;
       }
-      const y = top + headH + (i - 1) * rh;
-      if (j > 0 && cell.bg && cell.bg !== 'rgba(0, 0, 0, 0)') { ctx.fillStyle = cell.bg; ctx.fillRect(x, y, w, rh); }
-      ctx.strokeStyle = border; ctx.strokeRect(x, y, w, rh);
-      ctx.fillStyle = j === 0 ? cssVar('var(--text)') : cell.color; ctx.font = `${j === 0 ? 500 : 400} 11.5px Inter, sans-serif`;
-      ctx.textAlign = j === 0 ? 'left' : 'center';
-      ctx.fillText(cell.text === '·' ? '' : cell.text, j === 0 ? x + 6 : x + w / 2, y + 16);
+      const y = headH + (i - 1) * rh;
+      const fill = j > 0 && cell.bg && cell.bg !== 'rgba(0, 0, 0, 0)' ? cell.bg : 'none';
+      body += `<rect x="${x}" y="${y}" width="${w}" height="${rh}" fill="${fill}" stroke="${border}"/>`;
+      const t = cell.text === '·' ? '' : cell.text;
+      if (t) body += `<text x="${j === 0 ? x + 6 : x + w / 2}" y="${y + 16}" font-size="11.5" font-weight="${j === 0 ? 500 : 400}" text-anchor="${j === 0 ? 'start' : 'middle'}" fill="${j === 0 ? ink : cell.color}">${esc(t)}</text>`;
     }));
-    ctx.textAlign = 'left'; ctx.fillStyle = cssVar('var(--muted)'); ctx.font = '11px Inter, sans-serif'; ctx.fillText(CREDIT(), 12, H - 10);
-    c.toBlob((b) => download(b, name + '.png'), 'image/png');
+    return { body, W, H };
   }
   function exportTableCsv(table, name) {
     const q = (v) => (/[",\n]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v);
     const csv = [...table.querySelectorAll('tr')].map((tr) => [...tr.children].map((td) => q(td.textContent.trim().replace(/^·$/, '0'))).join(',')).join('\n');
     download(new Blob([csv + '\n'], { type: 'text/csv' }), name + '.csv');
   }
-  const exportBar = (items) => `<div class="exports"><span>Export</span>${items.map(([k, l]) => `<button data-export="${k}">${l}</button>`).join('')}</div>`;
+
+  // Home-page coverage panel -> SVG figure (it carries its own heading, so the title toggle hides that block).
+  function coverageFigure(languages, build, withTitle) {
+    const W = 1200, columns = 4, gap = 8, width = (1088 - gap * 3) / 4;
+    const rows = Math.ceil(languages.length / columns), height = Math.min(96, 1000 / rows);
+    const top = withTitle ? 292 : 56;
+    const end = top + rows * (height + gap) + 28;
+    const H = withTitle ? end + 190 : end + 40;
+    let s = `<rect width="${W}" height="${H}" fill="#20384c"/>`;
+    if (withTitle) {
+      s += `<text x="56" y="72" font-size="22" font-weight="500" fill="#bfced9" letter-spacing="1">LANGUAGE COVERAGE</text><text x="1144" y="72" font-size="22" font-weight="500" fill="#bfced9" text-anchor="end">${languages.length} in the registry</text>`;
+      s += `<text x="56" y="165" font-size="64" font-family="Georgia, Times, serif" fill="#fff8e8">Whose language</text><text x="56" y="234" font-size="64" font-family="Georgia, Times, serif" fill="#fff8e8">becomes data?</text>`;
+    }
+    const meas = document.createElement('canvas').getContext('2d');
+    meas.font = '20px Inter, sans-serif';
+    languages.forEach((l, i) => {
+      const x = 56 + (i % columns) * (width + gap), y = top + Math.floor(i / columns) * (height + gap), has = l.stats.focused_data > 0;
+      s += `<rect x="${x}" y="${y}" width="${width}" height="${height}" fill="${has ? '#e5bd7c' : '#2e4659'}" stroke="${has ? '#e5bd7c' : '#466070'}"/>`;
+      const lines = []; let line = '';
+      for (const word of l.name.split(' ')) { if (meas.measureText(line + ' ' + word).width > width - 24 && line) { lines.push(line); line = word; } else line += (line ? ' ' : '') + word; }
+      lines.push(line);
+      const ink = has ? '#182e3e' : '#ced8de';
+      lines.slice(0, 2).forEach((t, j) => { s += `<text x="${x + 12}" y="${y + 26 + j * 23}" font-size="20" fill="${ink}">${esc(t)}</text>`; });
+      s += `<text x="${x + 12}" y="${y + height - 14}" font-size="23" font-weight="500" fill="${ink}">${has ? l.stats.focused_data.toLocaleString('en') : '—'}</text>`;
+    });
+    s += `<rect x="56" y="${end}" width="14" height="14" fill="#e5bd7c"/><text x="84" y="${end + 13}" font-size="22" fill="#d9e2e7">Dedicated datasets cataloged</text><text x="660" y="${end + 13}" font-size="22" fill="#d9e2e7">— No dedicated dataset</text>`;
+    if (withTitle) {
+      const covered = languages.filter((l) => l.stats.focused_data > 0).length;
+      s += `<text x="56" y="${end + 76}" font-size="25" fill="#fff8e8">${covered} languages have dedicated datasets. ${languages.length - covered} have none recorded here.</text>`;
+      s += `<text x="56" y="${end + 126}" font-size="20" fill="#bfced9">Catalog snapshot · ${esc(String(build.built_at).slice(0, 10))} · LangNepal / CAIR-Nepal · ${FIG_LICENSE.name}, cite when reusing</text><text x="56" y="${end + 161}" font-size="20" fill="#bfced9">Missing records are not proof that no research exists.</text>`;
+    }
+    return { body: s, W, H, selfTitled: true };
+  }
 
   // ---------- data map: one scrolling story ----------
   async function mapPage(_, q) {
@@ -979,7 +1122,7 @@
 
       <section class="chapter" id="sec-shape">
         ${chapter('01', 'Volume', 'The shape of the data', 'Each dot is a dataset, placed by language (grouped by family) and by size on a log scale. Text, in rows, is on the left axis; speech, in audio clips or stated hours, is on the right. Dashed lines trace the largest resource for each language.')}
-        <div class="spread"><div class="controls-row" id="shapeCtl"></div>${exportBar([['shape-svg', 'SVG'], ['shape-png', 'PNG']])}</div>
+        <div class="spread"><div class="controls-row" id="shapeCtl"></div>${exportBar('shape')}</div>
         <div id="shape" class="shape-box"></div>
         <p class="note"><b>Rows</b> are the records in a text dataset: sentences, documents or translation pairs, as counted in the dataset card. <b>Audio clips</b> are individual recordings. On a log scale each gridline is 10× the one below. Faded dots are the per-language slice of a large multilingual corpus.</p>
         <div class="mini-cards">
@@ -997,16 +1140,18 @@
           <label class="check"><input type="checkbox" id="gTasks" checked /> Tasks</label>
           <label class="check"><input type="checkbox" id="gPapers" checked /> Papers</label>
           <label class="check"><input type="checkbox" id="gOrgs" /> Creators</label>
+          <label class="check"><input type="checkbox" id="gAnnot" checked /> Clusters &amp; hubs</label>
           <input id="gFind" placeholder="Highlight a name…" aria-label="Highlight nodes" class="slim" />
-          <span style="margin-left:auto">${exportBar([['graph-png', 'PNG']])}</span>
+          <span style="margin-left:auto">${exportBar('graph')}</span>
         </div>
         <div class="graph-wrap"><canvas id="graph" aria-label="Knowledge graph of Nepal language resources"></canvas><div id="gTip" class="graph-tip" hidden></div><div id="gInfo" class="graph-info muted small"></div><p class="muted" id="gLoading" style="position:absolute;top:12px;left:16px">Loading graph…</p></div>
+        <div id="gInsights" class="graph-insights" aria-live="polite"></div>
         <div class="map-legend">${Object.entries(KIND_COLORS).map(([k, v]) => `<span><i style="background:var(${v})"></i>${k}</span>`).join('')}<span>· edges: <b style="color:var(--c1)">described in paper</b> · <b style="color:var(--crimson)">derived from</b> · <b style="color:var(--ok)">trained on</b></span></div>
       </section>
 
       <section class="chapter" id="sec-matrix">
         ${chapter('03', 'Coverage', 'Which language × task combinations exist?', 'Nepal-focused resources per language and task. Empty cells are gaps. Languages are ordered by speakers; click a number to see those records.')}
-        <div class="controls-row" style="justify-content:flex-end">${exportBar([['matrix-png', 'PNG'], ['matrix-csv', 'CSV']])}</div>
+        <div class="controls-row" style="justify-content:flex-end">${exportBar('matrix', [['matrix-csv', 'CSV']])}</div>
         ${matrixHtml()}
       </section>
 
@@ -1028,16 +1173,11 @@
     });
     drawShape();
     drawMap('geoMini', { compact: true });
+    registerFigure('shape', { title: "The shape of Nepal's language data", name: 'lanepal-shape', src: () => fromSvg(document.querySelector('#shape svg')) });
+    registerFigure('graph', { title: 'How Nepal’s language resources connect', name: 'lanepal-graph', src: () => document.getElementById('graph')._figure() });
+    registerFigure('matrix', { title: 'Nepal-focused resources by language × task', name: 'lanepal-coverage-matrix', src: () => matrixFigure(document.querySelector('table.matrix')) });
     $main.addEventListener('click', (e) => {
-      const b = e.target.closest('[data-export]');
-      if (!b) return;
-      const stamp = date(S.catalog.build.built_at);
-      const k = b.dataset.export;
-      if (k === 'shape-svg') exportSvg(document.querySelector('#shape svg'), "The shape of Nepal's language data", `lanepal-shape-${stamp}`);
-      if (k === 'shape-png') exportSvgPng(document.querySelector('#shape svg'), "The shape of Nepal's language data", `lanepal-shape-${stamp}`);
-      if (k === 'graph-png') exportCanvasPng(document.getElementById('graph'), 'How Nepal’s language resources connect', `lanepal-graph-${stamp}`);
-      if (k === 'matrix-png') exportTablePng(document.querySelector('table.matrix'), 'Nepal-focused resources by language × task', `lanepal-coverage-${stamp}`);
-      if (k === 'matrix-csv') exportTableCsv(document.querySelector('table.matrix'), `lanepal-coverage-${stamp}`);
+      if (e.target.closest('[data-export]')?.dataset.export === 'matrix-csv') exportTableCsv(document.querySelector('table.matrix'), `lanepal-coverage-matrix-${date(S.catalog.build.built_at)}`);
     });
     const view = q.get('view');
     if (view) setTimeout(() => document.getElementById({ shape: 'sec-shape', graph: 'sec-graph', matrix: 'sec-matrix', geo: 'sec-geo' }[view] || 'sec-shape')?.scrollIntoView({ block: 'start' }), 50);
@@ -1049,8 +1189,10 @@
     if (!document.getElementById('graph')) return;
     document.getElementById('gLoading')?.remove();
     if (q.get('lang')) document.getElementById('gLang').value = q.get('lang');
-    let stop = drawGraph(graph, readGraphOpt());
-    ['gLang', 'gMulti', 'gTasks', 'gPapers', 'gOrgs'].forEach((id) => document.getElementById(id).addEventListener('change', () => { stop(); stop = drawGraph(graph, readGraphOpt()); }));
+    const graphEls = { canvas: 'graph', tip: 'gTip', info: 'gInfo', find: 'gFind', insights: 'gInsights' };
+    let stop = drawGraph(graph, readGraphOpt(), graphEls);
+    document.getElementById('gAnnot').addEventListener('change', (e) => document.getElementById('graph')._setAnnotate?.(e.target.checked));
+    ['gLang', 'gMulti', 'gTasks', 'gPapers', 'gOrgs'].forEach((id) => document.getElementById(id).addEventListener('change', () => { stop(); stop = drawGraph(graph, readGraphOpt(), graphEls); }));
     window.addEventListener('hashchange', () => stop(), { once: true });
   }
 
@@ -1083,7 +1225,185 @@
   const readGraphOpt = () => ({
     lang: document.getElementById('gLang').value, multi: document.getElementById('gMulti').checked,
     tasks: document.getElementById('gTasks').checked, papers: document.getElementById('gPapers').checked, orgs: document.getElementById('gOrgs').checked,
+    annotate: document.getElementById('gAnnot').checked,
   });
+  // ---------- knowledge-graph insights: clusters, hubs, language pairs ----------
+  // A cluster is a group of resources linked to exactly the same set of languages: the force layout pulls
+  // them together, so these are the dense blobs a reader sees. Hubs are nodes with the most typed links.
+  const HUB_KINDS = { derived_from: (c) => `${fmt(c)} derived resource${c === 1 ? '' : 's'}`, trained_on: (c) => `trains ${fmt(c)} model${c === 1 ? '' : 's'}`, described_in: (c) => `describes ${fmt(c)} resource${c === 1 ? '' : 's'}` };
+  const KIND_PLURAL = { dataset: 'datasets', model: 'models', paper: 'papers' };
+  const nid = (x) => (typeof x === 'object' ? x.id : x);
+  function graphInsights(nodes, links, { maxClusters = 6, minCluster = 10 } = {}) {
+    const byId = new Map(nodes.map((n) => [n.id, n]));
+    const langsOf = new Map();
+    for (const l of links) {
+      if (l.kind !== 'in_language') continue;
+      const s = nid(l.source);
+      if (!langsOf.has(s)) langsOf.set(s, []);
+      langsOf.get(s).push(nid(l.target));
+    }
+    const groups = new Map();
+    let records = 0;
+    for (const [rid, langs] of langsOf) {
+      const n = byId.get(rid);
+      if (!n || !KIND_PLURAL[n.kind]) continue;
+      records++;
+      const sorted = [...new Set(langs)].sort((a, b) => (byId.get(b)?.n || 0) - (byId.get(a)?.n || 0) || a.localeCompare(b));
+      const key = sorted.join('|');
+      if (!groups.has(key)) groups.set(key, { langs: sorted, members: [], counts: {} });
+      const g = groups.get(key);
+      g.members.push(n);
+      g.counts[n.kind] = (g.counts[n.kind] || 0) + 1;
+    }
+    const clusters = [...groups.values()].filter((g) => g.members.length >= minCluster)
+      .sort((a, b) => b.members.length - a.members.length).slice(0, maxClusters)
+      .map((g, i) => {
+        const names = g.langs.map((c) => byId.get(c)?.label || c.slice(5));
+        const name = names.length === 1 ? `${names[0]} only` : names.length <= 4 ? names.join(', ') : `${names.slice(0, 3).join(', ')} +${names.length - 3} more`;
+        const detail = ['model', 'dataset', 'paper'].filter((k) => g.counts[k]).map((k) => `${fmt(g.counts[k])} ${g.counts[k] === 1 ? k : KIND_PLURAL[k]}`).join(' · ');
+        return { ...g, id: String.fromCharCode(65 + i), name, detail, share: Math.round((100 * g.members.length) / Math.max(1, records)) };
+      });
+    const hubMap = new Map();
+    for (const l of links) {
+      if (!HUB_KINDS[l.kind]) continue;
+      const t = nid(l.target);
+      if (!hubMap.has(t)) hubMap.set(t, { node: byId.get(t), counts: {}, total: 0 });
+      const h = hubMap.get(t);
+      h.counts[l.kind] = (h.counts[l.kind] || 0) + 1;
+      h.total++;
+    }
+    const hubs = [...hubMap.values()].filter((h) => h.node && h.total >= 3).sort((a, b) => b.total - a.total).slice(0, 5)
+      .map((h, i) => ({ ...h, id: String(i + 1), detail: Object.entries(h.counts).sort((a, b) => b[1] - a[1]).map(([k, c]) => HUB_KINDS[k](c)).join(' · ') }));
+    // Language pairs, counted over resources with ≤ 10 languages so giant multilingual corpora don't dominate.
+    const pairMap = new Map();
+    for (const langs of langsOf.values()) {
+      const u = [...new Set(langs)];
+      if (u.length < 2 || u.length > 10) continue;
+      for (let i = 0; i < u.length; i++) for (let j = i + 1; j < u.length; j++) {
+        const key = [u[i], u[j]].sort().join('|');
+        pairMap.set(key, (pairMap.get(key) || 0) + 1);
+      }
+    }
+    const pairs = [...pairMap.entries()].sort((a, b) => b[1] - a[1]).slice(0, 5)
+      .map(([key, count]) => ({ names: key.split('|').map((c) => byId.get(c)?.label || c), count }));
+    return { records, clusters, hubs, pairs };
+  }
+  // Outline of a cluster: centroid, radius covering 80% of its members.
+  function clusterGeom(c) {
+    let x = 0, y = 0;
+    for (const n of c.members) { x += n.x; y += n.y; }
+    x /= c.members.length; y /= c.members.length;
+    const d = c.members.map((n) => Math.hypot(n.x - x, n.y - y)).sort((a, b) => a - b);
+    return { x, y, r: d[Math.floor(0.8 * (d.length - 1))] + 6 };
+  }
+  // Badge positions in data space for the current zoom: cluster badges at the top of their outline (bottom if the
+  // top is off-screen), hub badges to the upper right of the node; nudged so no two badges overlap on screen.
+  function badgePositions(ins, t, W, H) {
+    const placed = [], out = { clusters: [], hubs: [] };
+    const put = (x, y) => {
+      let sx = t.x + t.k * x, sy = t.y + t.k * y;
+      sx = Math.min(Math.max(sx, 14), W - 14); sy = Math.min(Math.max(sy, 14), H - 14);
+      for (let i = 0; i < 12 && placed.some(([px, py]) => Math.hypot(px - sx, py - sy) < 21); i++) sx += 21;
+      placed.push([sx, sy]);
+      return [(sx - t.x) / t.k, (sy - t.y) / t.k];
+    };
+    for (const c of ins.clusters) {
+      const g = clusterGeom(c);
+      const top = t.y + t.k * (g.y - g.r) < 14;
+      out.clusters.push({ c, g, at: put(g.x, top ? g.y + g.r : g.y - g.r) });
+    }
+    for (const h of ins.hubs) out.hubs.push({ h, at: put(h.node.x + h.node.r + 9 / t.k, h.node.y - h.node.r - 9 / t.k) });
+    return out;
+  }
+  function insightsHtml(ins) {
+    if (!ins.clusters.length && !ins.hubs.length) return '';
+    const item = (badge, cls, title, detail) => `<li><span class="gi-badge ${cls}">${badge}</span><div><b>${esc(title)}</b><small>${esc(detail)}</small></div></li>`;
+    return `<div class="gi-col"><h3>Clusters</h3><p class="muted small">Resources linked to exactly the same languages sit together.</p><ol>${ins.clusters.map((c) => item(c.id, 'c', c.name, `${c.detail} · ${c.share}% of resources shown`)).join('')}</ol></div>
+      <div class="gi-col"><h3>Major connections</h3><p class="muted small">Nodes with the most model, dataset and paper links.</p><ol>${ins.hubs.map((h) => item(h.id, 'h', h.node.label, `${h.node.kind} · ${h.detail}`)).join('')}</ol></div>
+      <div class="gi-col"><h3>Languages that share the most resources</h3><p class="muted small">Counted over resources covering ≤ 10 languages.</p><ol>${ins.pairs.map((p) => `<li><span class="gi-badge p">${fmt(p.count)}</span><div><b>${esc(p.names.join(' – '))}</b><small>${fmt(p.count)} shared resources</small></div></li>`).join('')}</ol></div>`;
+  }
+  // Knowledge graph -> vector SVG of the current layout and zoom, with a legend for print.
+  function graphFigure({ nodes, links, t, W, H, edgeColor, bg, insights, annotate }) {
+    const r1 = (v) => Math.round(v * 10) / 10;
+    const strong = ['described_in', 'derived_from', 'trained_on'];
+    const kinds = ['in_language', 'for_task', 'created_by', ...strong];
+    let g = `<g transform="translate(${r1(t.x)} ${r1(t.y)}) scale(${t.k})">`;
+    for (const kind of kinds) {
+      const d = links.filter((l) => l.kind === kind).map((l) => `M${r1(l.source.x)} ${r1(l.source.y)}L${r1(l.target.x)} ${r1(l.target.y)}`).join('');
+      if (d) g += `<path d="${d}" fill="none" stroke="${edgeColor[kind]}" stroke-opacity="${strong.includes(kind) ? 0.9 : 0.35}" stroke-width="${r1(1000 * (kind === 'described_in' || kind === 'derived_from' ? 1.6 : 0.7) / Math.sqrt(t.k)) / 1000}"/>`;
+    }
+    const circle = (n) => `M${r1(n.x - n.r)} ${r1(n.y)}a${r1(n.r)} ${r1(n.r)} 0 1 0 ${r1(2 * n.r)} 0a${r1(n.r)} ${r1(n.r)} 0 1 0 ${r1(-2 * n.r)} 0`;
+    const groups = new Map();
+    for (const n of nodes) {
+      if (n.kind === 'language' && n.n === 0) continue;
+      const key = `${n.color}|${n.kind === 'dataset' && n.scope === 'multilingual' ? 0.45 : 0.9}`;
+      groups.set(key, (groups.get(key) || '') + circle(n));
+    }
+    for (const [key, d] of groups) { const [fill, op] = key.split('|'); g += `<path d="${d}" fill="${fill}" fill-opacity="${op}"/>`; }
+    const gaps = nodes.filter((n) => n.kind === 'language' && n.n === 0).map(circle).join('');
+    if (gaps) g += `<path d="${gaps}" fill="${bg}" stroke="${cssVar('var(--crimson)')}" stroke-width="${r1(2000 / t.k) / 1000}"/>`;
+    const ink = cssVar('var(--text)');
+    for (const n of nodes) {
+      if (!(n.kind === 'language' || (n.kind === 'task' && t.k > 0.7))) continue;
+      const fs = r1((n.kind === 'language' ? 12 : 10) / Math.max(t.k, 0.6));
+      const label = esc(n.label.length > 40 ? n.label.slice(0, 38) + '…' : n.label);
+      const w = n.kind === 'language' ? 600 : 400;
+      if (n.angle != null) {
+        const c = Math.cos(n.angle), sn = Math.sin(n.angle), off = n.r + 5 / t.k;
+        const anchor = Math.abs(c) < 0.2 ? 'middle' : c > 0 ? 'start' : 'end';
+        g += `<text x="${r1(n.x + c * off)}" y="${r1(n.y + sn * off + (sn > 0.2 ? 10 : sn < -0.2 ? -2 : 4) / t.k)}" font-size="${fs}" font-weight="${w}" text-anchor="${anchor}" fill="${ink}">${label}</text>`;
+      } else g += `<text x="${r1(n.x)}" y="${r1(n.y - n.r - 3 / t.k)}" font-size="${fs}" font-weight="${w}" text-anchor="middle" fill="${ink}">${label}</text>`;
+    }
+    if (annotate && insights) {
+      const k = t.k, ink = cssVar('var(--text)'), hubC = cssVar('var(--crimson)');
+      const badge = (x, y, text, fill) => `<circle cx="${r1(x)}" cy="${r1(y)}" r="${r1(9 / k)}" fill="${fill}"/><text x="${r1(x)}" y="${r1(y + 3.8 / k)}" font-size="${r1(11 / k)}" font-weight="bold" text-anchor="middle" fill="#ffffff">${text}</text>`;
+      const bp = badgePositions(insights, t, W, H);
+      for (const { c, g: cg } of bp.clusters) g += `<circle cx="${r1(cg.x)}" cy="${r1(cg.y)}" r="${r1(cg.r)}" fill="none" stroke="${ink}" stroke-opacity="0.6" stroke-width="${r1(1500 / k) / 1000}" stroke-dasharray="${r1(5 / k)} ${r1(4 / k)}"/>`;
+      for (const { h } of bp.hubs) g += `<circle cx="${r1(h.node.x)}" cy="${r1(h.node.y)}" r="${r1(h.node.r + 3 / k)}" fill="none" stroke="${hubC}" stroke-width="${r1(2000 / k) / 1000}"/>`;
+      for (const { c, at } of bp.clusters) g += badge(at[0], at[1], c.id, ink);
+      for (const { h, at } of bp.hubs) g += badge(at[0], at[1], h.id, hubC);
+    }
+    g += '</g>';
+    // Legend strip below the plot: node kinds present, then the typed edges.
+    const mu = cssVar('var(--muted)');
+    const present = new Set(nodes.map((n) => n.kind));
+    const items = Object.entries(KIND_COLORS).filter(([k]) => present.has(k)).map(([k, v]) => ['dot', cssVar(`var(${v})`), k]);
+    items.push(['ring', cssVar('var(--crimson)'), 'language without dedicated data']);
+    for (const [k, l] of [['described_in', 'described in paper'], ['derived_from', 'derived from'], ['trained_on', 'trained on']]) if (links.some((x) => x.kind === k)) items.push(['line', edgeColor[k], l]);
+    const meas = document.createElement('canvas').getContext('2d');
+    meas.font = '12px Inter, sans-serif';
+    let x = 16, y = H + 22, legend = '';
+    for (const [type, color, label] of items) {
+      const w = 22 + meas.measureText(label).width + 18;
+      if (x + w > W - 16) { x = 16; y += 22; }
+      legend += type === 'line' ? `<line x1="${x}" y1="${y - 4}" x2="${x + 14}" y2="${y - 4}" stroke="${color}" stroke-width="2"/>`
+        : type === 'ring' ? `<circle cx="${x + 6}" cy="${y - 4}" r="5" fill="${bg}" stroke="${color}" stroke-width="2"/>`
+        : `<circle cx="${x + 6}" cy="${y - 4}" r="5" fill="${color}"/>`;
+      legend += `<text x="${x + 20}" y="${y}" font-size="12" fill="${mu}">${esc(label)}</text>`;
+      x += w;
+    }
+    let Ht = y + 14, Wt = W, panel = '';
+    if (annotate && insights && (insights.clusters.length || insights.hubs.length)) {
+      // Side panel: the same clusters, hubs and language pairs as the page, so the figure stands alone.
+      const px = W + 24, pw = 372, ink = cssVar('var(--text)'), hubC = cssVar('var(--crimson)');
+      const wrap = (text, font, max) => { meas.font = font; const out = []; let line = ''; for (const w of String(text).split(' ')) { const tt = line ? line + ' ' + w : w; if (meas.measureText(tt).width > max && line) { out.push(line); line = w; } else line = tt; } if (line) out.push(line); return out; };
+      let py = 28;
+      const head = (txt) => { panel += `<text x="${px}" y="${py}" font-size="14" font-weight="600" fill="${ink}">${esc(txt)}</text>`; py += 22; };
+      const entry = (badgeText, color, title, detail) => {
+        panel += `<circle cx="${px + 9}" cy="${py - 4}" r="9" fill="${color}"/><text x="${px + 9}" y="${py}" font-size="${badgeText.length > 2 ? 8 : 11}" font-weight="bold" text-anchor="middle" fill="#ffffff">${esc(badgeText)}</text>`;
+        for (const ln of wrap(title, '600 12.5px Inter, sans-serif', pw - 28).slice(0, 2)) { panel += `<text x="${px + 26}" y="${py}" font-size="12.5" font-weight="600" fill="${ink}">${esc(ln)}</text>`; py += 16; }
+        for (const ln of wrap(detail, '11.5px Inter, sans-serif', pw - 28)) { panel += `<text x="${px + 26}" y="${py}" font-size="11.5" fill="${mu}">${esc(ln)}</text>`; py += 15; }
+        py += 8;
+      };
+      if (insights.clusters.length) { head('Clusters (resources sharing the same languages)'); for (const c of insights.clusters) entry(c.id, ink, c.name, `${c.detail} · ${c.share}% of resources shown`); py += 6; }
+      if (insights.hubs.length) { head('Major connections'); for (const h of insights.hubs) entry(h.id, hubC, h.node.label, `${h.node.kind} · ${h.detail}`); py += 6; }
+      if (insights.pairs.length) { head('Languages sharing the most resources'); for (const p of insights.pairs) entry(fmt(p.count), mu, p.names.join(' – '), 'shared resources (≤ 10 languages each)'); }
+      panel = `<line x1="${W + 8}" y1="16" x2="${W + 8}" y2="${Math.max(py, H) - 8}" stroke="${cssVar('var(--border)')}"/>` + panel;
+      Wt = W + pw + 36;
+      Ht = Math.max(Ht, py + 8);
+    }
+    return { body: `<defs><clipPath id="graphPlot"><rect width="${W}" height="${H}"/></clipPath></defs><g clip-path="url(#graphPlot)">${g}</g>${legend}${panel}`, W: Wt, H: Ht };
+  }
   function drawGraph(graph, opt, els = { canvas: 'graph', tip: 'gTip', info: 'gInfo', find: 'gFind' }) {
     const canvas = document.getElementById(els.canvas);
     const wrap = canvas.parentElement;
@@ -1126,6 +1446,10 @@
     const R = Math.max(240, Math.sqrt(nodes.length) * 11);
     ring.forEach((n, i) => { const a = -Math.PI / 2 + (2 * Math.PI * i) / ring.length; n.angle = a; n.fx = R * Math.cos(a); n.fy = R * Math.sin(a); });
     if (els.info && document.getElementById(els.info)) document.getElementById(els.info).textContent = `${nodes.length.toLocaleString('en')} nodes · ${links.length.toLocaleString('en')} edges`;
+    const insights = graphInsights(nodes, links);
+    const panelEl = els.insights && document.getElementById(els.insights);
+    const renderPanel = () => { if (panelEl) { panelEl.innerHTML = opt.annotate ? insightsHtml(insights) : ''; panelEl.hidden = !opt.annotate; } };
+    renderPanel();
 
     const sim = d3.forceSimulation(nodes)
       .force('link', d3.forceLink(links).id((d) => d.id).distance((l) => (l.kind === 'in_language' ? 60 : l.kind === 'for_task' ? 45 : 30)).strength((l) => (l.kind === 'in_language' ? 0.25 : 0.15)))
@@ -1170,6 +1494,27 @@
           ctx.fillText(label, n.x + c * off, n.y + sn * off + (sn > 0.2 ? 10 : sn < -0.2 ? -2 : 4) / t.k);
           ctx.textAlign = 'center';
         } else ctx.fillText(label, n.x, n.y - n.r - 3 / t.k);
+      }
+      if (opt.annotate) {
+        const k = t.k;
+        const badge = (x, y, text, fill) => {
+          ctx.globalAlpha = 1; ctx.beginPath(); ctx.arc(x, y, 9 / k, 0, 2 * Math.PI); ctx.fillStyle = fill; ctx.fill();
+          ctx.fillStyle = '#fff'; ctx.font = `700 ${11 / k}px Inter, sans-serif`; ctx.textAlign = 'center'; ctx.fillText(text, x, y + 3.8 / k);
+        };
+        const bp = badgePositions(insights, t, W, H), hubC = cssVar('var(--crimson)');
+        ctx.setLineDash([5 / k, 4 / k]);
+        for (const { g } of bp.clusters) {
+          ctx.globalAlpha = 0.6; ctx.strokeStyle = textColor; ctx.lineWidth = 1.5 / k;
+          ctx.beginPath(); ctx.arc(g.x, g.y, g.r, 0, 2 * Math.PI); ctx.stroke();
+        }
+        ctx.setLineDash([]);
+        for (const { h } of bp.hubs) {
+          ctx.globalAlpha = 1; ctx.strokeStyle = hubC; ctx.lineWidth = 2 / k;
+          ctx.beginPath(); ctx.arc(h.node.x, h.node.y, h.node.r + 3 / k, 0, 2 * Math.PI); ctx.stroke();
+        }
+        for (const { c, at } of bp.clusters) badge(at[0], at[1], c.id, textColor);
+        for (const { h, at } of bp.hubs) badge(at[0], at[1], h.id, hubC);
+        ctx.globalAlpha = 1;
       }
     }
     sim.on('tick', draw);
@@ -1218,6 +1563,8 @@
       else location.hash = `#/record/${n.f}`;
     };
     if (els.find && document.getElementById(els.find)) document.getElementById(els.find).oninput = draw;
+    canvas._figure = () => graphFigure({ nodes, links, t, W, H, edgeColor, bg, insights, annotate: opt.annotate });
+    canvas._setAnnotate = (on) => { opt.annotate = on; renderPanel(); draw(); };
     return () => sim.stop();
   }
 
@@ -1348,7 +1695,7 @@
       ${jumpNav([['ab-method', 'Methodology'], ['ab-src', 'Sources'], ['ab-model', 'Provenance model'], ['ab-doc', 'Documentation score'], ['ab-runs', 'Sync log'], ['ab-data', 'Open data']])}
       <section class="chapter" id="ab-method">
         ${chapter('01', 'Methodology', 'How LangNepal builds the catalog', 'Five stages turn scattered sources into a single, verifiable catalog. A provenance record follows every record through each stage, and the whole pipeline re-runs every night. You can export the figure for a paper or a presentation.')}
-        <div class="controls-row" style="justify-content:flex-end">${exportBar([['meth-svg', 'SVG'], ['meth-png', 'PNG'], ['meth-caption', 'Copy caption']])}</div>
+        <div class="controls-row" style="justify-content:flex-end">${exportBar('method', [['meth-caption', 'Copy caption']])}</div>
         <figure class="method-fig">${methodologySvg()}<figcaption id="methCaption">${esc(methodologyCaption())}</figcaption></figure>
       </section>
       <section class="chapter" id="ab-src">
@@ -1375,20 +1722,16 @@
           <tbody>${runs.map((r) => `<tr><td>${esc(String(r.finished_at).replace('T', ' ').slice(0, 16))}</td><td class="num">${r.queries}</td><td class="num">${fmt(r.active)}</td><td class="num">${fmt(r.created)}</td><td class="num">${fmt(r.updated)}</td><td class="num">${fmt(r.removed_upstream)}</td><td>${r.run_url ? ext(r.run_url, 'log') : esc(r.workflow)}</td></tr>`).join('') || '<tr><td colspan="7" class="muted">No runs recorded yet.</td></tr>'}</tbody></table></div>
       </section>
       <section class="chapter" id="ab-data">
-        ${chapter('06', 'Open data', 'Versioned knowledge graph releases', 'Catalog metadata is released under CC0. Each resource keeps its own license, so check it before use.')}
+        ${chapter('06', 'Open data', 'Versioned knowledge graph releases', 'Catalog metadata is released under CC0. Figures exported from this site are licensed CC BY 4.0: reuse them freely, with a citation (each export bar has a Cite button). Each resource keeps its own license, so check it before use.')}
         <div id="releaseChannels" class="release-channels"><p class="muted">Loading release history…</p></div>
         <p class="note">The files below are the current working build. For reproducible research, choose a stable release with a version, source commit and checksums.</p>
-        <div class="layers">${[['knowledge-graph.jsonld', 'Canonical graph · PROV-O / DCAT'], ['releases.json', 'Release history'], ['catalog.json', 'All records'], ['catalog.csv', 'Spreadsheet'], ['languages.json', 'Language registry'], ['graph.json', 'Knowledge graph'], ['stats.json', 'Statistics']].map(([f, d], i) => `<a class="layer-card" href="data/${f}"><b>${f}</b><span>${d}</span><i>↓</i></a>`).join('')}</div>
+        <div class="layers">${[['knowledge-graph.jsonld.gz', 'Canonical graph · PROV-O / DCAT (gzip)'], ['api.json', 'Index of every data file'], ['releases.json', 'Release history'], ['catalog.json', 'All records'], ['catalog.csv', 'Spreadsheet'], ['languages.json', 'Language registry'], ['graph.json', 'Knowledge graph'], ['stats.json', 'Statistics']].map(([f, d], i) => `<a class="layer-card" href="data/${f}"><b>${f}</b><span>${d}</span><i>↓</i></a>`).join('')}</div>
         <p class="note"><a href="schema/v1/graph.schema.json">JSON Schema v1</a> · <a href="schema/v1/context.jsonld">JSON-LD context</a> · <a href="schema/v1/ontology.ttl">Ontology</a> · <a href="schema/v1/shapes.ttl">SHACL shapes</a> · <a href="https://github.com/${esc(CFG.repo)}/blob/main/docs/knowledge-graph.md">Schema and citation guide</a></p>
       </section>`;
     bindJump();
+    registerFigure('method', { title: 'LangNepal: data collection, enrichment and provenance pipeline', name: 'lanepal-methodology', src: () => fromSvg($main.querySelector('.method-fig svg')) });
     $main.querySelector('#ab-method').addEventListener('click', (e) => {
       const k = e.target.closest('[data-export]')?.dataset.export;
-      if (!k) return;
-      const svg = $main.querySelector('.method-fig svg');
-      const name = `lanepal-methodology-${date(S.catalog.build.built_at)}`;
-      if (k === 'meth-svg') exportSvg(svg, 'LangNepal: data collection, enrichment and provenance pipeline', name);
-      if (k === 'meth-png') exportSvgPng(svg, 'LangNepal: data collection, enrichment and provenance pipeline', name, 4);
       if (k === 'meth-caption') {
         const btn = e.target.closest('button');
         navigator.clipboard?.writeText(methodologyCaption()).then(() => { btn.textContent = 'Copied'; setTimeout(() => (btn.textContent = 'Copy caption'), 1500); }).catch(() => { btn.textContent = 'Select the caption below'; });

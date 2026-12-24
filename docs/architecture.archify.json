@@ -1,0 +1,296 @@
+{
+ "schema_version": 1,
+ "diagram_type": "architecture",
+ "meta": {
+  "title": "LangNepal: open sources to a static, provenance-tracked catalog on GitHub Pages",
+  "output": "architecture.html",
+  "quality_profile": "showcase",
+  "locale": "en"
+ },
+ "layout": {
+  "mode": "grid",
+  "cols": 4,
+  "gapX": 84
+ },
+ "components": [
+  {
+   "id": "hf",
+   "type": "external",
+   "label": "Hugging Face Hub",
+   "sublabel": "datasets & models API",
+   "explanation": "Queried by ISO 639 language tag and by language-name search. Models count only when their card declares the language.",
+   "row": 0,
+   "col": 2
+  },
+  {
+   "id": "harvest",
+   "type": "backend",
+   "label": "Harvester",
+   "sublabel": "langnepal sync",
+   "tag": "nightly",
+   "explanation": "python -m langnepal sync followed by incremental enrichment, run nightly at 03:17 UTC by .github/workflows/sync-hf.yml. Each record keeps the query that found it, the upstream commit and an append-only history.",
+   "row": 1,
+   "col": 2
+  },
+  {
+   "id": "refs",
+   "type": "external",
+   "label": "Cards & papers",
+   "sublabel": "HF cards · arXiv · DOI",
+   "row": 2,
+   "col": 0
+  },
+  {
+   "id": "enrich",
+   "type": "backend",
+   "label": "Enrichment",
+   "sublabel": "langnepal enrich",
+   "explanation": "Reads dataset cards pinned to the upstream commit and landing pages, and resolves papers. Every fact is stored with its source. Runs incrementally each night.",
+   "row": 2,
+   "col": 1
+  },
+  {
+   "id": "repo",
+   "type": "database",
+   "label": "Git data store",
+   "sublabel": "data/*.json + provenance",
+   "explanation": "Git is the source of truth and the provenance ledger: harvested records, enrichment facts, papers, relations, community submissions and curation rules, all as reviewed commits.",
+   "row": 2,
+   "col": 2
+  },
+  {
+   "id": "subbot",
+   "type": "backend",
+   "label": "Submission bot",
+   "sublabel": "issue → PR → merge",
+   "explanation": "submission.yml parses and validates the issue and opens a pull request; provenance-on-merge.yml stamps the reviewer and merge commit into the record.",
+   "row": 2,
+   "col": 3
+  },
+  {
+   "id": "contrib",
+   "type": "external",
+   "label": "Contributors",
+   "sublabel": "GitHub issue form",
+   "icon": "person",
+   "row": 0,
+   "col": 3
+  },
+  {
+   "id": "local",
+   "type": "backend",
+   "label": "Heavy jobs",
+   "sublabel": "agentic links · re-enrich",
+   "tag": "local",
+   "explanation": "Run on a maintainer's machine: LLM paper-to-data extraction (docs/AGENTIC_EXTRACTION.md) and full re-enrichment. Results arrive as a commit or pull request that CI validates.",
+   "row": 3,
+   "col": 0
+  },
+  {
+   "id": "build",
+   "type": "backend",
+   "label": "Validate & build",
+   "sublabel": "langnepal build",
+   "explanation": "Validates the data, applies curation, computes documentation scores and coverage, then writes dist/: the site, the JSON views and the static data API.",
+   "row": 3,
+   "col": 2
+  },
+  {
+   "id": "serve",
+   "type": "backend",
+   "label": "Local query API",
+   "sublabel": "langnepal serve",
+   "tag": "local",
+   "explanation": "Optional FastAPI app over the same dist/ files, for search and facets during analysis. Installed with the [local] extra; never deployed.",
+   "row": 4,
+   "col": 0
+  },
+  {
+   "id": "kg",
+   "type": "database",
+   "label": "Static site + data",
+   "sublabel": "dist/: graph, JSON, api.json",
+   "explanation": "PROV-O / DCAT knowledge graph (published gzipped), catalog, record and per-language JSON, and api.json indexing them. Releases carry the uncompressed graph.",
+   "row": 4,
+   "col": 2
+  },
+  {
+   "id": "preview",
+   "type": "backend",
+   "label": "PR preview build",
+   "sublabel": "preview.yml",
+   "explanation": "Builds a pull request merged into main with a read-only token, marks every page as a preview (noindex), and comments the link on the pull request. Removed when the pull request closes.",
+   "row": 4,
+   "col": 3
+  },
+  {
+   "id": "pages",
+   "type": "cloud",
+   "label": "GitHub Pages",
+   "sublabel": "gh-pages: site + pr-preview/",
+   "explanation": "Served from the gh-pages branch. pages.yml publishes main as one commit and keeps the previews of open pull requests.",
+   "row": 5,
+   "col": 2
+  },
+  {
+   "id": "spa",
+   "type": "frontend",
+   "label": "Web front end",
+   "sublabel": "catalog · data map · records",
+   "explanation": "Vanilla-JS single-page app that reads only static JSON: catalog, record pages with per-fact sources, languages map, data map and figure export.",
+   "row": 6,
+   "col": 2
+  },
+  {
+   "id": "readers",
+   "type": "external",
+   "label": "Researchers",
+   "sublabel": "browser or JSON files",
+   "icon": "person",
+   "row": 7,
+   "col": 2
+  }
+ ],
+ "boundaries": [
+  {
+   "kind": "region",
+   "label": "GitHub repository & Actions",
+   "wraps": [
+    "harvest",
+    "enrich",
+    "repo",
+    "subbot",
+    "build",
+    "kg",
+    "preview"
+   ]
+  },
+  {
+   "kind": "region",
+   "label": "Maintainer's machine",
+   "wraps": [
+    "local",
+    "serve"
+   ]
+  }
+ ],
+ "connections": [
+  {
+   "id": "hf-harvest",
+   "from": "hf",
+   "to": "harvest",
+   "label": "metadata",
+   "variant": "emphasis"
+  },
+  {
+   "id": "harvest-repo",
+   "from": "harvest",
+   "to": "repo",
+   "label": "commit records",
+   "variant": "emphasis"
+  },
+  {
+   "id": "refs-enrich",
+   "from": "refs",
+   "to": "enrich",
+   "label": "facts"
+  },
+  {
+   "id": "enrich-repo",
+   "from": "enrich",
+   "to": "repo",
+   "label": "commit facts"
+  },
+  {
+   "id": "contrib-subbot",
+   "from": "contrib",
+   "to": "subbot",
+   "label": "submit"
+  },
+  {
+   "id": "subbot-repo",
+   "from": "subbot",
+   "to": "repo",
+   "label": "merged PR"
+  },
+  {
+   "id": "local-repo",
+   "from": "local",
+   "to": "repo",
+   "label": "PR / commit",
+   "variant": "dashed"
+  },
+  {
+   "id": "repo-build",
+   "from": "repo",
+   "to": "build",
+   "label": "read data",
+   "variant": "emphasis"
+  },
+  {
+   "id": "build-kg",
+   "from": "build",
+   "to": "kg",
+   "label": "write dist/",
+   "variant": "emphasis"
+  },
+  {
+   "id": "subbot-preview",
+   "from": "subbot",
+   "to": "preview",
+   "label": "open PRs"
+  },
+  {
+   "id": "kg-serve",
+   "from": "kg",
+   "to": "serve",
+   "label": "read",
+   "variant": "dashed"
+  },
+  {
+   "id": "kg-pages",
+   "from": "kg",
+   "to": "pages",
+   "label": "deploy main",
+   "variant": "emphasis"
+  },
+  {
+   "id": "preview-pages",
+   "from": "preview",
+   "to": "pages",
+   "label": "pr-preview/pr-N"
+  },
+  {
+   "id": "pages-spa",
+   "from": "pages",
+   "to": "spa",
+   "label": "HTTPS",
+   "variant": "emphasis"
+  },
+  {
+   "id": "spa-readers",
+   "from": "spa",
+   "to": "readers",
+   "label": "browse & export",
+   "variant": "emphasis"
+  }
+ ],
+ "cards": [
+  {
+   "dot": "cyan",
+   "title": "Provenance",
+   "items": [
+    "Every record keeps source, query, upstream version and history",
+    "Every displayed fact links to where it came from"
+   ]
+  },
+  {
+   "dot": "amber",
+   "title": "What runs where",
+   "items": [
+    "GitHub Actions: nightly sync, submissions, releases, deploy, PR previews",
+    "Locally: agentic extraction, enrich --force, the query API"
+   ]
+  }
+ ]
+}

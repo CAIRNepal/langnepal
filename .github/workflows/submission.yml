@@ -5,6 +5,7 @@ on:
     types: [opened, edited, reopened, labeled]
 
 permissions:
+  actions: write # dispatch the preview workflow for the bot PR
   contents: write
   issues: write
   pull-requests: write
@@ -62,6 +63,14 @@ jobs:
             - [ ] Not a duplicate
 
             Closes #${{ github.event.issue.number }}
+
+      # A PR opened or updated with GITHUB_TOKEN triggers no workflow, so start its preview here (preview.yml).
+      - name: Preview the pull request
+        if: steps.pr.outputs.pull-request-number
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ steps.pr.outputs.pull-request-number }}
+        run: gh workflow run preview.yml --repo "$GITHUB_REPOSITORY" -f pr="$PR_NUMBER" -f action=deploy
 
       - name: Comment on issue
         uses: actions/github-script@v7

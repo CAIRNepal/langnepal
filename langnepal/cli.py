@@ -10,7 +10,7 @@
     python -m langnepal issue-to-record [--file issue.json] submission issue -> data/submissions/*.json
     python -m langnepal record-merge FILE...                stamp merge provenance (PR_JSON env)
     python -m langnepal sync-summary                        one-line summary of the last sync run
-    python -m langnepal serve [--host H] [--port P] [--reload]   FastAPI app (site + /api)
+    python -m langnepal serve [--host H] [--port P] [--reload]   local preview + query API (needs the [local] extra)
 """
 
 from __future__ import annotations

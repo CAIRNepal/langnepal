@@ -9,7 +9,9 @@ Outputs: dist/ (site), dist/data/{catalog,languages,stats,graph,releases,sync-lo
 from __future__ import annotations
 
 import copy
+import gzip
 import hashlib
+import html
 import json
 import os
 import re
@@ -20,6 +22,7 @@ from urllib.parse import urlsplit
 
 from .jsjson import UNDEF, iso_now, js_len, js_number, js_or, js_slice, nullish, stringify, truthy
 from .knowledge_graph import build_knowledge_graph, project_catalog, project_graph, project_languages, project_records, validate_knowledge_graph
+from .static_api import write_static_api
 from .lib import ROOT, file_id, git_head, git_history, list_json, load_languages, p, read_json, repo_slug, write_json
 from .validate import validate_all
 
@@ -212,6 +215,26 @@ def attach_papers(records: dict[str, dict]) -> None:
 
 def record_year(r: dict) -> Any:
     return js_or(r.get("year"), int(r["created_at"][:4]) if truthy(r.get("created_at")) else None)
+
+
+def gzip_copy(path: Path) -> Path:
+    """Write <path>.gz next to path. mtime 0 keeps the bytes identical when the content is (no churn on gh-pages)."""
+    out = path.with_name(path.name + ".gz")
+    with path.open("rb") as src, out.open("wb") as raw, gzip.GzipFile(filename="", mode="wb", fileobj=raw, mtime=0, compresslevel=6) as gz:
+        shutil.copyfileobj(src, gz, 1 << 20)
+    return out
+
+
+def preview_marks(page: str) -> str:
+    """Pull request preview builds (LANGNEPAL_PREVIEW set): keep search engines out and say so on every page (D-022)."""
+    label = os.environ.get("LANGNEPAL_PREVIEW")
+    if not label:
+        return page
+    url = os.environ.get("LANGNEPAL_PREVIEW_URL", "")
+    text = f"Preview of {html.escape(label)}" + (f' · <a href="{html.escape(url)}" style="color:inherit">view the pull request</a>' if url else "") + " · not the published site"
+    banner = f'<div role="note" style="position:sticky;top:0;z-index:9999;background:#e5bd7c;color:#182e3e;font:600 13px/1.4 Inter,system-ui,sans-serif;padding:6px 16px;text-align:center">{text}</div>'
+    page = page.replace("</head>", '<meta name="robots" content="noindex, nofollow">\n</head>', 1)
+    return re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + banner, page, count=1)
 
 
 # ---------- data map: knowledge graph of languages, resources, papers, tasks, creators ----------
@@ -437,7 +460,7 @@ def main(argv: list[str] | None = None) -> int:
         asset = m.group(1)
         return f"{asset}?v={hashlib.sha256((dist / asset).read_bytes()).hexdigest()[:12]}"
 
-    html_path.write_text(re.sub(r'(assets/[^"?]+\.(?:css|js))(?=")', version, html_path.read_text(encoding="utf-8")), encoding="utf-8")
+    html_path.write_text(preview_marks(re.sub(r'(assets/[^"?]+\.(?:css|js))(?=")', version, html_path.read_text(encoding="utf-8"))), encoding="utf-8")
     (dist / "data/records").mkdir(parents=True, exist_ok=True)
     (dist / ".nojekyll").write_text("")
     (dist / "config.js").write_text(f"window.LANEPAL = {stringify({'repo': build['repo'], 'built_at': build['built_at'], 'commit': build['commit']})};\n", encoding="utf-8")
@@ -498,12 +521,14 @@ def main(argv: list[str] | None = None) -> int:
     if graph_errors:
         raise RuntimeError("\n".join(graph_errors[:20]))
     write_json(data / "knowledge-graph.jsonld", kg)
+    gzip_copy(data / "knowledge-graph.jsonld")  # what GitHub Pages serves: a git branch cannot hold the 129 MB original (D-021)
     for r in project_records(kg):
         write_json(data / "records" / f"{file_id(r['id'])}.json", r)
     catalog_view = project_catalog(kg)
     write_json(data / "catalog.json", {"build": build, "records": catalog_view})
     write_json(data / "languages.json", {"_provenance": read_json(p("data/languages.json"))["_provenance"], "languages": project_languages(kg)})
     write_json(data / "graph.json", project_graph(kg))
+    write_static_api(data, build, catalog_view, project_languages(kg), kg_gz=True)
     write_json(data / "releases.json", release_index)
     shutil.copytree(p("schema"), dist / "schema/v1", dirs_exist_ok=True)
     write_json(data / "sync-log.json", {"runs": [{**{k: v for k, v in run.items() if k != "query_log"}, "query_log": run.get("query_log", UNDEF)} for run in sync_log["runs"]]})

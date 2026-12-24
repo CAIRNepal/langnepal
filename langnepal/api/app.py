@@ -22,6 +22,7 @@ from fastapi.staticfiles import StaticFiles
 
 from .. import __version__
 from ..lib import p
+from ..static_api import language_detail
 from .store import DataStore
 
 
@@ -144,18 +145,7 @@ def create_app(dist: Path | str | None = None) -> FastAPI:
         lang = s.by_code.get(code)
         if not lang:
             raise HTTPException(404, f"No language {code!r}")
-        rows = [r for r in s.records if code in r.get("languages", [])]
-        by_dl = lambda r: -(r.get("downloads") or 0)  # noqa: E731
-        group = lambda pred: sorted([r for r in rows if pred(r)], key=by_dl)  # noqa: E731
-        datasets = group(lambda r: r.get("type") == "dataset" and r.get("scope") == "focused")
-        models = group(lambda r: r.get("type") == "model" and r.get("scope") == "focused")
-        papers = [r for r in rows if r.get("type") == "paper"]
-        multi = group(lambda r: r.get("scope") == "multilingual" and r.get("type") != "paper")
-        return {
-            "language": lang,
-            "counts": {"datasets": len(datasets), "models": len(models), "papers": len(papers), "in_multilingual": len(multi)},
-            "datasets": datasets[:limit], "models": models[:limit], "papers": papers[:limit], "in_multilingual": multi[:limit],
-        }
+        return language_detail(lang, s.records, limit=limit)
 
     @app.get("/api/stats", tags=["meta"], summary="Catalog statistics")
     def stats() -> dict:

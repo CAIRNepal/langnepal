@@ -1,14 +1,11 @@
 name: Sync Hugging Face
-# Nightly harvest + enrichment (dataset cards, links, papers). Commits data changes to main with a run log.
+# Nightly harvest + incremental enrichment (new dataset cards, links, papers). Commits data changes to main with a
+# run log; pages.yml then redeploys. A full re-enrichment (enrich --force) is long and rate-limited, so it runs
+# locally and arrives as a commit (D-021, README "What runs where").
 on:
   schedule:
     - cron: "17 3 * * *" # Daily 03:17 UTC
   workflow_dispatch:
-    inputs:
-      force_enrich:
-        description: "Re-fetch all dataset cards and papers"
-        type: boolean
-        default: false
 
 permissions:
   contents: write
@@ -38,7 +35,7 @@ jobs:
       - name: Enrich (cards, links, papers)
         env:
           S2_API_KEY: ${{ secrets.S2_API_KEY }} # optional, adds citation counts
-        run: python -m langnepal enrich ${{ inputs.force_enrich && '--force' || '' }}
+        run: python -m langnepal enrich
       - run: python -m langnepal validate
       - name: Commit
         run: |
