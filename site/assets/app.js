@@ -874,7 +874,7 @@
   // Every figure becomes one standalone SVG first, so the three formats always match.
   // Exported figures are CC BY 4.0: reuse is free, attribution is required. (Catalog metadata stays CC0.)
   const FIG_LICENSE = { name: 'CC BY 4.0', full: 'Creative Commons Attribution 4.0 International', url: 'https://creativecommons.org/licenses/by/4.0/' };
-  const SITE_URL = 'https://cairnepal.github.io/langnepal/';
+  const SITE_URL = CFG.site_url || 'https://langnepal.org/';
   const builtAt = () => S.catalog.build.built_at;
   const CREDIT = () => `© CAIR-Nepal · LangNepal, data as of ${date(builtAt())} · ${FIG_LICENSE.name}: cite when reusing · ${SITE_URL.replace(/^https:\/\//, '').replace(/\/$/, '')}`;
   const figCitation = (title) => `CAIR-Nepal. (${String(builtAt()).slice(0, 4)}). ${title} [Figure]. LangNepal, data as of ${date(builtAt())}. ${SITE_URL}. Licensed under ${FIG_LICENSE.name} (${FIG_LICENSE.url}).`;

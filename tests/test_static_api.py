@@ -52,12 +52,14 @@ def test_preview_marks(monkeypatch):
 def test_analytics_tags(monkeypatch):
     import langnepal.build as build
 
-    page = "<html><head><title>x</title></head><body></body></html>"
+    page = '<html>\n<head>\n  <meta charset="utf-8" />\n  <title>x</title>\n</head><body></body></html>'
     monkeypatch.delenv("LANGNEPAL_PREVIEW", raising=False)
     monkeypatch.setattr(build, "read_json", lambda path, default=None: {"gtm_id": "GTM-ABC123"})
     out = build.analytics_tags(page)
-    assert 'window.LANGNEPAL_GTM = "GTM-ABC123"' in out and 'src="assets/consent.js"' in out
-    assert out.index("consent.js") < out.index("</head>")
+    tag = '<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-ABC123"></script>'
+    assert tag in out and "gtag('js', new Date());" in out and 'src="assets/consent.js"' in out
+    # Google's snippet sits at the top of <head>, right after the charset, and consent defaults come before it
+    assert out.index('<meta charset="utf-8" />') < out.index("gtag('consent', 'default'") < out.index(tag) < out.index("<title>")
     monkeypatch.setenv("LANGNEPAL_PREVIEW", "pull request #7")
     assert build.analytics_tags(page) == page  # previews load no analytics
     monkeypatch.delenv("LANGNEPAL_PREVIEW")
@@ -67,5 +69,22 @@ def test_analytics_tags(monkeypatch):
     try:
         build.analytics_tags(page)
         raise AssertionError("bad id accepted")
+    except ValueError:
+        pass
+
+
+def test_custom_domain_and_site_url(monkeypatch):
+    import langnepal.build as build
+
+    monkeypatch.setattr(build, "read_json", lambda path, default=None: {"repo": "CAIRNepal/langnepal", "domain": "langnepal.org"})
+    assert build.custom_domain() == "langnepal.org" and build.site_url() == "https://langnepal.org/"
+    monkeypatch.delenv("GITHUB_REPOSITORY", raising=False)
+    monkeypatch.setattr(build, "read_json", lambda path, default=None: {"repo": "CAIRNepal/langnepal"})
+    monkeypatch.setattr(build, "repo_slug", lambda: "CAIRNepal/langnepal")
+    assert build.custom_domain() is None and build.site_url() == "https://cairnepal.github.io/langnepal/"
+    monkeypatch.setattr(build, "read_json", lambda path, default=None: {"domain": "https://langnepal.org/"})
+    try:
+        build.custom_domain()
+        raise AssertionError("bad domain accepted")
     except ValueError:
         pass

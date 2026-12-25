@@ -226,15 +226,43 @@ def gzip_copy(path: Path) -> Path:
 
 
 def analytics_tags(page: str) -> str:
-    """Google Tag Manager behind a consent bar (assets/consent.js), when site.config.json sets gtm_id (D-023).
-    Never in pull request previews; consent.js itself also stays off on localhost."""
+    """Google Tag Manager, as Google's own snippet at the top of <head>, behind Consent Mode v2 (D-024).
+
+    The consent defaults (all denied, or the visitor's stored choice) are set first, so tags start without storage
+    until the visitor accepts in the consent bar (assets/consent.js). Only when site.config.json sets gtm_id, and
+    never in pull request previews."""
     gtm = read_json(p("site.config.json"), {}).get("gtm_id")
     if not gtm or os.environ.get("LANGNEPAL_PREVIEW"):
         return page
     if not re.fullmatch(r"GTM-[A-Z0-9]+", gtm):
         raise ValueError(f"site.config.json gtm_id {gtm!r} is not a Google Tag Manager id (GTM-XXXXXXX)")
-    tags = f'<script>window.LANGNEPAL_GTM = "{gtm}";</script>\n  <script src="assets/consent.js"></script>\n'
-    return page.replace("</head>", f"  {tags}</head>", 1)
+    tags = (
+        "  <!-- Consent Mode v2 defaults: must run before the Google tag (assets/consent.js, D-024) -->\n"
+        "  <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);}\n"
+        "  gtag('consent', 'default', {analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied'});\n"
+        "  try { if (localStorage.getItem('langnepal-consent') === 'granted') gtag('consent', 'update', {analytics_storage: 'granted'}); } catch (e) {}</script>\n"
+        "  <!-- Google tag (gtm.js), as given by Google Tag Manager -->\n"
+        f'  <script async src="https://www.googletagmanager.com/gtm.js?id={gtm}"></script>\n'
+        "  <script>\n    window.dataLayer = window.dataLayer || [];\n    function gtag(){dataLayer.push(arguments);}\n    gtag('js', new Date());\n  </script>\n"
+        '  <script src="assets/consent.js"></script>\n'
+    )
+    return re.sub(r"(<head>\s*<meta charset=[^>]*>\n)", lambda m: m.group(1) + tags, page, count=1)
+
+
+def custom_domain() -> str | None:
+    """site.config.json → domain (e.g. langnepal.org), written to dist/CNAME so a gh-pages deploy keeps it (D-024)."""
+    domain = read_json(p("site.config.json"), {}).get("domain")
+    if domain and not re.fullmatch(r"[a-z0-9]([a-z0-9-]*[a-z0-9])?(\.[a-z0-9]([a-z0-9-]*[a-z0-9])?)+", domain):
+        raise ValueError(f"site.config.json domain {domain!r} is not a host name")
+    return domain or None
+
+
+def site_url() -> str:
+    domain = custom_domain()
+    if domain:
+        return f"https://{domain}/"
+    owner, _, name = repo_slug().partition("/")
+    return f"https://{owner.lower()}.github.io/{name}/"
 
 
 def preview_marks(page: str) -> str:
@@ -475,7 +503,9 @@ def main(argv: list[str] | None = None) -> int:
     html_path.write_text(preview_marks(re.sub(r'(assets/[^"?]+\.(?:css|js))(?=")', version, analytics_tags(html_path.read_text(encoding="utf-8")))), encoding="utf-8")
     (dist / "data/records").mkdir(parents=True, exist_ok=True)
     (dist / ".nojekyll").write_text("")
-    (dist / "config.js").write_text(f"window.LANEPAL = {stringify({'repo': build['repo'], 'built_at': build['built_at'], 'commit': build['commit']})};\n", encoding="utf-8")
+    (dist / "config.js").write_text(f"window.LANEPAL = {stringify({'repo': build['repo'], 'built_at': build['built_at'], 'commit': build['commit'], 'site_url': site_url()})};\n", encoding="utf-8")
+    if custom_domain() and not os.environ.get("LANGNEPAL_PREVIEW"):
+        (dist / "CNAME").write_text(custom_domain() + "\n")  # without it a gh-pages deploy drops the custom domain
 
     compact = []
     for r in visible:

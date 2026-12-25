@@ -51,7 +51,7 @@ Every build publishes read-only JSON next to the site. Start from `data/api.json
 
 There is no server-side search. Filter `catalog.json` yourself, or run `serve` locally.
 
-Visitor analytics (Google Tag Manager, `gtm_id` in `site.config.json`) load only after a visitor accepts the consent bar, and never in previews or on localhost (D-023). Metadata is CC0, exported figures are CC BY 4.0 (please cite), and each resource keeps its own license. See the [schema and citation guide](docs/knowledge-graph.md).
+Visitor analytics: Google Tag Manager (`gtm_id` in `site.config.json`) with Consent Mode v2. No analytics cookies are set until a visitor accepts the consent bar, and previews carry no tag (D-024). The custom domain is `domain` in the same file; the build writes it to `CNAME`. Metadata is CC0, exported figures are CC BY 4.0 (please cite), and each resource keeps its own license. See the [schema and citation guide](docs/knowledge-graph.md).
 
 ## Setting up on GitHub
 
