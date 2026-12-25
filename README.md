@@ -49,7 +49,9 @@ Every build publishes read-only JSON next to the site. Start from `data/api.json
 | `data/stats.json`, `data/graph.json`, `data/releases.json` | statistics, graph projection, release index |
 | `data/knowledge-graph.jsonld.gz` | the PROV-O / DCAT knowledge graph, gzipped; each [release](docs/releases.md) has it uncompressed |
 
-There is no server-side search. Filter `catalog.json` yourself, or run `serve` locally. Metadata is CC0, exported figures are CC BY 4.0 (please cite), and each resource keeps its own license. See the [schema and citation guide](docs/knowledge-graph.md).
+There is no server-side search. Filter `catalog.json` yourself, or run `serve` locally.
+
+Visitor analytics (Google Tag Manager, `gtm_id` in `site.config.json`) load only after a visitor accepts the consent bar, and never in previews or on localhost (D-023). Metadata is CC0, exported figures are CC BY 4.0 (please cite), and each resource keeps its own license. See the [schema and citation guide](docs/knowledge-graph.md).
 
 ## Setting up on GitHub
 

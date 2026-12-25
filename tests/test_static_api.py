@@ -47,3 +47,25 @@ def test_preview_marks(monkeypatch):
     out = preview_marks(page)
     assert '<meta name="robots" content="noindex, nofollow">' in out
     assert "<body class='a'><div role=\"note\"" in out and "pull request #7 at abc1234" in out and "/pull/7" in out
+
+
+def test_analytics_tags(monkeypatch):
+    import langnepal.build as build
+
+    page = "<html><head><title>x</title></head><body></body></html>"
+    monkeypatch.delenv("LANGNEPAL_PREVIEW", raising=False)
+    monkeypatch.setattr(build, "read_json", lambda path, default=None: {"gtm_id": "GTM-ABC123"})
+    out = build.analytics_tags(page)
+    assert 'window.LANGNEPAL_GTM = "GTM-ABC123"' in out and 'src="assets/consent.js"' in out
+    assert out.index("consent.js") < out.index("</head>")
+    monkeypatch.setenv("LANGNEPAL_PREVIEW", "pull request #7")
+    assert build.analytics_tags(page) == page  # previews load no analytics
+    monkeypatch.delenv("LANGNEPAL_PREVIEW")
+    monkeypatch.setattr(build, "read_json", lambda path, default=None: {})
+    assert build.analytics_tags(page) == page
+    monkeypatch.setattr(build, "read_json", lambda path, default=None: {"gtm_id": "G-123\"><script>"})
+    try:
+        build.analytics_tags(page)
+        raise AssertionError("bad id accepted")
+    except ValueError:
+        pass

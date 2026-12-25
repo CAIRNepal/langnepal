@@ -540,3 +540,13 @@ table.matrix thead th { position: sticky; top: 0; background: var(--surface); z-
 .exp-lic { font-size: .74rem; font-weight: 600; color: var(--muted); margin-left: 6px; text-decoration: none; border-bottom: 1px dotted currentColor; }
 .exp-lic:hover { color: var(--blue); }
 .graph-controls .exports { margin-bottom: 0; }
+
+/* Analytics consent bar (assets/consent.js, D-023): Accept and Reject are equally easy. */
+.consent-bar { position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 10000; max-width: 760px; margin: 0 auto; display: flex; gap: 16px; align-items: center; padding: 14px 18px; background: #09234C; color: #f4f1ea; border-radius: 14px; box-shadow: 0 10px 30px rgba(9, 35, 76, .25); font-size: .86rem; line-height: 1.45; }
+.consent-bar p { margin: 0; flex: 1; }
+.consent-actions { display: flex; gap: 8px; flex-shrink: 0; }
+.consent-actions button { font: inherit; font-weight: 600; padding: 8px 16px; border-radius: 9px; cursor: pointer; border: 1px solid #f4f1ea; background: transparent; color: #f4f1ea; }
+.consent-actions button[data-consent="granted"] { background: #f4f1ea; color: #09234C; }
+.consent-actions button:focus-visible { outline: 2px solid #e5bd7c; outline-offset: 2px; }
+@media (max-width: 640px) { .consent-bar { flex-direction: column; align-items: stretch; } .consent-actions button { flex: 1; } }
+@media print { .consent-bar { display: none; } }

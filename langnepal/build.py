@@ -225,6 +225,18 @@ def gzip_copy(path: Path) -> Path:
     return out
 
 
+def analytics_tags(page: str) -> str:
+    """Google Tag Manager behind a consent bar (assets/consent.js), when site.config.json sets gtm_id (D-023).
+    Never in pull request previews; consent.js itself also stays off on localhost."""
+    gtm = read_json(p("site.config.json"), {}).get("gtm_id")
+    if not gtm or os.environ.get("LANGNEPAL_PREVIEW"):
+        return page
+    if not re.fullmatch(r"GTM-[A-Z0-9]+", gtm):
+        raise ValueError(f"site.config.json gtm_id {gtm!r} is not a Google Tag Manager id (GTM-XXXXXXX)")
+    tags = f'<script>window.LANGNEPAL_GTM = "{gtm}";</script>\n  <script src="assets/consent.js"></script>\n'
+    return page.replace("</head>", f"  {tags}</head>", 1)
+
+
 def preview_marks(page: str) -> str:
     """Pull request preview builds (LANGNEPAL_PREVIEW set): keep search engines out and say so on every page (D-022)."""
     label = os.environ.get("LANGNEPAL_PREVIEW")
@@ -460,7 +472,7 @@ def main(argv: list[str] | None = None) -> int:
         asset = m.group(1)
         return f"{asset}?v={hashlib.sha256((dist / asset).read_bytes()).hexdigest()[:12]}"
 
-    html_path.write_text(preview_marks(re.sub(r'(assets/[^"?]+\.(?:css|js))(?=")', version, html_path.read_text(encoding="utf-8"))), encoding="utf-8")
+    html_path.write_text(preview_marks(re.sub(r'(assets/[^"?]+\.(?:css|js))(?=")', version, analytics_tags(html_path.read_text(encoding="utf-8")))), encoding="utf-8")
     (dist / "data/records").mkdir(parents=True, exist_ok=True)
     (dist / ".nojekyll").write_text("")
     (dist / "config.js").write_text(f"window.LANEPAL = {stringify({'repo': build['repo'], 'built_at': build['built_at'], 'commit': build['commit']})};\n", encoding="utf-8")
