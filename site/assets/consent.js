@@ -13,33 +13,33 @@
   const stored = () => { try { return localStorage.getItem(KEY); } catch { return null; } };
   const store = (v) => { try { localStorage.setItem(KEY, v); } catch { /* private mode: ask again next visit */ } };
 
-  function grant() {
-    gtag('consent', 'update', { analytics_storage: 'granted' });
-    window.dataLayer.push({ event: 'lnp_consent', lnp_consent: 'granted' });
-  }
+  function grant() { gtag('consent', 'update', { analytics_storage: 'granted' }); }
   // Withdrawn or refused: deny storage and remove Google Analytics cookies already set on this host.
   function revoke() {
     gtag('consent', 'update', { analytics_storage: 'denied' });
-    window.dataLayer.push({ event: 'lnp_consent', lnp_consent: 'denied' });
     for (const c of document.cookie.split(';')) {
       const name = c.split('=')[0].trim();
       if (/^(_ga|_gid|_gat)/.test(name)) document.cookie = `${name}=; Max-Age=0; path=/; SameSite=Lax`;
     }
   }
 
-  // The site routes by URL hash, so each view is reported as a virtual page view (GTM trigger: lnp_page_view).
-  function pageView() {
-    window.dataLayer.push({ event: 'lnp_page_view', page_path: location.pathname + location.hash, page_location: location.href, page_title: document.title });
-  }
-  window.addEventListener('hashchange', () => setTimeout(pageView, 50)); // after the view sets its title
+  // GA4 drops the URL fragment, and the site routes by hash (#/catalog, #/record/…), so its own page_view fires only
+  // on the first load. Each later view is sent here with the full URL. The events go to the Google tag that GTM
+  // loads (gtag commands on the dataLayer), so the container needs no extra trigger. Consent Mode applies to them.
+  window.addEventListener('hashchange', () => setTimeout(() => {
+    gtag('event', 'page_view', { page_location: location.href, page_path: location.pathname + location.hash, page_title: document.title });
+  }, 50)); // after the view sets its title
 
-  // What people use: figure exports, citations and data downloads (GTM trigger: lnp_action).
+  // What people use: figure exports, citations and data downloads, as GA4 events.
   document.addEventListener('click', (e) => {
     const exp = e.target.closest('[data-export]');
     const cite = e.target.closest('[data-cite]');
     const file = e.target.closest('a[href^="data/"], a[href*="/releases/"]');
-    const action = exp ? ['figure_export', exp.dataset.export] : cite ? ['figure_cite', cite.dataset.cite] : file ? ['data_download', file.getAttribute('href')] : null;
-    if (action) window.dataLayer.push({ event: 'lnp_action', lnp_action: action[0], lnp_target: action[1] });
+    if (exp) {
+      const [figure, format] = exp.dataset.export.split(':');
+      gtag('event', 'figure_export', { figure, format: format || figure });
+    } else if (cite) gtag('event', 'figure_cite', { figure: cite.dataset.cite });
+    else if (file) gtag('event', 'data_download', { file_path: file.getAttribute('href') });
   });
 
   // ---------- consent bar ----------
@@ -67,7 +67,6 @@
   document.addEventListener('click', (e) => { if (e.target.closest('[data-consent-settings]')) { e.preventDefault(); bar(); } });
 
   const start = () => {
-    pageView();
     if (!stored()) bar();
     document.querySelectorAll('[data-consent-settings]').forEach((x) => { x.hidden = false; });
   };
