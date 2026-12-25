@@ -2,11 +2,11 @@
   "_provenance": {
     "description": "Facts extracted from record URLs and Hugging Face dataset cards. Each entry records the exact URL fetched (cards pinned to the upstream commit sha), HTTP status, time, and extractor.",
     "generated_by": "langnepal.enrich",
-    "updated_at": "2026-12-24T10:26:43.369Z",
+    "updated_at": "2026-12-25T10:37:19.487Z",
     "workflow": "Sync Hugging Face",
-    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51565167111",
+    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51771461777",
     "actor": "tekrajchhetri",
-    "code_version": "133eaa6d2dcfb8beb0ad06e76909e340c24df8c8"
+    "code_version": "e8bbc79872e85a9d6aa78551f3ea5f311d38081f"
   },
   "records": {
     "hf:syraxzzz/maithili_data": {
@@ -700,11 +700,11 @@
     },
     "hf:thegauravgiri/nepali-news-dataset": {
       "card": {
-        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/1733311620bbb45da1ebacdcc78d4bf7356371ca/README.md",
-        "fetched_at": "2026-12-24T10:26:35.202Z",
+        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/d9537568cf6bc86caa39827dcafb3d1017dacb5c/README.md",
+        "fetched_at": "2026-12-25T10:37:11.592Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "1733311620bbb45da1ebacdcc78d4bf7356371ca",
+        "upstream_sha": "d9537568cf6bc86caa39827dcafb3d1017dacb5c",
         "facts": {
           "pretty_name": "Nepali News Dataset & Corpus",
           "source_datasets": [
@@ -6693,27 +6693,21 @@
     },
     "hf:Satyam810/BhojpuriCorpus": {
       "card": {
-        "url": "https://huggingface.co/datasets/Satyam810/BhojpuriCorpus/raw/d3b569eeb809bcc715eccda4fb80a598375d322d/README.md",
-        "fetched_at": "2026-11-27T06:15:01.037Z",
+        "url": "https://huggingface.co/datasets/Satyam810/BhojpuriCorpus/raw/73f4f4afabadf5bb70fba1b3fb28b6a4afa735de/README.md",
+        "fetched_at": "2026-12-25T10:37:12.009Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "d3b569eeb809bcc715eccda4fb80a598375d322d",
+        "upstream_sha": "73f4f4afabadf5bb70fba1b3fb28b6a4afa735de",
         "facts": {
-          "pretty_name": "Bhojpuri Corpus",
-          "source_datasets": [
-            "original"
-          ],
-          "annotations_creators": [
-            "no-annotation"
-          ],
+          "pretty_name": null,
+          "source_datasets": [],
+          "annotations_creators": [],
           "language_creators": [],
-          "multilinguality": [
-            "monolingual"
-          ],
-          "license": "other",
+          "multilinguality": [],
+          "license": null,
           "license_name": null,
           "license_link": null,
-          "card_length": 5997,
+          "card_length": 7076,
           "has_citation": true,
           "sections": {
             "curation_rationale": {
@@ -6722,29 +6716,32 @@
             },
             "collection": {
               "heading": "Data Collection",
-              "text": "The text content was collected from the following public repositories:\n* **Wikipedia:** Bhojpuri Wikipedia articles.\n* **Web Crawls:** HPLT 2.0 and Goldfish (bho_deva).\n* **ASR Transcripts:** KonthouKabi, Google FLEURS, and Rural Women speech transcripts.\n* **Parallel Data Targets:** Monolingual Bhojpuri subsets of translation datasets (nilayshenai and Google Smol).\n* **Academic/Literary:** JNU-BHLTR corpora, IIT-BHU SSF chunked sentences, and Universal Dependencies Bhojpuri-BHTB treebank.\n* **Literary Blogs:** Domain-specific crawls from GlotCC-V1."
+              "text": "The text content was collected from the following public repositories:\r\n* **Wikipedia:** Bhojpuri Wikipedia articles.\r\n* **Web Crawls:** HPLT 2.0 and Goldfish (bho_deva).\r\n* **ASR Transcripts:** KonthouKabi, Google FLEURS, and Rural Women speech transcripts.\r\n* **Parallel Data Targets:** Monolingual Bhojpuri subsets of translation datasets (nilayshenai and Google Smol).\r\n* **Academic/Literary:** JNU-BHLTR corpora, IIT-BHU SSF chunked sentences, and Universal Dependencies Bhojpuri-BHTB treebank.\r\n* **Literary Blogs:** Domain-specific crawls from GlotCC-V1."
             },
             "uses": {
               "heading": "Intended Uses",
-              "text": "* **Tokenizer Training:** Training SentencePiece or BPE subword tokenizers.\n* **Pretraining from Scratch:** Pretraining small decoder-only Transformer models.\n* **Continual Pre-Training:** Adapting larger multilingual foundation models to the Bhojpuri language."
+              "text": "* **Tokenizer Training:** Training SentencePiece or BPE subword tokenizers.\r\n* **Pretraining from Scratch:** Pretraining small decoder-only Transformer models.\r\n* **Continual Pre-Training:** Adapting larger multilingual foundation models to the Bhojpuri language."
             },
             "limitations": {
               "heading": "Limitations",
-              "text": "* **Spelling Orthography:** Because Bhojpuri lacks a universally standardized orthographic dictionary, there is spelling variation across partitions, particularly between academic collections and spoken transcripts.\n* **Scale Constraints:** At approximately 25 Million estimated tokens, training high-parameter models from scratch is constrained by data size."
+              "text": "* **Spelling Orthography:** Because Bhojpuri lacks a universally standardized orthographic dictionary, there is spelling variation across partitions, particularly between academic collections and spoken transcripts.\r\n* **Scale Constraints:** At approximately 25 Million estimated tokens, training high-parameter models from scratch is constrained by data size."
             },
             "citation": {
               "heading": "Citation",
-              "text": "```bibtex\n@misc{kumar2026bhojpuricorpus,\n  author = {Satyam Kumar},\n  title = {BhojpuriCorpus: A Monolingual Pretraining Corpus for Bhojpuri},\n  year = {2026},\n  publisher = {Hugging Face},\n  howpublished = {\\url{https://huggingface.co/datasets/Satyam810/BhojpuriCorpus}}\n}\n```"
+              "text": "```bibtex\r\n@misc{kumar2026bhojpuricorpus,\r\n  author = {Satyam Kumar},\r\n  title = {BhojpuriCorpus: A Monolingual Pretraining Corpus for Bhojpuri},\r\n  year = {2026},\r\n  publisher = {Hugging Face},\r\n  howpublished = {\\url{https://huggingface.co/datasets/Satyam810/BhojpuriCorpus}}\r\n}\r\n```"
             }
-          }
+          },
+          "hours": null
         },
         "refs": {
           "arxiv": [],
           "doi": [],
           "acl": [],
-          "github": [],
+          "github": [
+            "Satyam810/BhojpuriCorpus"
+          ],
           "zenodo": [],
-          "bibtex": "@misc{kumar2026bhojpuricorpus,\n  author = {Satyam Kumar},\n  title = {BhojpuriCorpus: A Monolingual Pretraining Corpus for Bhojpuri},\n  year = {2026},\n  publisher = {Hugging Face},\n  howpublished = {\\url{https://huggingface.co/datasets/Satyam810/BhojpuriCorpus}}\n}"
+          "bibtex": "@misc{kumar2026bhojpuricorpus,\r\n  author = {Satyam Kumar},\r\n  title = {BhojpuriCorpus: A Monolingual Pretraining Corpus for Bhojpuri},\r\n  year = {2026},\r\n  publisher = {Hugging Face},\r\n  howpublished = {\\url{https://huggingface.co/datasets/Satyam810/BhojpuriCorpus}}\r\n}"
         }
       }
     },
@@ -54829,11 +54826,11 @@
     },
     "hf:willwade/floravox-lexicons": {
       "card": {
-        "url": "https://huggingface.co/datasets/willwade/floravox-lexicons/raw/467115c7a1dedc6054ec88d28f1412e82b5d31eb/README.md",
-        "fetched_at": "2026-12-03T02:21:41.501Z",
+        "url": "https://huggingface.co/datasets/willwade/floravox-lexicons/raw/20f1f3427e95f8fc9a4e31b202cbe42a7cd0be21/README.md",
+        "fetched_at": "2026-12-25T10:37:13.054Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "467115c7a1dedc6054ec88d28f1412e82b5d31eb",
+        "upstream_sha": "20f1f3427e95f8fc9a4e31b202cbe42a7cd0be21",
         "facts": {
           "pretty_name": "Floravox pronunciation lexicons",
           "source_datasets": [
@@ -54850,7 +54847,7 @@
           "license": "cc-by-sa-4.0",
           "license_name": null,
           "license_link": null,
-          "card_length": 7009,
+          "card_length": 7008,
           "has_citation": false,
           "sections": {
             "licensing": {
@@ -57881,11 +57878,11 @@
     },
     "hf:esube-ai/LDM-Bench": {
       "card": {
-        "url": "https://huggingface.co/datasets/esube-ai/LDM-Bench/raw/52fd4c64bf0f54bb706e1467d2ac7941d36a7d3b/README.md",
-        "fetched_at": "2026-12-24T10:26:36.199Z",
+        "url": "https://huggingface.co/datasets/esube-ai/LDM-Bench/raw/c0e34dd9fe74c3748c7e87b415cbdb7defffee78/README.md",
+        "fetched_at": "2026-12-25T10:37:12.418Z",
         "extractor": "hf-dataset-card",
         "status": 401,
-        "upstream_sha": "52fd4c64bf0f54bb706e1467d2ac7941d36a7d3b",
+        "upstream_sha": "c0e34dd9fe74c3748c7e87b415cbdb7defffee78",
         "facts": {
           "missing": false
         },
@@ -58406,11 +58403,11 @@
     },
     "hf:ampixa/text-lake": {
       "card": {
-        "url": "https://huggingface.co/datasets/ampixa/text-lake/raw/66ac7d7557a82fc630c7e00c8066fd02af6de3fb/README.md",
-        "fetched_at": "2026-12-24T10:26:35.005Z",
+        "url": "https://huggingface.co/datasets/ampixa/text-lake/raw/b1cfdb854d519d85270b6857270d7734e465459a/README.md",
+        "fetched_at": "2026-12-25T10:37:11.181Z",
         "extractor": "hf-dataset-card",
         "status": 401,
-        "upstream_sha": "66ac7d7557a82fc630c7e00c8066fd02af6de3fb",
+        "upstream_sha": "b1cfdb854d519d85270b6857270d7734e465459a",
         "facts": {
           "missing": false
         },
@@ -58419,11 +58416,11 @@
     },
     "hf:adityapanda2608112/Panda-Voice-Dataset": {
       "card": {
-        "url": "https://huggingface.co/datasets/adityapanda2608112/Panda-Voice-Dataset/raw/d301f46509f62a9134c4f6a2b381c57ed2863f34/README.md",
-        "fetched_at": "2026-12-24T10:26:35.799Z",
+        "url": "https://huggingface.co/datasets/adityapanda2608112/Panda-Voice-Dataset/raw/be2eb4bc92ce31d6116d73a73bdaec99a210d52e/README.md",
+        "fetched_at": "2026-12-25T10:37:12.215Z",
         "extractor": "hf-dataset-card",
         "status": 401,
-        "upstream_sha": "d301f46509f62a9134c4f6a2b381c57ed2863f34",
+        "upstream_sha": "be2eb4bc92ce31d6116d73a73bdaec99a210d52e",
         "facts": {
           "missing": false
         },
@@ -58644,11 +58641,11 @@
     },
     "hf:voidash/ocr-lake": {
       "card": {
-        "url": "https://huggingface.co/datasets/voidash/ocr-lake/raw/13f1d3b0e8acf2427fcdbe5417923af55f3f0b2a/README.md",
-        "fetched_at": "2026-12-24T10:26:36.392Z",
+        "url": "https://huggingface.co/datasets/voidash/ocr-lake/raw/a4cdce9dff7414a8ca85d8b8ad7496e9820bc64f/README.md",
+        "fetched_at": "2026-12-25T10:37:12.619Z",
         "extractor": "hf-dataset-card",
         "status": 401,
-        "upstream_sha": "13f1d3b0e8acf2427fcdbe5417923af55f3f0b2a",
+        "upstream_sha": "a4cdce9dff7414a8ca85d8b8ad7496e9820bc64f",
         "facts": {
           "missing": false
         },
@@ -58657,11 +58654,11 @@
     },
     "hf:chhatramani/nepal-court-judgements": {
       "card": {
-        "url": "https://huggingface.co/datasets/chhatramani/nepal-court-judgements/raw/b07fb0180158e865476271e338b1e47396d2be20/README.md",
-        "fetched_at": "2026-12-24T10:26:35.401Z",
+        "url": "https://huggingface.co/datasets/chhatramani/nepal-court-judgements/raw/1bab013d8a830d61ade06ddc1994f434c2c501fb/README.md",
+        "fetched_at": "2026-12-25T10:37:11.383Z",
         "extractor": "hf-dataset-card",
         "status": 401,
-        "upstream_sha": "b07fb0180158e865476271e338b1e47396d2be20",
+        "upstream_sha": "1bab013d8a830d61ade06ddc1994f434c2c501fb",
         "facts": {
           "missing": false
         },
@@ -58670,11 +58667,11 @@
     },
     "hf:Ujwal112233/tts-data-podcast-clean": {
       "card": {
-        "url": "https://huggingface.co/datasets/Ujwal112233/tts-data-podcast-clean/raw/8e27b9e3a7b756852c21155866c9e9844171aa8b/README.md",
-        "fetched_at": "2026-12-24T10:26:35.599Z",
+        "url": "https://huggingface.co/datasets/Ujwal112233/tts-data-podcast-clean/raw/5db7bc55e466f855705b55778978d7fcdea42a1f/README.md",
+        "fetched_at": "2026-12-25T10:37:11.804Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "8e27b9e3a7b756852c21155866c9e9844171aa8b",
+        "upstream_sha": "5db7bc55e466f855705b55778978d7fcdea42a1f",
         "facts": {
           "pretty_name": null,
           "source_datasets": [],
@@ -58714,11 +58711,11 @@
     },
     "hf:youssef-mahesh/alfurkan_dataset": {
       "card": {
-        "url": "https://huggingface.co/datasets/youssef-mahesh/alfurkan_dataset/raw/800f77ce6897777f54fdbef7363983d7abaed9a9/README.md",
-        "fetched_at": "2026-12-24T10:26:36.593Z",
+        "url": "https://huggingface.co/datasets/youssef-mahesh/alfurkan_dataset/raw/0bde11164a80f6fde0ce6f130324efe7f7cb3d82/README.md",
+        "fetched_at": "2026-12-25T10:37:12.829Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "800f77ce6897777f54fdbef7363983d7abaed9a9",
+        "upstream_sha": "0bde11164a80f6fde0ce6f130324efe7f7cb3d82",
         "facts": {
           "pretty_name": "Alfurkan Dataset",
           "source_datasets": [],
@@ -58728,7 +58725,7 @@
           "license": "apache-2.0",
           "license_name": null,
           "license_link": null,
-          "card_length": 76888,
+          "card_length": 77061,
           "has_citation": true,
           "sections": {
             "limitations": {
