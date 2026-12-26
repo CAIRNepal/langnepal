@@ -1,0 +1,122 @@
+{
+  "id": "hf:anujpaude1/moodwave-music-tagging",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "MoodWave Music Tagging",
+  "hf_id": "anujpaude1/moodwave-music-tagging",
+  "url": "https://huggingface.co/datasets/anujpaude1/moodwave-music-tagging",
+  "author": "anujpaude1",
+  "description": "MoodWave Music Tagging A multilingual music-genre dataset built for Hindi and Nepali repertoire, which existing music models handle poorly, alongside Spanish, Portuguese, Arabic, Japanese, Korean and English: 36,223 songs, 2,820 hours. Every song has a genre and a finer style, and the splits are artist-disjoint: 28,914 train / 3,640 validation / 3,669 test. This repository contains metadata only, no audio. Each row carries a YouTube ID (or a content hash for legacy rows) plus…",
+  "languages": [
+    "npi",
+    "new",
+    "bho",
+    "mai"
+  ],
+  "language_count": 13,
+  "scope": "multilingual",
+  "tasks": [
+    "audio-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text",
+    "audio"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "other",
+  "gated": true,
+  "downloads": 80,
+  "likes": 0,
+  "created_at": "2026-07-29T08:32:21.000Z",
+  "last_modified": "2026-10-28T04:00:35.000Z",
+  "upstream_sha": "ad259292d067fc5c1add32bb4b092427230e2ab4",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/anujpaude1/moodwave-music-tagging",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:bho",
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:new"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "ad259292d067fc5c1add32bb4b092427230e2ab4",
+    "upstream_last_modified": "2026-10-28T04:00:35.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha ad25929)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/anujpaude1/moodwave-music-tagging",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "anujpaude1"
+      ],
+      "source": "https://huggingface.co/datasets/anujpaude1/moodwave-music-tagging",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "audio-classification"
+      ],
+      "source": "https://huggingface.co/datasets/anujpaude1/moodwave-music-tagging",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/anujpaude1/moodwave-music-tagging/raw/ad259292d067fc5c1add32bb4b092427230e2ab4/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:25:09.795Z",
+      "upstream_sha": "ad259292d067fc5c1add32bb4b092427230e2ab4"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

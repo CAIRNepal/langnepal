@@ -1,0 +1,69 @@
+{
+  "id": "paper:doi:10.3126/kjse.v9i1.78368",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Extractive Nepali Question Answering System",
+  "url": "http://dx.doi.org/10.3126/kjse.v9i1.78368",
+  "author": "Yunika Bajracharya, Suban Shrestha, Saurav Bastola et al.",
+  "description": "There is a noticeable gap in language processing tools and resources for Nepali, a language spoken by more than 17 million people [1] yet significantly underrepresented in computational linguistics. We present an Extractive Nepali Question Answering System designed to generate precise, contextually accurate responses in Nepali. Addressing the lack of high-quality training data, we contribute three key datasets: a Nepali and Hindi translation of SQuAD 1.1, a Nepali translation of XQuAD for benchmarking, and a curated Nepali QA dataset derived from Belebele’s MCQ data. To mitigate translation-induced answer span loss, we utilize translation-invariant tokens, improving span retention from 50% to 93%, and evaluate translation quality using human assessment and GPT-4, confirming a faithful answer span distribution. We evaluate our models on XQuAD and our curated dataset, demonstrating the eff",
+  "languages": [
+    "npi"
+  ],
+  "scope": "focused",
+  "tasks": [
+    "question-answering"
+  ],
+  "year": 2025,
+  "license": null,
+  "paper": {
+    "id": "doi:10.3126/kjse.v9i1.78368",
+    "status": "resolved",
+    "resolved_via": "https://doi.org/10.3126/kjse.v9i1.78368",
+    "title": "Extractive Nepali Question Answering System",
+    "authors": [
+      "Yunika Bajracharya",
+      "Suban Shrestha",
+      "Saurav Bastola",
+      "Sanjivan Satyal"
+    ],
+    "year": 2025,
+    "venue": "KEC Journal of Science and Engineering",
+    "abstract": "There is a noticeable gap in language processing tools and resources for Nepali, a language spoken by more than 17 million people [1] yet significantly underrepresented in computational linguistics. We present an Extractive Nepali Question Answering System designed to generate precise, contextually accurate responses in Nepali. Addressing the lack of high-quality training data, we contribute three key datasets: a Nepali and Hindi translation of SQuAD 1.1, a Nepali translation of XQuAD for benchmarking, and a curated Nepali QA dataset derived from Belebele’s MCQ data. To mitigate translation-induced answer span loss, we utilize translation-invariant tokens, improving span retention from 50% to 93%, and evaluate translation quality using human assessment and GPT-4, confirming a faithful answer span distribution. We evaluate our models on XQuAD and our curated dataset, demonstrating the effectiveness of fine-tuning multilingual models for Nepali QA. Our best-performing model achieves an exact match (EM) score of 72.99 and an F1 score of 84.13 on XQuAD-Nepali. These results establish a strong baseline for Nepali QA and highlight the impact of utilizing cross-lingual transfer from same language family data. All datasets and code are publicly available, encouraging further advancements in Nepali NLP research.",
+    "url": "http://dx.doi.org/10.3126/kjse.v9i1.78368",
+    "doi": "10.3126/kjse.v9i1.78368",
+    "type": "journal-article",
+    "fetched_at": "2026-11-27T06:21:36.582Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:Yunika/Nepali-QA",
+      "f": "hf__Yunika__Nepali-QA",
+      "title": "Nepali-QA",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:Yunika/xquad-nepali",
+      "f": "hf__Yunika__xquad-nepali",
+      "title": "xquad-nepali",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://doi.org/10.3126/kjse.v9i1.78368",
+    "resolved_via": "https://doi.org/10.3126/kjse.v9i1.78368",
+    "fetched_at": "2026-11-27T06:21:36.582Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:36.582Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from doi.org",
+        "ref": "https://doi.org/10.3126/kjse.v9i1.78368"
+      }
+    ]
+  }
+}

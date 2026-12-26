@@ -1,0 +1,99 @@
+{
+  "id": "paper:arxiv:2412.03304",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Global MMLU: Understanding and Addressing Cultural and Linguistic Biases in Multilingual Evaluation",
+  "url": "https://arxiv.org/abs/2412.03304",
+  "author": "Shivalika Singh, Angelika Romanou, Clémentine Fourrier et al.",
+  "description": "Cultural biases in multilingual datasets pose significant challenges for their effectiveness as global benchmarks. These biases stem not only from differences in language but also from the cultural knowledge required to interpret questions, reducing the practical utility of translated datasets like MMLU. Furthermore, translation often introduces artefacts that can distort the meaning or clarity of questions in the target language. A common practice in multilingual evaluation is to rely on machine-translated evaluation sets, but simply translating a dataset is insufficient to address these challenges. In this work, we trace the impact of both of these issues on multilingual evaluations and ensuing model performances. Our large-scale evaluation of state-of-the-art open and proprietary models illustrates that progress on MMLU depends heavily on learning Western-centric concepts, with 28% of",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [],
+  "year": 2024,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2412.03304",
+    "arxiv": "2412.03304",
+    "title": "Global MMLU: Understanding and Addressing Cultural and Linguistic Biases in Multilingual Evaluation",
+    "abstract": "Cultural biases in multilingual datasets pose significant challenges for their effectiveness as global benchmarks. These biases stem not only from differences in language but also from the cultural knowledge required to interpret questions, reducing the practical utility of translated datasets like MMLU. Furthermore, translation often introduces artefacts that can distort the meaning or clarity of questions in the target language. A common practice in multilingual evaluation is to rely on machine-translated evaluation sets, but simply translating a dataset is insufficient to address these challenges. In this work, we trace the impact of both of these issues on multilingual evaluations and ensuing model performances. Our large-scale evaluation of state-of-the-art open and proprietary models illustrates that progress on MMLU depends heavily on learning Western-centric concepts, with 28% of all questions requiring culturally sensitive knowledge. Moreover, for questions requiring geographic knowledge, an astounding 84.9% focus on either North American or European regions. Rankings of model evaluations change depending on whether they are evaluated on the full portion or the subset of questions annotated as culturally sensitive, showing the distortion to model rankings when blindly relying on translated MMLU. We release Global MMLU, an improved MMLU with evaluation coverage across 42 languages -- with improved overall quality by engaging with compensated professional and community annotators to verify translation quality while also rigorously evaluating cultural biases present in the original dataset. This comprehensive Global MMLU set also includes designated subsets labeled as culturally sensitive and culturally agnostic to allow for more holistic, complete evaluation.",
+    "authors": [
+      "Shivalika Singh",
+      "Angelika Romanou",
+      "Clémentine Fourrier",
+      "David I. Adelani",
+      "Jian Gang Ngui",
+      "Daniel Vila-Suero",
+      "Peerat Limkonchotiwat",
+      "Kelly Marchisio",
+      "Wei Qi Leong",
+      "Yosephine Susanto",
+      "Raymond Ng",
+      "Shayne Longpre",
+      "Wei-Yin Ko",
+      "Sebastian Ruder",
+      "Madeline Smith",
+      "Antoine Bosselut",
+      "Alice Oh",
+      "Andre F. T. Martins",
+      "Leshem Choshen",
+      "Daphne Ippolito",
+      "Enzo Ferrante",
+      "Marzieh Fadaee",
+      "Beyza Ermis",
+      "Sara Hooker"
+    ],
+    "published": "2024-12-04T13:27:09Z",
+    "year": 2024,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL"
+    ],
+    "url": "https://arxiv.org/abs/2412.03304",
+    "pdf": "https://arxiv.org/pdf/2412.03304",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2412.03304,2411.19799,2504.07072,2610.29968,2611.10044,2112.08804,2610.03367,2309.07445,2605.29637,2603.14563,2010.14571,2004.11867,1912.06670,2604.20549,2412.08274,2502.04314,2603.16309,2205.08533,2511.09690,2303.15265,2610.19190,2408.10441,2404.16816,2502.12301,2203.10752,2101.00390,2007.10310,2104.08524,2410.03115,2408.03326,2404.10690,2307.07049,2508.13079,2503.10267,2602.13139,2305.13820,2506.18421,2009.03300,2307.16039,1801.07779,2510.24081,2502.13595,2210.07316,2004.10643,2603.17512,2602.23940,2607.13081,2008.00401,2305.15011,2411.15734&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:21:09.038Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:CohereLabs/Global-MMLU",
+      "f": "hf__CohereLabs__Global-MMLU",
+      "title": "Global-MMLU",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:HYUKI5/CohereLabs__Global-MMLU",
+      "f": "hf__HYUKI5__CohereLabs__Global-MMLU",
+      "title": "CohereLabs/Global-MMLU (mirror)",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:zhuzhu2dandan/auto_dataset",
+      "f": "hf__zhuzhu2dandan__auto_dataset",
+      "title": "auto_dataset",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2412.03304,2411.19799,2504.07072,2610.29968,2611.10044,2112.08804,2610.03367,2309.07445,2605.29637,2603.14563,2010.14571,2004.11867,1912.06670,2604.20549,2412.08274,2502.04314,2603.16309,2205.08533,2511.09690,2303.15265,2610.19190,2408.10441,2404.16816,2502.12301,2203.10752,2101.00390,2007.10310,2104.08524,2410.03115,2408.03326,2404.10690,2307.07049,2508.13079,2503.10267,2602.13139,2305.13820,2506.18421,2009.03300,2307.16039,1801.07779,2510.24081,2502.13595,2210.07316,2004.10643,2603.17512,2602.23940,2607.13081,2008.00401,2305.15011,2411.15734&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2412.03304,2411.19799,2504.07072,2610.29968,2611.10044,2112.08804,2610.03367,2309.07445,2605.29637,2603.14563,2010.14571,2004.11867,1912.06670,2604.20549,2412.08274,2502.04314,2603.16309,2205.08533,2511.09690,2303.15265,2610.19190,2408.10441,2404.16816,2502.12301,2203.10752,2101.00390,2007.10310,2104.08524,2410.03115,2408.03326,2404.10690,2307.07049,2508.13079,2503.10267,2602.13139,2305.13820,2506.18421,2009.03300,2307.16039,1801.07779,2510.24081,2502.13595,2210.07316,2004.10643,2603.17512,2602.23940,2607.13081,2008.00401,2305.15011,2411.15734&max_results=50",
+    "fetched_at": "2026-11-27T06:21:09.038Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:09.038Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2412.03304,2411.19799,2504.07072,2610.29968,2611.10044,2112.08804,2610.03367,2309.07445,2605.29637,2603.14563,2010.14571,2004.11867,1912.06670,2604.20549,2412.08274,2502.04314,2603.16309,2205.08533,2511.09690,2303.15265,2610.19190,2408.10441,2404.16816,2502.12301,2203.10752,2101.00390,2007.10310,2104.08524,2410.03115,2408.03326,2404.10690,2307.07049,2508.13079,2503.10267,2602.13139,2305.13820,2506.18421,2009.03300,2307.16039,1801.07779,2510.24081,2502.13595,2210.07316,2004.10643,2603.17512,2602.23940,2607.13081,2008.00401,2305.15011,2411.15734&max_results=50"
+      }
+    ]
+  }
+}

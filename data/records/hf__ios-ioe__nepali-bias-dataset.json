@@ -1,0 +1,125 @@
+{
+  "id": "hf:ios-ioe/nepali-bias-dataset",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepali-bias-dataset",
+  "hf_id": "ios-ioe/nepali-bias-dataset",
+  "url": "https://huggingface.co/datasets/ios-ioe/nepali-bias-dataset",
+  "author": "ios-ioe",
+  "description": "Nepali Bias Language Dataset Dataset Description A synthetic dataset of Nepali sentences labeled for bias categories including gender, religion, caste, regional, appearance, social status, political, age, and disability bias. Sentences were first labeled by LLMs (ChatGPT, Grok) prompted with real Nepali news context, then manually reviewed and corrected by human annotators. Dataset Summary Split Examples Train 1,362 Validation 292…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [
+    "multi-class-classification"
+  ],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 87,
+  "likes": 4,
+  "created_at": "2026-05-30T04:20:26.000Z",
+  "last_modified": "2026-05-30T06:36:25.000Z",
+  "upstream_sha": "e701704bb26b19176ed5ba548112099d048f111a",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/ios-ioe/nepali-bias-dataset",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "e701704bb26b19176ed5ba548112099d048f111a",
+    "upstream_last_modified": "2026-05-30T06:36:25.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha e701704)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/ios-ioe/nepali-bias-dataset",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": "Khagendra Neupane |\nSangam Silwal |\nRupak Adhikari |\nSambhav Regmi",
+      "source": "https://huggingface.co/datasets/ios-ioe/nepali-bias-dataset/raw/e701704bb26b19176ed5ba548112099d048f111a/README.md",
+      "via": "dataset card § Authors"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "- **Source context**: Nepali news articles and social media\n- **Generation method**: LLMs (ChatGPT, Grok) prompted to produce examples with specific bias categories\n- **Verification**: Manual review and correction by human annotators\n- **Label verification accuracy**: ~95% exact-match agreement between the initial LLM labels and the final human-reviewed labels\n- **How it was calculated**: `(number of samples whose full bias-label vector matched after review / total samples) × 100`\n- **Note**: Most disagreements occurred in samples with multiple overlapping bias categories\n- **Annotation scheme**: Multi-label binary classification (each sample can have 0 or multiple bias categories)",
+      "source": "https://huggingface.co/datasets/ios-ioe/nepali-bias-dataset/raw/e701704bb26b19176ed5ba548112099d048f111a/README.md",
+      "via": "dataset card § Data Collection"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "- Training bias detection models for Nepali NLP\n- Benchmarking multilingual fairness tools\n- Low-resource language bias research",
+      "source": "https://huggingface.co/datasets/ios-ioe/nepali-bias-dataset/raw/e701704bb26b19176ed5ba548112099d048f111a/README.md",
+      "via": "dataset card § Intended Use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/ios-ioe/nepali-bias-dataset",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Synthetic data**: LLM-generated examples may not fully capture subtle real-world bias patterns or edge cases\n- **Language domain**: Primarily based on formal news language; may not reflect colloquial speech or informal online text\n- **Cultural context**: Annotations reflect contemporary Nepali cultural norms; interpretations may evolve",
+      "source": "https://huggingface.co/datasets/ios-ioe/nepali-bias-dataset/raw/e701704bb26b19176ed5ba548112099d048f111a/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/ios-ioe/nepali-bias-dataset/raw/e701704bb26b19176ed5ba548112099d048f111a/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:09.898Z",
+      "upstream_sha": "e701704bb26b19176ed5ba548112099d048f111a"
+    },
+    "landing_page": null,
+    "score": 4,
+    "missing": [
+      "citation"
+    ]
+  }
+}

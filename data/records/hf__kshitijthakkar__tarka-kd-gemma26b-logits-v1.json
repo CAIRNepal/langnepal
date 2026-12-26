@@ -1,0 +1,104 @@
+{
+  "id": "hf:kshitijthakkar/tarka-kd-gemma26b-logits-v1",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Tarka KD — Gemma-4-26B teacher logits v1",
+  "hf_id": "kshitijthakkar/tarka-kd-gemma26b-logits-v1",
+  "url": "https://huggingface.co/datasets/kshitijthakkar/tarka-kd-gemma26b-logits-v1",
+  "author": "kshitijthakkar",
+  "description": "Tarka KD — Gemma-4-26B-A4B teacher logits (v1, PRIVATE) One-time offline knowledge-distillation targets: per-position top-128 raw post-softcap logits + full-vocab logsumexp from the FULL, uncut google/gemma-4-26B-A4B (base) teacher, teacher-forced over exact windows of the tarka-cpt-8b-v3 CPT corpus (same 262,144-vocab tokenizer, ids align 1:1 with every Tarka rung). Captured on HF Jobs (a100-large) for $4.25 all-in (smokes included). Plan: docs/tarka/KD_LOGIT_CAPTURE_PLAN.md…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 14,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "apache-2.0",
+  "gated": true,
+  "downloads": 31,
+  "likes": 0,
+  "created_at": "2026-07-25T07:56:31.000Z",
+  "last_modified": "2026-07-25T10:09:34.000Z",
+  "upstream_sha": "0dfdd209e984af072c3941e57470cd04d00cc83b",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/kshitijthakkar/tarka-kd-gemma26b-logits-v1",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "0dfdd209e984af072c3941e57470cd04d00cc83b",
+    "upstream_last_modified": "2026-07-25T10:09:34.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 0dfdd20)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/kshitijthakkar/tarka-kd-gemma26b-logits-v1",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "kshitijthakkar"
+      ],
+      "source": "https://huggingface.co/datasets/kshitijthakkar/tarka-kd-gemma26b-logits-v1",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/kshitijthakkar/tarka-kd-gemma26b-logits-v1/raw/0dfdd209e984af072c3941e57470cd04d00cc83b/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:46.909Z",
+      "upstream_sha": "0dfdd209e984af072c3941e57470cd04d00cc83b"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

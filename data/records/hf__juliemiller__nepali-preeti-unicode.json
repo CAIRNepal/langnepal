@@ -1,0 +1,128 @@
+{
+  "id": "hf:juliemiller/nepali-preeti-unicode",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali Preeti to Unicode Converted Documents",
+  "hf_id": "juliemiller/nepali-preeti-unicode",
+  "url": "https://huggingface.co/datasets/juliemiller/nepali-preeti-unicode",
+  "author": "juliemiller",
+  "description": "Nepali Preeti to Unicode Converted Documents This dataset contains documents converted from legacy Nepali Preeti/ASCII-font text to Unicode Devanagari. It is intended for research, searchability experiments, OCR and document-processing evaluation, and development of Nepali language tooling. Dataset structure The repository is organized by conversion run: data_converted/ - converted documents from the main data collection. research_converted/ - converted documents…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "other",
+  "gated": false,
+  "downloads": 294,
+  "likes": 0,
+  "created_at": "2026-10-26T09:48:49.000Z",
+  "last_modified": "2026-10-26T12:08:54.000Z",
+  "upstream_sha": "ed3e1c93977fa0e1db9c8f54c07dc460b4da2201",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/juliemiller/nepali-preeti-unicode",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "ed3e1c93977fa0e1db9c8f54c07dc460b4da2201",
+    "upstream_last_modified": "2026-10-26T12:08:54.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha ed3e1c9)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/juliemiller/nepali-preeti-unicode",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "juliemiller"
+      ],
+      "source": "https://huggingface.co/datasets/juliemiller/nepali-preeti-unicode",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "other"
+      ],
+      "source": "https://huggingface.co/datasets/juliemiller/nepali-preeti-unicode/raw/ed3e1c93977fa0e1db9c8f54c07dc460b4da2201/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/juliemiller/nepali-preeti-unicode",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- The documents were collected from public web sources and search-result inventories; individual source URLs and collection metadata are maintained in the associated project repository.\n- Conversion is automated and may contain recognition, extraction, layout, or encoding errors. Do not treat the converted text as an authoritative transcription.\n- PDF text extraction can lose layout, tables, images, footnotes, and other visual information.\n- Some source documents may contain third-party copyrighted material, personal information, or other usage restrictions. Users are responsible for checking the source-specific rights and complying with applicable law.\n- No claim is made that every document is complete, error-free, or suitable for training without additional filtering and review.",
+      "source": "https://huggingface.co/datasets/juliemiller/nepali-preeti-unicode/raw/ed3e1c93977fa0e1db9c8f54c07dc460b4da2201/README.md",
+      "via": "dataset card § Provenance and limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "If you use this dataset, cite the pipeline repository and identify the specific dataset revision used:\n\n```text\nNepali Preeti to Unicode Converted Documents, juliemiller/nepali-preeti-unicode,\nHugging Face Datasets.\n\nConversion pipeline: https://github.com/sobitkarki1/preeti-unicode-pipeline\n```",
+      "source": "https://huggingface.co/datasets/juliemiller/nepali-preeti-unicode/raw/ed3e1c93977fa0e1db9c8f54c07dc460b4da2201/README.md",
+      "via": "dataset card § Citation"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/juliemiller/nepali-preeti-unicode/raw/ed3e1c93977fa0e1db9c8f54c07dc460b4da2201/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:48.425Z",
+      "upstream_sha": "ed3e1c93977fa0e1db9c8f54c07dc460b4da2201"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

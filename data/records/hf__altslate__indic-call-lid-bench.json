@@ -1,0 +1,119 @@
+{
+  "id": "hf:altslate/indic-call-lid-bench",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Indic call language-ID benchmark",
+  "hf_id": "altslate/indic-call-lid-bench",
+  "url": "https://huggingface.co/datasets/altslate/indic-call-lid-bench",
+  "author": "altslate",
+  "description": "Indic call language-ID benchmark Which language is the caller speaking, from the first few seconds of a phone call? Voice agents in India have to answer this before they can pick a speech recogniser. Most language-ID results are reported on long, clean clips; this benchmark measures short and phone-quality audio, in 13 Indian languages and English. set clips what indicvoices_calls 1,950 real 8 kHz phone calls, 13 languages × 150 (IndicVoices VALID, \"Conversation\", ≥3…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 14,
+  "scope": "multilingual",
+  "tasks": [
+    "audio-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text",
+    "audio"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 110,
+  "likes": 0,
+  "created_at": "2026-12-08T03:23:10.000Z",
+  "last_modified": "2026-12-08T03:25:24.000Z",
+  "upstream_sha": "bd46cdf6258882fdc7c9549a7adb2fd3fa2c4846",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/altslate/indic-call-lid-bench",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-08T14:29:43.157Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "bd46cdf6258882fdc7c9549a7adb2fd3fa2c4846",
+    "upstream_last_modified": "2026-12-08T03:25:24.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-08T14:29:43.157Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha bd46cdf)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48081896085"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/altslate/indic-call-lid-bench",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "CC BY 4.0. Audio from [IndicVoices](https://huggingface.co/datasets/ai4bharat/IndicVoices) (© AI4Bharat, CC BY 4.0) and\n[FLEURS](https://huggingface.co/datasets/google/fleurs) (© Google, CC BY 4.0), selected, cut and re-encoded by AltSlate Labs.\nPhone simulation: 8 kHz resampling, 300-3400 Hz band-pass, G.711 μ-law, back to 16 kHz (`build/telsim.py`; uses `audioop`:\nPython ≤3.12 or `pip install audioop-lts`); selection code in\n`build/pack_lid_bench.py`.",
+      "source": "https://huggingface.co/datasets/altslate/indic-call-lid-bench/raw/bd46cdf6258882fdc7c9549a7adb2fd3fa2c4846/README.md",
+      "via": "dataset card § Licence and attribution"
+    },
+    "curators": {
+      "value": [
+        "altslate"
+      ],
+      "source": "https://huggingface.co/datasets/altslate/indic-call-lid-bench",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "audio-classification"
+      ],
+      "source": "https://huggingface.co/datasets/altslate/indic-call-lid-bench",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/altslate/indic-call-lid-bench/raw/bd46cdf6258882fdc7c9549a7adb2fd3fa2c4846/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-08T14:30:11.697Z",
+      "upstream_sha": "bd46cdf6258882fdc7c9549a7adb2fd3fa2c4846"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "id": "paper:arxiv:2305.13820",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "An Open Dataset and Model for Language Identification",
+  "url": "https://arxiv.org/abs/2305.13820",
+  "author": "Laurie Burchell, Alexandra Birch, Nikolay Bogoychev et al.",
+  "description": "Language identification (LID) is a fundamental step in many natural language processing pipelines. However, current LID systems are far from perfect, particularly on lower-resource languages. We present a LID model which achieves a macro-average F1 score of 0.93 and a false positive rate of 0.033 across 201 languages, outperforming previous work. We achieve this by training on a curated dataset of monolingual data, the reliability of which we ensure by auditing a sample from each source and each language manually. We make both the model and the dataset available to the research community. Finally, we carry out detailed analysis into our model's performance, both in comparison to existing open models and by language class.",
+  "languages": [
+    "awa",
+    "bho",
+    "mag",
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification"
+  ],
+  "year": 2023,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2305.13820",
+    "arxiv": "2305.13820",
+    "title": "An Open Dataset and Model for Language Identification",
+    "abstract": "Language identification (LID) is a fundamental step in many natural language processing pipelines. However, current LID systems are far from perfect, particularly on lower-resource languages. We present a LID model which achieves a macro-average F1 score of 0.93 and a false positive rate of 0.033 across 201 languages, outperforming previous work. We achieve this by training on a curated dataset of monolingual data, the reliability of which we ensure by auditing a sample from each source and each language manually. We make both the model and the dataset available to the research community. Finally, we carry out detailed analysis into our model's performance, both in comparison to existing open models and by language class.",
+    "authors": [
+      "Laurie Burchell",
+      "Alexandra Birch",
+      "Nikolay Bogoychev",
+      "Kenneth Heafield"
+    ],
+    "published": "2023-05-23T08:43:42Z",
+    "year": 2023,
+    "doi": "10.18653/v1/2023.acl-short.75",
+    "venue": null,
+    "categories": [
+      "cs.CL"
+    ],
+    "url": "https://arxiv.org/abs/2305.13820",
+    "pdf": "https://arxiv.org/pdf/2305.13820",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2412.03304,2411.19799,2504.07072,2610.29968,2611.10044,2112.08804,2610.03367,2309.07445,2605.29637,2603.14563,2010.14571,2004.11867,1912.06670,2604.20549,2412.08274,2502.04314,2603.16309,2205.08533,2511.09690,2303.15265,2610.19190,2408.10441,2404.16816,2502.12301,2203.10752,2101.00390,2007.10310,2104.08524,2410.03115,2408.03326,2404.10690,2307.07049,2508.13079,2503.10267,2602.13139,2305.13820,2506.18421,2009.03300,2307.16039,1801.07779,2510.24081,2502.13595,2210.07316,2004.10643,2603.17512,2602.23940,2607.13081,2008.00401,2305.15011,2411.15734&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:21:09.038Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:HPLT/OpenLID-v3",
+      "f": "hf__HPLT__OpenLID-v3",
+      "title": "OpenLID-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:HPLT/OpenLID-v3",
+      "f": "hfm__HPLT__OpenLID-v3",
+      "title": "OpenLID-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2412.03304,2411.19799,2504.07072,2610.29968,2611.10044,2112.08804,2610.03367,2309.07445,2605.29637,2603.14563,2010.14571,2004.11867,1912.06670,2604.20549,2412.08274,2502.04314,2603.16309,2205.08533,2511.09690,2303.15265,2610.19190,2408.10441,2404.16816,2502.12301,2203.10752,2101.00390,2007.10310,2104.08524,2410.03115,2408.03326,2404.10690,2307.07049,2508.13079,2503.10267,2602.13139,2305.13820,2506.18421,2009.03300,2307.16039,1801.07779,2510.24081,2502.13595,2210.07316,2004.10643,2603.17512,2602.23940,2607.13081,2008.00401,2305.15011,2411.15734&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2412.03304,2411.19799,2504.07072,2610.29968,2611.10044,2112.08804,2610.03367,2309.07445,2605.29637,2603.14563,2010.14571,2004.11867,1912.06670,2604.20549,2412.08274,2502.04314,2603.16309,2205.08533,2511.09690,2303.15265,2610.19190,2408.10441,2404.16816,2502.12301,2203.10752,2101.00390,2007.10310,2104.08524,2410.03115,2408.03326,2404.10690,2307.07049,2508.13079,2503.10267,2602.13139,2305.13820,2506.18421,2009.03300,2307.16039,1801.07779,2510.24081,2502.13595,2210.07316,2004.10643,2603.17512,2602.23940,2607.13081,2008.00401,2305.15011,2411.15734&max_results=50",
+    "fetched_at": "2026-11-27T06:21:09.038Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:09.038Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2412.03304,2411.19799,2504.07072,2610.29968,2611.10044,2112.08804,2610.03367,2309.07445,2605.29637,2603.14563,2010.14571,2004.11867,1912.06670,2604.20549,2412.08274,2502.04314,2603.16309,2205.08533,2511.09690,2303.15265,2610.19190,2408.10441,2404.16816,2502.12301,2203.10752,2101.00390,2007.10310,2104.08524,2410.03115,2408.03326,2404.10690,2307.07049,2508.13079,2503.10267,2602.13139,2305.13820,2506.18421,2009.03300,2307.16039,1801.07779,2510.24081,2502.13595,2210.07316,2004.10643,2603.17512,2602.23940,2607.13081,2008.00401,2305.15011,2411.15734&max_results=50"
+      }
+    ]
+  }
+}

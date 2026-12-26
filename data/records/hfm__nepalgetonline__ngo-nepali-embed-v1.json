@@ -1,0 +1,121 @@
+{
+  "id": "hfm:nepalgetonline/ngo-nepali-embed-v1",
+  "type": "model",
+  "source": "huggingface",
+  "title": "ngo-nepali-embed-v1",
+  "hf_id": "nepalgetonline/ngo-nepali-embed-v1",
+  "url": "https://huggingface.co/nepalgetonline/ngo-nepali-embed-v1",
+  "author": "nepalgetonline",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 3,
+  "scope": "focused",
+  "tasks": [
+    "sentence-similarity"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "sentence-transformers",
+  "base_model": [
+    "google/embeddinggemma-2"
+  ],
+  "datasets_used": [
+    "ai4bharat/Aksharantar",
+    "google/smol",
+    "CohereLabs/aya_dataset",
+    "HuggingFaceFW/fineweb-2",
+    "HuggingFaceFW/fineweb-edu"
+  ],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 86,
+  "likes": 0,
+  "created_at": "2026-12-10T11:12:05.000Z",
+  "last_modified": "2026-12-11T21:17:54.000Z",
+  "upstream_sha": "717e339ce9d538d80fd213af422f4411bc34ad22",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/nepalgetonline/ngo-nepali-embed-v1",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-12-10T18:15:43.939Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "717e339ce9d538d80fd213af422f4411bc34ad22",
+    "upstream_last_modified": "2026-12-11T21:17:54.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-12-10T18:15:43.939Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 37d5084)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48613873335"
+      },
+      {
+        "at": "2026-12-12T18:17:23.607Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 37d5084 → 717e339",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49008890092"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/nepalgetonline/ngo-nepali-embed-v1",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "nepalgetonline"
+      ],
+      "source": "https://huggingface.co/nepalgetonline/ngo-nepali-embed-v1",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "sentence-similarity"
+      ],
+      "source": "https://huggingface.co/nepalgetonline/ngo-nepali-embed-v1",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "id": "hfm:militresearch/Param2-17B-A2.4B-Thinking-GGUF",
+  "type": "model",
+  "source": "huggingface",
+  "title": "Param2-17B-A2.4B-Thinking-GGUF",
+  "hf_id": "militresearch/Param2-17B-A2.4B-Thinking-GGUF",
+  "url": "https://huggingface.co/militresearch/Param2-17B-A2.4B-Thinking-GGUF",
+  "author": "militresearch",
+  "description": "",
+  "languages": [
+    "npi",
+    "mai",
+    "sat"
+  ],
+  "language_count": 22,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "gguf",
+  "base_model": [
+    "bharatgenai/Param2-17B-A2.4B-Thinking"
+  ],
+  "datasets_used": [],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 1321,
+  "likes": 0,
+  "created_at": "2026-11-29T13:59:53.000Z",
+  "last_modified": "2026-12-05T15:39:40.000Z",
+  "upstream_sha": "14b2e8b8e34ac7aaf8c0a050c614e6cf42fca9e1",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/militresearch/Param2-17B-A2.4B-Thinking-GGUF",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:mai",
+      "model-tag:ne",
+      "model-tag:sat"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-30T13:44:16.849Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "14b2e8b8e34ac7aaf8c0a050c614e6cf42fca9e1",
+    "upstream_last_modified": "2026-12-05T15:39:40.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-30T13:44:16.849Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 1befef1)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/46431274653"
+      },
+      {
+        "at": "2026-12-03T02:21:14.076Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 1befef1 → 1b4d31a",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47018902133"
+      },
+      {
+        "at": "2026-12-06T11:58:11.952Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 1b4d31a → 14b2e8b",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47646525554"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/militresearch/Param2-17B-A2.4B-Thinking-GGUF",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "militresearch"
+      ],
+      "source": "https://huggingface.co/militresearch/Param2-17B-A2.4B-Thinking-GGUF",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/militresearch/Param2-17B-A2.4B-Thinking-GGUF",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

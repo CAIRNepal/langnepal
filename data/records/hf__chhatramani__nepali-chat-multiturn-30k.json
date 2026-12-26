@@ -1,0 +1,126 @@
+{
+  "id": "hf:chhatramani/nepali-chat-multiturn-30k",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepali-chat-multiturn-30k",
+  "hf_id": "chhatramani/nepali-chat-multiturn-30k",
+  "url": "https://huggingface.co/datasets/chhatramani/nepali-chat-multiturn-30k",
+  "author": "chhatramani",
+  "description": "NepaliChat-MultiTurn — 30,000 Dialogues General-purpose multi-turn Nepali dialogue for small language models — friendly, Nepal-grounded, and written in the language forms Nepali users actually use: Devanagari, Romanized, and Nepali–English mixed. This is R2 from the Nepali SFT gap research (December 2026): the required general-purpose set. Existing general Nepali SFT is mostly machine-translated single-turn data. This set is the base layer every other Nepali SFT set builds on:…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 178,
+  "likes": 0,
+  "created_at": "2026-12-10T19:24:01.000Z",
+  "last_modified": "2026-12-10T19:24:13.000Z",
+  "upstream_sha": "4d885c54f8841f00ee54a4bdae49412f2e3882cc",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/nepali-chat-multiturn-30k",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-11T19:38:03.761Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "4d885c54f8841f00ee54a4bdae49412f2e3882cc",
+    "upstream_last_modified": "2026-12-10T19:24:13.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-11T19:38:03.761Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 4d885c5)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48860087093"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/chhatramani/nepali-chat-multiturn-30k",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Licence: **CC-BY-4.0**. Please cite as:\n\n```bibtex\n@dataset{nyayalm_chat_multiturn_2026,\n  author       = {Chhatramani},\n  title        = {NepaliChat-MultiTurn: 30,000 Multi-Turn Nepali Dialogues},\n  year         = {2026},\n  publisher    = {Hugging Face},\n  url          = {https://huggingface.co/datasets/chhatramani/nepali-chat-multiturn-30k}\n}\n```\n\nBuilt for the NyayaLM project (200M bilingual Nepali–English model built from scratch). Generator: deterministic, seed `20261211`.",
+      "source": "https://huggingface.co/datasets/chhatramani/nepali-chat-multiturn-30k/raw/4d885c54f8841f00ee54a4bdae49412f2e3882cc/README.md",
+      "via": "dataset card § Licence and citation"
+    },
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepali-chat-multiturn-30k",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "Use it to fine-tune a Nepali small model (200M–3B) for general multi-turn chat: turn-taking, following format/length/tone constraints, clarification and correction, friendly answers in Devanagari, Romanized and mixed forms, and reasoning-first answers for planning and maths.\n\nLimits, stated plainly:\n\n- **No human review has been done.** Every row is `template_authored_unreviewed`. A Nepali reviewer should audit at least 20% of rows — language naturalness, register agreement, and factual accuracy of the topic cores — before this is treated as a verified set, and before any citizen-facing deployment.\n- Health, finance and legal-adjacent rows give **general information only**, with a disclaimer in the assistant's first answer. They are not medical, financial or legal advice. Health rows are not diagnosis or treatment guidance; finance rows are not personal financial advice; government rows describe general procedure and direct the user to the official office. Expert review (clinician, agronomist, advocate, or the relevant office) is needed for the health, agriculture, finance and government topics before relying on them.\n- Agriculture advice is general only: no pesticide names or dosages are given, and serious pest problems are referred to a local agriculture technician.\n- The maths subset is programmatically verified, but it covers only six everyday problem types (money, sharing, area/perimeter, percentage, averages, travel time). It is not a maths curriculum set — that is R4.…",
+      "source": "https://huggingface.co/datasets/chhatramani/nepali-chat-multiturn-30k/raw/4d885c54f8841f00ee54a4bdae49412f2e3882cc/README.md",
+      "via": "dataset card § Intended use and limits"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepali-chat-multiturn-30k",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{nyayalm_chat_multiturn_2026,\n  author       = {Chhatramani},\n  title        = {NepaliChat-MultiTurn: 30,000 Multi-Turn Nepali Dialogues},\n  year         = {2026},\n  publisher    = {Hugging Face},\n  url          = {https://huggingface.co/datasets/chhatramani/nepali-chat-multiturn-30k}\n}",
+      "source": "https://huggingface.co/datasets/chhatramani/nepali-chat-multiturn-30k/raw/4d885c54f8841f00ee54a4bdae49412f2e3882cc/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/nepali-chat-multiturn-30k/raw/4d885c54f8841f00ee54a4bdae49412f2e3882cc/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-11T19:38:37.914Z",
+      "upstream_sha": "4d885c54f8841f00ee54a4bdae49412f2e3882cc"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  }
+}

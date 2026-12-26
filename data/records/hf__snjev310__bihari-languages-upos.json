@@ -1,0 +1,194 @@
+{
+  "id": "hf:snjev310/bihari-languages-upos",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Bihari Languages UPOS Dataset (Angika, Magahi, Bhojpuri)",
+  "hf_id": "snjev310/bihari-languages-upos",
+  "url": "https://huggingface.co/datasets/snjev310/bihari-languages-upos",
+  "author": "snjev310",
+  "description": "Bihari Languages UPOS Dataset This dataset provides Part-of-Speech (POS) tags for Angika (anp), Magahi (mag), and Bhojpuri (bho), parallelly aligned with Hindi (hi). The annotations follow the Universal Dependencies (UD) Universal Part-of-Speech (UPOS) standard. This work is part of research conducted at the Department of Computer Science and Engineering, IIT Bombay. Dataset Details Languages: Angika, Magahi, Bhojpuri, Hindi Task: Token Classification…",
+  "languages": [
+    "bho",
+    "mag"
+  ],
+  "language_count": 4,
+  "scope": "focused",
+  "tasks": [
+    "token-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 707,
+      "bytes": 777906
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "n<1K",
+  "license": "cc-by-nc-sa-4.0",
+  "gated": false,
+  "downloads": 22,
+  "likes": 1,
+  "created_at": "2026-01-23T11:57:30.000Z",
+  "last_modified": "2026-01-23T12:14:43.000Z",
+  "upstream_sha": "df1b0a2b7866bb26e02209d5d6a76edc1217fee6",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/snjev310/bihari-languages-upos",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:bho",
+      "tag:language:mag"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "df1b0a2b7866bb26e02209d5d6a76edc1217fee6",
+    "upstream_last_modified": "2026-01-23T12:14:43.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha df1b0a2)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-sa-4.0",
+      "source": "https://huggingface.co/datasets/snjev310/bihari-languages-upos",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "snjev310"
+      ],
+      "source": "https://huggingface.co/datasets/snjev310/bihari-languages-upos",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "token-classification"
+      ],
+      "source": "https://huggingface.co/datasets/snjev310/bihari-languages-upos",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{kumar-etal-2024-part,\n    title = \"Part-of-speech Tagging for Extremely Low-resource {I}ndian Languages\",\n    author = \"Kumar, Sanjeev  and\n      Jyothi, Preethi  and\n      Bhattacharyya, Pushpak\",\n    editor = \"Ku, Lun-Wei  and\n      Martins, Andre  and\n      Srikumar, Vivek\",\n    booktitle = \"Findings of the Association for Computational Linguistics: ACL 2024\",\n    month = aug,\n    year = \"2024\",\n    address = \"Bangkok, Thailand\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2024.findings-acl.857/\",\n    doi = \"10.18653/v1/2024.findings-acl.857\",\n    pages = \"14422--14431\"\n}",
+      "source": "https://huggingface.co/datasets/snjev310/bihari-languages-upos/raw/df1b0a2b7866bb26e02209d5d6a76edc1217fee6/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/snjev310/bihari-languages-upos/raw/df1b0a2b7866bb26e02209d5d6a76edc1217fee6/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:16:22.398Z",
+      "upstream_sha": "df1b0a2b7866bb26e02209d5d6a76edc1217fee6"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "acl:2024.findings-acl.857",
+      "title": "acl:2024.findings-acl.857",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/2024.findings-acl.857",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/snjev310/bihari-languages-upos/raw/df1b0a2b7866bb26e02209d5d6a76edc1217fee6/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.18653/v1/2024.findings-acl.857",
+      "title": "Part-of-speech Tagging for Extremely Low-resource Indian Languages",
+      "year": 2024,
+      "authors": [
+        "Sanjeev Kumar",
+        "Preethi Jyothi",
+        "Pushpak Bhattacharyya"
+      ],
+      "venue": "Findings of the Association for Computational Linguistics ACL 2024",
+      "url": "http://dx.doi.org/10.18653/v1/2024.findings-acl.857",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/snjev310/bihari-languages-upos/raw/df1b0a2b7866bb26e02209d5d6a76edc1217fee6/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

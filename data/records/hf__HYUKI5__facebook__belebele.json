@@ -1,0 +1,193 @@
+{
+  "id": "hf:HYUKI5/facebook__belebele",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "facebook/belebele (mirror)",
+  "hf_id": "HYUKI5/facebook__belebele",
+  "url": "https://huggingface.co/datasets/HYUKI5/facebook__belebele",
+  "author": "HYUKI5",
+  "description": "facebook/belebele（複製） データの内容 122 の言語変種にそろえた、多肢選択式の機械読解のデータ。1 行が 1 問で、flores_passage に FLORES-200 の文章、question に問い、mc_answer1 から mc_answer4 に選択肢、correct_answer_num に正解の番号が入る。問題は人手で注釈され、全言語で同じ問題が並ぶ並列データのため、言語どうしの比較に向く。1 言語 900 問で学習用には少なく、評価向けの規模である。 データの概要 項目 値 行数 109,800（122 構成・122 分割の合計） 列数 11 容量 251.68 MB（ファイル 127 本） ファイルの形式 jsonl 122、zip 1、（拡張子なし） 1、py 1 言語 af, am, ar, az, as, bm, bn, bo, bg, ca, cs, ku, da, de, el, en, es, et…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 96,
+  "scope": "multilingual",
+  "tasks": [
+    "question-answering",
+    "zero-shot-classification",
+    "text-classification",
+    "multiple-choice"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 332,
+  "likes": 0,
+  "created_at": "2026-11-11T03:06:01.000Z",
+  "last_modified": "2026-11-12T07:14:40.000Z",
+  "upstream_sha": "76154e9a79c417de8987c7f5fa7c5a3f42ab21ab",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/HYUKI5/facebook__belebele",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "76154e9a79c417de8987c7f5fa7c5a3f42ab21ab",
+    "upstream_last_modified": "2026-11-12T07:14:40.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 76154e9)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/HYUKI5/facebook__belebele",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "HYUKI5"
+      ],
+      "source": "https://huggingface.co/datasets/HYUKI5/facebook__belebele",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "facebook/belebele"
+      ],
+      "source": "https://huggingface.co/datasets/HYUKI5/facebook__belebele/raw/76154e9a79c417de8987c7f5fa7c5a3f42ab21ab/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering",
+        "zero-shot-classification",
+        "text-classification",
+        "multiple-choice"
+      ],
+      "source": "https://huggingface.co/datasets/HYUKI5/facebook__belebele",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{bandarkar-etal-2024-belebele,\n    title = \"The Belebele Benchmark: a Parallel Reading Comprehension Dataset in 122 Language Variants\",\n    author = \"Bandarkar, Lucas  and\n      Liang, Davis  and\n      Muller, Benjamin  and\n      Artetxe, Mikel  and\n      Shukla, Satya Narayan  and\n      Husa, Donald  and\n      Goyal, Naman  and\n      Krishnan, Abhinandan  and\n      Zettlemoyer, Luke  and\n      Khabsa, Madian\",\n    booktitle = \"Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)\",\n    month = aug,\n    year = \"2024\",\n    address = \"Bangkok, Thailand and virtual meeting\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2024.acl-long.44\",\n    pages = \"749--775\",\n}",
+      "source": "https://huggingface.co/datasets/HYUKI5/facebook__belebele/raw/76154e9a79c417de8987c7f5fa7c5a3f42ab21ab/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/HYUKI5/facebook__belebele/raw/76154e9a79c417de8987c7f5fa7c5a3f42ab21ab/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:44.058Z",
+      "upstream_sha": "76154e9a79c417de8987c7f5fa7c5a3f42ab21ab"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "acl:2024.acl-long.44",
+      "title": "acl:2024.acl-long.44",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/2024.acl-long.44",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/HYUKI5/facebook__belebele/raw/76154e9a79c417de8987c7f5fa7c5a3f42ab21ab/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "acl:S19-1012",
+      "title": "acl:S19-1012",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/S19-1012",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/HYUKI5/facebook__belebele/raw/76154e9a79c417de8987c7f5fa7c5a3f42ab21ab/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

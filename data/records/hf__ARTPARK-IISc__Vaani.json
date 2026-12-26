@@ -1,0 +1,187 @@
+{
+  "id": "hf:ARTPARK-IISc/Vaani",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Vaani",
+  "hf_id": "ARTPARK-IISc/Vaani",
+  "url": "https://huggingface.co/datasets/ARTPARK-IISc/Vaani",
+  "author": "ARTPARK-IISc",
+  "description": "VAANI is an India-representative multi-modal multi-lingual dataset. The current version (phase 1- 80 districts, phase 2- 85 districts) contains ~31278 hours of spontaenous,image-prompted speech by 156K speakers across 165 districts, talking about 288K images covering 105 languages. From this audio data, 2,122 hours of transcribed data(text) is available, spanning almost evenly across the 165 districts. Project Vaani, by IISc, Bangalore and ARTPARK, is capturing the true diversity of India’s…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 12,
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition",
+    "text-to-speech",
+    "image-to-text",
+    "text-to-image"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "image",
+    "text"
+  ],
+  "media": "audio",
+  "volume": {
+    "total": {
+      "rows": 22515793,
+      "bytes": 5417790159886.563
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10M<n<100M",
+  "license": "cc-by-4.0",
+  "gated": true,
+  "downloads": 44906,
+  "likes": 207,
+  "created_at": "2024-09-30T19:51:29.000Z",
+  "last_modified": "2026-12-16T09:21:16.000Z",
+  "upstream_sha": "1beac5fa6a7105d17a3da1995c649a9be0e50c2e",
+  "arxiv": [
+    "2603.28714"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/ARTPARK-IISc/Vaani",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "1beac5fa6a7105d17a3da1995c649a9be0e50c2e",
+    "upstream_last_modified": "2026-12-16T09:21:16.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 9e6ed4f)",
+        "run_url": null
+      },
+      {
+        "at": "2026-12-15T23:10:07.609Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 9e6ed4f → 17de051",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49670749021"
+      },
+      {
+        "at": "2026-12-16T14:26:22.782Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 17de051 → 1beac5f",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49819322498"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/ARTPARK-IISc/Vaani",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ARTPARK-IISc"
+      ],
+      "source": "https://huggingface.co/datasets/ARTPARK-IISc/Vaani",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition",
+        "text-to-speech",
+        "image-to-text",
+        "text-to-image"
+      ],
+      "source": "https://huggingface.co/datasets/ARTPARK-IISc/Vaani",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/ARTPARK-IISc/Vaani/raw/1beac5fa6a7105d17a3da1995c649a9be0e50c2e/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-12-16T14:26:56.873Z",
+      "upstream_sha": "1beac5fa6a7105d17a3da1995c649a9be0e50c2e"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2603.28714",
+      "title": "VAANI: Capturing the language landscape for an inclusive digital India",
+      "year": 2026,
+      "authors": [
+        "Sujith Pulikodan",
+        "Abhayjeet Singh",
+        "Agneedh Basu",
+        "Nihar Desai",
+        "Pavan Kumar J",
+        "Pranav D Bhat",
+        "Raghu Dharmaraju",
+        "Ritika Gupta"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2603.28714",
+      "pdf": "https://arxiv.org/pdf/2603.28714",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.986Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/ARTPARK-IISc/Vaani"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

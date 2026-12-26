@@ -1,0 +1,191 @@
+{
+  "id": "hf:clemsadand/small_mc4",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "mC4",
+  "hf_id": "clemsadand/small_mc4",
+  "url": "https://huggingface.co/datasets/clemsadand/small_mc4",
+  "author": "clemsadand",
+  "description": "A colossal, cleaned version of Common Crawl's web crawl corpus. Based on Common Crawl dataset: \"https://commoncrawl.org\". This is the processed version of Google's mC4 dataset by AllenAI.",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 103,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "fill-mask"
+  ],
+  "task_ids": [
+    "language-modeling",
+    "masked-language-modeling"
+  ],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "odc-by",
+  "gated": false,
+  "downloads": 32,
+  "likes": 0,
+  "created_at": "2024-08-30T13:12:31.000Z",
+  "last_modified": "2024-08-31T20:24:00.000Z",
+  "upstream_sha": "bd845a5166506d7bc3a8500238c8e0afe54bcf7f",
+  "arxiv": [
+    "1910.10683"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/clemsadand/small_mc4",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "bd845a5166506d7bc3a8500238c8e0afe54bcf7f",
+    "upstream_last_modified": "2024-08-31T20:24:00.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha bd845a5)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "odc-by",
+      "source": "https://huggingface.co/datasets/clemsadand/small_mc4",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "AllenAI are releasing this dataset under the terms of ODC-BY. By using this, you are also bound by the Common Crawl terms of use in respect of the content contained in the dataset.",
+      "source": "https://huggingface.co/datasets/clemsadand/small_mc4/raw/bd845a5166506d7bc3a8500238c8e0afe54bcf7f/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "clemsadand"
+      ],
+      "source": "https://huggingface.co/datasets/clemsadand/small_mc4",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "no-annotation"
+      ],
+      "source": "https://huggingface.co/datasets/clemsadand/small_mc4/raw/bd845a5166506d7bc3a8500238c8e0afe54bcf7f/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/clemsadand/small_mc4/raw/bd845a5166506d7bc3a8500238c8e0afe54bcf7f/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/clemsadand/small_mc4/raw/bd845a5166506d7bc3a8500238c8e0afe54bcf7f/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": {
+      "value": "mC4 is mainly intended to pretrain language models and word representations.",
+      "source": "https://huggingface.co/datasets/clemsadand/small_mc4/raw/bd845a5166506d7bc3a8500238c8e0afe54bcf7f/README.md",
+      "via": "dataset card § Supported Tasks and Leaderboards"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "fill-mask"
+      ],
+      "source": "https://huggingface.co/datasets/clemsadand/small_mc4",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{2019t5,\n    author = {Colin Raffel and Noam Shazeer and Adam Roberts and Katherine Lee and Sharan Narang and Michael Matena and Yanqi Zhou and Wei Li and Peter J. Liu},\n    title = {Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer},\n    journal = {arXiv e-prints},\n    year = {2019},\n    archivePrefix = {arXiv},\n    eprint = {1910.10683},\n}",
+      "source": "https://huggingface.co/datasets/clemsadand/small_mc4/raw/bd845a5166506d7bc3a8500238c8e0afe54bcf7f/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/clemsadand/small_mc4/raw/bd845a5166506d7bc3a8500238c8e0afe54bcf7f/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:34.915Z",
+      "upstream_sha": "bd845a5166506d7bc3a8500238c8e0afe54bcf7f"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:1910.10683",
+      "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+      "year": 2019,
+      "authors": [
+        "Colin Raffel",
+        "Noam Shazeer",
+        "Adam Roberts",
+        "Katherine Lee",
+        "Sharan Narang",
+        "Michael Matena",
+        "Yanqi Zhou",
+        "Wei Li"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1910.10683",
+      "pdf": "https://arxiv.org/pdf/1910.10683",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/clemsadand/small_mc4",
+          "https://huggingface.co/datasets/clemsadand/small_mc4/raw/bd845a5166506d7bc3a8500238c8e0afe54bcf7f/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

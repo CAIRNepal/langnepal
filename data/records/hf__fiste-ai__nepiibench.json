@@ -1,0 +1,126 @@
+{
+  "id": "hf:fiste-ai/nepiibench",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "NepPIIBench",
+  "hf_id": "fiste-ai/nepiibench",
+  "url": "https://huggingface.co/datasets/fiste-ai/nepiibench",
+  "author": "fiste-ai",
+  "description": "NepPIIBench NepPIIBench is an evaluation benchmark for personal data detection and redaction in Nepali, Hindi and English. It contains 380 texts with character-offset annotations for 19 types of personal data, and 837 strings that look like personal data but must be left alone. This package is the held-out evaluation part of a 1,950-row collection. The other 1,569 rows are released separately as NepPIICorpus, and one further row is withheld from both packages. The two packages…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 3,
+  "scope": "focused",
+  "tasks": [
+    "token-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 68,
+  "likes": 0,
+  "created_at": "2026-11-18T17:41:12.000Z",
+  "last_modified": "2026-11-20T12:40:43.000Z",
+  "upstream_sha": "bb104ce89f38b893b772dff186719dfc249630ec",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/fiste-ai/nepiibench",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "bb104ce89f38b893b772dff186719dfc249630ec",
+    "upstream_last_modified": "2026-11-20T12:40:43.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha bb104ce)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/fiste-ai/nepiibench",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Text, annotations and derived data: CC BY 4.0. Scripts: MIT. See `LICENSE`.",
+      "source": "https://huggingface.co/datasets/fiste-ai/nepiibench/raw/bb104ce89f38b893b772dff186719dfc249630ec/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "fiste-ai"
+      ],
+      "source": "https://huggingface.co/datasets/fiste-ai/nepiibench",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "token-classification"
+      ],
+      "source": "https://huggingface.co/datasets/fiste-ai/nepiibench",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": {
+      "value": "All people, organisations, addresses and numbers in the texts are fictional.\nIdentifier formats follow the real schemes, and many check digits are valid\n(Luhn, Verhoeff, mod 97, mod 11), so a detector that validates formats is tested\nfairly. Some addresses use real public e-mail domains. If a text matches a real\nperson or a real mailbox, open an issue in the project repository and the row\nwill be removed or changed in the next version.",
+      "source": "https://huggingface.co/datasets/fiste-ai/nepiibench/raw/bb104ce89f38b893b772dff186719dfc249630ec/README.md",
+      "via": "dataset card § Privacy"
+    },
+    "citation": {
+      "value": "See `CITATION.cff`.",
+      "source": "https://huggingface.co/datasets/fiste-ai/nepiibench/raw/bb104ce89f38b893b772dff186719dfc249630ec/README.md",
+      "via": "dataset card § Citation"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/fiste-ai/nepiibench/raw/bb104ce89f38b893b772dff186719dfc249630ec/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:50.458Z",
+      "upstream_sha": "bb104ce89f38b893b772dff186719dfc249630ec"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

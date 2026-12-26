@@ -1,0 +1,112 @@
+{
+  "id": "hf:aarajbhattarai/nepali-apple-rootstock-instruct-test",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepali-apple-rootstock-instruct-test",
+  "hf_id": "aarajbhattarai/nepali-apple-rootstock-instruct-test",
+  "url": "https://huggingface.co/datasets/aarajbhattarai/nepali-apple-rootstock-instruct-test",
+  "author": "aarajbhattarai",
+  "description": "Nepali Source-Grounded Instruction Dataset Synthetic instruction-tuning dataset in Nepali, generated with NVIDIA NeMo Data Designer from authoritative Nepali documents (agriculture manuals from the Government of Nepal fruit development program, and legal texts). Every answer is grounded strictly in the source documents; unanswerable questions are answered with an explicit refusal sentence. 99 records (chat messages format + rich metadata) 15 task types: factual retrieval…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": null,
+  "gated": false,
+  "downloads": 25,
+  "likes": 0,
+  "created_at": "2026-08-25T14:24:05.000Z",
+  "last_modified": "2026-08-25T14:24:06.000Z",
+  "upstream_sha": "90d2d788377b0e17b24b6fb98e64d3840a9eab03",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/aarajbhattarai/nepali-apple-rootstock-instruct-test",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "90d2d788377b0e17b24b6fb98e64d3840a9eab03",
+    "upstream_last_modified": "2026-08-25T14:24:06.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 90d2d78)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "aarajbhattarai"
+      ],
+      "source": "https://huggingface.co/datasets/aarajbhattarai/nepali-apple-rootstock-instruct-test",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/aarajbhattarai/nepali-apple-rootstock-instruct-test",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/aarajbhattarai/nepali-apple-rootstock-instruct-test/raw/90d2d788377b0e17b24b6fb98e64d3840a9eab03/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:54.086Z",
+      "upstream_sha": "90d2d788377b0e17b24b6fb98e64d3840a9eab03"
+    },
+    "landing_page": null,
+    "score": 0,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

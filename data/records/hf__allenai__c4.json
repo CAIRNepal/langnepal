@@ -1,0 +1,200 @@
+{
+  "id": "hf:allenai/c4",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "C4",
+  "hf_id": "allenai/c4",
+  "url": "https://huggingface.co/datasets/allenai/c4",
+  "author": "allenai",
+  "description": "C4 Dataset Summary A colossal, cleaned version of Common Crawl's web crawl corpus. Based on Common Crawl dataset: \"https://commoncrawl.org\". This is the processed version of Google's C4 dataset We prepared five variants of the data: en, en.noclean, en.noblocklist, realnewslike, and multilingual (mC4). For reference, these are the sizes of the variants: en: 305GB en.noclean: 2.3TB en.noblocklist: 380GB realnewslike: 15GB multilingual (mC4): 9.7TB (108 subsets, one…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 103,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "fill-mask"
+  ],
+  "task_ids": [
+    "language-modeling",
+    "masked-language-modeling"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 1837702356,
+      "bytes": 10514982136879
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10B<n<100B",
+  "license": "odc-by",
+  "gated": false,
+  "downloads": 816053,
+  "likes": 670,
+  "created_at": "2022-03-02T23:29:22.000Z",
+  "last_modified": "2024-01-09T19:14:03.000Z",
+  "upstream_sha": "1588ec454efa1a09f29cd18ddd04fe05fc8653a2",
+  "arxiv": [
+    "1910.10683"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/allenai/c4",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "1588ec454efa1a09f29cd18ddd04fe05fc8653a2",
+    "upstream_last_modified": "2024-01-09T19:14:03.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 1588ec4)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "odc-by",
+      "source": "https://huggingface.co/datasets/allenai/c4",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "We are releasing this dataset under the terms of [ODC-BY](https://opendatacommons.org/licenses/by/1-0/). By using this, you are also bound by the [Common Crawl terms of use](https://commoncrawl.org/terms-of-use/) in respect of the content contained in the dataset.",
+      "source": "https://huggingface.co/datasets/allenai/c4/raw/1588ec454efa1a09f29cd18ddd04fe05fc8653a2/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "allenai"
+      ],
+      "source": "https://huggingface.co/datasets/allenai/c4",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "The C4 and mC4 datasets are collections text sourced from the public Common Crawl web scrape. It includes heuristics to extract only natural language (as opposed to boilerplate and other gibberish) in addition to extensive deduplication. You can find the code that has been used to build this dataset in [c4.py](https://github.com/tensorflow/datasets/blob/5952d3d60d60e1727786fa7a9a23d24bb463d4d6/tensorflow_datasets/text/c4.py) by Tensorflow Datasets.\n\nC4 dataset was explicitly designed to be English only: any page that was not given a probability of at least 99% of being English by [langdetect](https://github.com/Mimino666/langdetect) was discarded.\n\nTo build mC4, the authors used [CLD3](https://github.com/google/cld3) to identify over 100 languages.",
+      "source": "https://huggingface.co/datasets/allenai/c4/raw/1588ec454efa1a09f29cd18ddd04fe05fc8653a2/README.md",
+      "via": "dataset card § Initial Data Collection and Normalization"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "no-annotation"
+      ],
+      "source": "https://huggingface.co/datasets/allenai/c4/raw/1588ec454efa1a09f29cd18ddd04fe05fc8653a2/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/allenai/c4/raw/1588ec454efa1a09f29cd18ddd04fe05fc8653a2/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/allenai/c4/raw/1588ec454efa1a09f29cd18ddd04fe05fc8653a2/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": {
+      "value": "C4 and mC4 are mainly intended to pretrain language models and word representations.",
+      "source": "https://huggingface.co/datasets/allenai/c4/raw/1588ec454efa1a09f29cd18ddd04fe05fc8653a2/README.md",
+      "via": "dataset card § Supported Tasks and Leaderboards"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "fill-mask"
+      ],
+      "source": "https://huggingface.co/datasets/allenai/c4",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/allenai/c4/raw/1588ec454efa1a09f29cd18ddd04fe05fc8653a2/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:12.837Z",
+      "upstream_sha": "1588ec454efa1a09f29cd18ddd04fe05fc8653a2"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:1910.10683",
+      "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+      "year": 2019,
+      "authors": [
+        "Colin Raffel",
+        "Noam Shazeer",
+        "Adam Roberts",
+        "Katherine Lee",
+        "Sharan Narang",
+        "Michael Matena",
+        "Yanqi Zhou",
+        "Wei Li"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1910.10683",
+      "pdf": "https://arxiv.org/pdf/1910.10683",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/allenai/c4",
+          "https://huggingface.co/datasets/allenai/c4/raw/1588ec454efa1a09f29cd18ddd04fe05fc8653a2/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

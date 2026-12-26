@@ -1,0 +1,120 @@
+{
+  "id": "paper:arxiv:2305.10615",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "ML-SUPERB: Multilingual Speech Universal PERformance Benchmark",
+  "url": "https://arxiv.org/abs/2305.10615",
+  "author": "Jiatong Shi, Dan Berrebbi, William Chen et al.",
+  "description": "Speech processing Universal PERformance Benchmark (SUPERB) is a leaderboard to benchmark the performance of Self-Supervised Learning (SSL) models on various speech processing tasks. However, SUPERB largely considers English speech in its evaluation. This paper presents multilingual SUPERB (ML-SUPERB), covering 143 languages (ranging from high-resource to endangered), and considering both automatic speech recognition and language identification. Following the concept of SUPERB, ML-SUPERB utilizes frozen SSL features and employs a simple framework for multilingual tasks by learning a shallow downstream model. Similar to the SUPERB benchmark, we find speech SSL models can significantly improve performance compared to FBANK features. Furthermore, we find that multilingual models do not always perform better than their monolingual counterparts. We will release ML-SUPERB as a challenge with or",
+  "languages": [
+    "npi",
+    "mai",
+    "bho",
+    "thl",
+    "taj",
+    "awa",
+    "new",
+    "mgp",
+    "dty",
+    "lif",
+    "gvr",
+    "bap",
+    "rjs",
+    "xsr",
+    "rab",
+    "mag",
+    "sat",
+    "suz",
+    "kle",
+    "tdh",
+    "ybh",
+    "klr",
+    "wme",
+    "ths",
+    "cdm",
+    "dhi",
+    "dhw",
+    "mjz",
+    "dry",
+    "kra",
+    "jul",
+    "scp",
+    "lep",
+    "kru",
+    "rji",
+    "bee",
+    "kif"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "feature-extraction",
+    "automatic-speech-recognition"
+  ],
+  "year": 2023,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2305.10615",
+    "arxiv": "2305.10615",
+    "title": "ML-SUPERB: Multilingual Speech Universal PERformance Benchmark",
+    "abstract": "Speech processing Universal PERformance Benchmark (SUPERB) is a leaderboard to benchmark the performance of Self-Supervised Learning (SSL) models on various speech processing tasks. However, SUPERB largely considers English speech in its evaluation. This paper presents multilingual SUPERB (ML-SUPERB), covering 143 languages (ranging from high-resource to endangered), and considering both automatic speech recognition and language identification. Following the concept of SUPERB, ML-SUPERB utilizes frozen SSL features and employs a simple framework for multilingual tasks by learning a shallow downstream model. Similar to the SUPERB benchmark, we find speech SSL models can significantly improve performance compared to FBANK features. Furthermore, we find that multilingual models do not always perform better than their monolingual counterparts. We will release ML-SUPERB as a challenge with organized datasets and reproducible training scripts for future multilingual representation research.",
+    "authors": [
+      "Jiatong Shi",
+      "Dan Berrebbi",
+      "William Chen",
+      "Ho-Lam Chung",
+      "En-Pei Hu",
+      "Wei Ping Huang",
+      "Xuankai Chang",
+      "Shang-Wen Li",
+      "Abdelrahman Mohamed",
+      "Hung-yi Lee",
+      "Shinji Watanabe"
+    ],
+    "published": "2023-05-18T00:01:27Z",
+    "year": 2023,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.SD",
+      "cs.CL",
+      "eess.AS"
+    ],
+    "url": "https://arxiv.org/abs/2305.10615",
+    "pdf": "https://arxiv.org/pdf/2305.10615",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2608.08235,2509.14882,2412.04003,2205.13147,2406.16678,1810.04805,2604.02045,2007.01852,2101.06983,1909.00161,2609.09554,2311.00430,2610.20327,2610.20263,2602.16516,2605.15081,2402.07827,2603.11510,2609.28826,2506.10910,2305.11442,2006.03654,2111.09543,2409.18193,2510.13580,2507.22608,2502.10140,1910.01108,2103.10730,2505.24722,2203.15556,2407.01290,2212.03533,2210.15497,2505.17589,2103.12528,2001.08210,2610.11585,2508.17148,2005.07143,2309.15317,1804.00015,2305.10615,2210.00077,2106.07447,2111.09296,1607.04606,1802.06893,1612.03651,2105.00572&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:27:54.542Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:espnet/WavLabLM-MS-40k",
+      "f": "hfm__espnet__WavLabLM-MS-40k",
+      "title": "WavLabLM-MS-40k",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:espnet/xeus",
+      "f": "hfm__espnet__xeus",
+      "title": "xeus",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2608.08235,2509.14882,2412.04003,2205.13147,2406.16678,1810.04805,2604.02045,2007.01852,2101.06983,1909.00161,2609.09554,2311.00430,2610.20327,2610.20263,2602.16516,2605.15081,2402.07827,2603.11510,2609.28826,2506.10910,2305.11442,2006.03654,2111.09543,2409.18193,2510.13580,2507.22608,2502.10140,1910.01108,2103.10730,2505.24722,2203.15556,2407.01290,2212.03533,2210.15497,2505.17589,2103.12528,2001.08210,2610.11585,2508.17148,2005.07143,2309.15317,1804.00015,2305.10615,2210.00077,2106.07447,2111.09296,1607.04606,1802.06893,1612.03651,2105.00572&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2608.08235,2509.14882,2412.04003,2205.13147,2406.16678,1810.04805,2604.02045,2007.01852,2101.06983,1909.00161,2609.09554,2311.00430,2610.20327,2610.20263,2602.16516,2605.15081,2402.07827,2603.11510,2609.28826,2506.10910,2305.11442,2006.03654,2111.09543,2409.18193,2510.13580,2507.22608,2502.10140,1910.01108,2103.10730,2505.24722,2203.15556,2407.01290,2212.03533,2210.15497,2505.17589,2103.12528,2001.08210,2610.11585,2508.17148,2005.07143,2309.15317,1804.00015,2305.10615,2210.00077,2106.07447,2111.09296,1607.04606,1802.06893,1612.03651,2105.00572&max_results=50",
+    "fetched_at": "2026-11-27T06:27:54.542Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:27:54.542Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2608.08235,2509.14882,2412.04003,2205.13147,2406.16678,1810.04805,2604.02045,2007.01852,2101.06983,1909.00161,2609.09554,2311.00430,2610.20327,2610.20263,2602.16516,2605.15081,2402.07827,2603.11510,2609.28826,2506.10910,2305.11442,2006.03654,2111.09543,2409.18193,2510.13580,2507.22608,2502.10140,1910.01108,2103.10730,2505.24722,2203.15556,2407.01290,2212.03533,2210.15497,2505.17589,2103.12528,2001.08210,2610.11585,2508.17148,2005.07143,2309.15317,1804.00015,2305.10615,2210.00077,2106.07447,2111.09296,1607.04606,1802.06893,1612.03651,2105.00572&max_results=50"
+      }
+    ]
+  }
+}

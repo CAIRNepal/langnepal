@@ -1,0 +1,120 @@
+{
+  "id": "hf:Process-Venue/Language_Indentification_v2",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Language Identification Dataset",
+  "hf_id": "Process-Venue/Language_Indentification_v2",
+  "url": "https://huggingface.co/datasets/Process-Venue/Language_Indentification_v2",
+  "author": "Process-Venue",
+  "description": "Dataset Card for Language Identification Dataset Sample Notebook: https://www.kaggle.com/code/rishabhbhartiya/indian-language-classification-smote-resampled Kaggle Dataset link: https://www.kaggle.com/datasets/processvenue/indian-language-identification Dataset Summary A comprehensive dataset for Indian language identification and text classification. The dataset contains text samples across 18 major Indian languages, making it…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 12,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 51,
+  "likes": 2,
+  "created_at": "2025-02-24T11:13:53.000Z",
+  "last_modified": "2025-03-24T14:11:53.000Z",
+  "upstream_sha": "5b9fdc61256125498885c20d2ab3fba31253675b",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Process-Venue/Language_Indentification_v2",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "5b9fdc61256125498885c20d2ab3fba31253675b",
+    "upstream_last_modified": "2025-03-24T14:11:53.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 5b9fdc6)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/Process-Venue/Language_Indentification_v2",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Process-Venue"
+      ],
+      "source": "https://huggingface.co/datasets/Process-Venue/Language_Indentification_v2",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "1. **Language Identification Systems**\n   - Automatic language detection\n   - Text routing in multilingual systems\n   - Content filtering by language\n\n2. **Machine Translation**\n   - Language-pair identification\n   - Translation system selection\n\n3. **Content Analysis**\n   - Multilingual content categorization\n   - Language-specific content analysis",
+      "source": "https://huggingface.co/datasets/Process-Venue/Language_Indentification_v2/raw/5b9fdc61256125498885c20d2ab3fba31253675b/README.md",
+      "via": "dataset card § Applications"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/Process-Venue/Language_Indentification_v2",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{language_identification_2025,\n  author = {ProcessVenue Team},\n  website = {https://processvenue.com},\n  title = {Multilingual Headlines Language Identification Dataset},\n  year = {2025},\n  publisher = {Hugging Face},\n  url = {https://huggingface.co/datasets/processvenue/language-identification},\n  version = {1.1}\n}",
+      "source": "https://huggingface.co/datasets/Process-Venue/Language_Indentification_v2/raw/5b9fdc61256125498885c20d2ab3fba31253675b/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Process-Venue/Language_Indentification_v2/raw/5b9fdc61256125498885c20d2ab3fba31253675b/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:43.830Z",
+      "upstream_sha": "5b9fdc61256125498885c20d2ab3fba31253675b"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  }
+}

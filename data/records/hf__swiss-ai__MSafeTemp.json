@@ -1,0 +1,170 @@
+{
+  "id": "hf:swiss-ai/MSafeTemp",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "MSafeTemp",
+  "hf_id": "swiss-ai/MSafeTemp",
+  "url": "https://huggingface.co/datasets/swiss-ai/MSafeTemp",
+  "author": "swiss-ai",
+  "description": "MSafeTemp: Template-based Multilingual Safety Data Content warning: this dataset contains harmful prompts, including jailbreak-wrapped prompts, in 60 languages. MSafeTemp is the dataset of \"How I Aligned Your Model: Scaling Up Multilingual Safety Training with Templates\" by Max Neuwinger, Hanna Yukhymenko and Imanol Schlag. English harmful seed prompts are turned into safe templates with typed slots, the templates are translated, and the slots are filled again in every…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 60,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 2172505,
+      "bytes": 11271564036
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1M<n<10M",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 411,
+  "likes": 3,
+  "created_at": "2026-09-10T08:16:17.000Z",
+  "last_modified": "2026-11-07T00:25:09.000Z",
+  "upstream_sha": "f393f796024a9f0d94bec9970a3e444e1aa2fddb",
+  "arxiv": [
+    "2610.40516"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/swiss-ai/MSafeTemp",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "f393f796024a9f0d94bec9970a3e444e1aa2fddb",
+    "upstream_last_modified": "2026-11-07T00:25:09.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha f393f79)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/swiss-ai/MSafeTemp",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Released under the Apache 2.0 license. The seed prompts come from [WildGuardMix](https://huggingface.co/datasets/allenai/wildguardmix) and [HarmBench](https://github.com/centerforaisafety/HarmBench); please also follow their terms.",
+      "source": "https://huggingface.co/datasets/swiss-ai/MSafeTemp/raw/f393f796024a9f0d94bec9970a3e444e1aa2fddb/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "swiss-ai"
+      ],
+      "source": "https://huggingface.co/datasets/swiss-ai/MSafeTemp",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "MSafeTemp is released to train and evaluate safer multilingual models: refusal training on harmful prompts, over-refusal control on benign pairs, and evaluation of attack success across languages and cultures. Do not use it to build systems that produce harmful content.",
+      "source": "https://huggingface.co/datasets/swiss-ai/MSafeTemp/raw/f393f796024a9f0d94bec9970a3e444e1aa2fddb/README.md",
+      "via": "dataset card § Intended use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/swiss-ai/MSafeTemp",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{neuwinger2026ialignedmodelscaling,\n      title={How I Aligned Your Model: Scaling Up Multilingual Safety Training with Templates}, \n      author={Max Neuwinger and Hanna Yukhymenko and Imanol Schlag},\n      year={2026},\n      eprint={2610.40516},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2610.40516}, \n}",
+      "source": "https://huggingface.co/datasets/swiss-ai/MSafeTemp/raw/f393f796024a9f0d94bec9970a3e444e1aa2fddb/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/swiss-ai/MSafeTemp/raw/f393f796024a9f0d94bec9970a3e444e1aa2fddb/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:52.953Z",
+      "upstream_sha": "f393f796024a9f0d94bec9970a3e444e1aa2fddb"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2610.40516",
+      "title": "How I Aligned Your Model: Scaling Up Multilingual Safety Training with Templates",
+      "year": 2026,
+      "authors": [
+        "Max Neuwinger",
+        "Hanna Yukhymenko",
+        "Imanol Schlag"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2610.40516",
+      "pdf": "https://arxiv.org/pdf/2610.40516",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/swiss-ai/MSafeTemp",
+          "https://huggingface.co/datasets/swiss-ai/MSafeTemp/raw/f393f796024a9f0d94bec9970a3e444e1aa2fddb/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

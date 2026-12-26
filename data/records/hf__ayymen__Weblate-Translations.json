@@ -1,0 +1,134 @@
+{
+  "id": "hf:ayymen/Weblate-Translations",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Weblate Translations",
+  "hf_id": "ayymen/Weblate-Translations",
+  "url": "https://huggingface.co/datasets/ayymen/Weblate-Translations",
+  "author": "ayymen",
+  "description": "Dataset Card for Weblate Translations This dataset is not getting any more updates. Please use this one instead. A dataset containing strings from projects hosted on Weblate and their translations into other languages. Please consider donating or contributing to Weblate if you find this dataset useful. To avoid rows with values like \"None\" and \"N/A\" being interpreted as missing values, pass the keep_default_na parameter like this: from datasets import load_dataset dataset =…",
+  "languages": [
+    "bho",
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 285,
+  "scope": "multilingual",
+  "tasks": [
+    "translation",
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10M<n<100M",
+  "license": "other",
+  "gated": false,
+  "downloads": 2291,
+  "likes": 23,
+  "created_at": "2024-01-07T22:29:01.000Z",
+  "last_modified": "2026-10-15T22:29:18.000Z",
+  "upstream_sha": "0ca5248641157b917e60c528fc546332c5b03003",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/ayymen/Weblate-Translations",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:bho",
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "0ca5248641157b917e60c528fc546332c5b03003",
+    "upstream_last_modified": "2026-10-15T22:29:18.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 0ca5248)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/ayymen/Weblate-Translations",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ayymen"
+      ],
+      "source": "https://huggingface.co/datasets/ayymen/Weblate-Translations",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "- Sentence pairs with empty/missing elements were dropped.\n- Identical pairs were dropped.\n- Trailing whitespace was stripped.\n- Rows were deduplicated based on all 3 columns including \"license\", on a config/subset/tsv file basis. Which means that a single config might contain two identical sentence pairs with different licenses. Or a different config/subset might contain the exact same row (most likely a different variant/dialect of the same language(s)).",
+      "source": "https://huggingface.co/datasets/ayymen/Weblate-Translations/raw/0ca5248641157b917e60c528fc546332c5b03003/README.md",
+      "via": "dataset card § Data Collection and Processing"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "crowdsourced"
+      ],
+      "source": "https://huggingface.co/datasets/ayymen/Weblate-Translations/raw/0ca5248641157b917e60c528fc546332c5b03003/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "- Machine Translation\n- Language Identification",
+      "source": "https://huggingface.co/datasets/ayymen/Weblate-Translations/raw/0ca5248641157b917e60c528fc546332c5b03003/README.md",
+      "via": "dataset card § Uses"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation",
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/ayymen/Weblate-Translations",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/ayymen/Weblate-Translations/raw/0ca5248641157b917e60c528fc546332c5b03003/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:45.311Z",
+      "upstream_sha": "0ca5248641157b917e60c528fc546332c5b03003"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "citation"
+    ]
+  }
+}

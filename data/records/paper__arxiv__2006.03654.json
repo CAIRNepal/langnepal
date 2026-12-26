@@ -1,0 +1,75 @@
+{
+  "id": "paper:arxiv:2006.03654",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "DeBERTa: Decoding-enhanced BERT with Disentangled Attention",
+  "url": "https://arxiv.org/abs/2006.03654",
+  "author": "Pengcheng He, Xiaodong Liu, Jianfeng Gao et al.",
+  "description": "Recent progress in pre-trained neural language models has significantly improved the performance of many natural language processing (NLP) tasks. In this paper we propose a new model architecture DeBERTa (Decoding-enhanced BERT with disentangled attention) that improves the BERT and RoBERTa models using two novel techniques. The first is the disentangled attention mechanism, where each word is represented using two vectors that encode its content and position, respectively, and the attention weights among words are computed using disentangled matrices on their contents and relative positions, respectively. Second, an enhanced mask decoder is used to incorporate absolute positions in the decoding layer to predict the masked tokens in model pre-training. In addition, a new virtual adversarial training method is used for fine-tuning to improve models' generalization. We show that these tech",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "question-answering"
+  ],
+  "year": 2020,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2006.03654",
+    "arxiv": "2006.03654",
+    "title": "DeBERTa: Decoding-enhanced BERT with Disentangled Attention",
+    "abstract": "Recent progress in pre-trained neural language models has significantly improved the performance of many natural language processing (NLP) tasks. In this paper we propose a new model architecture DeBERTa (Decoding-enhanced BERT with disentangled attention) that improves the BERT and RoBERTa models using two novel techniques. The first is the disentangled attention mechanism, where each word is represented using two vectors that encode its content and position, respectively, and the attention weights among words are computed using disentangled matrices on their contents and relative positions, respectively. Second, an enhanced mask decoder is used to incorporate absolute positions in the decoding layer to predict the masked tokens in model pre-training. In addition, a new virtual adversarial training method is used for fine-tuning to improve models' generalization. We show that these techniques significantly improve the efficiency of model pre-training and the performance of both natural language understanding (NLU) and natural langauge generation (NLG) downstream tasks. Compared to RoBERTa-Large, a DeBERTa model trained on half of the training data performs consistently better on a wide range of NLP tasks, achieving improvements on MNLI by +0.9% (90.2% vs. 91.1%), on SQuAD v2.0 by +2.3% (88.4% vs. 90.7%) and RACE by +3.6% (83.2% vs. 86.8%). Notably, we scale up DeBERTa by training a larger version that consists of 48 Transform layers with 1.5 billion parameters. The significant performance boost makes the single DeBERTa model surpass the human performance on the SuperGLUE benchmark (Wang et al., 2019a) for the first time in terms of macro-average score (89.9 versus 89.8), and the ensemble DeBERTa model sits atop the SuperGLUE leaderboard as of January 6, 2021, out performing the human baseline by a decent margin (90.3 versus 89.8).",
+    "authors": [
+      "Pengcheng He",
+      "Xiaodong Liu",
+      "Jianfeng Gao",
+      "Weizhu Chen"
+    ],
+    "published": "2020-06-05T19:54:34Z",
+    "year": 2020,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "url": "https://arxiv.org/abs/2006.03654",
+    "pdf": "https://arxiv.org/pdf/2006.03654",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2608.08235,2509.14882,2412.04003,2205.13147,2406.16678,1810.04805,2604.02045,2007.01852,2101.06983,1909.00161,2609.09554,2311.00430,2610.20327,2610.20263,2602.16516,2605.15081,2402.07827,2603.11510,2609.28826,2506.10910,2305.11442,2006.03654,2111.09543,2409.18193,2510.13580,2507.22608,2502.10140,1910.01108,2103.10730,2505.24722,2203.15556,2407.01290,2212.03533,2210.15497,2505.17589,2103.12528,2001.08210,2610.11585,2508.17148,2005.07143,2309.15317,1804.00015,2305.10615,2210.00077,2106.07447,2111.09296,1607.04606,1802.06893,1612.03651,2105.00572&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:27:54.542Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:dewdev/mdeberta-v3-base-squad2-onnx",
+      "f": "hfm__dewdev__mdeberta-v3-base-squad2-onnx",
+      "title": "mdeberta-v3-base-squad2-onnx",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:timpal0l/mdeberta-v3-base-squad2",
+      "f": "hfm__timpal0l__mdeberta-v3-base-squad2",
+      "title": "mdeberta-v3-base-squad2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2608.08235,2509.14882,2412.04003,2205.13147,2406.16678,1810.04805,2604.02045,2007.01852,2101.06983,1909.00161,2609.09554,2311.00430,2610.20327,2610.20263,2602.16516,2605.15081,2402.07827,2603.11510,2609.28826,2506.10910,2305.11442,2006.03654,2111.09543,2409.18193,2510.13580,2507.22608,2502.10140,1910.01108,2103.10730,2505.24722,2203.15556,2407.01290,2212.03533,2210.15497,2505.17589,2103.12528,2001.08210,2610.11585,2508.17148,2005.07143,2309.15317,1804.00015,2305.10615,2210.00077,2106.07447,2111.09296,1607.04606,1802.06893,1612.03651,2105.00572&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2608.08235,2509.14882,2412.04003,2205.13147,2406.16678,1810.04805,2604.02045,2007.01852,2101.06983,1909.00161,2609.09554,2311.00430,2610.20327,2610.20263,2602.16516,2605.15081,2402.07827,2603.11510,2609.28826,2506.10910,2305.11442,2006.03654,2111.09543,2409.18193,2510.13580,2507.22608,2502.10140,1910.01108,2103.10730,2505.24722,2203.15556,2407.01290,2212.03533,2210.15497,2505.17589,2103.12528,2001.08210,2610.11585,2508.17148,2005.07143,2309.15317,1804.00015,2305.10615,2210.00077,2106.07447,2111.09296,1607.04606,1802.06893,1612.03651,2105.00572&max_results=50",
+    "fetched_at": "2026-11-27T06:27:54.542Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:27:54.542Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2608.08235,2509.14882,2412.04003,2205.13147,2406.16678,1810.04805,2604.02045,2007.01852,2101.06983,1909.00161,2609.09554,2311.00430,2610.20327,2610.20263,2602.16516,2605.15081,2402.07827,2603.11510,2609.28826,2506.10910,2305.11442,2006.03654,2111.09543,2409.18193,2510.13580,2507.22608,2502.10140,1910.01108,2103.10730,2505.24722,2203.15556,2407.01290,2212.03533,2210.15497,2505.17589,2103.12528,2001.08210,2610.11585,2508.17148,2005.07143,2309.15317,1804.00015,2305.10615,2210.00077,2106.07447,2111.09296,1607.04606,1802.06893,1612.03651,2105.00572&max_results=50"
+      }
+    ]
+  }
+}

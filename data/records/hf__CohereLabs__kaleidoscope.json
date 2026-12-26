@@ -1,0 +1,163 @@
+{
+  "id": "hf:CohereLabs/kaleidoscope",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "kaleidoscope",
+  "hf_id": "CohereLabs/kaleidoscope",
+  "url": "https://huggingface.co/datasets/CohereLabs/kaleidoscope",
+  "author": "CohereLabs",
+  "description": "Kaleidoscope (18 Languages) Dataset Description The Kaleidoscope Benchmark is a global collection of multiple-choice questions sourced from real-world exams, with the goal of evaluating multimodal and multilingual understanding in VLMs. The collected exams are in a Multiple-choice question answering (MCQA) format which provides a structured framework for evaluation by prompting models with predefined answer choices, closely mimicking conventional human…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 18,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "image",
+    "text"
+  ],
+  "media": "image",
+  "volume": {
+    "total": {
+      "rows": 20911,
+      "bytes": 15519985
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10K<n<100K",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 638,
+  "likes": 20,
+  "created_at": "2025-02-06T22:06:31.000Z",
+  "last_modified": "2025-04-10T12:17:21.000Z",
+  "upstream_sha": "6b9de3ab925e3e8540a1929337e62c44c4febe1b",
+  "arxiv": [
+    "2504.07072"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/CohereLabs/kaleidoscope",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "6b9de3ab925e3e8540a1929337e62c44c4febe1b",
+    "upstream_last_modified": "2025-04-10T12:17:21.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 6b9de3a)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/CohereLabs/kaleidoscope",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "CohereLabs"
+      ],
+      "source": "https://huggingface.co/datasets/CohereLabs/kaleidoscope",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{salazar2025kaleidoscopeinlanguageexamsmassively,\n      title={Kaleidoscope: In-language Exams for Massively Multilingual Vision Evaluation}, \n      author={Israfel Salazar and Manuel Fernández Burda and Shayekh Bin Islam and Arshia Soltani Moakhar and Shivalika Singh and Fabian Farestam and Angelika Romanou and Danylo Boiko and Dipika Khullar and Mike Zhang and Dominik Krzemiński and Jekaterina Novikova and Luísa Shimabucoro and Joseph Marvin Imperial and Rishabh Maheshwary and Sharad Duwal and Alfonso Amayuelas and Swati Rajwal and Jebish Purbey and Ahmed Ruby and Nicholas Popovič and Marek Suppa and Azmine Toushik Wasi and Ram Mohan Rao Kadiyala and Olga Tsymboi and Maksim Kostritsya and Bardia Soltani Moakhar and Gabriel da Costa Merlin and Otávio Ferracioli Coletti and Maral Jabbari Shiviari and MohammadAmin farahani fard and Silvia Fernandez and María Grandury and Dmitry Abulkhanov and Drishti Sharma and Andre Guarnier De Mitri and Leticia Bossatto Marchezi and Johan Obando-Ceron and Nazar Kohut and Beyza Ermis and Desmond Elliott and Enzo Ferrante and Sara Hooker and Marzieh Fadaee},\n      year={2025},\n      eprint={2504.07072},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2504.07072}, \n}",
+      "source": "https://huggingface.co/datasets/CohereLabs/kaleidoscope/raw/6b9de3ab925e3e8540a1929337e62c44c4febe1b/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/CohereLabs/kaleidoscope/raw/6b9de3ab925e3e8540a1929337e62c44c4febe1b/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:14.335Z",
+      "upstream_sha": "6b9de3ab925e3e8540a1929337e62c44c4febe1b"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2504.07072",
+      "title": "Kaleidoscope: In-language Exams for Massively Multilingual Vision Evaluation",
+      "year": 2025,
+      "authors": [
+        "Israfel Salazar",
+        "Manuel Fernández Burda",
+        "Shayekh Bin Islam",
+        "Arshia Soltani Moakhar",
+        "Shivalika Singh",
+        "Fabian Farestam",
+        "Angelika Romanou",
+        "Danylo Boiko"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2504.07072",
+      "pdf": "https://arxiv.org/pdf/2504.07072",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/CohereLabs/kaleidoscope",
+          "https://huggingface.co/datasets/CohereLabs/kaleidoscope/raw/6b9de3ab925e3e8540a1929337e62c44c4febe1b/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

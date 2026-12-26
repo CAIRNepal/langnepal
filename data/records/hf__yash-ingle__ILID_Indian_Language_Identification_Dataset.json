@@ -1,0 +1,164 @@
+{
+  "id": "hf:yash-ingle/ILID_Indian_Language_Identification_Dataset",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "ILID",
+  "hf_id": "yash-ingle/ILID_Indian_Language_Identification_Dataset",
+  "url": "https://huggingface.co/datasets/yash-ingle/ILID_Indian_Language_Identification_Dataset",
+  "author": "yash-ingle",
+  "description": "ILID: Native Script Language Identification for Indian Languages Paper | Code | Project Page 🗣 ILID: Indian Language Identification Dataset (23 Languages)Authors: Yash Ingle, Dr. Pruthwik MishraInstitute: Sardar Vallabhbhai National Institute of Technology (SVNIT), Surat, India 📄 Dataset Description The ILID (Indian Language Identification Dataset) benchmark contains 250,000 sentences from English and 22 official Indian languages, designed for training and…",
+  "languages": [
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 23,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "mit",
+  "gated": false,
+  "downloads": 119,
+  "likes": 0,
+  "created_at": "2025-07-26T07:17:55.000Z",
+  "last_modified": "2026-01-08T13:36:02.000Z",
+  "upstream_sha": "1a5123f3654424d83f49e0f8de7e03db4cb36480",
+  "arxiv": [
+    "2507.11832"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/yash-ingle/ILID_Indian_Language_Identification_Dataset",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:npi",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "1a5123f3654424d83f49e0f8de7e03db4cb36480",
+    "upstream_last_modified": "2026-01-08T13:36:02.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 1a5123f)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/yash-ingle/ILID_Indian_Language_Identification_Dataset",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "yash-ingle"
+      ],
+      "source": "https://huggingface.co/datasets/yash-ingle/ILID_Indian_Language_Identification_Dataset",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "- 13 languages collected using **web scraping** from Wikipedia, news portals, and blogs.\n- 10 languages sampled from **large monolingual corpora** (Bhashaverse).\n- Each sentence underwent **cleaning, normalization**, and **language filtering** via FastText.\n\n---",
+      "source": "https://huggingface.co/datasets/yash-ingle/ILID_Indian_Language_Identification_Dataset/raw/1a5123f3654424d83f49e0f8de7e03db4cb36480/README.md",
+      "via": "dataset card § 🧹 Data Collection & Cleaning"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/yash-ingle/ILID_Indian_Language_Identification_Dataset",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{ingle2025ilidnativescriptlanguage,\n      title={ILID: Native Script Language Identification for Indian Languages}, \n      author={Yash Ingle and Pruthwik Mishra},\n      year={2025},\n      eprint={2507.11832},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2507.11832}, \n}",
+      "source": "https://huggingface.co/datasets/yash-ingle/ILID_Indian_Language_Identification_Dataset/raw/1a5123f3654424d83f49e0f8de7e03db4cb36480/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/yash-ingle/ILID_Indian_Language_Identification_Dataset/raw/1a5123f3654424d83f49e0f8de7e03db4cb36480/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:40.915Z",
+      "upstream_sha": "1a5123f3654424d83f49e0f8de7e03db4cb36480"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2507.11832",
+      "title": "ILID: Native Script Language Identification for Indian Languages",
+      "year": 2025,
+      "authors": [
+        "Yash Ingle",
+        "Pruthwik Mishra"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2507.11832",
+      "pdf": "https://arxiv.org/pdf/2507.11832",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.991Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/yash-ingle/ILID_Indian_Language_Identification_Dataset",
+          "https://huggingface.co/datasets/yash-ingle/ILID_Indian_Language_Identification_Dataset/raw/1a5123f3654424d83f49e0f8de7e03db4cb36480/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

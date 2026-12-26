@@ -1,0 +1,108 @@
+{
+  "id": "hfm:phymbert/Mistral-Small-3.1-24B-Instruct-2503-Q4_K_M-GGUF",
+  "type": "model",
+  "source": "huggingface",
+  "title": "Mistral-Small-3.1-24B-Instruct-2503-Q4_K_M-GGUF",
+  "hf_id": "phymbert/Mistral-Small-3.1-24B-Instruct-2503-Q4_K_M-GGUF",
+  "url": "https://huggingface.co/phymbert/Mistral-Small-3.1-24B-Instruct-2503-Q4_K_M-GGUF",
+  "author": "phymbert",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 24,
+  "scope": "multilingual",
+  "tasks": [
+    "image-text-to-text"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "vllm",
+  "base_model": [
+    "mistralai/Mistral-Small-3.1-24B-Instruct-2503"
+  ],
+  "datasets_used": [],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 133,
+  "likes": 0,
+  "created_at": "2025-03-24T03:42:38.000Z",
+  "last_modified": "2025-03-24T03:43:47.000Z",
+  "upstream_sha": "d6dcd2813ba3b1fb67dfa8bc64276de50f54c8f8",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/phymbert/Mistral-Small-3.1-24B-Instruct-2503-Q4_K_M-GGUF",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "d6dcd2813ba3b1fb67dfa8bc64276de50f54c8f8",
+    "upstream_last_modified": "2025-03-24T03:43:47.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha d6dcd28)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/phymbert/Mistral-Small-3.1-24B-Instruct-2503-Q4_K_M-GGUF",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "phymbert"
+      ],
+      "source": "https://huggingface.co/phymbert/Mistral-Small-3.1-24B-Instruct-2503-Q4_K_M-GGUF",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "image-text-to-text"
+      ],
+      "source": "https://huggingface.co/phymbert/Mistral-Small-3.1-24B-Instruct-2503-Q4_K_M-GGUF",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

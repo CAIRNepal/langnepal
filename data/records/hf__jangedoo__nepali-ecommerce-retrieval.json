@@ -1,0 +1,129 @@
+{
+  "id": "hf:jangedoo/nepali-ecommerce-retrieval",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali E-commerce Retrieval",
+  "hf_id": "jangedoo/nepali-ecommerce-retrieval",
+  "url": "https://huggingface.co/datasets/jangedoo/nepali-ecommerce-retrieval",
+  "author": "jangedoo",
+  "description": "Nepali E-commerce Retrieval This is a synthetic e-commerce retrieval dataset containing 1,990 query-positive pairs and three supplied negatives per query. Queries cover English, Devanagari Nepali, Romanized Nepali, and mixed modes; the documents are almost entirely English. The most accurate description is therefore cross-lingual query-to-English retrieval, not a fully multilingual document corpus. Dataset structure Field Description row_id Original…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "text-retrieval"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 1990,
+      "bytes": 0
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1K<n<10K",
+  "license": null,
+  "gated": false,
+  "downloads": 51,
+  "likes": 0,
+  "created_at": "2026-07-10T08:45:43.000Z",
+  "last_modified": "2026-07-10T08:47:10.000Z",
+  "upstream_sha": "4b7dd8188039018701baa94eb56a1a63d0ab16d5",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/jangedoo/nepali-ecommerce-retrieval",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "4b7dd8188039018701baa94eb56a1a63d0ab16d5",
+    "upstream_last_modified": "2026-07-10T08:47:10.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 4b7dd81)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "jangedoo"
+      ],
+      "source": "https://huggingface.co/datasets/jangedoo/nepali-ecommerce-retrieval",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "The split is designed so `valid` remains broadly representative while `test` is a semantic out-of-distribution holdout:\n\n1. Queries are Unicode-NFKC normalized, case-folded, stripped of punctuation, and whitespace-normalized. Each duplicate-query group stays in one split.\n2. Each row is represented by the equal-weight concatenation of its normalized E5 query and positive-document embeddings.\n3. Query groups are clustered independently inside every product category with five-cluster K-means (`random_state=42`, `n_init=20`).\n4. One 10–30%-sized, maximally isolated cluster per category is reserved for `test`. Consequently every product domain occurs in `test`, but its selected E5 clusters do not occur in `train` or `valid`.\n5. `valid` targets 10% of all rows and is selected from the remainder by grouped candidate search, minimizing size and marginal-distribution error across category, language mode, intent, and document type. All other rows become `train`.\n\nThere is zero normalized-query overlap between splits. Every split contains all 12 categories, 7 language modes, 10 intents, and 7 document types.\n\nThe selected test clusters have mean within-category centroid cosine distance **0.037927** from the remainder, compared with **0.002932** for 2,000 size-matched random holdouts. The shift is **12.94× larger** (`p=0.000500`, one-sided permutation test), confirming that `test` is materially different in E5 representation space.",
+      "source": "https://huggingface.co/datasets/jangedoo/nepali-ecommerce-retrieval/raw/4b7dd8188039018701baa94eb56a1a63d0ab16d5/README.md",
+      "via": "dataset card § Split methodology"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "- Contrastive retrieval or reranking experiments using supplied negatives.\n- Cross-lingual Nepali/Romanized-Nepali query-to-English retrieval.\n- Domain-generalization evaluation with the E5-clustered test split.\n- Error analysis across shopping intents and product categories.",
+      "source": "https://huggingface.co/datasets/jangedoo/nepali-ecommerce-retrieval/raw/4b7dd8188039018701baa94eb56a1a63d0ab16d5/README.md",
+      "via": "dataset card § Intended uses"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-retrieval"
+      ],
+      "source": "https://huggingface.co/datasets/jangedoo/nepali-ecommerce-retrieval",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- The examples are synthetic/AI-generated and may contain unrealistic details or relevance errors.\n- The dataset is small and has no completed human relevance assessment.\n- The provided negatives are much easier than retrieval over the full corpus, so four-way accuracy alone overstates retrieval quality.\n- Duplicate queries can have multiple linked positives and must be evaluated with multi-positive relevance.\n- `language_mode` is inseparable from `doc_type` in the present design.\n- Product and price claims should not be treated as current factual information.\n- Confirm and add an appropriate license before public upload.\n\nThis dataset is best treated as a **synthetic training and evaluation seed**, not as production ground truth or a definitive Nepali retrieval benchmark without cleanup and human validation.",
+      "source": "https://huggingface.co/datasets/jangedoo/nepali-ecommerce-retrieval/raw/4b7dd8188039018701baa94eb56a1a63d0ab16d5/README.md",
+      "via": "dataset card § Limitations and release recommendations"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/jangedoo/nepali-ecommerce-retrieval/raw/4b7dd8188039018701baa94eb56a1a63d0ab16d5/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:16:03.347Z",
+      "upstream_sha": "4b7dd8188039018701baa94eb56a1a63d0ab16d5"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "license",
+      "curators",
+      "citation"
+    ]
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "id": "hfm:utsav1922/s2-pro",
+  "type": "model",
+  "source": "huggingface",
+  "title": "s2-pro",
+  "hf_id": "utsav1922/s2-pro",
+  "url": "https://huggingface.co/utsav1922/s2-pro",
+  "author": "utsav1922",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 83,
+  "scope": "multilingual",
+  "tasks": [
+    "text-to-speech"
+  ],
+  "modalities": [],
+  "media": "audio",
+  "library": null,
+  "base_model": [],
+  "datasets_used": [],
+  "license": "other",
+  "gated": true,
+  "downloads": 0,
+  "likes": 0,
+  "created_at": "2026-04-11T06:21:49.000Z",
+  "last_modified": "2026-04-11T06:21:50.000Z",
+  "upstream_sha": "0cce8273a967cb103dda091a795cc3c6b1f77216",
+  "arxiv": [
+    "2603.08823"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/utsav1922/s2-pro",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "0cce8273a967cb103dda091a795cc3c6b1f77216",
+    "upstream_last_modified": "2026-04-11T06:21:50.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 0cce827)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/utsav1922/s2-pro",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "utsav1922"
+      ],
+      "source": "https://huggingface.co/utsav1922/s2-pro",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-to-speech"
+      ],
+      "source": "https://huggingface.co/utsav1922/s2-pro",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2603.08823",
+      "title": "Fish Audio S2 Technical Report",
+      "year": 2026,
+      "authors": [
+        "Shijia Liao",
+        "Yuxuan Wang",
+        "Songting Liu",
+        "Yifan Cheng",
+        "Ruoyi Zhang",
+        "Tianyu Li",
+        "Shidong Li",
+        "Yisheng Zheng"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2603.08823",
+      "pdf": "https://arxiv.org/pdf/2603.08823",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.003Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/utsav1922/s2-pro"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

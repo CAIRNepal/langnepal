@@ -1,0 +1,132 @@
+{
+  "id": "hf:Vasu911/nepse-news-datasets",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepse-news-datasets",
+  "hf_id": "Vasu911/nepse-news-datasets",
+  "url": "https://huggingface.co/datasets/Vasu911/nepse-news-datasets",
+  "author": "Vasu911",
+  "description": "NEPSE News & Market Dataset (Nepal Stock Exchange) A multi-source Nepali/English finance-news corpus, NEPSE Index daily prices, per-company news mentions, listed-company reference data and NEPSE-related social media posts, collected 2026-11-25 by automated public-web harvesting (sitemaps, WordPress REST APIs, RSS, Telegram web previews, Reddit archives). Dataset Summary Config Rows Description ne_news 188,526 Full-text news articles, 16 sources…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "text-classification",
+    "fill-mask",
+    "token-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "other",
+  "gated": false,
+  "downloads": 102,
+  "likes": 0,
+  "created_at": "2026-11-26T03:35:32.000Z",
+  "last_modified": "2026-11-26T03:37:11.000Z",
+  "upstream_sha": "460e4ba68650b343e398d3370955cf96a808e3bb",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Vasu911/nepse-news-datasets",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "460e4ba68650b343e398d3370955cf96a808e3bb",
+    "upstream_last_modified": "2026-11-26T03:37:11.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 460e4ba)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/Vasu911/nepse-news-datasets",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Vasu911"
+      ],
+      "source": "https://huggingface.co/datasets/Vasu911/nepse-news-datasets",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/Vasu911/nepse-news-datasets/raw/460e4ba68650b343e398d3370955cf96a808e3bb/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": {
+      "value": "- Nepali finance-domain language modeling / domain-adaptive pretraining (`ne_news`).\n- Nepali finance sentiment classification benchmarking (`sentiment_splits` — keep the\n  chronological split; do not shuffle).\n- Market-event studies linking news dates to NEPSE price action (`price_daily` join on `date`).\n- Per-company news tracking (`company_mentions`, 348 listed companies covered by query).\n- Sentiment seed data: compare `llm_labels` against the keyword-heuristic `true_label`\n  on the same headlines to measure heuristic quality before training.",
+      "source": "https://huggingface.co/datasets/Vasu911/nepse-news-datasets/raw/460e4ba68650b343e398d3370955cf96a808e3bb/README.md",
+      "via": "dataset card § Intended uses"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification",
+        "fill-mask",
+        "token-classification"
+      ],
+      "source": "https://huggingface.co/datasets/Vasu911/nepse-news-datasets",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "1. **Weak labels**: `true_label` in sentiment configs comes from a keyword heuristic.\n   The `llm_labels` config provides zero-shot model annotations on a 1k sample as a\n   calibration set; for reliable benchmarks extend it or add human annotation.\n2. **X/Twitter and Facebook are absent by design**: x.com returns JS-only shells to\n   anonymous scrapers (API needs paid auth) and Facebook returns 400/login walls.\n   See `raw/social_blocked_log.md` for the attempt log.\n3. `date` is empty for a minority of `ne_news` rows where no publish date was extractable.\n4. Some publishers (Annapurna Post, Nagarik News, Arthik Abhiyan, Arthiknews) were\n   unreachable (403 / dead domains) during collection and are absent.\n5. **Licensing**: text belongs to the original publishers; released for research use only.\n   Do not redistribute article text commercially.",
+      "source": "https://huggingface.co/datasets/Vasu911/nepse-news-datasets/raw/460e4ba68650b343e398d3370955cf96a808e3bb/README.md",
+      "via": "dataset card § Known caveats (honest limitations)"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Vasu911/nepse-news-datasets/raw/460e4ba68650b343e398d3370955cf96a808e3bb/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:12.595Z",
+      "upstream_sha": "460e4ba68650b343e398d3370955cf96a808e3bb"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "citation"
+    ]
+  }
+}

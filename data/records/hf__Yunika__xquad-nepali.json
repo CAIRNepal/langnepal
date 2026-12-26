@@ -1,0 +1,164 @@
+{
+  "id": "hf:Yunika/xquad-nepali",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "xquad-nepali",
+  "hf_id": "Yunika/xquad-nepali",
+  "url": "https://huggingface.co/datasets/Yunika/xquad-nepali",
+  "author": "Yunika",
+  "description": "XQuAD-NP: Nepali Translation of XQuAD Overview XQuAD-NP is a Nepali translation of the XQuAD dataset, a multilingual benchmark for evaluating question-answering models. The dataset consists of Nepali translations of the original English passages, questions, and answers from the XQuAD dataset. This resource is useful for benchmarking and improving the performance of machine learning models on extractive question-answering tasks in Nepali. Dataset…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 0,
+  "scope": "focused",
+  "tasks": [
+    "question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc",
+  "gated": false,
+  "downloads": 26,
+  "likes": 0,
+  "created_at": "2025-03-02T16:48:08.000Z",
+  "last_modified": "2025-06-18T04:17:56.000Z",
+  "upstream_sha": "9004c35205a59b030ac7c3936571725880c91cc8",
+  "arxiv": [],
+  "doi": null,
+  "inferred_languages": [
+    "npi"
+  ],
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Yunika/xquad-nepali",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "9004c35205a59b030ac7c3936571725880c91cc8",
+    "upstream_last_modified": "2025-06-18T04:17:56.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 9004c35)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc",
+      "source": "https://huggingface.co/datasets/Yunika/xquad-nepali",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Yunika"
+      ],
+      "source": "https://huggingface.co/datasets/Yunika/xquad-nepali",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "The dataset was created by translating the XQuAD English dataset into Nepali using a combination of automated translation and human verification. The key steps were:\n1. **Automated Translation of Context and Question:** Initial translations of context and question were generated using Google Translate.\n2. **Human Review:** Native Nepali speakers reviewed the translations for accuracy.\n3. **Answer Span Extraction Post Translation:** Translation-invariant tokens (**) were employed to retain maximum answer spans post translation.\n5. **Quality Assurance:** Sample-based evaluations were conducted to verify consistency and coherence.",
+      "source": "https://huggingface.co/datasets/Yunika/xquad-nepali/raw/9004c35205a59b030ac7c3936571725880c91cc8/README.md",
+      "via": "dataset card § Data Collection Process"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "- **Benchmarking:** Evaluating multilingual and Nepali-language QA models.\n- **Cross-lingual Studies:** Comparing the performance of models across languages.",
+      "source": "https://huggingface.co/datasets/Yunika/xquad-nepali/raw/9004c35205a59b030ac7c3936571725880c91cc8/README.md",
+      "via": "dataset card § Uses and Applications"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/Yunika/xquad-nepali",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{Yunika Bajracharya_Suban Shrestha_Saurav Bastola_Sanjivan Satyal_2025, \n  title={Extractive Nepali Question Answering System}, \n  volume={9}, \n  url={https://www.nepjol.info/index.php/kjse/article/view/78368}, \n  DOI={10.3126/kjse.v9i1.78368}, \n  number={1}, \n  journal={KEC Journal of Science and Engineering}, \n  author={Yunika Bajracharya and Suban Shrestha and Saurav Bastola and Sanjivan Satyal}, \n  year={2025}, \n  month={May}, \n  pages={95–102} \n}",
+      "source": "https://huggingface.co/datasets/Yunika/xquad-nepali/raw/9004c35205a59b030ac7c3936571725880c91cc8/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Yunika/xquad-nepali/raw/9004c35205a59b030ac7c3936571725880c91cc8/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:16:48.056Z",
+      "upstream_sha": "9004c35205a59b030ac7c3936571725880c91cc8"
+    },
+    "landing_page": null,
+    "score": 4,
+    "missing": [
+      "curators"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.3126/kjse.v9i1.78368",
+      "title": "Extractive Nepali Question Answering System",
+      "year": 2025,
+      "authors": [
+        "Yunika Bajracharya",
+        "Suban Shrestha",
+        "Saurav Bastola",
+        "Sanjivan Satyal"
+      ],
+      "venue": "KEC Journal of Science and Engineering",
+      "url": "http://dx.doi.org/10.3126/kjse.v9i1.78368",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/Yunika/xquad-nepali/raw/9004c35205a59b030ac7c3936571725880c91cc8/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

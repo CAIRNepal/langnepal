@@ -1,0 +1,119 @@
+{
+  "id": "hf:IndicTextFake/IndicTextFake",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "IndicTextFake",
+  "hf_id": "IndicTextFake/IndicTextFake",
+  "url": "https://huggingface.co/datasets/IndicTextFake/IndicTextFake",
+  "author": "IndicTextFake",
+  "description": "IndicTextFake IndicTextFake is a multilingual benchmark for AI-generated text detection across Indic languages under semantic-preserving perturbations. The benchmark is designed to evaluate the robustness and generalization capabilities of text deepfake detectors in low-resource and multilingual settings. The benchmark contains human-written and machine-generated text spanning 14 Indic languages across two major language families: Indo-Aryan and Dravidian. In addition to…",
+  "languages": [
+    "mai"
+  ],
+  "language_count": 14,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 157,
+  "likes": 0,
+  "created_at": "2026-05-06T19:38:11.000Z",
+  "last_modified": "2026-05-06T22:45:02.000Z",
+  "upstream_sha": "d833f2f68309b26d756c77b100de8ea994f7ec15",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/IndicTextFake/IndicTextFake",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "d833f2f68309b26d756c77b100de8ea994f7ec15",
+    "upstream_last_modified": "2026-05-06T22:45:02.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha d833f2f)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/IndicTextFake/IndicTextFake",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "IndicTextFake"
+      ],
+      "source": "https://huggingface.co/datasets/IndicTextFake/IndicTextFake",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": {
+      "value": "Recent advances in large language models (LLMs) have significantly improved multilingual text generation capabilities, increasing the risk of misuse through synthetic content generation. However, existing AI-text detection benchmarks are predominantly English-centric and often fail to evaluate robustness under multilingual and semantic-preserving perturbations.\n\nIndicTextFake addresses these limitations by providing:\n\n- A multilingual AI-text detection benchmark for Indic languages\n- Cross-generator evaluation across multiple multilingual LLM families\n- Robustness evaluation under paraphrasing and back-translation\n- Standardized benchmark splits and reproducible evaluation protocols\n- Structured metadata for language-family-aware analysis\n\nThe benchmark is intended to support research in:\n\n- AI-generated text detection\n- Multilingual robustness evaluation\n- Low-resource NLP\n- Cross-generator generalization\n- Semantic-preserving adversarial robustness\n\n---",
+      "source": "https://huggingface.co/datasets/IndicTextFake/IndicTextFake/raw/d833f2f68309b26d756c77b100de8ea994f7ec15/README.md",
+      "via": "dataset card § Benchmark Motivation"
+    },
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/IndicTextFake/IndicTextFake",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/IndicTextFake/IndicTextFake/raw/d833f2f68309b26d756c77b100de8ea994f7ec15/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:05.191Z",
+      "upstream_sha": "d833f2f68309b26d756c77b100de8ea994f7ec15"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

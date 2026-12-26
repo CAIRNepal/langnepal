@@ -1,0 +1,151 @@
+{
+  "id": "hfm:codefuse-ai/F2LLM-v2-330M",
+  "type": "model",
+  "source": "huggingface",
+  "title": "F2LLM-v2-330M",
+  "hf_id": "codefuse-ai/F2LLM-v2-330M",
+  "url": "https://huggingface.co/codefuse-ai/F2LLM-v2-330M",
+  "author": "codefuse-ai",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 87,
+  "scope": "multilingual",
+  "tasks": [
+    "feature-extraction"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [
+    "codefuse-ai/F2LLM-v2-0.6B-Preview-Pruned-330M"
+  ],
+  "datasets_used": [
+    "codefuse-ai/F2LLM-v2"
+  ],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 1567,
+  "likes": 14,
+  "created_at": "2026-03-09T08:52:19.000Z",
+  "last_modified": "2026-09-03T11:55:25.000Z",
+  "upstream_sha": "de3ccdfa5c7cd698e70f3161b8c211323ed41c15",
+  "arxiv": [
+    "2603.19223"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/codefuse-ai/F2LLM-v2-330M",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "de3ccdfa5c7cd698e70f3161b8c211323ed41c15",
+    "upstream_last_modified": "2026-09-03T11:55:25.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha de3ccdf)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/codefuse-ai/F2LLM-v2-330M",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "codefuse-ai"
+      ],
+      "source": "https://huggingface.co/codefuse-ai/F2LLM-v2-330M",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "feature-extraction"
+      ],
+      "source": "https://huggingface.co/codefuse-ai/F2LLM-v2-330M",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2603.19223",
+      "title": "F2LLM-v2: Inclusive, Performant, and Efficient Embeddings for a Multilingual World",
+      "year": 2026,
+      "authors": [
+        "Ziyin Zhang",
+        "Zihan Liao",
+        "Hang Yu",
+        "Peng Di",
+        "Rui Wang"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2603.19223",
+      "pdf": "https://arxiv.org/pdf/2603.19223",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.997Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/codefuse-ai/F2LLM-v2-330M"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

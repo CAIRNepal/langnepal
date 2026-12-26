@@ -1,0 +1,148 @@
+{
+  "id": "hfm:duraad/nep-spell-hft-final",
+  "type": "model",
+  "source": "huggingface",
+  "title": "nep-spell-hft-final",
+  "hf_id": "duraad/nep-spell-hft-final",
+  "url": "https://huggingface.co/duraad/nep-spell-hft-final",
+  "author": "duraad",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [],
+  "datasets_used": [
+    "duraad/thegroup-datafile-31k"
+  ],
+  "license": "mit",
+  "gated": false,
+  "downloads": 12,
+  "likes": 0,
+  "created_at": "2024-02-18T17:27:11.000Z",
+  "last_modified": "2024-03-02T19:21:32.000Z",
+  "upstream_sha": "e3fc0f9483750433415b0050fe0f2dba33009d44",
+  "arxiv": [
+    "1910.09700"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/duraad/nep-spell-hft-final",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "e3fc0f9483750433415b0050fe0f2dba33009d44",
+    "upstream_last_modified": "2024-03-02T19:21:32.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha e3fc0f9)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/duraad/nep-spell-hft-final",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "duraad"
+      ],
+      "source": "https://huggingface.co/duraad/nep-spell-hft-final",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/duraad/nep-spell-hft-final",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:1910.09700",
+      "title": "Quantifying the Carbon Emissions of Machine Learning",
+      "year": 2019,
+      "authors": [
+        "Alexandre Lacoste",
+        "Alexandra Luccioni",
+        "Victor Schmidt",
+        "Thomas Dandres"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1910.09700",
+      "pdf": "https://arxiv.org/pdf/1910.09700",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.997Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/duraad/nep-spell-hft-final"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

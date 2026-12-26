@@ -1,0 +1,167 @@
+{
+  "id": "hf:faisaltareque/XL-HeadTags",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "XL-HeadTags",
+  "hf_id": "faisaltareque/XL-HeadTags",
+  "url": "https://huggingface.co/datasets/faisaltareque/XL-HeadTags",
+  "author": "faisaltareque",
+  "description": "Dataset Card for XL-HeadTags Corpus Dataset Source We have used M3LS and XL-Sum as source for this dataset. Dataset Summary We provide XL-HeadTags, a large-scale news headline and tags generation dataset. The dataset consists of 20 languages across six diverse language families. It contains 415K news headline-article pairs with auxiliary information such as image captions, topic words (read more). Dataset Structure Data…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 20,
+  "scope": "multilingual",
+  "tasks": [
+    "summarization",
+    "sentence-similarity"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 415117,
+      "bytes": 8866198985
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100K<n<1M",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 158,
+  "likes": 3,
+  "created_at": "2024-08-11T12:51:58.000Z",
+  "last_modified": "2024-08-16T15:30:07.000Z",
+  "upstream_sha": "8e701bf5afe97f7ec1d96ab14f858e9f54dd0a4a",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/faisaltareque/XL-HeadTags",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "8e701bf5afe97f7ec1d96ab14f858e9f54dd0a4a",
+    "upstream_last_modified": "2024-08-16T15:30:07.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 8e701bf)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/faisaltareque/XL-HeadTags",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Contents of this repository are restricted to only non-commercial research purposes under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). \nCopyright of the dataset contents belongs to the original copyright holders.",
+      "source": "https://huggingface.co/datasets/faisaltareque/XL-HeadTags/raw/8e701bf5afe97f7ec1d96ab14f858e9f54dd0a4a/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "faisaltareque"
+      ],
+      "source": "https://huggingface.co/datasets/faisaltareque/XL-HeadTags",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "summarization",
+        "sentence-similarity"
+      ],
+      "source": "https://huggingface.co/datasets/faisaltareque/XL-HeadTags",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "Our dataset relies on auxiliary information such as image, image captions and topic words to achieve superior \nperformance in generating news headlines and tags. However, it is quite common to include images and extra information \n(e.g., topic words) to increase the article’s visibility, support, and context.",
+      "source": "https://huggingface.co/datasets/faisaltareque/XL-HeadTags/raw/8e701bf5afe97f7ec1d96ab14f858e9f54dd0a4a/README.md",
+      "via": "dataset card § Other Known Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{shohan-etal-2024-xl,\n    title = \"{XL}-{H}ead{T}ags: Leveraging Multimodal Retrieval Augmentation for the Multilingual Generation of News Headlines and Tags\",\n    author = \"Shohan, Faisal  and\n      Nayeem, Mir Tafseer  and\n      Islam, Samsul  and\n      Akash, Abu Ubaida  and\n      Joty, Shafiq\",\n    editor = \"Ku, Lun-Wei  and\n      Martins, Andre  and\n      Srikumar, Vivek\",\n    booktitle = \"Findings of the Association for Computational Linguistics ACL 2024\",\n    month = aug,\n    year = \"2024\",\n    address = \"Bangkok, Thailand and virtual meeting\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2024.findings-acl.771\",\n    pages = \"12991--13024\"\n}",
+      "source": "https://huggingface.co/datasets/faisaltareque/XL-HeadTags/raw/8e701bf5afe97f7ec1d96ab14f858e9f54dd0a4a/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/faisaltareque/XL-HeadTags/raw/8e701bf5afe97f7ec1d96ab14f858e9f54dd0a4a/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:40.425Z",
+      "upstream_sha": "8e701bf5afe97f7ec1d96ab14f858e9f54dd0a4a"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "acl:2024.findings-acl.771",
+      "title": "acl:2024.findings-acl.771",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/2024.findings-acl.771",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/faisaltareque/XL-HeadTags/raw/8e701bf5afe97f7ec1d96ab14f858e9f54dd0a4a/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

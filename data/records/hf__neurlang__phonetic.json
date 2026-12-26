@@ -1,0 +1,120 @@
+{
+  "id": "hf:neurlang/phonetic",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "IPA Phonetic Dataset",
+  "hf_id": "neurlang/phonetic",
+  "url": "https://huggingface.co/datasets/neurlang/phonetic",
+  "author": "neurlang",
+  "description": "Phonetic IPA Dataset for 140+ languages Download the dataset: [https://github.com/neurlang/dataset] Use our model trained on the dataset: [https://www.hashtron.cloud] languages not using spaces (thus their dataset must contain sentences too): Cantonese Minnan/Hokkien Minnan/Taiwanese Minnan/Hokkien2 Minnan/Taiwanese2 Chinese/Mandarin Japanese Tibetan Shantaiyai Licensing information: MIT Original data for the 15 languages taken from gruut…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 80,
+  "scope": "multilingual",
+  "tasks": [
+    "translation",
+    "text-classification",
+    "token-classification"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "cc",
+  "gated": false,
+  "downloads": 78,
+  "likes": 10,
+  "created_at": "2024-10-26T14:53:21.000Z",
+  "last_modified": "2026-01-07T09:25:45.000Z",
+  "upstream_sha": "30c5f8e260c78be58a53401d333226179625a888",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/neurlang/phonetic",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "30c5f8e260c78be58a53401d333226179625a888",
+    "upstream_last_modified": "2026-01-07T09:25:45.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 30c5f8e)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc",
+      "source": "https://huggingface.co/datasets/neurlang/phonetic",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "* **MIT** Original data for the 15 languages taken from [gruut databases](https://github.com/rhasspy/gruut)\n* **MIT** To this the data for the 31 languages were added [ipa dict files](https://github.com/open-dict-data/ipa-dict/)\n* **CC0: Public Domain** Chinese/Mandarin-IPA language sentence pairs were generated:\n  - from the chinese sentences taken from dataset [from kaggle](https://www.kaggle.com/datasets/concyclics/machine-translation-chinese-and-english)\n  - based on the above dictionary and MISTRAL-nemo made IPA dictionary which was paired with chinese sentences to ipa sentences using string substitution.\n* **Mozilla Public License 2.0** Chinese/Mandarin Extra missing phrases added-on from Mozilla Common Voice 19.\n* **Apache-2.0** Wikipron data were added for selected large languages [from wikipron data](https://github.com/CUNY-CL/wikipron/tree/master/data/scrape/tsv)\n* **cc-by-nc-4.0** Tibetan taken from [billingsmoore](https://huggingface.co/datasets/billingsmoore/tibetan-phonetic-transliteration-dataset)\n* **cc-by-nc-4.0** Tibetan added more data at [billingsmoore](https://huggingface.co/datasets/billingsmoore/tibetan-to-english-translation-dataset)\n* **MIT/Apache2** Slovak language is mostly self made, I hereby dedicate it under MIT/Apache2\n* **CC-BY-SA 3.0**: Text in Japanese corpus is licensed as follows. The text data were modified and pronunciation information is added. basic5000 is as follows:\n  - wikipedia [wikipedia](https://ja.wikipedia.org/) CC-BY-SA 3.0\n  …",
+      "source": "https://huggingface.co/datasets/neurlang/phonetic/raw/30c5f8e260c78be58a53401d333226179625a888/README.md",
+      "via": "dataset card § Licensing information:"
+    },
+    "curators": {
+      "value": [
+        "neurlang"
+      ],
+      "source": "https://huggingface.co/datasets/neurlang/phonetic",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation",
+        "text-classification",
+        "token-classification"
+      ],
+      "source": "https://huggingface.co/datasets/neurlang/phonetic",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/neurlang/phonetic/raw/30c5f8e260c78be58a53401d333226179625a888/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:32.687Z",
+      "upstream_sha": "30c5f8e260c78be58a53401d333226179625a888"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

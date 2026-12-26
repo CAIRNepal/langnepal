@@ -1,0 +1,111 @@
+{
+  "id": "hfm:paincupid/punctuation-restoration-small",
+  "type": "model",
+  "source": "huggingface",
+  "title": "punctuation-restoration-small",
+  "hf_id": "paincupid/punctuation-restoration-small",
+  "url": "https://huggingface.co/paincupid/punctuation-restoration-small",
+  "author": "paincupid",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 89,
+  "scope": "multilingual",
+  "tasks": [
+    "token-classification"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [
+    "jhu-clsp/mmBERT-small"
+  ],
+  "datasets_used": [
+    "HuggingFaceFW/fineweb-2",
+    "HuggingFaceFW/fineweb"
+  ],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 33,
+  "likes": 0,
+  "created_at": "2026-11-25T02:26:26.000Z",
+  "last_modified": "2026-11-25T02:26:26.000Z",
+  "upstream_sha": "6982f04f0dce58215a7a11246fd5259731ce9eed",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/paincupid/punctuation-restoration-small",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "6982f04f0dce58215a7a11246fd5259731ce9eed",
+    "upstream_last_modified": "2026-11-25T02:26:26.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 6982f04)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/paincupid/punctuation-restoration-small",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "paincupid"
+      ],
+      "source": "https://huggingface.co/paincupid/punctuation-restoration-small",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "token-classification"
+      ],
+      "source": "https://huggingface.co/paincupid/punctuation-restoration-small",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

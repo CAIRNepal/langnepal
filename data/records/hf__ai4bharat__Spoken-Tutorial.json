@@ -1,0 +1,158 @@
+{
+  "id": "hf:ai4bharat/Spoken-Tutorial",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Spoken-Tutorial",
+  "hf_id": "ai4bharat/Spoken-Tutorial",
+  "url": "https://huggingface.co/datasets/ai4bharat/Spoken-Tutorial",
+  "author": "ai4bharat",
+  "description": "BhasaAnuvaad: A Speech Translation Dataset for 13 Indian Languages Overview BhasaAnuvaad, is the largest Indic-language AST dataset spanning over 44,400 hours of speech and 17M text segments for 13 of 22 scheduled Indian languages and English. This repository consists of parallel data for Speech Translation from Spoken-Tutorial youtube channel, a subset of BhasaAnuvaad. How to use The datasets library allows you to load and pre-process…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 13,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": {
+    "total": {
+      "rows": 247736,
+      "bytes": 5923297849.225
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100K<n<1M",
+  "license": "cc-by-4.0",
+  "gated": true,
+  "downloads": 354,
+  "likes": 3,
+  "created_at": "2024-11-13T08:55:50.000Z",
+  "last_modified": "2025-02-06T10:21:16.000Z",
+  "upstream_sha": "4c267154fa6828ad6792c938f70708dd8fee2dbc",
+  "arxiv": [
+    "2411.04699"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/ai4bharat/Spoken-Tutorial",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "4c267154fa6828ad6792c938f70708dd8fee2dbc",
+    "upstream_last_modified": "2025-02-06T10:21:16.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 4c26715)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/ai4bharat/Spoken-Tutorial",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ai4bharat"
+      ],
+      "source": "https://huggingface.co/datasets/ai4bharat/Spoken-Tutorial",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/ai4bharat/Spoken-Tutorial/raw/4c267154fa6828ad6792c938f70708dd8fee2dbc/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:25:04.718Z",
+      "upstream_sha": "4c267154fa6828ad6792c938f70708dd8fee2dbc"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2411.04699",
+      "title": "Towards Building Large Scale Datasets and State-of-the-Art Automatic Speech Translation Systems for 14 Indian Languages",
+      "year": 2024,
+      "authors": [
+        "Ashwin Sankar",
+        "Sparsh Jain",
+        "Nikhil Narasimhan",
+        "Devilal Choudhary",
+        "Dhairya Suman",
+        "Mohammed Safi Ur Rahman Khan",
+        "Anoop Kunchukuttan",
+        "Mitesh M Khapra"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2411.04699",
+      "pdf": "https://arxiv.org/pdf/2411.04699",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/ai4bharat/Spoken-Tutorial"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

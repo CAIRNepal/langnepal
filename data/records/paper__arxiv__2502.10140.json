@@ -1,0 +1,74 @@
+{
+  "id": "paper:arxiv:2502.10140",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Small Models, Big Impact: Efficient Corpus and Graph-Based Adaptation of Small Multilingual Language Models for Low-Resource Languages",
+  "url": "https://arxiv.org/abs/2502.10140",
+  "author": "Daniil Gurgurov, Ivan Vykopal, Josef van Genabith et al.",
+  "description": "Low-resource languages (LRLs) face significant challenges in natural language processing (NLP) due to limited data. While current state-of-the-art large language models (LLMs) still struggle with LRLs, smaller multilingual models (mLMs) such as mBERT and XLM-R offer greater promise due to a better fit of their capacity to low training data sizes. This study systematically investigates parameter-efficient adapter-based methods for adapting mLMs to LRLs, evaluating three architectures: Sequential Bottleneck, Invertible Bottleneck, and Low-Rank Adaptation. Using unstructured text from GlotCC and structured knowledge from ConceptNet, we show that small adaptation datasets (e.g., up to 1 GB of free-text or a few MB of knowledge graph data) yield gains in intrinsic (masked language modeling) and extrinsic tasks (topic classification, sentiment analysis, and named entity recognition). We find t",
+  "languages": [
+    "npi"
+  ],
+  "scope": "focused",
+  "tasks": [
+    "fill-mask"
+  ],
+  "year": 2025,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2502.10140",
+    "arxiv": "2502.10140",
+    "title": "Small Models, Big Impact: Efficient Corpus and Graph-Based Adaptation of Small Multilingual Language Models for Low-Resource Languages",
+    "abstract": "Low-resource languages (LRLs) face significant challenges in natural language processing (NLP) due to limited data. While current state-of-the-art large language models (LLMs) still struggle with LRLs, smaller multilingual models (mLMs) such as mBERT and XLM-R offer greater promise due to a better fit of their capacity to low training data sizes. This study systematically investigates parameter-efficient adapter-based methods for adapting mLMs to LRLs, evaluating three architectures: Sequential Bottleneck, Invertible Bottleneck, and Low-Rank Adaptation. Using unstructured text from GlotCC and structured knowledge from ConceptNet, we show that small adaptation datasets (e.g., up to 1 GB of free-text or a few MB of knowledge graph data) yield gains in intrinsic (masked language modeling) and extrinsic tasks (topic classification, sentiment analysis, and named entity recognition). We find that Sequential Bottleneck adapters excel in language modeling, while Invertible Bottleneck adapters slightly outperform other methods on downstream tasks due to better embedding alignment and larger parameter counts. Adapter-based methods match or outperform full fine-tuning while using far fewer parameters, and smaller mLMs prove more effective for LRLs than massive LLMs like LLaMA-3, GPT-4, and DeepSeek-R1-based distilled models. While adaptation improves performance, pre-training data size remains the dominant factor, especially for languages with extensive pre-training coverage.",
+    "authors": [
+      "Daniil Gurgurov",
+      "Ivan Vykopal",
+      "Josef van Genabith",
+      "Simon Ostermann"
+    ],
+    "published": "2025-02-14T13:10:39Z",
+    "year": 2025,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL"
+    ],
+    "url": "https://arxiv.org/abs/2502.10140",
+    "pdf": "https://arxiv.org/pdf/2502.10140",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2608.08235,2509.14882,2412.04003,2205.13147,2406.16678,1810.04805,2604.02045,2007.01852,2101.06983,1909.00161,2609.09554,2311.00430,2610.20327,2610.20263,2602.16516,2605.15081,2402.07827,2603.11510,2609.28826,2506.10910,2305.11442,2006.03654,2111.09543,2409.18193,2510.13580,2507.22608,2502.10140,1910.01108,2103.10730,2505.24722,2203.15556,2407.01290,2212.03533,2210.15497,2505.17589,2103.12528,2001.08210,2610.11585,2508.17148,2005.07143,2309.15317,1804.00015,2305.10615,2210.00077,2106.07447,2111.09296,1607.04606,1802.06893,1612.03651,2105.00572&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:27:54.542Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:DGurgurov/mbert_npi-deva",
+      "f": "hfm__DGurgurov__mbert_npi-deva",
+      "title": "mbert_npi-deva",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:DGurgurov/xlm-r_npi-deva",
+      "f": "hfm__DGurgurov__xlm-r_npi-deva",
+      "title": "xlm-r_npi-deva",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2608.08235,2509.14882,2412.04003,2205.13147,2406.16678,1810.04805,2604.02045,2007.01852,2101.06983,1909.00161,2609.09554,2311.00430,2610.20327,2610.20263,2602.16516,2605.15081,2402.07827,2603.11510,2609.28826,2506.10910,2305.11442,2006.03654,2111.09543,2409.18193,2510.13580,2507.22608,2502.10140,1910.01108,2103.10730,2505.24722,2203.15556,2407.01290,2212.03533,2210.15497,2505.17589,2103.12528,2001.08210,2610.11585,2508.17148,2005.07143,2309.15317,1804.00015,2305.10615,2210.00077,2106.07447,2111.09296,1607.04606,1802.06893,1612.03651,2105.00572&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2608.08235,2509.14882,2412.04003,2205.13147,2406.16678,1810.04805,2604.02045,2007.01852,2101.06983,1909.00161,2609.09554,2311.00430,2610.20327,2610.20263,2602.16516,2605.15081,2402.07827,2603.11510,2609.28826,2506.10910,2305.11442,2006.03654,2111.09543,2409.18193,2510.13580,2507.22608,2502.10140,1910.01108,2103.10730,2505.24722,2203.15556,2407.01290,2212.03533,2210.15497,2505.17589,2103.12528,2001.08210,2610.11585,2508.17148,2005.07143,2309.15317,1804.00015,2305.10615,2210.00077,2106.07447,2111.09296,1607.04606,1802.06893,1612.03651,2105.00572&max_results=50",
+    "fetched_at": "2026-11-27T06:27:54.542Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:27:54.542Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2608.08235,2509.14882,2412.04003,2205.13147,2406.16678,1810.04805,2604.02045,2007.01852,2101.06983,1909.00161,2609.09554,2311.00430,2610.20327,2610.20263,2602.16516,2605.15081,2402.07827,2603.11510,2609.28826,2506.10910,2305.11442,2006.03654,2111.09543,2409.18193,2510.13580,2507.22608,2502.10140,1910.01108,2103.10730,2505.24722,2203.15556,2407.01290,2212.03533,2210.15497,2505.17589,2103.12528,2001.08210,2610.11585,2508.17148,2005.07143,2309.15317,1804.00015,2305.10615,2210.00077,2106.07447,2111.09296,1607.04606,1802.06893,1612.03651,2105.00572&max_results=50"
+      }
+    ]
+  }
+}

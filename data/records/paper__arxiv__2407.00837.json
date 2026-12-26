@@ -1,0 +1,135 @@
+{
+  "id": "paper:arxiv:2407.00837",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Towards Robust Speech Representation Learning for Thousands of Languages",
+  "url": "https://arxiv.org/abs/2407.00837",
+  "author": "William Chen, Wangyou Zhang, Yifan Peng et al.",
+  "description": "Self-supervised learning (SSL) has helped extend speech technologies to more languages by reducing the need for labeled data. However, models are still far from supporting the world's 7000+ languages. We propose XEUS, a Cross-lingual Encoder for Universal Speech, trained on over 1 million hours of data across 4057 languages, extending the language coverage of SSL models 4-fold. We combine 1 million hours of speech from existing publicly accessible corpora with a newly created corpus of 7400+ hours from 4057 languages, which will be publicly released. To handle the diverse conditions of multilingual speech data, we augment the typical SSL masked prediction approach with a novel dereverberation objective, increasing robustness. We evaluate XEUS on several benchmarks, and show that it consistently outperforms or achieves comparable results to state-of-the-art (SOTA) SSL models across a vari",
+  "languages": [
+    "awa",
+    "bap",
+    "bee",
+    "bho",
+    "cdm",
+    "dhi",
+    "dhw",
+    "dry",
+    "dty",
+    "gvr",
+    "jul",
+    "kif",
+    "kle",
+    "klr",
+    "kra",
+    "kru",
+    "lep",
+    "lif",
+    "mag",
+    "mai",
+    "mgp",
+    "mjz",
+    "new",
+    "npi",
+    "rab",
+    "rji",
+    "rjs",
+    "sat",
+    "scp",
+    "suz",
+    "taj",
+    "tdh",
+    "thl",
+    "ths",
+    "wme",
+    "xsr",
+    "ybh"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "audio-to-audio",
+    "audio-classification",
+    "automatic-speech-recognition"
+  ],
+  "year": 2024,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2407.00837",
+    "arxiv": "2407.00837",
+    "title": "Towards Robust Speech Representation Learning for Thousands of Languages",
+    "abstract": "Self-supervised learning (SSL) has helped extend speech technologies to more languages by reducing the need for labeled data. However, models are still far from supporting the world's 7000+ languages. We propose XEUS, a Cross-lingual Encoder for Universal Speech, trained on over 1 million hours of data across 4057 languages, extending the language coverage of SSL models 4-fold. We combine 1 million hours of speech from existing publicly accessible corpora with a newly created corpus of 7400+ hours from 4057 languages, which will be publicly released. To handle the diverse conditions of multilingual speech data, we augment the typical SSL masked prediction approach with a novel dereverberation objective, increasing robustness. We evaluate XEUS on several benchmarks, and show that it consistently outperforms or achieves comparable results to state-of-the-art (SOTA) SSL models across a variety of tasks. XEUS sets a new SOTA on the ML-SUPERB benchmark: it outperforms MMS 1B and w2v-BERT 2.0 v2 by 0.8% and 4.4% respectively, despite having less parameters or pre-training data. Checkpoints, code, and data are found in https://www.wavlab.org/activities/2024/xeus/.",
+    "authors": [
+      "William Chen",
+      "Wangyou Zhang",
+      "Yifan Peng",
+      "Xinjian Li",
+      "Jinchuan Tian",
+      "Jiatong Shi",
+      "Xuankai Chang",
+      "Soumi Maiti",
+      "Karen Livescu",
+      "Shinji Watanabe"
+    ],
+    "published": "2024-06-30T21:40:26Z",
+    "year": 2024,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.SD",
+      "eess.AS"
+    ],
+    "url": "https://arxiv.org/abs/2407.00837",
+    "pdf": "https://arxiv.org/pdf/2407.00837",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:21:09.037Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:amine-khelif/mms_ulab_v2",
+      "f": "hf__amine-khelif__mms_ulab_v2",
+      "title": "mms_ulab_v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:espnet/mms_ulab_v2",
+      "f": "hf__espnet__mms_ulab_v2",
+      "title": "mms_ulab_v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:sundram1996/mms_ulab_v2",
+      "f": "hf__sundram1996__mms_ulab_v2",
+      "title": "mms_ulab_v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:espnet/xeus",
+      "f": "hfm__espnet__xeus",
+      "title": "xeus",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50",
+    "fetched_at": "2026-11-27T06:21:09.037Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:09.037Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50"
+      }
+    ]
+  }
+}

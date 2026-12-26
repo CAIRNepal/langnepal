@@ -1,0 +1,146 @@
+{
+  "id": "hfm:locht131/m-e5-large-toxic-classification-lora",
+  "type": "model",
+  "source": "huggingface",
+  "title": "m-e5-large-toxic-classification-lora",
+  "hf_id": "locht131/m-e5-large-toxic-classification-lora",
+  "url": "https://huggingface.co/locht131/m-e5-large-toxic-classification-lora",
+  "author": "locht131",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 41,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "peft",
+  "base_model": [],
+  "datasets_used": [],
+  "license": "mit",
+  "gated": false,
+  "downloads": 5,
+  "likes": 0,
+  "created_at": "2024-06-11T07:34:49.000Z",
+  "last_modified": "2024-06-17T06:54:48.000Z",
+  "upstream_sha": "8b7712faac42a1fb70dbcff886b970bba597c363",
+  "arxiv": [
+    "1910.09700"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/locht131/m-e5-large-toxic-classification-lora",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "8b7712faac42a1fb70dbcff886b970bba597c363",
+    "upstream_last_modified": "2024-06-17T06:54:48.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 8b7712f)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/locht131/m-e5-large-toxic-classification-lora",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "locht131"
+      ],
+      "source": "https://huggingface.co/locht131/m-e5-large-toxic-classification-lora",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/locht131/m-e5-large-toxic-classification-lora",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:1910.09700",
+      "title": "Quantifying the Carbon Emissions of Machine Learning",
+      "year": 2019,
+      "authors": [
+        "Alexandre Lacoste",
+        "Alexandra Luccioni",
+        "Victor Schmidt",
+        "Thomas Dandres"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1910.09700",
+      "pdf": "https://arxiv.org/pdf/1910.09700",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.000Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/locht131/m-e5-large-toxic-classification-lora"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

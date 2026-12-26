@@ -1,0 +1,67 @@
+{
+  "id": "paper:arxiv:2507.11832",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "ILID: Native Script Language Identification for Indian Languages",
+  "url": "https://arxiv.org/abs/2507.11832",
+  "author": "Yash Ingle, Pruthwik Mishra",
+  "description": "The language identification task is a crucial fundamental step in NLP. Often it serves as a pre-processing step for widely used NLP applications such as multilingual machine translation, information retrieval, question and answering, and text summarization. The core challenge of language identification lies in distinguishing languages in noisy, short, and code-mixed environments. This becomes even harder in case of diverse Indian languages that exhibit lexical and phonetic similarities, but have distinct differences. Many Indian languages share the same script, making the task even more challenging. Taking all these challenges into account, we develop and release a dataset of 250K sentences consisting of 23 languages including English and all 22 official Indian languages labeled with their language identifiers, where data in most languages are newly created. We also develop and release b",
+  "languages": [
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification"
+  ],
+  "year": 2025,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2507.11832",
+    "arxiv": "2507.11832",
+    "title": "ILID: Native Script Language Identification for Indian Languages",
+    "abstract": "The language identification task is a crucial fundamental step in NLP. Often it serves as a pre-processing step for widely used NLP applications such as multilingual machine translation, information retrieval, question and answering, and text summarization. The core challenge of language identification lies in distinguishing languages in noisy, short, and code-mixed environments. This becomes even harder in case of diverse Indian languages that exhibit lexical and phonetic similarities, but have distinct differences. Many Indian languages share the same script, making the task even more challenging. Taking all these challenges into account, we develop and release a dataset of 250K sentences consisting of 23 languages including English and all 22 official Indian languages labeled with their language identifiers, where data in most languages are newly created. We also develop and release baseline models using state-of-the-art approaches in machine learning and fine-tuning pre-trained transformer models. Our models outperforms the state-of-the-art pre-trained transformer models for the language identification task. The dataset and the codes are available at https://yashingle-ai.github.io/ILID/ and in Huggingface open source libraries.",
+    "authors": [
+      "Yash Ingle",
+      "Pruthwik Mishra"
+    ],
+    "published": "2025-07-16T01:39:32Z",
+    "year": 2025,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL"
+    ],
+    "url": "https://arxiv.org/abs/2507.11832",
+    "pdf": "https://arxiv.org/pdf/2507.11832",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2406.16783,2412.13860,2601.18536,2308.11596,1911.02116,1911.00359,2608.16344,2410.17973,2602.08600,2610.40516,2611.34785,2406.13748,2407.13435,2209.07562,2406.15481,2103.01913,1512.03385,1905.00641,2403.01926,2410.00037,2212.04356,2309.01859,2004.09813,1907.05791,2512.13884,2502.12852,2501.06117,1911.04944,2010.11125,2507.11832&max_results=30",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:21:09.038Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:yash-ingle/ILID_Indian_Language_Identification_Dataset",
+      "f": "hf__yash-ingle__ILID_Indian_Language_Identification_Dataset",
+      "title": "ILID",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2406.16783,2412.13860,2601.18536,2308.11596,1911.02116,1911.00359,2608.16344,2410.17973,2602.08600,2610.40516,2611.34785,2406.13748,2407.13435,2209.07562,2406.15481,2103.01913,1512.03385,1905.00641,2403.01926,2410.00037,2212.04356,2309.01859,2004.09813,1907.05791,2512.13884,2502.12852,2501.06117,1911.04944,2010.11125,2507.11832&max_results=30",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2406.16783,2412.13860,2601.18536,2308.11596,1911.02116,1911.00359,2608.16344,2410.17973,2602.08600,2610.40516,2611.34785,2406.13748,2407.13435,2209.07562,2406.15481,2103.01913,1512.03385,1905.00641,2403.01926,2410.00037,2212.04356,2309.01859,2004.09813,1907.05791,2512.13884,2502.12852,2501.06117,1911.04944,2010.11125,2507.11832&max_results=30",
+    "fetched_at": "2026-11-27T06:21:09.038Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:09.038Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2406.16783,2412.13860,2601.18536,2308.11596,1911.02116,1911.00359,2608.16344,2410.17973,2602.08600,2610.40516,2611.34785,2406.13748,2407.13435,2209.07562,2406.15481,2103.01913,1512.03385,1905.00641,2403.01926,2410.00037,2212.04356,2309.01859,2004.09813,1907.05791,2512.13884,2502.12852,2501.06117,1911.04944,2010.11125,2507.11832&max_results=30"
+      }
+    ]
+  }
+}

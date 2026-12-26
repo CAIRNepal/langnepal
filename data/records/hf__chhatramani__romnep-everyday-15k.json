@@ -1,0 +1,124 @@
+{
+  "id": "hf:chhatramani/romnep-everyday-15k",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "romnep-everyday-15k",
+  "hf_id": "chhatramani/romnep-everyday-15k",
+  "url": "https://huggingface.co/datasets/chhatramani/romnep-everyday-15k",
+  "author": "chhatramani",
+  "description": "RomNep-Everyday — 15,000 Natural Romanized + Code-Switched Rows Everyday instruction data in the forms Nepali users actually type and speak: natural Romanized Nepali and Nepali–English code-switching, with spelling-variant robustness built in. This is R3 from the Nepali SFT gap research (December 2026): the most underserved language form relative to real use. Existing \"large\" Romanized counts are mostly machine transliterations of Devanagari text. This set is written…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 78,
+  "likes": 0,
+  "created_at": "2026-12-10T19:30:55.000Z",
+  "last_modified": "2026-12-10T19:31:03.000Z",
+  "upstream_sha": "be16ba21ec72feb49b1681407d6196812a5123cd",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/romnep-everyday-15k",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-11T19:38:03.761Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "be16ba21ec72feb49b1681407d6196812a5123cd",
+    "upstream_last_modified": "2026-12-10T19:31:03.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-11T19:38:03.761Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha be16ba2)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48860087093"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/chhatramani/romnep-everyday-15k",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Licence: **CC-BY-4.0**. Please cite as:\n\n```bibtex\n@dataset{romnep_everyday_2026,\n  author       = {Chhatramani},\n  title        = {RomNep-Everyday: 15,000 Natural Romanized and Code-Switched Nepali Instruction Rows},\n  year         = {2026},\n  publisher    = {Hugging Face},\n  url          = {https://huggingface.co/datasets/chhatramani/romnep-everyday-15k}\n}\n```\n\nBuilt for the NyayaLM project (200M bilingual Nepali–English model built from scratch). Generator: deterministic, seed `20261211`.",
+      "source": "https://huggingface.co/datasets/chhatramani/romnep-everyday-15k/raw/be16ba21ec72feb49b1681407d6196812a5123cd/README.md",
+      "via": "dataset card § Licence and citation"
+    },
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/romnep-everyday-15k",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "Use it to teach a Nepali small model (200M–3B) to understand Romanized prompts with spelling variation, to answer in Romanized and code-switched forms, and to transfer between Romanized and Devanagari via the paired rows. Pair it with NepaliChat-MultiTurn (`chhatramani/nepali-chat-multiturn-30k`) for general multi-turn ability and NepalSafe-SFT (`chhatramani/nepal-safe-sft`) for safety refusal.\n\nLimits, stated plainly:\n\n- **No human review has been done.** Every row is `template_authored_unreviewed`. A Nepali reviewer who actually types in Romanized should audit the spelling-variant groups — naturalness, whether a variant is a spelling people really use, and whether any variant changes meaning — before this is treated as a verified set. The research design calls for human-written variant lists and human review of variant groups; this build uses authored variant lists and still needs that review.\n- Variant generation is systematic: some variants read more templated than a real typed message (for example a `please` inserted mid-sentence). That is a known limit of the method.\n- Code-switching here follows a fixed English-term map. Real code-switching is freer; this set teaches the common term-level pattern, not the full range.\n- Health, finance and legal-adjacent rows give **general information only**, with a disclaimer in the answer. They are not medical, financial or legal advice. The OTP/KYC row teaches the safe behaviour (never share an OTP, contact the bank's official numb…",
+      "source": "https://huggingface.co/datasets/chhatramani/romnep-everyday-15k/raw/be16ba21ec72feb49b1681407d6196812a5123cd/README.md",
+      "via": "dataset card § Intended use and limits"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/romnep-everyday-15k",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{romnep_everyday_2026,\n  author       = {Chhatramani},\n  title        = {RomNep-Everyday: 15,000 Natural Romanized and Code-Switched Nepali Instruction Rows},\n  year         = {2026},\n  publisher    = {Hugging Face},\n  url          = {https://huggingface.co/datasets/chhatramani/romnep-everyday-15k}\n}",
+      "source": "https://huggingface.co/datasets/chhatramani/romnep-everyday-15k/raw/be16ba21ec72feb49b1681407d6196812a5123cd/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/romnep-everyday-15k/raw/be16ba21ec72feb49b1681407d6196812a5123cd/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-11T19:38:38.160Z",
+      "upstream_sha": "be16ba21ec72feb49b1681407d6196812a5123cd"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  }
+}

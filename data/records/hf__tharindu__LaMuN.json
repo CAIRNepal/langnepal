@@ -1,0 +1,130 @@
+{
+  "id": "hf:tharindu/LaMuN",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "LaMuN",
+  "hf_id": "tharindu/LaMuN",
+  "url": "https://huggingface.co/datasets/tharindu/LaMuN",
+  "author": "tharindu",
+  "description": "Dataset Description Dataset Summary LaMuN (Large-scale Multilingual News Image Captioning Benchmark) is a large-scale multilingual dataset for news image captioning. It contains 836,436 news image-caption instances across 59 languages, including a large number of mid- and low-resource languages. The dataset was collected from three international news organisations: BBC News Voice of America (VOA) Deutsche Welle (DW) The articles span the period from 2001 to…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 54,
+  "scope": "multilingual",
+  "tasks": [
+    "image-text-to-text"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "image",
+    "text"
+  ],
+  "media": "image",
+  "volume": {
+    "total": {
+      "rows": 836493,
+      "bytes": 21467722012.75
+    },
+    "per_language": {
+      "npi": {
+        "rows": 5562,
+        "bytes": 143768980,
+        "configs": [
+          "nep"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100K<n<1M",
+  "license": "cc-by-sa-4.0",
+  "gated": true,
+  "downloads": 384,
+  "likes": 1,
+  "created_at": "2026-01-27T10:51:56.000Z",
+  "last_modified": "2026-08-30T14:17:38.000Z",
+  "upstream_sha": "58e657502e9136174bd9ff7d331cb654855e34a6",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/tharindu/LaMuN",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "58e657502e9136174bd9ff7d331cb654855e34a6",
+    "upstream_last_modified": "2026-08-30T14:17:38.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 58e6575)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/tharindu/LaMuN",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "tharindu"
+      ],
+      "source": "https://huggingface.co/datasets/tharindu/LaMuN",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "image-text-to-text"
+      ],
+      "source": "https://huggingface.co/datasets/tharindu/LaMuN",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/tharindu/LaMuN/raw/58e657502e9136174bd9ff7d331cb654855e34a6/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:52.197Z",
+      "upstream_sha": "58e657502e9136174bd9ff7d331cb654855e34a6"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

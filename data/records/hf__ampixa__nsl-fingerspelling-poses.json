@@ -1,0 +1,196 @@
+{
+  "id": "hf:ampixa/nsl-fingerspelling-poses",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "NSL Fingerspelling Poses (NSL23-derived)",
+  "hf_id": "ampixa/nsl-fingerspelling-poses",
+  "url": "https://huggingface.co/datasets/ampixa/nsl-fingerspelling-poses",
+  "author": "ampixa",
+  "description": "NSL Fingerspelling Poses — NSL23-derived 2D whole-body pose sequences for the Nepali Sign Language manual alphabet, extracted from the NSL23 video corpus, plus the letter-endpoint banks and forced-alignment spans derived from them. This is a derivative of NSL23 (Sunuwar, Borah & Kharga, Sikkim Manipal Institute of Technology), released under CC BY 4.0. Please cite the original dataset as well as this one. Contents Path What poses/isolated/ (615 .npz)…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "video-classification"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 1046,
+  "likes": 0,
+  "created_at": "2026-09-10T16:02:12.000Z",
+  "last_modified": "2026-10-01T16:59:23.000Z",
+  "upstream_sha": "81413a608bde461948f8ac3c4c3d7d72423015bc",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/ampixa/nsl-fingerspelling-poses",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "81413a608bde461948f8ac3c4c3d7d72423015bc",
+    "upstream_last_modified": "2026-10-01T16:59:23.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 81413a6)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/ampixa/nsl-fingerspelling-poses",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ampixa"
+      ],
+      "source": "https://huggingface.co/datasets/ampixa/nsl-fingerspelling-poses",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "video-classification"
+      ],
+      "source": "https://huggingface.co/datasets/ampixa/nsl-fingerspelling-poses",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "Read these before using the data.\n\n- **The isolated clips are largely a beginner corpus.** NSL23's five fluent signers\n  (S3–S6, S14) recorded the alphabet as continuous single-shot run-throughs, not\n  per-letter clips. Isolated per-letter clips come mostly from beginners who learned the\n  handshapes from a chart immediately before recording.\n- **The forced-alignment spans in `sweep_5.json` have unreliable boundaries.** Span\n  *identity* passes a shuffle control (permuted letter order, tau chosen on consonants,\n  held-out vowels median z=3.2). Span *boundaries* lose to an even-split null when\n  checked against human-cut clips (1.2–3.9 s error vs 0.8–1.0 s). Endpoints survive this\n  because the stable-hold search finds the right moment inside a sloppy span;\n  **inter-letter transitions derived from these spans should not be trusted.**\n- **Every NSL23 take has a cropped low-resolution duplicate.** Near-duplicates must never\n  straddle a train/test split.\n- **Label hygiene.** NSL23 filenames contain inconsistencies (`D_SA` for `D_SHA`, `KSH`\n  and `K_SHA` for `KSHA`, `DHHA`); unambiguous cases are normalised and the rest\n  quarantined. Nomenclature follows the NSL23 documentation: `TA`=ट (retroflex),\n  `TAA`=त (dental), `T_SHA`/`M_SHA`/`D_SHA` = श/ष/स.\n- All gestures are right-handed. Signer coverage is uneven (S1/S2 appear in eight\n  condition folders each; S7–S13 in one).",
+      "source": "https://huggingface.co/datasets/ampixa/nsl-fingerspelling-poses/raw/81413a608bde461948f8ac3c4c3d7d72423015bc/README.md",
+      "via": "dataset card § Honest limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@article{sunuwar2024nsl23,\n  title   = {NSL23 dataset for alphabets of Nepali sign language},\n  author  = {Sunuwar, Jhuma and Borah, Samarjeet and Kharga, Aditi},\n  journal = {Data in Brief},\n  year    = {2024},\n  doi     = {10.1016/j.dib.2024.110158}\n}",
+      "source": "https://huggingface.co/datasets/ampixa/nsl-fingerspelling-poses/raw/81413a608bde461948f8ac3c4c3d7d72423015bc/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/ampixa/nsl-fingerspelling-poses/raw/81413a608bde461948f8ac3c4c3d7d72423015bc/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:00.421Z",
+      "upstream_sha": "81413a608bde461948f8ac3c4c3d7d72423015bc"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.1016/j.dib.2024.110158",
+      "title": "Draft genome sequence data of Nothopassalora personata, peanut foliar pathogen from Argentina",
+      "year": 2024,
+      "authors": [
+        "Joaquin H. Monguillot",
+        "Renee S. Arias",
+        "Valerie A. Orner",
+        "Alicia N. Massa",
+        "Victor S. Sobolev",
+        "Nelson Bernardi Lima",
+        "Juan Paredes",
+        "Claudio Oddino"
+      ],
+      "venue": "Data in Brief",
+      "url": "http://dx.doi.org/10.1016/j.dib.2024.110158",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/ampixa/nsl-fingerspelling-poses/raw/81413a608bde461948f8ac3c4c3d7d72423015bc/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.5281/zenodo.10478554",
+      "title": "Nepali Sign Language -Consonant and Vowel",
+      "year": 2023,
+      "authors": [
+        "JHUMA SUNUWAR",
+        "Samarjeet Borah",
+        "Kharga Aditi"
+      ],
+      "venue": "Zenodo",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.10478554",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/ampixa/nsl-fingerspelling-poses/raw/81413a608bde461948f8ac3c4c3d7d72423015bc/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

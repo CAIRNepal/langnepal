@@ -1,0 +1,130 @@
+{
+  "id": "hfm:MihaiPopa-1/OmniTranslate-1.0",
+  "type": "model",
+  "source": "huggingface",
+  "title": "OmniTranslate-1.0",
+  "hf_id": "MihaiPopa-1/OmniTranslate-1.0",
+  "url": "https://huggingface.co/MihaiPopa-1/OmniTranslate-1.0",
+  "author": "MihaiPopa-1",
+  "description": "",
+  "languages": [
+    "npi",
+    "mai",
+    "bho",
+    "thl",
+    "awa",
+    "new",
+    "dty",
+    "rjs",
+    "mag",
+    "sat",
+    "kru"
+  ],
+  "language_count": 498,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [
+    "Qwen/Qwen3-0.6B"
+  ],
+  "datasets_used": [
+    "MihaiPopa-1/OmniSurgical-1.0"
+  ],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 45,
+  "likes": 1,
+  "created_at": "2026-04-05T22:49:42.000Z",
+  "last_modified": "2026-06-13T05:13:45.000Z",
+  "upstream_sha": "49b8ad30aa41125fe923a22a0d5ba0135b10ffec",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/MihaiPopa-1/OmniTranslate-1.0",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:awa",
+      "model-tag:bho",
+      "model-tag:dty",
+      "model-tag:kru",
+      "model-tag:mag",
+      "model-tag:mai",
+      "model-tag:new",
+      "model-tag:npi",
+      "model-tag:rjs",
+      "model-tag:sat",
+      "model-tag:thl"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "49b8ad30aa41125fe923a22a0d5ba0135b10ffec",
+    "upstream_last_modified": "2026-06-13T05:13:45.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 49b8ad3)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/MihaiPopa-1/OmniTranslate-1.0",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "MihaiPopa-1"
+      ],
+      "source": "https://huggingface.co/MihaiPopa-1/OmniTranslate-1.0",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/MihaiPopa-1/OmniTranslate-1.0",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

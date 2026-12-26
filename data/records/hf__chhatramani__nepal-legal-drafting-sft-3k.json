@@ -1,0 +1,122 @@
+{
+  "id": "hf:chhatramani/nepal-legal-drafting-sft-3k",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepal-legal-drafting-sft-3k",
+  "hf_id": "chhatramani/nepal-legal-drafting-sft-3k",
+  "url": "https://huggingface.co/datasets/chhatramani/nepal-legal-drafting-sft-3k",
+  "author": "chhatramani",
+  "description": "🇳🇵 Nepal Legal Document Drafting SFT Dataset — NyayaLM Drafting (3,000 items) Bilingual (Nepali–English) supervised fine-tuning data for legal document drafting in the format used in Nepal, built for NyayaLM, a 200M small bilingual legal model built from scratch. Unlike the earlier NyayaLM SFT dataset (legal Q&A), this file teaches a different skill: given a short brief (parties, facts, amount, date, relief and governing law), produce a complete, structured Markdown draft —…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 88,
+  "likes": 0,
+  "created_at": "2026-12-09T02:48:08.000Z",
+  "last_modified": "2026-12-09T02:48:48.000Z",
+  "upstream_sha": "efaa52b7d7012e18f8af4947719853054d10ee66",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/nepal-legal-drafting-sft-3k",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-09T16:48:11.208Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "efaa52b7d7012e18f8af4947719853054d10ee66",
+    "upstream_last_modified": "2026-12-09T02:48:48.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-09T16:48:11.208Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha efaa52b)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48353458412"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-legal-drafting-sft-3k",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "CC-BY-4.0 for the dataset compilation. Statute text itself is public law text;\nthe compilation, templates and prompts are released under CC-BY-4.0 with\nattribution to the NyayaLM project.",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-legal-drafting-sft-3k/raw/efaa52b7d7012e18f8af4947719853054d10ee66/README.md",
+      "via": "dataset card § Licence"
+    },
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-legal-drafting-sft-3k",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-legal-drafting-sft-3k",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Template-generated (v1).** Coverage and format are systematic, but wording\n  is templated. Drafts teach *form and structure*, not free-form advocacy or\n  case-specific reasoning. Mix with hand-drafted, advocate-reviewed examples\n  before relying on the model for real filings. The prompts in\n  `PROMPTS_DRAFTING.md` are written so a second, human-reviewed generation pass\n  can replace/augment v1 without changing the schema.\n- **Fictional facts only.** Every name, address, amount, date, kitta number and\n  case fact is invented. Real filings must replace every `[________]` placeholder\n  and verify every fact. No real person, company, case number, phone or ID number\n  appears in this file.\n- **Not legal advice, not a filing.** A Nepal advocate must review every draft\n  before filing or sending, verify section numbers against the Nepal Law\n  Commission consolidated text, and confirm current fees, court fees, forms,\n  stamp duty, limitation periods and filing requirements at the relevant office.\n  Fees/deadlines are deliberately left as `[Confirm …]` placeholders unless the\n  brief supplies them. **2082 BS amendments are not reflected.**\n- **Section numbers are scenario-level citations**, checked against the format\n  sources below and the earlier benchmark's curated stems, not re-verified\n  section-by-section against the consolidated text for v1. Spot-check before\n  publication or citizen-facing use — especially writ, cheque-dishonour,\n  domestic-violence and tax items.\n- **No …",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-legal-drafting-sft-3k/raw/efaa52b7d7012e18f8af4947719853054d10ee66/README.md",
+      "via": "dataset card § Limitations — read before use"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/nepal-legal-drafting-sft-3k/raw/efaa52b7d7012e18f8af4947719853054d10ee66/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-09T16:48:41.217Z",
+      "upstream_sha": "efaa52b7d7012e18f8af4947719853054d10ee66"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "hf:abhiprd2000/Bhojpuri-Behavioral-Corpus-8K",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "PURVA Bhojpuri Sentiment Corpus",
+  "hf_id": "abhiprd2000/Bhojpuri-Behavioral-Corpus-8K",
+  "url": "https://huggingface.co/datasets/abhiprd2000/Bhojpuri-Behavioral-Corpus-8K",
+  "author": "abhiprd2000",
+  "description": "PURVA Bhojpuri Sentiment Corpus (v2) Sentiment labels for native Bhojpuri text, built by having five open-weight LLMs independently judge each sentence and aggregating their disagreement into a consensus label — rather than relying on a single model or a small set of human annotators. This release carries per-sentence labels, 5-judge votes, two consensus methods (majority vote and Dawid–Skene), content hashes for reproducible rehydration, and a 247-item human-labeled gold set…",
+  "languages": [
+    "bho"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": null,
+  "license": "cc-by-sa-4.0",
+  "gated": true,
+  "downloads": 55,
+  "likes": 0,
+  "created_at": "2026-03-04T05:43:02.000Z",
+  "last_modified": "2026-11-07T21:28:30.000Z",
+  "upstream_sha": "a3ee87196e8a55d421d34429f621e7e21a40901f",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/abhiprd2000/Bhojpuri-Behavioral-Corpus-8K",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:bhojpuri=>bho",
+      "tag:language:bho"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "a3ee87196e8a55d421d34429f621e7e21a40901f",
+    "upstream_last_modified": "2026-11-07T21:28:30.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha a3ee871)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/abhiprd2000/Bhojpuri-Behavioral-Corpus-8K",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This release (labels, votes, consensus annotations, split assignments,\nhashes, and the `bhojpuri_wikipedia` text) is **CC BY-SA 4.0**.\n\nThat covers the annotations on every row and the *text* of the 8,504\nBhojpuri Wikipedia rows. It does **not** relicense the other 81,703 rows'\noriginal text — those sites were collected under a pointer-only basis (see\n[SOURCES.md](https://github.com/shodhx/purva/blob/main/SOURCES.md)), so this\nrelease carries only `source_url` + `text_sha256` for them. Run\n`rehydrate.py` against the live site to recover that text yourself.",
+      "source": "https://huggingface.co/datasets/abhiprd2000/Bhojpuri-Behavioral-Corpus-8K/raw/a3ee87196e8a55d421d34429f621e7e21a40901f/README.md",
+      "via": "dataset card § Licence"
+    },
+    "curators": {
+      "value": [
+        "abhiprd2000"
+      ],
+      "source": "https://huggingface.co/datasets/abhiprd2000/Bhojpuri-Behavioral-Corpus-8K",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{prasad2026purva,\n  author = {Prasad, Abhimanyu},\n  title = {PURVA: Bhojpuri Sentiment Corpus},\n  year = {2026},\n  howpublished = {\\url{https://github.com/shodhx/purva}},\n}",
+      "source": "https://huggingface.co/datasets/abhiprd2000/Bhojpuri-Behavioral-Corpus-8K/raw/a3ee87196e8a55d421d34429f621e7e21a40901f/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/abhiprd2000/Bhojpuri-Behavioral-Corpus-8K/raw/a3ee87196e8a55d421d34429f621e7e21a40901f/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:58.249Z",
+      "upstream_sha": "a3ee87196e8a55d421d34429f621e7e21a40901f"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

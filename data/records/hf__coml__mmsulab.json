@@ -1,0 +1,283 @@
+{
+  "id": "hf:coml/mmsulab",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Segmented MMS ulab v2",
+  "hf_id": "coml/mmsulab",
+  "url": "https://huggingface.co/datasets/coml/mmsulab",
+  "author": "coml",
+  "description": "DiscoPhon - Segmented MMS ulab v2 This dataset is a segmented version of espnet/mms_ulab_v2 using pyannote/segmentation-3.0. License and Acknowledgement Following espnet/mms_ulab_v2, this dataset is released under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 license. If you use this dataset, please cite the DiscoPhon paper @inproceedings{poli2026discophon, title = {{DiscoPhon: Benchmarking the Unsupervised Discovery of Phoneme Inventories…",
+  "languages": [
+    "awa",
+    "bap",
+    "bee",
+    "bho",
+    "cdm",
+    "dhi",
+    "dhw",
+    "dry",
+    "dty",
+    "gvr",
+    "jul",
+    "kif",
+    "kle",
+    "klr",
+    "kra",
+    "kru",
+    "lep",
+    "lif",
+    "mag",
+    "mai",
+    "mgp",
+    "mjz",
+    "new",
+    "npi",
+    "rab",
+    "rji",
+    "rjs",
+    "sat",
+    "scp",
+    "suz",
+    "taj",
+    "tdh",
+    "thl",
+    "ths",
+    "wme",
+    "xsr",
+    "ybh"
+  ],
+  "language_count": 4023,
+  "scope": "multilingual",
+  "tasks": [
+    "audio-to-audio",
+    "audio-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "cc-by-nc-sa-4.0",
+  "gated": false,
+  "downloads": 708,
+  "likes": 2,
+  "created_at": "2026-03-28T20:04:38.000Z",
+  "last_modified": "2026-10-09T12:18:33.000Z",
+  "upstream_sha": "7f70059e0ddb213cf0cafd00e2812b97c28d4d29",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/coml/mmsulab",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bap",
+      "tag:language:bee",
+      "tag:language:bho",
+      "tag:language:cdm",
+      "tag:language:dhi",
+      "tag:language:dhw",
+      "tag:language:dry",
+      "tag:language:dty",
+      "tag:language:ggg",
+      "tag:language:gvr",
+      "tag:language:jul",
+      "tag:language:kgj",
+      "tag:language:kif",
+      "tag:language:kip",
+      "tag:language:kjl",
+      "tag:language:kle",
+      "tag:language:klr",
+      "tag:language:kra",
+      "tag:language:kru",
+      "tag:language:lep",
+      "tag:language:lif",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:mgp",
+      "tag:language:mjz",
+      "tag:language:mrd",
+      "tag:language:new",
+      "tag:language:npi",
+      "tag:language:rab",
+      "tag:language:rji",
+      "tag:language:rjs",
+      "tag:language:sat",
+      "tag:language:scp",
+      "tag:language:suz",
+      "tag:language:taj",
+      "tag:language:tdg",
+      "tag:language:tdh",
+      "tag:language:the",
+      "tag:language:thl",
+      "tag:language:thq",
+      "tag:language:thr",
+      "tag:language:ths",
+      "tag:language:tkt",
+      "tag:language:wme",
+      "tag:language:xsr",
+      "tag:language:ybh"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "7f70059e0ddb213cf0cafd00e2812b97c28d4d29",
+    "upstream_last_modified": "2026-10-09T12:18:33.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 7f70059)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-sa-4.0",
+      "source": "https://huggingface.co/datasets/coml/mmsulab",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Following `espnet/mms_ulab_v2`, this dataset is released under the\n[Creative Commons Attribution-NonCommercial-ShareAlike 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)\nlicense.\n\nIf you use this dataset, please cite the DiscoPhon paper\n\n```bibtex\n@inproceedings{poli2026discophon,\n  title     = {{DiscoPhon: Benchmarking the Unsupervised Discovery of Phoneme Inventories With Discrete Speech Units}},\n  author    = {Maxime Poli and Manel Khentout and Angelo {Ortiz Tandazo} and Ewan Dunbar and Emmanuel Chemla and Emmanuel Dupoux},\n  year      = {2026},\n  booktitle = {{Interspeech 2026}},\n  pages     = {6664--6669},\n  doi       = {10.21437/Interspeech.2026-2791},\n  issn      = {2958-1796},\n}\n```\n\nalong with [XEUS](https://aclanthology.org/2024.emnlp-main.570) and [MMS](https://jmlr.org/papers/v25/23-1318.html).\nPlease also reference [The Global Recordings Network](https://globalrecordings.net/en/copyright).",
+      "source": "https://huggingface.co/datasets/coml/mmsulab/raw/7f70059e0ddb213cf0cafd00e2812b97c28d4d29/README.md",
+      "via": "dataset card § License and Acknowledgement"
+    },
+    "curators": {
+      "value": [
+        "coml"
+      ],
+      "source": "https://huggingface.co/datasets/coml/mmsulab",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "espnet/mms_ulab_v2"
+      ],
+      "source": "https://huggingface.co/datasets/coml/mmsulab/raw/7f70059e0ddb213cf0cafd00e2812b97c28d4d29/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "audio-to-audio",
+        "audio-classification"
+      ],
+      "source": "https://huggingface.co/datasets/coml/mmsulab",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{poli2026discophon,\n  title     = {{DiscoPhon: Benchmarking the Unsupervised Discovery of Phoneme Inventories With Discrete Speech Units}},\n  author    = {Maxime Poli and Manel Khentout and Angelo {Ortiz Tandazo} and Ewan Dunbar and Emmanuel Chemla and Emmanuel Dupoux},\n  year      = {2026},\n  booktitle = {{Interspeech 2026}},\n  pages     = {6664--6669},\n  doi       = {10.21437/Interspeech.2026-2791},\n  issn      = {2958-1796},\n}",
+      "source": "https://huggingface.co/datasets/coml/mmsulab/raw/7f70059e0ddb213cf0cafd00e2812b97c28d4d29/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/coml/mmsulab/raw/7f70059e0ddb213cf0cafd00e2812b97c28d4d29/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:57.059Z",
+      "upstream_sha": "7f70059e0ddb213cf0cafd00e2812b97c28d4d29"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "acl:2024.emnlp-main.570",
+      "title": "acl:2024.emnlp-main.570",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/2024.emnlp-main.570",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/coml/mmsulab/raw/7f70059e0ddb213cf0cafd00e2812b97c28d4d29/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.21437/interspeech.2026-2791",
+      "title": "DiscoPhon: Benchmarking the Unsupervised Discovery of Phoneme Inventories With Discrete Speech Units",
+      "year": 2026,
+      "authors": [
+        "Maxime Poli",
+        "Manel Khentout",
+        "Angelo Ortiz Tandazo",
+        "Ewan Dunbar",
+        "Emmanuel Chemla",
+        "Emmanuel Dupoux"
+      ],
+      "venue": "Interspeech 2026",
+      "url": "http://dx.doi.org/10.21437/interspeech.2026-2791",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/coml/mmsulab/raw/7f70059e0ddb213cf0cafd00e2812b97c28d4d29/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "id": "hf:neppord/wikipedia",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "wikipedia",
+  "hf_id": "neppord/wikipedia",
+  "url": "https://huggingface.co/datasets/neppord/wikipedia",
+  "author": "neppord",
+  "description": "Dataset Card for Wikimedia Wikipedia Sidecar Subset (20231101.en-Qwen4-35B-A3B): Full-length Qwen/Qwen4-35B-A3B last hidden states (post-norm, centered fixed-scale int8 with step = std / 6 stored in ZSTD-1 Parquet) aligned 1:1 with 20231101.en raw text articles from row 0. Columns: id (string), input_ids (list<int32>, raw text BPE tokens via Qwen4 tiktoken.model), h_q (large_binary, little-endian int8[L, 2048], clipped to [-127, 127]). Global mu and step (float32[2048]) are…",
+  "languages": [
+    "awa",
+    "dty",
+    "mai",
+    "npi",
+    "new",
+    "sat"
+  ],
+  "language_count": 322,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "fill-mask"
+  ],
+  "task_ids": [
+    "language-modeling",
+    "masked-language-modeling"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 61614907,
+      "bytes": 141564977020
+    },
+    "per_language": {
+      "awa": {
+        "rows": 3679,
+        "bytes": 3703396,
+        "configs": [
+          "20231101.awa"
+        ]
+      },
+      "dty": {
+        "rows": 3632,
+        "bytes": 7030648,
+        "configs": [
+          "20231101.dty"
+        ]
+      },
+      "mai": {
+        "rows": 14714,
+        "bytes": 21562856,
+        "configs": [
+          "20231101.mai"
+        ]
+      },
+      "npi": {
+        "rows": 32885,
+        "bytes": 109032486,
+        "configs": [
+          "20231101.ne"
+        ]
+      },
+      "new": {
+        "rows": 73003,
+        "bytes": 159095610,
+        "configs": [
+          "20231101.new"
+        ]
+      },
+      "sat": {
+        "rows": 9767,
+        "bytes": 45247783,
+        "configs": [
+          "20231101.sat"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10M<n<100M",
+  "license": "cc-by-sa-3.0",
+  "gated": false,
+  "downloads": 12403,
+  "likes": 1,
+  "created_at": "2026-12-06T21:48:27.000Z",
+  "last_modified": "2026-12-18T14:25:27.000Z",
+  "upstream_sha": "dc45ea415b6d9ee8587597d95ff5a7cee23ae6e5",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/neppord/wikipedia",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:dty",
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:new",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-12-07T13:30:34.309Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "dc45ea415b6d9ee8587597d95ff5a7cee23ae6e5",
+    "upstream_last_modified": "2026-12-18T14:25:27.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-07T13:30:34.309Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha dc7e53b)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47831154684"
+      },
+      {
+        "at": "2026-12-08T14:29:43.157Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha dc7e53b → 0a3b5bf",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48081896085"
+      },
+      {
+        "at": "2026-12-09T16:48:11.208Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 0a3b5bf → e274874",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48353458412"
+      },
+      {
+        "at": "2026-12-10T18:15:43.939Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha e274874 → a7fe646",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48613873335"
+      },
+      {
+        "at": "2026-12-11T19:38:03.761Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha a7fe646 → fefd4b1",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48860087093"
+      },
+      {
+        "at": "2026-12-13T17:47:49.433Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha fefd4b1 → f398170",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49142602529"
+      },
+      {
+        "at": "2026-12-14T19:19:59.718Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha f398170 → 8137b3a",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49371011821"
+      },
+      {
+        "at": "2026-12-15T23:10:07.609Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 8137b3a → 6830fb0",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49670749021"
+      },
+      {
+        "at": "2026-12-16T14:26:22.782Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 6830fb0 → b30d55b",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49819322498"
+      },
+      {
+        "at": "2026-12-17T09:53:46.690Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha b30d55b → e34e938",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50025189087"
+      },
+      {
+        "at": "2026-12-18T09:39:42.074Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha e34e938 → 03c0553",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50268160170"
+      },
+      {
+        "at": "2026-12-19T09:16:01.014Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 03c0553 → dc45ea4",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50469582805"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-3.0",
+      "source": "https://huggingface.co/datasets/neppord/wikipedia",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Copyright licensing information: https://dumps.wikimedia.org/legal.html\n\nAll original textual content is licensed under the [GNU Free Documentation License](https://www.gnu.org/licenses/fdl-1.3.html) (GFDL)\nand the [Creative Commons Attribution-Share-Alike 3.0 License](https://creativecommons.org/licenses/by-sa/3.0/).\nSome text may be available only under the Creative Commons license; see their [Terms of Use](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use) for details.\nText written by some authors may be released under additional licenses or into the public domain.",
+      "source": "https://huggingface.co/datasets/neppord/wikipedia/raw/dc45ea415b6d9ee8587597d95ff5a7cee23ae6e5/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "neppord"
+      ],
+      "source": "https://huggingface.co/datasets/neppord/wikipedia",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "The dataset is built from the Wikipedia dumps: https://dumps.wikimedia.org\n\nYou can find the full list of languages and dates here: https://dumps.wikimedia.org/backup-index.html\n\nThe articles have been parsed using the [`mwparserfromhell`](https://mwparserfromhell.readthedocs.io) tool.\n\nWhen uploading the data files for the 20231101 dump, we noticed that the Wikimedia Dumps website does not contain this date dump\nfor the \"bbc\", \"dga\", nor \"zgh\" Wikipedias. We have reported the issue to the Wikimedia Phabricator: https://phabricator.wikimedia.org/T351761",
+      "source": "https://huggingface.co/datasets/neppord/wikipedia/raw/dc45ea415b6d9ee8587597d95ff5a7cee23ae6e5/README.md",
+      "via": "dataset card § Initial Data Collection and Normalization"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "The dataset is generally used for Language Modeling.",
+      "source": "https://huggingface.co/datasets/neppord/wikipedia/raw/dc45ea415b6d9ee8587597d95ff5a7cee23ae6e5/README.md",
+      "via": "dataset card § Supported Tasks and Leaderboards"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "fill-mask"
+      ],
+      "source": "https://huggingface.co/datasets/neppord/wikipedia",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@ONLINE{wikidump,\n    author = \"Wikimedia Foundation\",\n    title  = \"Wikimedia Downloads\",\n    url    = \"https://dumps.wikimedia.org\"\n}",
+      "source": "https://huggingface.co/datasets/neppord/wikipedia/raw/dc45ea415b6d9ee8587597d95ff5a7cee23ae6e5/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/neppord/wikipedia/raw/dc45ea415b6d9ee8587597d95ff5a7cee23ae6e5/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-19T09:16:33.790Z",
+      "upstream_sha": "dc45ea415b6d9ee8587597d95ff5a7cee23ae6e5"
+    },
+    "landing_page": null,
+    "score": 4,
+    "missing": [
+      "curators"
+    ]
+  }
+}

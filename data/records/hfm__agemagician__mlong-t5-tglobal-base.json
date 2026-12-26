@@ -1,0 +1,217 @@
+{
+  "id": "hfm:agemagician/mlong-t5-tglobal-base",
+  "type": "model",
+  "source": "huggingface",
+  "title": "mlong-t5-tglobal-base",
+  "hf_id": "agemagician/mlong-t5-tglobal-base",
+  "url": "https://huggingface.co/agemagician/mlong-t5-tglobal-base",
+  "author": "agemagician",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 102,
+  "scope": "multilingual",
+  "tasks": [],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [],
+  "datasets_used": [
+    "mc4"
+  ],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 395,
+  "likes": 10,
+  "created_at": "2023-05-19T20:49:19.000Z",
+  "last_modified": "2023-05-21T18:51:42.000Z",
+  "upstream_sha": "cf9fb7716d343031520083227cad79224d19882e",
+  "arxiv": [
+    "2305.11129",
+    "1912.08777",
+    "2112.07916"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/agemagician/mlong-t5-tglobal-base",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "cf9fb7716d343031520083227cad79224d19882e",
+    "upstream_last_modified": "2023-05-21T18:51:42.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha cf9fb77)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/agemagician/mlong-t5-tglobal-base",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "agemagician"
+      ],
+      "source": "https://huggingface.co/agemagician/mlong-t5-tglobal-base",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:1912.08777",
+      "title": "PEGASUS: Pre-training with Extracted Gap-sentences for Abstractive Summarization",
+      "year": 2019,
+      "authors": [
+        "Jingqing Zhang",
+        "Yao Zhao",
+        "Mohammad Saleh",
+        "Peter J. Liu"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1912.08777",
+      "pdf": "https://arxiv.org/pdf/1912.08777",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.995Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/agemagician/mlong-t5-tglobal-base"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2112.07916",
+      "title": "LongT5: Efficient Text-To-Text Transformer for Long Sequences",
+      "year": 2021,
+      "authors": [
+        "Mandy Guo",
+        "Joshua Ainslie",
+        "David Uthus",
+        "Santiago Ontanon",
+        "Jianmo Ni",
+        "Yun-Hsuan Sung",
+        "Yinfei Yang"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2112.07916",
+      "pdf": "https://arxiv.org/pdf/2112.07916",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.995Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/agemagician/mlong-t5-tglobal-base"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2305.11129",
+      "title": "mLongT5: A Multilingual and Efficient Text-To-Text Transformer for Longer Sequences",
+      "year": 2023,
+      "authors": [
+        "David Uthus",
+        "Santiago Ontañón",
+        "Joshua Ainslie",
+        "Mandy Guo"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2305.11129",
+      "pdf": "https://arxiv.org/pdf/2305.11129",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.995Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/agemagician/mlong-t5-tglobal-base"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": "hf:Jayakrishnareddy/Bhasha-Abhijnaanam",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Bhasha-Abhijnaanam",
+  "hf_id": "Jayakrishnareddy/Bhasha-Abhijnaanam",
+  "url": "https://huggingface.co/datasets/Jayakrishnareddy/Bhasha-Abhijnaanam",
+  "author": "Jayakrishnareddy",
+  "description": "Dataset Card for Aksharantar Dataset Summary Bhasha-Abhijnaanam is a language identification test set for native-script as well as Romanized text which spans 22 Indic languages. Supported Tasks and Leaderboards [More Information Needed] Languages Assamese (asm) Hindi (hin) Maithili (mai) Nepali (nep) Sanskrit (san) Tamil (tam) Bengali (ben) Kannada (kan) Malayalam (mal) Oriya (ori) Santali (sat) Telugu (tel)…",
+  "languages": [
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 22,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "cc0-1.0",
+  "gated": false,
+  "downloads": 24,
+  "likes": 0,
+  "created_at": "2026-09-06T11:35:19.000Z",
+  "last_modified": "2026-09-06T11:35:20.000Z",
+  "upstream_sha": "4976cf59227bad788b11a0f5b23b67750ab0fb03",
+  "arxiv": [
+    "2305.15814"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Jayakrishnareddy/Bhasha-Abhijnaanam",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:nep",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "4976cf59227bad788b11a0f5b23b67750ab0fb03",
+    "upstream_last_modified": "2026-09-06T11:35:20.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 4976cf5)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc0-1.0",
+      "source": "https://huggingface.co/datasets/Jayakrishnareddy/Bhasha-Abhijnaanam",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This data is released under the following licensing scheme:\n\n- Manually collected data: Released under CC0 license. \n\n**CC0 License Statement**\n\n  \n\n- We do not own any of the text from which this data has been extracted.\n- We license the actual packaging of manually collected data under the [Creative Commons CC0 license (“no rights reserved”)](http://creativecommons.org/publicdomain/zero/1.0).\n- To the extent possible under law,  AI4Bharat has waived all copyright and related or neighboring rights to Aksharantar manually collected data and existing sources.\n- This work is published from: India.",
+      "source": "https://huggingface.co/datasets/Jayakrishnareddy/Bhasha-Abhijnaanam/raw/4976cf59227bad788b11a0f5b23b67750ab0fb03/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "Jayakrishnareddy"
+      ],
+      "source": "https://huggingface.co/datasets/Jayakrishnareddy/Bhasha-Abhijnaanam",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "Information in the paper. [Bhasha-Abhijnaanam: Native-script and romanized Language Identification for 22 Indic languages](https://arxiv.org/abs/2305.15814)",
+      "source": "https://huggingface.co/datasets/Jayakrishnareddy/Bhasha-Abhijnaanam/raw/4976cf59227bad788b11a0f5b23b67750ab0fb03/README.md",
+      "via": "dataset card § Initial Data Collection and Normalization"
+    },
+    "source_producers": null,
+    "annotation": {
+      "value": "Information in the paper. [Bhasha-Abhijnaanam: Native-script and romanized Language Identification for 22 Indic languages](https://arxiv.org/abs/2305.15814)",
+      "source": "https://huggingface.co/datasets/Jayakrishnareddy/Bhasha-Abhijnaanam/raw/4976cf59227bad788b11a0f5b23b67750ab0fb03/README.md",
+      "via": "dataset card § Annotations"
+    },
+    "annotations_creators": null,
+    "language_creators": {
+      "value": [
+        "crowdsourced",
+        "expert-generated",
+        "machine-generated",
+        "found",
+        "other"
+      ],
+      "source": "https://huggingface.co/datasets/Jayakrishnareddy/Bhasha-Abhijnaanam/raw/4976cf59227bad788b11a0f5b23b67750ab0fb03/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/Jayakrishnareddy/Bhasha-Abhijnaanam/raw/4976cf59227bad788b11a0f5b23b67750ab0fb03/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/Jayakrishnareddy/Bhasha-Abhijnaanam",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{madhani2023bhashaabhijnaanam,\n      title={Bhasha-Abhijnaanam: Native-script and romanized Language Identification for 22 Indic languages}, \n      author={Yash Madhani and Mitesh M. Khapra and Anoop Kunchukuttan},\n      year={2023},\n      eprint={2305.15814},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL}\n}",
+      "source": "https://huggingface.co/datasets/Jayakrishnareddy/Bhasha-Abhijnaanam/raw/4976cf59227bad788b11a0f5b23b67750ab0fb03/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Jayakrishnareddy/Bhasha-Abhijnaanam/raw/4976cf59227bad788b11a0f5b23b67750ab0fb03/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:42.731Z",
+      "upstream_sha": "4976cf59227bad788b11a0f5b23b67750ab0fb03"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2305.15814",
+      "title": "Bhasha-Abhijnaanam: Native-script and romanized Language Identification for 22 Indic languages",
+      "year": 2023,
+      "authors": [
+        "Yash Madhani",
+        "Mitesh M. Khapra",
+        "Anoop Kunchukuttan"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2305.15814",
+      "pdf": "https://arxiv.org/pdf/2305.15814",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/Jayakrishnareddy/Bhasha-Abhijnaanam",
+          "https://huggingface.co/datasets/Jayakrishnareddy/Bhasha-Abhijnaanam/raw/4976cf59227bad788b11a0f5b23b67750ab0fb03/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

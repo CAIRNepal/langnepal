@@ -1,0 +1,148 @@
+{
+  "id": "hf:chhatramani/general-nepali-language-benchmark",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "General Nepali Language Benchmark (GNLB)",
+  "hf_id": "chhatramani/general-nepali-language-benchmark",
+  "url": "https://huggingface.co/datasets/chhatramani/general-nepali-language-benchmark",
+  "author": "chhatramani",
+  "description": "General Nepali Language Benchmark (GNLB) Author: Chhatramani Yadav Version: 1.1.0 Language: Nepali (नेपाली, ne, Devanagari script) Size: 2,600 examples · 20 tasks · dev 520 / test 2,080 Changelog — v1.1.0 (December 2026): Expanded from 10 to 20 tasks. The original 1,600 examples (tasks 1–10) are unchanged; 1,000 new examples were added across 10 new tasks (tasks 11–20, 100 each), including generation tasks (NER, summarization, translation, instruction following). An Alpaca/SFT…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "multiple-choice",
+    "question-answering",
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 163,
+  "likes": 0,
+  "created_at": "2026-12-08T16:26:21.000Z",
+  "last_modified": "2026-12-08T17:30:15.000Z",
+  "upstream_sha": "4f524eee511a38e438471aaad5fd05a541cf3b0c",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/general-nepali-language-benchmark",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-09T16:48:11.208Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "4f524eee511a38e438471aaad5fd05a541cf3b0c",
+    "upstream_last_modified": "2026-12-08T17:30:15.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-09T16:48:11.208Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 4f524ee)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48353458412"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/chhatramani/general-nepali-language-benchmark",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Dataset: **CC BY-SA 4.0**.",
+      "source": "https://huggingface.co/datasets/chhatramani/general-nepali-language-benchmark/raw/4f524eee511a38e438471aaad5fd05a541cf3b0c/README.md",
+      "via": "dataset card § Licence"
+    },
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/general-nepali-language-benchmark",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "Design follows established benchmark practice adapted for Nepali: a multi-task suite under one schema with an equal-weight headline score (GLUE/SuperGLUE, MMLU); 4-option MCQ with balanced answer positions and neighbourhood distractors (MMLU, ARC, CommonsenseQA, Belebele); worked explanations and numerical accuracy with Devanagari-digit normalisation (GSM8K/MGSM); dev set doubling as the few-shot exemplar pool (MMLU); reject-don't-pad quality control informed by MMLU error audits and MMLU-Pro; native authoring rather than translation (lessons from XNLI/MGSM and IndicXTREME's human-supervision requirement). Construction proceeded in per-task batches with automated validation after each batch; all mathematical answers and verifiable logical answers were recomputed programmatically before acceptance; exact and near-duplicate items were removed and replaced. Full details: literature review and methodology documents in the project repository (`docs/01_literature_review_and_plan.md`, `docs/02_methodology_and_schema.md`), pilot findings (`docs/03_pilot_findings.md`), and QA report (`docs/05_qa_report.md`).",
+      "source": "https://huggingface.co/datasets/chhatramani/general-nepali-language-benchmark/raw/4f524eee511a38e438471aaad5fd05a541cf3b0c/README.md",
+      "via": "dataset card § Methodology (summary)"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "machine-generated"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/general-nepali-language-benchmark/raw/4f524eee511a38e438471aaad5fd05a541cf3b0c/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "machine-generated"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/general-nepali-language-benchmark/raw/4f524eee511a38e438471aaad5fd05a541cf3b0c/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": null,
+    "uses": {
+      "value": "- Comparative evaluation of multilingual and Nepali LLMs on Nepali understanding, knowledge, and reasoning.\n- Per-task and per-difficulty error analysis for Nepali NLP research.\n- Few-shot exemplar source (dev split) for Nepali prompting research.\n\n**Out of scope:** training data (the benchmark is for evaluation; the canary string above marks it for contamination filtering), high-stakes decisions about individuals, and use as a measure of Nepali speakers (it tests models, not people).",
+      "source": "https://huggingface.co/datasets/chhatramani/general-nepali-language-benchmark/raw/4f524eee511a38e438471aaad5fd05a541cf3b0c/README.md",
+      "via": "dataset card § Intended uses"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "multiple-choice",
+        "question-answering",
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/general-nepali-language-benchmark",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Human validation pending.** All items were produced and reviewed with AI assistance and automated checks only. Native Nepali speakers and subject experts have **not** yet reviewed the dataset; factual or linguistic errors may remain. This is the dataset's most important limitation and a required step before public release.\n- **Citations not yet attached.** Factual items use well-established facts selected for high confidence, but `source_*` fields are null: no source was individually verified during construction, and no citation has been fabricated to fill the gap.\n- **Template similarity.** Grammar and vocabulary item families share question stems by design; they test distinct content but have lower surface diversity.\n- **Difficulty labels are author-assigned** (reasoning steps + distractor closeness), not calibrated on human or model response data.\n- **NLI label gloss.** The entailment label \"निष्कर्ष\" is an imperfect gloss, defined operationally in each question stem.\n- **Generation reference answers.** For NER, summarization, translation, and instruction following, the reference answer is one valid rendering; `acceptable_answers` lists known alternatives but cannot exhaust every valid output, so automatic scores for these tasks are lower bounds on true quality.",
+      "source": "https://huggingface.co/datasets/chhatramani/general-nepali-language-benchmark/raw/4f524eee511a38e438471aaad5fd05a541cf3b0c/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{yadav2026gnlb,\n  author       = {Chhatramani Yadav},\n  title        = {General Nepali Language Benchmark (GNLB)},\n  year         = {2026},\n  version      = {1.1.0},\n  howpublished = {Hugging Face Datasets}\n}",
+      "source": "https://huggingface.co/datasets/chhatramani/general-nepali-language-benchmark/raw/4f524eee511a38e438471aaad5fd05a541cf3b0c/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/general-nepali-language-benchmark/raw/4f524eee511a38e438471aaad5fd05a541cf3b0c/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-09T16:48:39.592Z",
+      "upstream_sha": "4f524eee511a38e438471aaad5fd05a541cf3b0c"
+    },
+    "landing_page": null,
+    "score": 4,
+    "missing": [
+      "curators"
+    ]
+  }
+}

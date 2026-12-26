@@ -1,0 +1,220 @@
+{
+  "id": "hf:ahmedheakl/docatlas_instruct",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "DocAtlas Instruct",
+  "hf_id": "ahmedheakl/docatlas_instruct",
+  "url": "https://huggingface.co/datasets/ahmedheakl/docatlas_instruct",
+  "author": "ahmedheakl",
+  "description": "DocAtlas: Multilingual Document Understanding Across 80+ Languages DocAtlas is a large-scale, high-fidelity multilingual OCR dataset covering 82 languages and 10 writing systems, built through model-free differential rendering. It provides precise structural annotations in a unified DocTag format encoding layout, text, and component types — without relying on any learned models for core annotation. This dataset powers the training of DocAtlas-DeepSeek, which…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 89,
+  "scope": "multilingual",
+  "tasks": [
+    "image-to-text",
+    "document-question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "image",
+    "text"
+  ],
+  "media": "image",
+  "volume": {
+    "total": {
+      "rows": 180913,
+      "bytes": 72335490539
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100K<n<1M",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 2602,
+  "likes": 4,
+  "created_at": "2026-05-19T07:50:27.000Z",
+  "last_modified": "2026-10-02T06:49:34.000Z",
+  "upstream_sha": "bff2e5bddb3c5f9625029d45e41b2ad75268ea22",
+  "arxiv": [
+    "2605.12623",
+    "2503.11576"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/ahmedheakl/docatlas_instruct",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "bff2e5bddb3c5f9625029d45e41b2ad75268ea22",
+    "upstream_last_modified": "2026-10-02T06:49:34.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha bff2e5b)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/ahmedheakl/docatlas_instruct",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This dataset is released under the [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/) license. All source documents were collected from publicly accessible web content and academic repositories under permissive licenses, with automated PII detection applied to remove sensitive content.",
+      "source": "https://huggingface.co/datasets/ahmedheakl/docatlas_instruct/raw/bff2e5bddb3c5f9625029d45e41b2ad75268ea22/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "ahmedheakl"
+      ],
+      "source": "https://huggingface.co/datasets/ahmedheakl/docatlas_instruct",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "image-to-text",
+        "document-question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/ahmedheakl/docatlas_instruct",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{heakl2026docatlas,\n  title={DocAtlas: Multilingual Document Understanding Across 80+ Languages},\n  author={Heakl, Ahmed and Mohamed, Youssef and Sohail, Abdullah and Elbadry, Rania and Nassar, Ahmed and Staar, Peter WJ and Khan, Fahad Shahbaz and Razzak, Imran and Khan, Salman},\n  journal={arXiv preprint arXiv:2605.12623},\n  year={2026}\n}",
+      "source": "https://huggingface.co/datasets/ahmedheakl/docatlas_instruct/raw/bff2e5bddb3c5f9625029d45e41b2ad75268ea22/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/ahmedheakl/docatlas_instruct/raw/bff2e5bddb3c5f9625029d45e41b2ad75268ea22/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:44.829Z",
+      "upstream_sha": "bff2e5bddb3c5f9625029d45e41b2ad75268ea22"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2503.11576",
+      "title": "SmolDocling: An ultra-compact vision-language model for end-to-end multi-modal document conversion",
+      "year": 2025,
+      "authors": [
+        "Ahmed Nassar",
+        "Andres Marafioti",
+        "Matteo Omenetti",
+        "Maksym Lysak",
+        "Nikolaos Livathinos",
+        "Christoph Auer",
+        "Lucas Morin",
+        "Rafael Teixeira de Lima"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2503.11576",
+      "pdf": "https://arxiv.org/pdf/2503.11576",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/ahmedheakl/docatlas_instruct",
+          "https://huggingface.co/datasets/ahmedheakl/docatlas_instruct/raw/bff2e5bddb3c5f9625029d45e41b2ad75268ea22/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2605.12623",
+      "title": "DocAtlas: Multilingual Document Understanding Across 80+ Languages",
+      "year": 2026,
+      "authors": [
+        "Ahmed Heakl",
+        "Youssef Mohamed",
+        "Abdullah Sohail",
+        "Rania Elbadry",
+        "Ahmed Nassar",
+        "Peter W. J. Staar",
+        "Fahad Shahbaz Khan",
+        "Imran Razzak"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2605.12623",
+      "pdf": "https://arxiv.org/pdf/2605.12623",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/ahmedheakl/docatlas_instruct",
+          "https://huggingface.co/datasets/ahmedheakl/docatlas_instruct/raw/bff2e5bddb3c5f9625029d45e41b2ad75268ea22/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

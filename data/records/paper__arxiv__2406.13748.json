@@ -1,0 +1,68 @@
+{
+  "id": "paper:arxiv:2406.13748",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Learn and Unlearn: Addressing Misinformation in Multilingual LLMs",
+  "url": "https://arxiv.org/abs/2406.13748",
+  "author": "Taiming Lu, Philipp Koehn",
+  "description": "This paper investigates the propagation of harmful information in multilingual large language models (LLMs) and evaluates the efficacy of various unlearning methods. We demonstrate that fake information, regardless of the language it is in, once introduced into these models through training data, can spread across different languages, compromising the integrity and reliability of the generated content. Our findings reveal that standard unlearning techniques, which typically focus on English data, are insufficient in mitigating the spread of harmful content in multilingual contexts and could inadvertently reinforce harmful content across languages. We show that only by addressing harmful responses in both English and the original language of the harmful data can we effectively eliminate generations for all languages. This underscores the critical need for comprehensive unlearning strategi",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "zero-shot-classification",
+    "question-answering",
+    "translation"
+  ],
+  "year": 2024,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2406.13748",
+    "arxiv": "2406.13748",
+    "title": "Learn and Unlearn: Addressing Misinformation in Multilingual LLMs",
+    "abstract": "This paper investigates the propagation of harmful information in multilingual large language models (LLMs) and evaluates the efficacy of various unlearning methods. We demonstrate that fake information, regardless of the language it is in, once introduced into these models through training data, can spread across different languages, compromising the integrity and reliability of the generated content. Our findings reveal that standard unlearning techniques, which typically focus on English data, are insufficient in mitigating the spread of harmful content in multilingual contexts and could inadvertently reinforce harmful content across languages. We show that only by addressing harmful responses in both English and the original language of the harmful data can we effectively eliminate generations for all languages. This underscores the critical need for comprehensive unlearning strategies that consider the multilingual nature of modern LLMs to enhance their safety and reliability across diverse linguistic landscapes.",
+    "authors": [
+      "Taiming Lu",
+      "Philipp Koehn"
+    ],
+    "published": "2024-06-19T18:01:08Z",
+    "year": 2024,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "url": "https://arxiv.org/abs/2406.13748",
+    "pdf": "https://arxiv.org/pdf/2406.13748",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2406.16783,2412.13860,2601.18536,2308.11596,1911.02116,1911.00359,2608.16344,2410.17973,2602.08600,2610.40516,2611.34785,2406.13748,2407.13435,2209.07562,2406.15481,2103.01913,1512.03385,1905.00641,2403.01926,2410.00037,2212.04356,2309.01859,2004.09813,1907.05791,2512.13884,2502.12852,2501.06117,1911.04944,2010.11125,2507.11832&max_results=30",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:21:09.038Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:TaiMingLu/Multilingual-Benchmark",
+      "f": "hf__TaiMingLu__Multilingual-Benchmark",
+      "title": "Multilingual-Benchmark",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2406.16783,2412.13860,2601.18536,2308.11596,1911.02116,1911.00359,2608.16344,2410.17973,2602.08600,2610.40516,2611.34785,2406.13748,2407.13435,2209.07562,2406.15481,2103.01913,1512.03385,1905.00641,2403.01926,2410.00037,2212.04356,2309.01859,2004.09813,1907.05791,2512.13884,2502.12852,2501.06117,1911.04944,2010.11125,2507.11832&max_results=30",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2406.16783,2412.13860,2601.18536,2308.11596,1911.02116,1911.00359,2608.16344,2410.17973,2602.08600,2610.40516,2611.34785,2406.13748,2407.13435,2209.07562,2406.15481,2103.01913,1512.03385,1905.00641,2403.01926,2410.00037,2212.04356,2309.01859,2004.09813,1907.05791,2512.13884,2502.12852,2501.06117,1911.04944,2010.11125,2507.11832&max_results=30",
+    "fetched_at": "2026-11-27T06:21:09.038Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:09.038Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2406.16783,2412.13860,2601.18536,2308.11596,1911.02116,1911.00359,2608.16344,2410.17973,2602.08600,2610.40516,2611.34785,2406.13748,2407.13435,2209.07562,2406.15481,2103.01913,1512.03385,1905.00641,2403.01926,2410.00037,2212.04356,2309.01859,2004.09813,1907.05791,2512.13884,2502.12852,2501.06117,1911.04944,2010.11125,2507.11832&max_results=30"
+      }
+    ]
+  }
+}

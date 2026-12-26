@@ -1,0 +1,149 @@
+{
+  "id": "hf:huawei-noah/entity_cs",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "entity_cs",
+  "hf_id": "huawei-noah/entity_cs",
+  "url": "https://huggingface.co/datasets/huawei-noah/entity_cs",
+  "author": "huawei-noah",
+  "description": "Dataset Card for EntityCS Repository: https://github.com/huawei-noah/noah-research/tree/master/NLP/EntityCS Paper: https://aclanthology.org/2022.findings-emnlp.499.pdf Point of Contact: Fenia Christopoulou, Chenxi Whitehouse Dataset Description We use the English Wikipedia and leverage entity information from Wikidata to construct an entity-based Code Switching corpus. To achieve this, we make use of wikilinks in Wikipedia, i.e. links from one page to…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 93,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100M<n<1B",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 249,
+  "likes": 2,
+  "created_at": "2023-09-08T08:44:07.000Z",
+  "last_modified": "2023-09-20T07:05:07.000Z",
+  "upstream_sha": "32c89f7c52f16e46115d9c31e6000ddb081b3de3",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/huawei-noah/entity_cs",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "32c89f7c52f16e46115d9c31e6000ddb081b3de3",
+    "upstream_last_modified": "2023-09-20T07:05:07.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 32c89f7)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/huawei-noah/entity_cs",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "huawei-noah"
+      ],
+      "source": "https://huggingface.co/datasets/huawei-noah/entity_cs",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "The dataset was developped for intermediate pre-training of language models. \nIn the paper we further fine-tune models on entity-centric downstream tasks, such as NER.",
+      "source": "https://huggingface.co/datasets/huawei-noah/entity_cs/raw/32c89f7c52f16e46115d9c31e6000ddb081b3de3/README.md",
+      "via": "dataset card § Supported Tasks and Leaderboards"
+    },
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": {
+      "value": "An important limitation of the work is that before code-switching an entity, its morphological inflection is not checked. \nThis can lead to potential errors as the form of the CS entity might not agree with the surrounding context (e.g. plural). \nThere should be few cases as such, as we are only switching entities. However, this should be improved in a later version of the corpus.\nSecondly, the diversity of languages used to construct the EntityCS corpus is restricted to the overlap between the available languages in WikiData and XLM-R pre-training.\nThis choice was for a better comparison between models, however it is possible to extend the corpus with more languages that XLM-R does not cover, following\nthe procedure presented in the paper.",
+      "source": "https://huggingface.co/datasets/huawei-noah/entity_cs/raw/32c89f7c52f16e46115d9c31e6000ddb081b3de3/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "**BibTeX**\n\n```html\n@inproceedings{whitehouse-etal-2022-entitycs,\n    title = \"{E}ntity{CS}: Improving Zero-Shot Cross-lingual Transfer with Entity-Centric Code Switching\",\n    author = \"Whitehouse, Chenxi  and\n      Christopoulou, Fenia  and\n      Iacobacci, Ignacio\",\n    booktitle = \"Findings of the Association for Computational Linguistics: EMNLP 2022\",\n    month = dec,\n    year = \"2022\",\n    address = \"Abu Dhabi, United Arab Emirates\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2022.findings-emnlp.499\",\n    pages = \"6698--6714\"\n}\n```\n\n**APA**\n```html\nWhitehouse, C., Christopoulou, F., & Iacobacci, I. (2022). EntityCS: Improving Zero-Shot Cross-lingual Transfer with Entity-Centric Code Switching. In Findings of the Association for Computational Linguistics: EMNLP 2022.\n```",
+      "source": "https://huggingface.co/datasets/huawei-noah/entity_cs/raw/32c89f7c52f16e46115d9c31e6000ddb081b3de3/README.md",
+      "via": "dataset card § Citation"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/huawei-noah/entity_cs/raw/32c89f7c52f16e46115d9c31e6000ddb081b3de3/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:29.652Z",
+      "upstream_sha": "32c89f7c52f16e46115d9c31e6000ddb081b3de3"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  },
+  "papers": [
+    {
+      "id": "acl:2022.findings-emnlp.499",
+      "title": "acl:2022.findings-emnlp.499",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/2022.findings-emnlp.499",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/huawei-noah/entity_cs/raw/32c89f7c52f16e46115d9c31e6000ddb081b3de3/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

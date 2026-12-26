@@ -1,0 +1,57 @@
+@prefix lan: <https://cairnepal.github.io/langnepal/schema/v1/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix schema: <https://schema.org/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+<https://cairnepal.github.io/langnepal/schema/v1/> a owl:Ontology ; owl:versionInfo "1.0.0" ; rdfs:label "Lanepal knowledge graph application profile" .
+lan:Model a owl:Class ; rdfs:subClassOf schema:SoftwareSourceCode .
+lan:Release a owl:Class ; rdfs:subClassOf dcat:Dataset, prov:Collection .
+lan:GraphSnapshot a owl:Class ; rdfs:subClassOf dcat:Dataset, prov:Collection .
+lan:LanguageFamily a owl:Class ; rdfs:subClassOf skos:Concept .
+lan:RelationAssertion a owl:Class ; rdfs:subClassOf rdf:Statement, prov:Entity .
+lan:DocumentedFact a owl:Class ; rdfs:subClassOf rdf:Statement, prov:Entity .
+lan:Source a owl:Class ; rdfs:subClassOf prov:Entity .
+lan:Uploader a owl:Class ; rdfs:subClassOf prov:Agent ; rdfs:comment "A Hub account; not necessarily the resource creator." .
+lan:UnclassifiedAgent a owl:Class ; rdfs:subClassOf prov:Agent ; rdfs:comment "An actor whose person/organization type is not established." .
+lan:trainedOn a owl:ObjectProperty ; rdfs:comment "A model-to-dataset assertion extracted from source metadata; review status is recorded on its reified statement." .
+lan:uploadedBy a owl:ObjectProperty ; rdfs:comment "Hub uploader, intentionally distinct from authorship." .
+lan:forTask a owl:ObjectProperty .
+lan:languageFamily a owl:ObjectProperty .
+lan:catalogRecord a owl:ObjectProperty .
+lan:recordedActivity a owl:ObjectProperty .
+lan:confidence a owl:DatatypeProperty .
+lan:reviewStatus a owl:DatatypeProperty .
+lan:qualification a owl:DatatypeProperty .
+lan:extractionMethod a owl:DatatypeProperty .
+lan:channel a owl:DatatypeProperty .
+lan:schemaVersion a owl:DatatypeProperty .
+lan:legacyId a owl:DatatypeProperty .
+lan:nodeKind a owl:DatatypeProperty .
+lan:sourceRecord a owl:DatatypeProperty ; rdfs:comment "Lossless source metadata as an RDF JSON literal." .
+lan:registryMetadata a owl:DatatypeProperty .
+lan:eventMetadata a owl:DatatypeProperty .
+lan:edgeMetadata a owl:DatatypeProperty .
+lan:edgeKind a owl:DatatypeProperty .
+lan:visualization a owl:DatatypeProperty ; rdfs:comment "Compatibility projection attributes; not a separate source of assertions." .
+
+lan:catalogView a owl:DatatypeProperty ; rdfs:comment "Search-index projection of a catalog record, retained as an RDF JSON literal." .
+lan:documented_license a owl:DatatypeProperty ; rdfs:comment "Source-reported license; evidence is attached to the assertion." .
+lan:documented_licensing_notes a owl:DatatypeProperty ; rdfs:comment "Source-reported licensing notes; evidence is attached to the assertion." .
+lan:documented_curators a owl:DatatypeProperty ; rdfs:comment "Source-reported curators; evidence is attached to the assertion." .
+lan:documented_curation_rationale a owl:DatatypeProperty ; rdfs:comment "Source-reported curation rationale; evidence is attached to the assertion." .
+lan:documented_collection a owl:DatatypeProperty ; rdfs:comment "Source-reported collection; evidence is attached to the assertion." .
+lan:documented_source_producers a owl:DatatypeProperty ; rdfs:comment "Source-reported source producers; evidence is attached to the assertion." .
+lan:documented_annotation a owl:DatatypeProperty ; rdfs:comment "Source-reported annotation; evidence is attached to the assertion." .
+lan:documented_annotations_creators a owl:DatatypeProperty ; rdfs:comment "Source-reported annotations creators; evidence is attached to the assertion." .
+lan:documented_language_creators a owl:DatatypeProperty ; rdfs:comment "Source-reported language creators; evidence is attached to the assertion." .
+lan:documented_source_datasets a owl:DatatypeProperty ; rdfs:comment "Source-reported source datasets; evidence is attached to the assertion." .
+lan:documented_uses a owl:DatatypeProperty ; rdfs:comment "Source-reported uses; evidence is attached to the assertion." .
+lan:documented_out_of_scope a owl:DatatypeProperty ; rdfs:comment "Source-reported out of scope; evidence is attached to the assertion." .
+lan:documented_tasks a owl:DatatypeProperty ; rdfs:comment "Source-reported tasks; evidence is attached to the assertion." .
+lan:documented_limitations a owl:DatatypeProperty ; rdfs:comment "Source-reported limitations; evidence is attached to the assertion." .
+lan:documented_personal_info a owl:DatatypeProperty ; rdfs:comment "Source-reported personal info; evidence is attached to the assertion." .
+lan:documented_citation a owl:DatatypeProperty ; rdfs:comment "Source-reported citation; evidence is attached to the assertion." .
+lan:documented_audio_hours a owl:DatatypeProperty ; rdfs:comment "Source-reported audio hours; evidence is attached to the assertion." .

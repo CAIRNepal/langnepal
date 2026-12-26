@@ -1,0 +1,125 @@
+{
+  "id": "hf:agentlans/universal-dependencies-parses",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Universal Dependencies 2.19 Sentence Parses",
+  "hf_id": "agentlans/universal-dependencies-parses",
+  "url": "https://huggingface.co/datasets/agentlans/universal-dependencies-parses",
+  "author": "agentlans",
+  "description": "Universal Dependencies Sentence Parses (v2.19) This unofficial dataset contains syntactic dependency parses from Universal Dependencies (UD) v2.19 (downloaded on November 27, 2026). The original CoNLL-U treebank annotations have been converted into linear S-expression strings for sequence-to-sequence modelling and symbolic parsing tasks. Dataset Structure Configurations and Splits Individual Treebank / Language Configs: Retain the original train…",
+  "languages": [
+    "bho",
+    "npi"
+  ],
+  "language_count": 218,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification",
+    "token-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 464,
+  "likes": 0,
+  "created_at": "2026-11-28T00:48:09.000Z",
+  "last_modified": "2026-11-28T01:14:50.000Z",
+  "upstream_sha": "79d68791a6aed039770a32dca09e46555d787ce5",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/agentlans/universal-dependencies-parses",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:bho",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-28T11:48:31.006Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "79d68791a6aed039770a32dca09e46555d787ce5",
+    "upstream_last_modified": "2026-11-28T01:14:50.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-28T11:48:31.006Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 79d6879)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/46141522818"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/agentlans/universal-dependencies-parses",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "agentlans"
+      ],
+      "source": "https://huggingface.co/datasets/agentlans/universal-dependencies-parses",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification",
+        "token-classification"
+      ],
+      "source": "https://huggingface.co/datasets/agentlans/universal-dependencies-parses",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "* **Annotation Variance:** Universal Dependencies is a community-driven academic effort. Annotation consistency, guideline adherence, and parse quality vary across different treebanks and languages.\n* **Language Imbalance:** The dataset reflects the natural distribution of UD v2.19. No upsampling, downsampling, or rebalancing has been applied between high-resource and low-resource languages.\n* **Domain Skew:** Source texts vary widely by treebank (for example, news, web text, Wikipedia, fiction, legal documents), which may introduce domain-specific vocabulary and syntactic biases.",
+      "source": "https://huggingface.co/datasets/agentlans/universal-dependencies-parses/raw/79d68791a6aed039770a32dca09e46555d787ce5/README.md",
+      "via": "dataset card § Limitations and Biases"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{zeman2026ud219,\n  title     = {Universal Dependencies 2.19},\n  author    = {Zeman, Daniel and others},\n  year      = {2026},\n  url       = {[http://hdl.handle.net/11234/1-6316](http://hdl.handle.net/11234/1-6316)},\n  note      = {LINDAT/CLARIAH-CZ digital library at the Institute of Formal and Applied Linguistics (ÚFAL), Faculty of Mathematics and Physics, Charles University}\n}",
+      "source": "https://huggingface.co/datasets/agentlans/universal-dependencies-parses/raw/79d68791a6aed039770a32dca09e46555d787ce5/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/agentlans/universal-dependencies-parses/raw/79d68791a6aed039770a32dca09e46555d787ce5/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-28T11:49:03.786Z",
+      "upstream_sha": "79d68791a6aed039770a32dca09e46555d787ce5"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

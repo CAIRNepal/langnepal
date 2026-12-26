@@ -1,0 +1,162 @@
+{
+  "id": "hf:ai4bharat/IN22-Gen",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "in22-gen",
+  "hf_id": "ai4bharat/IN22-Gen",
+  "url": "https://huggingface.co/datasets/ai4bharat/IN22-Gen",
+  "author": "ai4bharat",
+  "description": "IN22-Gen IN22 is a newly created comprehensive benchmark for evaluating machine translation performance in multi-domain, n-way parallel contexts across 22 Indic languages. IN22-Gen is a general-purpose multi-domain evaluation subset of IN22. It has been created from two sources: Wikipedia and Web Sources offering diverse content spanning news, entertainment, culture, legal, and India-centric topics. The evaluation subset consists of 1024 sentences translated across 22 Indic…",
+  "languages": [
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 23,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-4.0",
+  "gated": true,
+  "downloads": 2108,
+  "likes": 17,
+  "created_at": "2023-09-09T17:16:09.000Z",
+  "last_modified": "2025-03-19T03:31:31.000Z",
+  "upstream_sha": "e042ab3d3063110b1a85efa0a59bdbf8553bb928",
+  "arxiv": [
+    "2305.16307"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/ai4bharat/IN22-Gen",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "e042ab3d3063110b1a85efa0a59bdbf8553bb928",
+    "upstream_last_modified": "2025-03-19T03:31:31.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha e042ab3)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/ai4bharat/IN22-Gen",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ai4bharat"
+      ],
+      "source": "https://huggingface.co/datasets/ai4bharat/IN22-Gen",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/ai4bharat/IN22-Gen",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/ai4bharat/IN22-Gen/raw/e042ab3d3063110b1a85efa0a59bdbf8553bb928/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:49.157Z",
+      "upstream_sha": "e042ab3d3063110b1a85efa0a59bdbf8553bb928"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2305.16307",
+      "title": "IndicTrans2: Towards High-Quality and Accessible Machine Translation Models for all 22 Scheduled Indian Languages",
+      "year": 2023,
+      "authors": [
+        "Jay Gala",
+        "Pranjal A. Chitale",
+        "Raghavan AK",
+        "Varun Gumma",
+        "Sumanth Doddapaneni",
+        "Aswanth Kumar",
+        "Janki Nawale",
+        "Anupama Sujatha"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2305.16307",
+      "pdf": "https://arxiv.org/pdf/2305.16307",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/ai4bharat/IN22-Gen"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

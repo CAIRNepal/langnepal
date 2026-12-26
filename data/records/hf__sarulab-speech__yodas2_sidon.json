@@ -1,0 +1,166 @@
+{
+  "id": "hf:sarulab-speech/yodas2_sidon",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "yodas2_sidon",
+  "hf_id": "sarulab-speech/yodas2_sidon",
+  "url": "https://huggingface.co/datasets/sarulab-speech/yodas2_sidon",
+  "author": "sarulab-speech",
+  "description": "YODAS2-Sidon Overview This dataset is a cleansed version of YODAS-2 with Sidon speech restoration mode for Speech Synthesis and Spoken Language Modeling. YODAS-2 is a massive, multilingual YouTube-derived dataset. We have applied the Sidon restoration model to remove background noise and enhance audio quality, making it suitable for high-quality generation tasks. We resampled original sidon output to 24kHz due to a storage constraints. The dataset is provided in…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 149,
+  "scope": "multilingual",
+  "tasks": [
+    "text-to-speech",
+    "automatic-speech-recognition"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text",
+    "audio"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "100M<n<1B",
+  "license": "cc-by-3.0",
+  "gated": false,
+  "downloads": 46092,
+  "likes": 67,
+  "created_at": "2025-11-13T06:34:54.000Z",
+  "last_modified": "2025-12-06T13:55:37.000Z",
+  "upstream_sha": "7c905ae21ac78e0f393bfa5f8b1c86efb1d0108f",
+  "arxiv": [
+    "2509.17052"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/sarulab-speech/yodas2_sidon",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "7c905ae21ac78e0f393bfa5f8b1c86efb1d0108f",
+    "upstream_last_modified": "2025-12-06T13:55:37.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 7c905ae)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-3.0",
+      "source": "https://huggingface.co/datasets/sarulab-speech/yodas2_sidon",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This dataset is released under [CC-BY-3.0](https://creativecommons.org/licenses/by/3.0/).\n\n-----",
+      "source": "https://huggingface.co/datasets/sarulab-speech/yodas2_sidon/raw/7c905ae21ac78e0f393bfa5f8b1c86efb1d0108f/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "sarulab-speech"
+      ],
+      "source": "https://huggingface.co/datasets/sarulab-speech/yodas2_sidon",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-to-speech",
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/datasets/sarulab-speech/yodas2_sidon",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{nakata2025sidonfastrobustopensource,\n      title={Sidon: Fast and Robust Open-Source Multilingual Speech Restoration for Large-scale Dataset Cleansing}, \n      author={Wataru Nakata and Yuki Saito and Yota Ueda and Hiroshi Saruwatari},\n      year={2025},\n      eprint={2509.17052},\n      archivePrefix={arXiv},\n      primaryClass={cs.SD},\n      url={[https://arxiv.org/abs/2509.17052](https://arxiv.org/abs/2509.17052)}, \n}",
+      "source": "https://huggingface.co/datasets/sarulab-speech/yodas2_sidon/raw/7c905ae21ac78e0f393bfa5f8b1c86efb1d0108f/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/sarulab-speech/yodas2_sidon/raw/7c905ae21ac78e0f393bfa5f8b1c86efb1d0108f/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:51.637Z",
+      "upstream_sha": "7c905ae21ac78e0f393bfa5f8b1c86efb1d0108f"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2509.17052",
+      "title": "Sidon: Fast and Robust Open-Source Multilingual Speech Restoration for Large-scale Dataset Cleansing",
+      "year": 2025,
+      "authors": [
+        "Wataru Nakata",
+        "Yuki Saito",
+        "Yota Ueda",
+        "Hiroshi Saruwatari"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2509.17052",
+      "pdf": "https://arxiv.org/pdf/2509.17052",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/sarulab-speech/yodas2_sidon",
+          "https://huggingface.co/datasets/sarulab-speech/yodas2_sidon/raw/7c905ae21ac78e0f393bfa5f8b1c86efb1d0108f/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

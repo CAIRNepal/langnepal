@@ -1,0 +1,136 @@
+{
+  "id": "hf:MihaiPopa-1/OmniSurgical-1.0",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "OmniSurgical-1.0",
+  "hf_id": "MihaiPopa-1/OmniSurgical-1.0",
+  "url": "https://huggingface.co/datasets/MihaiPopa-1/OmniSurgical-1.0",
+  "author": "MihaiPopa-1",
+  "description": "OmniSurgical 1.0 OmniSurgical is a dataset which you can train your very own massively multilingual machine translation models by fine-tuning existing LLMs! Formats We give the dataset in 2 formats: JSONL and JSONZ (zipped JSONL) And the names speak for themselves: OmniSurgical_120_Clean.jsonz is the processed file and train.jsonz is the shuffled version of the same file, used to fine-tune existing LLMs (I fine-tuned Qwen 3 0.6B for this!) Data Used…",
+  "languages": [
+    "awa",
+    "bho",
+    "dty",
+    "kru",
+    "mag",
+    "mai",
+    "new",
+    "npi",
+    "rjs",
+    "sat",
+    "thl"
+  ],
+  "language_count": 497,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 195,
+  "likes": 0,
+  "created_at": "2026-04-06T06:12:53.000Z",
+  "last_modified": "2026-04-08T06:07:12.000Z",
+  "upstream_sha": "6950fd8ed0566258fafcb15d3ae88860004597ac",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/MihaiPopa-1/OmniSurgical-1.0",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bho",
+      "tag:language:dty",
+      "tag:language:kru",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:new",
+      "tag:language:npi",
+      "tag:language:rjs",
+      "tag:language:sat",
+      "tag:language:thl"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "6950fd8ed0566258fafcb15d3ae88860004597ac",
+    "upstream_last_modified": "2026-04-08T06:07:12.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 6950fd8)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/MihaiPopa-1/OmniSurgical-1.0",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "MihaiPopa-1"
+      ],
+      "source": "https://huggingface.co/datasets/MihaiPopa-1/OmniSurgical-1.0",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/MihaiPopa-1/OmniSurgical-1.0",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/MihaiPopa-1/OmniSurgical-1.0/raw/6950fd8ed0566258fafcb15d3ae88860004597ac/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:13.259Z",
+      "upstream_sha": "6950fd8ed0566258fafcb15d3ae88860004597ac"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

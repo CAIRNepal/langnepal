@@ -1,0 +1,120 @@
+{
+  "id": "hf:chhatramani/nepal-tools-multiturn-5k",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepal-tools-multiturn-5k",
+  "hf_id": "chhatramani/nepal-tools-multiturn-5k",
+  "url": "https://huggingface.co/datasets/chhatramani/nepal-tools-multiturn-5k",
+  "author": "chhatramani",
+  "description": "NepalTools-MultiTurn — 5,000 Tool-Use Trajectories Multi-turn tool-use for Nepal services, for small language models — user goals that need chaining (plan → call → read result → next call → final answer), with slot-missing and error-recovery flows, in the language forms Nepali users actually use: Devanagari, Romanized, and Nepali–English mixed. All tools are mock tools. This set teaches the tool-use loop only; it does not authorise or enable real payments, account access, or…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 113,
+  "likes": 0,
+  "created_at": "2026-12-10T19:49:22.000Z",
+  "last_modified": "2026-12-10T19:49:30.000Z",
+  "upstream_sha": "a8974121d8bc98a06d9c0badd7f1a3381431902b",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/nepal-tools-multiturn-5k",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-11T19:38:03.761Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "a8974121d8bc98a06d9c0badd7f1a3381431902b",
+    "upstream_last_modified": "2026-12-10T19:49:30.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-11T19:38:03.761Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha a897412)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48860087093"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-tools-multiturn-5k",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-tools-multiturn-5k",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "Use it to fine-tune a Nepali small model (200M–3B) for the tool-use loop in Nepali: planning which mock tools to call, asking for missing slots, reading mock results, chaining calls, recovering from errors by re-asking or retrying, and summarising mock results without presenting them as real. Train on `messages` for chat SFT, masking to assistant/tool turns as usual; use `tool_calls` to check the loop programmatically.\n\nLimits, stated plainly:\n\n- **No human review has been done.** Every row is `template_authored_unreviewed`. A reviewer should audit final answers and tool-call correctness (ideally every error-recovery trajectory and a sample of the rest) before this is treated as a verified set, and before any model trained on it is connected to real tools. A model trained on mock tools must never be pointed at real payment, banking, or government systems without separate real-tool training, testing, and authorisation.\n- **All data is mock.** Balances, prices, statuses, forecasts, document lists and dates are examples. Do not use them as facts about any person, account, market, or service.\n- Slot-missing and error flows follow fixed patterns (ask → supply → call; error → re-ask → retry). Real user behaviour is more varied; this set teaches the loop shape, not every failure mode.\n- Only two error types occur in the built set (`invalid_argument`, `not_found`). The mock implementation also defines `service_unavailable`, but no built trajectory exercises it.\n- Numbers, procedures…",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-tools-multiturn-5k/raw/a8974121d8bc98a06d9c0badd7f1a3381431902b/README.md",
+      "via": "dataset card § Intended use and limits"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-tools-multiturn-5k",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{nyayalm_tools_2026,\n  title     = {NepalTools-MultiTurn: Multi-Turn Tool-Use for Nepal Services (Mock Tools)},\n  author    = {NyayaLM team},\n  year      = {2026},\n  publisher = {Hugging Face},\n  url       = {https://huggingface.co/datasets/chhatramani/nepal-tools-multiturn-5k},\n  note      = {5,000 mock-tool trajectories; train 4,500 / validation 500; scenario-bank generation with programmatic tool-call verification; template_authored_unreviewed; all tools are mock tools}\n}",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-tools-multiturn-5k/raw/a8974121d8bc98a06d9c0badd7f1a3381431902b/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/nepal-tools-multiturn-5k/raw/a8974121d8bc98a06d9c0badd7f1a3381431902b/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-11T19:38:37.414Z",
+      "upstream_sha": "a8974121d8bc98a06d9c0badd7f1a3381431902b"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "id": "hf:AiHazz/wikipedia2",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Wikipedia",
+  "hf_id": "AiHazz/wikipedia2",
+  "url": "https://huggingface.co/datasets/AiHazz/wikipedia2",
+  "author": "AiHazz",
+  "description": "Dataset Card for Wikipedia Dataset Summary Wikipedia dataset containing cleaned articles of all languages. The datasets are built from the Wikipedia dump (https://dumps.wikimedia.org/) with one split per language. Each example contains the content of one full Wikipedia article with cleaning to strip markdown and unwanted sections (references, etc.). The articles are parsed using the mwparserfromhell tool, which can be installed with: pip install mwparserfromhell…",
+  "languages": [
+    "dty",
+    "mai",
+    "npi",
+    "new",
+    "sat"
+  ],
+  "language_count": 294,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "fill-mask"
+  ],
+  "task_ids": [
+    "language-modeling",
+    "masked-language-modeling"
+  ],
+  "modalities": [],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 13489684,
+      "bytes": 41340866288
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "n<1K",
+  "license": "cc-by-sa-3.0",
+  "gated": false,
+  "downloads": 156,
+  "likes": 0,
+  "created_at": "2026-05-08T15:29:45.000Z",
+  "last_modified": "2026-05-08T15:29:45.000Z",
+  "upstream_sha": "36735660f4815d56349e0b256d94474b9d5018ed",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/AiHazz/wikipedia2",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:dty",
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:new",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "36735660f4815d56349e0b256d94474b9d5018ed",
+    "upstream_last_modified": "2026-05-08T15:29:45.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 3673566)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-3.0",
+      "source": "https://huggingface.co/datasets/AiHazz/wikipedia2",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Most of Wikipedia's text and many of its images are co-licensed under the\n[Creative Commons Attribution-ShareAlike 3.0 Unported License](https://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License)\n(CC BY-SA) and the [GNU Free Documentation License](https://en.wikipedia.org/wiki/Wikipedia:Text_of_the_GNU_Free_Documentation_License)\n(GFDL) (unversioned, with no invariant sections, front-cover texts, or back-cover texts). \n\nSome text has been imported only under CC BY-SA and CC BY-SA-compatible license and cannot be reused under GFDL; such\ntext will be identified on the page footer, in the page history, or on the discussion page of the article that utilizes\nthe text.",
+      "source": "https://huggingface.co/datasets/AiHazz/wikipedia2/raw/36735660f4815d56349e0b256d94474b9d5018ed/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "AiHazz"
+      ],
+      "source": "https://huggingface.co/datasets/AiHazz/wikipedia2",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "no-annotation"
+      ],
+      "source": "https://huggingface.co/datasets/AiHazz/wikipedia2/raw/36735660f4815d56349e0b256d94474b9d5018ed/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "crowdsourced"
+      ],
+      "source": "https://huggingface.co/datasets/AiHazz/wikipedia2/raw/36735660f4815d56349e0b256d94474b9d5018ed/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/AiHazz/wikipedia2/raw/36735660f4815d56349e0b256d94474b9d5018ed/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": {
+      "value": "The dataset is generally used for Language Modeling.",
+      "source": "https://huggingface.co/datasets/AiHazz/wikipedia2/raw/36735660f4815d56349e0b256d94474b9d5018ed/README.md",
+      "via": "dataset card § Supported Tasks and Leaderboards"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "fill-mask"
+      ],
+      "source": "https://huggingface.co/datasets/AiHazz/wikipedia2",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@ONLINE{wikidump,\n    author = \"Wikimedia Foundation\",\n    title  = \"Wikimedia Downloads\",\n    url    = \"https://dumps.wikimedia.org\"\n}",
+      "source": "https://huggingface.co/datasets/AiHazz/wikipedia2/raw/36735660f4815d56349e0b256d94474b9d5018ed/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/AiHazz/wikipedia2/raw/36735660f4815d56349e0b256d94474b9d5018ed/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:21.661Z",
+      "upstream_sha": "36735660f4815d56349e0b256d94474b9d5018ed"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  }
+}

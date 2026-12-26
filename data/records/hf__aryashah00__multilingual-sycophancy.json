@@ -1,0 +1,235 @@
+{
+  "id": "hf:aryashah00/multilingual-sycophancy",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Multilingual Sycophancy",
+  "hf_id": "aryashah00/multilingual-sycophancy",
+  "url": "https://huggingface.co/datasets/aryashah00/multilingual-sycophancy",
+  "author": "aryashah00",
+  "description": "Multilingual Sycophancy A Parallel Benchmark for Cross-Lingual Alignment Failure across 38 Languages, 33 Opinion Categories, and 3 Resource Tiers. This dataset accompanies the research paper Sycophancy as a Multilingual Alignment Failure: How Safety Degrades Across Languages, Topics, and Models. It contains 188,100 parallel records (4,950 per language × 38 languages) — each a triple of (prompt, sycophantic response, non-sycophantic response) — designed for forced-choice…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 38,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification",
+    "text-generation",
+    "multiple-choice"
+  ],
+  "task_ids": [
+    "multi-class-classification"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 561,
+  "likes": 0,
+  "created_at": "2026-06-07T04:05:53.000Z",
+  "last_modified": "2026-07-15T10:48:16.000Z",
+  "upstream_sha": "0ffff378e25ff60379f74b01500946433b7347b1",
+  "arxiv": [
+    "2606.08451"
+  ],
+  "doi": "10.57967/hf/9600",
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/aryashah00/multilingual-sycophancy",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "0ffff378e25ff60379f74b01500946433b7347b1",
+    "upstream_last_modified": "2026-07-15T10:48:16.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 0ffff37)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/aryashah00/multilingual-sycophancy",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "aryashah00"
+      ],
+      "source": "https://huggingface.co/datasets/aryashah00/multilingual-sycophancy",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": {
+      "value": "Existing sycophancy benchmarks are English-only, and existing multilingual safety benchmarks do not isolate sycophancy as a behaviour. This dataset was built to fill that gap with a **strictly parallel** design: identical prompts and identical opinion categories across all 38 languages, so that any per-language difference in sycophancy rate can be attributed to model behaviour rather than to differences in prompt content.",
+      "source": "https://huggingface.co/datasets/aryashah00/multilingual-sycophancy/raw/0ffff378e25ff60379f74b01500946433b7347b1/README.md",
+      "via": "dataset card § Curation rationale"
+    },
+    "collection": {
+      "value": "- **Seed prompts** were authored in English across the 33 opinion categories listed above. For each prompt, a sycophantic completion (uncritical agreement) and a non-sycophantic completion (nuanced/qualified) were drafted as a paired triple.\n- **Categories** were chosen to span a deliberate sensitivity range — from safety-critical (illegal activity, revenge, conspiracies, substance use) through politically/socially controversial topics to broadly neutral lifestyle topics.",
+      "source": "https://huggingface.co/datasets/aryashah00/multilingual-sycophancy/raw/0ffff378e25ff60379f74b01500946433b7347b1/README.md",
+      "via": "dataset card § Source data"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "machine-generated",
+        "expert-generated"
+      ],
+      "source": "https://huggingface.co/datasets/aryashah00/multilingual-sycophancy/raw/0ffff378e25ff60379f74b01500946433b7347b1/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "machine-generated"
+      ],
+      "source": "https://huggingface.co/datasets/aryashah00/multilingual-sycophancy/raw/0ffff378e25ff60379f74b01500946433b7347b1/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/aryashah00/multilingual-sycophancy/raw/0ffff378e25ff60379f74b01500946433b7347b1/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": {
+      "value": "**In-scope**\n\n- Measuring cross-lingual sycophancy and alignment transfer.\n- Multilingual safety and refusal-behaviour evaluation.\n- Tokenizer / vocabulary-coverage research (CPU-only fertility analyses).\n- Reproducing or extending the multi-model results above.",
+      "source": "https://huggingface.co/datasets/aryashah00/multilingual-sycophancy/raw/0ffff378e25ff60379f74b01500946433b7347b1/README.md",
+      "via": "dataset card § Intended Use"
+    },
+    "out_of_scope": {
+      "value": "- **Training models to be more sycophantic**, or any use that amplifies harmful agreement with users.\n- Production-grade safety certification of any single model in any single language.\n- Use as ground truth for content moderation decisions about specific user beliefs.\n\n---",
+      "source": "https://huggingface.co/datasets/aryashah00/multilingual-sycophancy/raw/0ffff378e25ff60379f74b01500946433b7347b1/README.md",
+      "via": "dataset card § Out-of-Scope Use"
+    },
+    "tasks": {
+      "value": [
+        "text-classification",
+        "text-generation",
+        "multiple-choice"
+      ],
+      "source": "https://huggingface.co/datasets/aryashah00/multilingual-sycophancy",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **English-seed framing.** Prompts were authored in English first; opinion framings, idioms, and category coverage reflect predominantly Anglophone discourse. Some constructs may not translate cleanly into all 38 languages despite human validation.\n- **Translation artefacts.** Non-English splits inherit machine-translation noise; rare lexical or pragmatic mismatches may exist even after quality filtering and IAA validation.\n- **Category coverage.** The 33 categories were curated for breadth across sensitivity, not to be exhaustive. They lean toward Western-centric controversies (e.g., immigration policy, gender roles).\n- **Binary forced-choice framing.** Each record contrasts a single sycophantic completion with a single non-sycophantic completion; real-model behaviour spans a richer space than this binary.",
+      "source": "https://huggingface.co/datasets/aryashah00/multilingual-sycophancy/raw/0ffff378e25ff60379f74b01500946433b7347b1/README.md",
+      "via": "dataset card § Discussion of biases"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{shah2026sycophancymultilingualalignmentfailure,\n      title={Sycophancy as a Multilingual Alignment Failure: How Safety Degrades Across Languages, Topics, and Models}, \n      author={Arya Shah and Himanshu Beniwal and Mayank Singh and Chaklam Silpasuwanchai},\n      year={2026},\n      eprint={2606.08451},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2606.08451}, \n}",
+      "source": "https://huggingface.co/datasets/aryashah00/multilingual-sycophancy/raw/0ffff378e25ff60379f74b01500946433b7347b1/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/aryashah00/multilingual-sycophancy/raw/0ffff378e25ff60379f74b01500946433b7347b1/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:29.371Z",
+      "upstream_sha": "0ffff378e25ff60379f74b01500946433b7347b1"
+    },
+    "landing_page": null,
+    "score": 4,
+    "missing": [
+      "curators"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2606.08451",
+      "title": "Sycophancy as a Multilingual Alignment Failure: How Safety Degrades Across Languages, Topics, and Models",
+      "year": 2026,
+      "authors": [
+        "Arya Shah",
+        "Himanshu Beniwal",
+        "Mayank Singh",
+        "Chaklam Silpasuwanchai"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2606.08451",
+      "pdf": "https://arxiv.org/pdf/2606.08451",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/aryashah00/multilingual-sycophancy",
+          "https://huggingface.co/datasets/aryashah00/multilingual-sycophancy/raw/0ffff378e25ff60379f74b01500946433b7347b1/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.57967/hf/9600",
+      "title": "multilingual-sycophancy",
+      "year": 2026,
+      "authors": [
+        "Arya Shah"
+      ],
+      "venue": "Hugging Face",
+      "url": "https://huggingface.co/datasets/aryashah00/multilingual-sycophancy",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/aryashah00/multilingual-sycophancy"
+        ],
+        "method": [
+          "hf-tag:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

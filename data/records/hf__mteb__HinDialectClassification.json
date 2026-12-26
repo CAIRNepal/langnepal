@@ -1,0 +1,297 @@
+{
+  "id": "hf:mteb/HinDialectClassification",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "HinDialectClassification",
+  "hf_id": "mteb/HinDialectClassification",
+  "url": "https://huggingface.co/datasets/mteb/HinDialectClassification",
+  "author": "mteb",
+  "description": "HinDialectClassification An MTEB dataset Massive Text Embedding Benchmark HinDialect: 26 Hindi-related languages and dialects of the Indic Continuum in North India Task category t2c Domains Social, Spoken, Written Reference https://lindat.mff.cuni.cz/repository/xmlui/handle/11234/1-4839 How to evaluate on this task You can evaluate an embedding model on this dataset using the following code: import mteb task =…",
+  "languages": [
+    "awa",
+    "bho",
+    "mag"
+  ],
+  "language_count": 21,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [
+    "language-identification"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 3290,
+      "bytes": 4996944
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1K<n<10K",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 71,
+  "likes": 0,
+  "created_at": "2025-05-06T12:14:27.000Z",
+  "last_modified": "2025-05-06T12:14:31.000Z",
+  "upstream_sha": "d0f2bcfcaa7487d7dd27298917bf8daf773ceb91",
+  "arxiv": [
+    "2502.13595",
+    "2210.07316"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/mteb/HinDialectClassification",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bho",
+      "tag:language:mag"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "d0f2bcfcaa7487d7dd27298917bf8daf773ceb91",
+    "upstream_last_modified": "2025-05-06T12:14:31.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha d0f2bcf)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/mteb/HinDialectClassification",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "mteb"
+      ],
+      "source": "https://huggingface.co/datasets/mteb/HinDialectClassification",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "expert-annotated"
+      ],
+      "source": "https://huggingface.co/datasets/mteb/HinDialectClassification/raw/d0f2bcfcaa7487d7dd27298917bf8daf773ceb91/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/mteb/HinDialectClassification",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{11234/1-4839,\n  author = {Bafna, Niyati and {\\v Z}abokrtsk{\\'y}, Zden{\\v e}k and Espa{\\~n}a-Bonet, Cristina and van Genabith, Josef and Kumar, Lalit \"Samyak Lalit\" and Suman, Sharda and Shivay, Rahul},\n  copyright = {Creative Commons - Attribution-{NonCommercial}-{ShareAlike} 4.0 International ({CC} {BY}-{NC}-{SA} 4.0)},\n  note = {{LINDAT}/{CLARIAH}-{CZ} digital library at the Institute of Formal and Applied Linguistics ({{\\'U}FAL}), Faculty of Mathematics and Physics, Charles University},\n  title = {{HinDialect} 1.1: 26 Hindi-related languages and dialects of the Indic Continuum in North India},\n  url = {http://hdl.handle.net/11234/1-4839},\n  year = {2022},\n}\n\n\n@article{enevoldsen2025mmtebmassivemultilingualtext,\n  title={MMTEB: Massive Multilingual Text Embedding Benchmark},\n  author={Kenneth Enevoldsen and Isaac Chung and Imene Kerboua and Márton Kardos and Ashwin Mathur and David Stap and Jay Gala and Wissam Siblini and Dominik Krzemiński and Genta Indra Winata and Saba Sturua and Saiteja Utpala and Mathieu Ciancone and Marion Schaeffer and Gabriel Sequeira and Diganta Misra and Shreeya Dhakal and Jonathan Rystrøm and Roman Solomatin and Ömer Çağatan and Akash Kundu and Martin Bernstorff and Shitao Xiao and Akshita Sukhlecha and Bhavish Pahwa and Rafał Poświata and Kranthi Kiran GV and Shawon Ashraf and Daniel Auras and Björn Plüster and Jan Philipp Harries and Loïc Magne and Isabelle Mohr and Mariya Hendriksen and Dawei Zhu and Hippolyte Gisserot-Boukhlef and Tom Aarsen and Jan Kostkan and Konrad Wojtasik and Taemin Lee and Marek Šuppa and Crystina Zhang and Roberta Rocca and Mohammed Hamdy and Andrianos Michail and John Yang and Manuel Faysse and Aleksei Vatolin and Nandan Thakur and Manan Dey and Dipam Vasani and Pranjal Chitale and Simone Tedeschi and Nguyen Tai and Artem Snegirev and Michael Günther and Mengzhou Xia and Weijia Shi and Xing Han Lù and Jordan Clive and Gayatri Krishnakumar and Anna Maksimova and Silvan Wehrli and Maria Tikhonova and Henil Panchal and Aleksandr Abramov and Malte Ostendorff and Zheng Liu and Simon Clematide and Lester James Miranda and Alena Fenogenova and Guangyu Song and Ruqiya Bin Safi and Wen-Ding Li and Alessia Borghini and Federico Cassano and Hongjin Su and Jimmy Lin and Howard Yen and Lasse Hansen and Sara Hooker and Chenghao Xiao and Vaibhav Adlakha and Orion Weller and Siva Reddy and Niklas Muennighoff},\n  publisher = {arXiv},\n  journal={arXiv preprint arXiv:2502.13595},\n  year={2025},\n  url={https://arxiv.org/abs/2502.13595},\n  doi = {10.48550/arXiv.2502.13595},\n}\n\n@article{muennighoff2022mteb,\n  author = {Muennighoff, Niklas and Tazi, Nouamane and Magne, Lo{\\\"\\i}c and Reimers, Nils},\n  title = {MTEB: Massive Text Embedding Benchmark},\n  publisher = {arXiv},\n  journal={arXiv preprint arXiv:2210.07316},\n  year = {2022}\n  url = {https://arxiv.org/abs/2210.07316},\n  doi = {10.48550/ARXIV.2210.07316},\n}",
+      "source": "https://huggingface.co/datasets/mteb/HinDialectClassification/raw/d0f2bcfcaa7487d7dd27298917bf8daf773ceb91/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/mteb/HinDialectClassification/raw/d0f2bcfcaa7487d7dd27298917bf8daf773ceb91/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:30.873Z",
+      "upstream_sha": "d0f2bcfcaa7487d7dd27298917bf8daf773ceb91"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2210.07316",
+      "title": "MTEB: Massive Text Embedding Benchmark",
+      "year": 2022,
+      "authors": [
+        "Niklas Muennighoff",
+        "Nouamane Tazi",
+        "Loïc Magne",
+        "Nils Reimers"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2210.07316",
+      "pdf": "https://arxiv.org/pdf/2210.07316",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/mteb/HinDialectClassification",
+          "https://huggingface.co/datasets/mteb/HinDialectClassification/raw/d0f2bcfcaa7487d7dd27298917bf8daf773ceb91/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2502.13595",
+      "title": "MMTEB: Massive Multilingual Text Embedding Benchmark",
+      "year": 2025,
+      "authors": [
+        "Kenneth Enevoldsen",
+        "Isaac Chung",
+        "Imene Kerboua",
+        "Márton Kardos",
+        "Ashwin Mathur",
+        "David Stap",
+        "Jay Gala",
+        "Wissam Siblini"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2502.13595",
+      "pdf": "https://arxiv.org/pdf/2502.13595",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/mteb/HinDialectClassification",
+          "https://huggingface.co/datasets/mteb/HinDialectClassification/raw/d0f2bcfcaa7487d7dd27298917bf8daf773ceb91/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.48550/arxiv.2210.07316",
+      "title": "MTEB: Massive Text Embedding Benchmark",
+      "year": 2022,
+      "authors": [
+        "Niklas Muennighoff",
+        "Nouamane Tazi",
+        "Loïc Magne",
+        "Nils Reimers"
+      ],
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2210.07316",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/mteb/HinDialectClassification/raw/d0f2bcfcaa7487d7dd27298917bf8daf773ceb91/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.48550/arxiv.2502.13595",
+      "title": "MMTEB: Massive Multilingual Text Embedding Benchmark",
+      "year": 2025,
+      "authors": [
+        "Kenneth Enevoldsen",
+        "Isaac Chung",
+        "Imene Kerboua",
+        "Márton Kardos",
+        "Ashwin Mathur",
+        "David Stap",
+        "Jay Gala",
+        "Wissam Siblini"
+      ],
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2502.13595",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/mteb/HinDialectClassification/raw/d0f2bcfcaa7487d7dd27298917bf8daf773ceb91/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "id": "hf:erenyeager-1/aya_evaluation_suite",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Aya Evaluation Suite",
+  "hf_id": "erenyeager-1/aya_evaluation_suite",
+  "url": "https://huggingface.co/datasets/erenyeager-1/aya_evaluation_suite",
+  "author": "erenyeager-1",
+  "description": "Dataset Summary Aya Evaluation Suite contains a total of 26,750 open-ended conversation-style prompts to evaluate multilingual open-ended generation quality.To strike a balance between language coverage and the quality that comes with human curation, we create an evaluation suite that includes: human-curated examples in 7 languages (tur, eng, yor, arb, zho, por, tel) → aya-human-annotated. machine-translations of handpicked examples into 101 languages →…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 101,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 26750,
+      "bytes": 42523424
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10K<n<100K",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 48,
+  "likes": 0,
+  "created_at": "2026-10-15T22:55:50.000Z",
+  "last_modified": "2026-10-15T22:55:50.000Z",
+  "upstream_sha": "c1391cbb39efb7a3c02715127e6867c251851ad5",
+  "arxiv": [
+    "2402.06619"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/erenyeager-1/aya_evaluation_suite",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:nep"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "c1391cbb39efb7a3c02715127e6867c251851ad5",
+    "upstream_last_modified": "2026-10-15T22:55:50.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha c1391cb)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/erenyeager-1/aya_evaluation_suite",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This dataset can be used for any purpose, whether academic or commercial, under the terms of the [Apache 2.0](https://opensource.org/license/apache-2-0) License.",
+      "source": "https://huggingface.co/datasets/erenyeager-1/aya_evaluation_suite/raw/c1391cbb39efb7a3c02715127e6867c251851ad5/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "erenyeager-1"
+      ],
+      "source": "https://huggingface.co/datasets/erenyeager-1/aya_evaluation_suite",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": {
+      "value": "- **Curation Rationale:** This evaluation suite is tailored to test the generation quality of multilingual models, with the aim of balancing language coverage and human-sourced quality.\nIt covers prompts originally written in each language, as well as English-centric translated, and manually curated or edited prompts for a linguistically broad, but rich testbed.\nThe list of languages was initially established from mT5 and aligned with the annotators’ language list and the NLLB translation model.",
+      "source": "https://huggingface.co/datasets/erenyeager-1/aya_evaluation_suite/raw/c1391cbb39efb7a3c02715127e6867c251851ad5/README.md",
+      "via": "dataset card § Motivations & Intentions"
+    },
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": {
+      "value": [
+        "crowdsourced",
+        "expert-generated",
+        "machine-generated"
+      ],
+      "source": "https://huggingface.co/datasets/erenyeager-1/aya_evaluation_suite/raw/c1391cbb39efb7a3c02715127e6867c251851ad5/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original",
+        "extended"
+      ],
+      "source": "https://huggingface.co/datasets/erenyeager-1/aya_evaluation_suite/raw/c1391cbb39efb7a3c02715127e6867c251851ad5/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/erenyeager-1/aya_evaluation_suite",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Translation Quality:** Note that the expressiveness of the `dolly-machine-translated` subset is limited by the quality of the translation model and may adversely impact an estimate of ability in languages where translations are not adequate. If this subset is used for testing, we recommend it be paired and reported with the professionally post-edited `dolly-human-edited` subset or the `aya-human-annotated` set, which, while covering only 7 languages, is entirely created by proficient target language speakers.\n---",
+      "source": "https://huggingface.co/datasets/erenyeager-1/aya_evaluation_suite/raw/c1391cbb39efb7a3c02715127e6867c251851ad5/README.md",
+      "via": "dataset card § Known Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{singh2024aya,\n      title={Aya Dataset: An Open-Access Collection for Multilingual Instruction Tuning}, \n      author={Shivalika Singh and Freddie Vargus and Daniel Dsouza and Börje F. Karlsson and Abinaya Mahendiran and Wei-Yin Ko and Herumb Shandilya and Jay Patel and Deividas Mataciunas and Laura OMahony and Mike Zhang and Ramith Hettiarachchi and Joseph Wilson and Marina Machado and Luisa Souza Moura and Dominik Krzemiński and Hakimeh Fadaei and Irem Ergün and Ifeoma Okoh and Aisha Alaagib and Oshan Mudannayake and Zaid Alyafeai and Vu Minh Chien and Sebastian Ruder and Surya Guthikonda and Emad A. Alghamdi and Sebastian Gehrmann and Niklas Muennighoff and Max Bartolo and Julia Kreutzer and Ahmet Üstün and Marzieh Fadaee and Sara Hooker},\n      year={2024},\n      eprint={2402.06619},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL}\n}",
+      "source": "https://huggingface.co/datasets/erenyeager-1/aya_evaluation_suite/raw/c1391cbb39efb7a3c02715127e6867c251851ad5/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/erenyeager-1/aya_evaluation_suite/raw/c1391cbb39efb7a3c02715127e6867c251851ad5/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:32.045Z",
+      "upstream_sha": "c1391cbb39efb7a3c02715127e6867c251851ad5"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2402.06619",
+      "title": "Aya Dataset: An Open-Access Collection for Multilingual Instruction Tuning",
+      "year": 2024,
+      "authors": [
+        "Shivalika Singh",
+        "Freddie Vargus",
+        "Daniel Dsouza",
+        "Börje F. Karlsson",
+        "Abinaya Mahendiran",
+        "Wei-Yin Ko",
+        "Herumb Shandilya",
+        "Jay Patel"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2402.06619",
+      "pdf": "https://arxiv.org/pdf/2402.06619",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/erenyeager-1/aya_evaluation_suite"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

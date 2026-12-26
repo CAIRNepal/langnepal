@@ -1,0 +1,140 @@
+{
+  "id": "hfm:kaist-ai/metamath-langbridge-9b",
+  "type": "model",
+  "source": "huggingface",
+  "title": "metamath-langbridge-9b",
+  "hf_id": "kaist-ai/metamath-langbridge-9b",
+  "url": "https://huggingface.co/kaist-ai/metamath-langbridge-9b",
+  "author": "kaist-ai",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 102,
+  "scope": "multilingual",
+  "tasks": [],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [],
+  "datasets_used": [],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 22,
+  "likes": 1,
+  "created_at": "2024-01-23T10:33:40.000Z",
+  "last_modified": "2024-01-23T15:22:15.000Z",
+  "upstream_sha": "0de53f622ce254a5c49edd5dc235bd11a8a9781d",
+  "arxiv": [
+    "2401.10695"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/kaist-ai/metamath-langbridge-9b",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "0de53f622ce254a5c49edd5dc235bd11a8a9781d",
+    "upstream_last_modified": "2024-01-23T15:22:15.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 0de53f6)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/kaist-ai/metamath-langbridge-9b",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "kaist-ai"
+      ],
+      "source": "https://huggingface.co/kaist-ai/metamath-langbridge-9b",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2401.10695",
+      "title": "LangBridge: Multilingual Reasoning Without Multilingual Supervision",
+      "year": 2024,
+      "authors": [
+        "Dongkeun Yoon",
+        "Joel Jang",
+        "Sungdong Kim",
+        "Seungone Kim",
+        "Sheikh Shafayat",
+        "Minjoon Seo"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2401.10695",
+      "pdf": "https://arxiv.org/pdf/2401.10695",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.999Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/kaist-ai/metamath-langbridge-9b"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

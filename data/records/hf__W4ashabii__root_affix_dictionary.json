@@ -1,0 +1,128 @@
+{
+  "id": "hf:W4ashabii/root_affix_dictionary",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali Root-Affix Dictionary ",
+  "hf_id": "W4ashabii/root_affix_dictionary",
+  "url": "https://huggingface.co/datasets/W4ashabii/root_affix_dictionary",
+  "author": "W4ashabii",
+  "description": "Nepali Root-Affix Dictionary A word-level morphological segmentation dataset for Nepali, mapping surface words to their root and affix components (e.g. अँकाइनु → अँका + इनु). Dataset Details Dataset Description This dataset was built by scraping the 10th edition of the Nepali dictionary, parsing the scraped entries into structured word/root pairs, and then applying a heuristic rule engine to extend root-affix coverage to surface forms not explicitly…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "mit",
+  "gated": false,
+  "downloads": 32,
+  "likes": 0,
+  "created_at": "2026-07-13T06:24:14.000Z",
+  "last_modified": "2026-07-13T06:52:39.000Z",
+  "upstream_sha": "ca8401d7f30fd441d3846bbd4feba26c79141718",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/W4ashabii/root_affix_dictionary",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "ca8401d7f30fd441d3846bbd4feba26c79141718",
+    "upstream_last_modified": "2026-07-13T06:52:39.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha ca8401d)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/W4ashabii/root_affix_dictionary",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "W4ashabii"
+      ],
+      "source": "https://huggingface.co/datasets/W4ashabii/root_affix_dictionary",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": {
+      "value": "Built to support morpheme-boundary prediction for Nepali, particularly\ngeneralization to **out-of-vocabulary (OOV) roots** not seen during\ntraining — see the companion fine-tuned model,\n[`w4ashabii/Byt5_OOV_finetuned`](https://huggingface.co/w4ashabii/Byt5_OOV_finetuned).",
+      "source": "https://huggingface.co/datasets/W4ashabii/root_affix_dictionary/raw/ca8401d7f30fd441d3846bbd4feba26c79141718/README.md",
+      "via": "dataset card § Curation Rationale"
+    },
+    "collection": {
+      "value": "1. The 10th edition of the Nepali dictionary was scraped for headwords and\n   their listed inflected/derived forms.(https://archive.org/details/nepali-brihat-sabdakosh-nepali-dictionary/page/n11/mode/2up)\n2. The scraped entries were parsed into `(Word, Root)` pairs.\n3. A heuristic rule engine extended coverage beyond literal dictionary\n   entries — inferring root/affix splits for related surface forms sharing\n   a dictionary-attested root (e.g. other inflections of a verb root that\n   itself appears in the dictionary).\n4. Each resulting row was tagged with its `Source` (`dictionary`,\n   `heuristic`, or `none` for unsegmented words) to keep the two processes\n   distinguishable downstream.",
+      "source": "https://huggingface.co/datasets/W4ashabii/root_affix_dictionary/raw/ca8401d7f30fd441d3846bbd4feba26c79141718/README.md",
+      "via": "dataset card § Data Collection and Processing"
+    },
+    "source_producers": {
+      "value": "Nepali dictionary (10th edition) editors/lexicographers, via automated\nscraping and heuristic parsing by the dataset curator.",
+      "source": "https://huggingface.co/datasets/W4ashabii/root_affix_dictionary/raw/ca8401d7f30fd441d3846bbd4feba26c79141718/README.md",
+      "via": "dataset card § Who are the source data producers?"
+    },
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/W4ashabii/root_affix_dictionary",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{root_affix_dictionary,\n  author = {w4ashabii},\n  title = {Nepali Root-Affix Dictionary},\n  year = {2026},\n  publisher = {Hugging Face},\n  howpublished = {\\url{https://huggingface.co/datasets/w4ashabii/root_affix_dictionary}}\n}",
+      "source": "https://huggingface.co/datasets/W4ashabii/root_affix_dictionary/raw/ca8401d7f30fd441d3846bbd4feba26c79141718/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/W4ashabii/root_affix_dictionary/raw/ca8401d7f30fd441d3846bbd4feba26c79141718/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:22.097Z",
+      "upstream_sha": "ca8401d7f30fd441d3846bbd4feba26c79141718"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "uses"
+    ]
+  }
+}

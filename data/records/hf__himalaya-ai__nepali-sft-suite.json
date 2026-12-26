@@ -1,0 +1,119 @@
+{
+  "id": "hf:himalaya-ai/nepali-sft-suite",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Himalaya Nepali SFT Compilation",
+  "hf_id": "himalaya-ai/nepali-sft-suite",
+  "url": "https://huggingface.co/datasets/himalaya-ai/nepali-sft-suite",
+  "author": "himalaya-ai",
+  "description": "Himalaya Nepali SFT Compilation A cleaned, deduplicated, schema-unified compilation of Nepali instruction-tuning and related datasets built by Himalaya AI Labs interns (sabin1234, Somtharu181coder). 546,177 rows across 6 configs. This dataset is complementary to himalaya-ai/unified-sft-dataset: any conversation already present there (exact match after normalisation) was removed from this release, and seven source datasets that were already fully contained in it are not repeated…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "text-generation",
+    "question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "other",
+  "gated": false,
+  "downloads": 263,
+  "likes": 0,
+  "created_at": "2026-11-01T15:22:02.000Z",
+  "last_modified": "2026-11-01T15:22:05.000Z",
+  "upstream_sha": "ad385d0f4ecbab24966701801332ae65852cbefb",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/himalaya-ai/nepali-sft-suite",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "ad385d0f4ecbab24966701801332ae65852cbefb",
+    "upstream_last_modified": "2026-11-01T15:22:05.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha ad385d0)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/himalaya-ai/nepali-sft-suite",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": "Himalaya AI Labs.",
+      "source": "https://huggingface.co/datasets/himalaya-ai/nepali-sft-suite/raw/ad385d0f4ecbab24966701801332ae65852cbefb/README.md",
+      "via": "dataset card § Maintainers"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/himalaya-ai/nepali-sft-suite",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Templated data.** `tabular` rows are generated from tables and are highly repetitive. It includes data that is\n  not specific to Nepal (US FDIC bank failures, a synthetic patient-records table). Use it deliberately.\n- **Romanization is machine-generated** and lossy (e.g. some vowels and conjuncts are mangled). Treat it as noisy;\n  the Wikipedia pairs contain full articles up to roughly 80,000 characters.\n- **`prompt_conflict`.** Same prompt with different answers is flagged, not removed. `core`: 1,886 rows.\n- **Unverified multi-turn rows.** In `Finance_Multiturn_qa`, 860 dialogues were rewritten after judging and are\n  marked for re-evaluation (`eval_accepted` is null in `metadata_json`). Health multi-turn rows carry a `test-data` provenance label.\n- **Contact details.** `has_contact_info` flags rows with emails or phone numbers. These are organisational contacts\n  (banks, ministries, cooperatives) kept on purpose because they are the answers to the questions.\n- **Function calling.** Tool calls are in English; some prompts are Nepali. Generation method is not fully documented.\n- **Scope.** Three source datasets that were gated at build time are not included. The 3,174 romanized health FAQ\n  rows therefore have no `pair_id`.\n- **Script labels** are detected by letter ratio and can be `mixed` when Nepali text contains English names.",
+      "source": "https://huggingface.co/datasets/himalaya-ai/nepali-sft-suite/raw/ad385d0f4ecbab24966701801332ae65852cbefb/README.md",
+      "via": "dataset card § Known limitations"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/himalaya-ai/nepali-sft-suite/raw/ad385d0f4ecbab24966701801332ae65852cbefb/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:22.724Z",
+      "upstream_sha": "ad385d0f4ecbab24966701801332ae65852cbefb"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

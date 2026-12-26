@@ -1,0 +1,165 @@
+{
+  "id": "hf:HYUKI5/cis-lmu__Taxi1500-RawData",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "cis-lmu/Taxi1500-RawData (mirror)",
+  "hf_id": "HYUKI5/cis-lmu__Taxi1500-RawData",
+  "url": "https://huggingface.co/datasets/HYUKI5/cis-lmu__Taxi1500-RawData",
+  "author": "HYUKI5",
+  "description": "cis-lmu/Taxi1500-RawData（複製） データの内容 聖書の節の本文を言語ごとに集めた、生のテキストのデータ。1 行が 1 節の本文で、text に本文、lang_script に acr_Latn のような言語と文字体系のコードが入る。Taxi1500-c_v3.0 コーパスから分類ラベルと節の ID を除いたもので、形式は Glot500 と同じである。 データの概要 項目 値 行数 15,583,678（960 構成・960 分割の合計） 列数 4 容量 3.58 GB（ファイル 2883 本） ファイルの形式 json 131、arrow 66 言語 asm, sqi, txq, mpm, qxn, lac, qxo, kaq, mbj, gym, sps, lbm, noa, kgf, aii, wer, zaj, mna, cbu, mcb, xnn, cnl, eko, pol, 公開 public…",
+  "languages": [
+    "lif",
+    "suz",
+    "npi",
+    "taj"
+  ],
+  "language_count": 931,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10M<n<100M",
+  "license": "other",
+  "gated": false,
+  "downloads": 173,
+  "likes": 0,
+  "created_at": "2026-11-18T16:43:26.000Z",
+  "last_modified": "2026-11-18T16:55:00.000Z",
+  "upstream_sha": "80bdf03d6ccaa2413b9cc58ddc7cd3d0f4be7f91",
+  "arxiv": [
+    "2305.08487"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/HYUKI5/cis-lmu__Taxi1500-RawData",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:lif",
+      "tag:language:npi",
+      "tag:language:suz",
+      "tag:language:taj"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "80bdf03d6ccaa2413b9cc58ddc7cd3d0f4be7f91",
+    "upstream_last_modified": "2026-11-18T16:55:00.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 80bdf03)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/HYUKI5/cis-lmu__Taxi1500-RawData",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "HYUKI5"
+      ],
+      "source": "https://huggingface.co/datasets/HYUKI5/cis-lmu__Taxi1500-RawData",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "cis-lmu/Taxi1500-RawData"
+      ],
+      "source": "https://huggingface.co/datasets/HYUKI5/cis-lmu__Taxi1500-RawData/raw/80bdf03d6ccaa2413b9cc58ddc7cd3d0f4be7f91/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{ma2023taxi1500,\n      title={Taxi1500: A Multilingual Dataset for Text Classification in 1500 Languages}, \n      author={Chunlan Ma and Ayyoob ImaniGooghari and Haotian Ye and Ehsaneddin Asgari and Hinrich Schütze},\n      year={2023},\n      eprint={2305.08487},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL}\n}",
+      "source": "https://huggingface.co/datasets/HYUKI5/cis-lmu__Taxi1500-RawData/raw/80bdf03d6ccaa2413b9cc58ddc7cd3d0f4be7f91/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/HYUKI5/cis-lmu__Taxi1500-RawData/raw/80bdf03d6ccaa2413b9cc58ddc7cd3d0f4be7f91/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:28.570Z",
+      "upstream_sha": "80bdf03d6ccaa2413b9cc58ddc7cd3d0f4be7f91"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2305.08487",
+      "title": "Taxi1500: A Multilingual Dataset for Text Classification in 1500 Languages",
+      "year": 2023,
+      "authors": [
+        "Chunlan Ma",
+        "Ayyoob ImaniGooghari",
+        "Haotian Ye",
+        "Renhao Pei",
+        "Ehsaneddin Asgari",
+        "Hinrich Schütze"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2305.08487",
+      "pdf": "https://arxiv.org/pdf/2305.08487",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/HYUKI5/cis-lmu__Taxi1500-RawData",
+          "https://huggingface.co/datasets/HYUKI5/cis-lmu__Taxi1500-RawData/raw/80bdf03d6ccaa2413b9cc58ddc7cd3d0f4be7f91/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

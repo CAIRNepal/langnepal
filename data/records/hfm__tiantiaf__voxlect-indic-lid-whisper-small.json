@@ -1,0 +1,155 @@
+{
+  "id": "hfm:tiantiaf/voxlect-indic-lid-whisper-small",
+  "type": "model",
+  "source": "huggingface",
+  "title": "voxlect-indic-lid-whisper-small",
+  "hf_id": "tiantiaf/voxlect-indic-lid-whisper-small",
+  "url": "https://huggingface.co/tiantiaf/voxlect-indic-lid-whisper-small",
+  "author": "tiantiaf",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 10,
+  "scope": "focused",
+  "tasks": [
+    "audio-classification"
+  ],
+  "modalities": [],
+  "media": "audio",
+  "library": "transformers",
+  "base_model": [
+    "openai/whisper-small"
+  ],
+  "datasets_used": [
+    "ai4bharat/IndicVoices",
+    "mozilla-foundation/common_voice_11_0"
+  ],
+  "license": "openrail",
+  "gated": false,
+  "downloads": 12,
+  "likes": 2,
+  "created_at": "2025-08-09T21:29:41.000Z",
+  "last_modified": "2025-08-10T21:31:24.000Z",
+  "upstream_sha": "1792f34d4a5c71d9a61583aaf98b7226eaaaa916",
+  "arxiv": [
+    "2508.01691"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/tiantiaf/voxlect-indic-lid-whisper-small",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "1792f34d4a5c71d9a61583aaf98b7226eaaaa916",
+    "upstream_last_modified": "2025-08-10T21:31:24.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 1792f34)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "openrail",
+      "source": "https://huggingface.co/tiantiaf/voxlect-indic-lid-whisper-small",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "tiantiaf"
+      ],
+      "source": "https://huggingface.co/tiantiaf/voxlect-indic-lid-whisper-small",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "audio-classification"
+      ],
+      "source": "https://huggingface.co/tiantiaf/voxlect-indic-lid-whisper-small",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2508.01691",
+      "title": "Voxlect: A Speech Foundation Model Benchmark for Modeling Dialects and Regional Languages Around the Globe",
+      "year": 2025,
+      "authors": [
+        "Tiantian Feng",
+        "Kevin Huang",
+        "Anfeng Xu",
+        "Xuan Shi",
+        "Thanathai Lertpetchpun",
+        "Jihwan Lee",
+        "Yoonjeong Lee",
+        "Dani Byrd"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2508.01691",
+      "pdf": "https://arxiv.org/pdf/2508.01691",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.003Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/tiantiaf/voxlect-indic-lid-whisper-small"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

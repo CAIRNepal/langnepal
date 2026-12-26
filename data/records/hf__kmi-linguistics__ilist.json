@@ -1,0 +1,186 @@
+{
+  "id": "hf:kmi-linguistics/ilist",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "ilist",
+  "hf_id": "kmi-linguistics/ilist",
+  "url": "https://huggingface.co/datasets/kmi-linguistics/ilist",
+  "author": "kmi-linguistics",
+  "description": "Dataset Card for ilist Dataset Summary This dataset is introduced in a task which aimed at identifying 5 closely-related languages of Indo-Aryan language family: Hindi (also known as Khari Boli), Braj Bhasha, Awadhi, Bhojpuri and Magahi. These languages form part of a continuum starting from Western Uttar Pradesh (Hindi and Braj Bhasha) to Eastern Uttar Pradesh (Awadhi and Bhojpuri) and the neighbouring Eastern state of Bihar (Bhojpuri and Magahi). For this task…",
+  "languages": [
+    "awa",
+    "bho",
+    "mag"
+  ],
+  "language_count": 5,
+  "scope": "focused",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 90372,
+      "bytes": 18917454
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10K<n<100K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 342,
+  "likes": 1,
+  "created_at": "2022-03-02T23:29:22.000Z",
+  "last_modified": "2024-08-08T06:09:43.000Z",
+  "upstream_sha": "bcc8ae1299276392d1ce0b19dc77f990543b9e06",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/kmi-linguistics/ilist",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bho",
+      "tag:language:mag"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "bcc8ae1299276392d1ce0b19dc77f990543b9e06",
+    "upstream_last_modified": "2024-08-08T06:09:43.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha bcc8ae1)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/kmi-linguistics/ilist",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This work is licensed under a Creative Commons Attribution 4.0 International License: http://creativecommons.org/licenses/by/4.0/",
+      "source": "https://huggingface.co/datasets/kmi-linguistics/ilist/raw/bcc8ae1299276392d1ce0b19dc77f990543b9e06/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "kmi-linguistics"
+      ],
+      "source": "https://huggingface.co/datasets/kmi-linguistics/ilist",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "The data for this task was collected from both hard printed and digital sources. Printed materials were\nobtained from different institutions that promote these languages. We also gathered data from libraries,\nas well as from local literary and cultural groups. We collected printed stories, novels and essays in\nbooks, magazines, and newspapers.",
+      "source": "https://huggingface.co/datasets/kmi-linguistics/ilist/raw/bcc8ae1299276392d1ce0b19dc77f990543b9e06/README.md",
+      "via": "dataset card § Source Data"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "no-annotation"
+      ],
+      "source": "https://huggingface.co/datasets/kmi-linguistics/ilist/raw/bcc8ae1299276392d1ce0b19dc77f990543b9e06/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/kmi-linguistics/ilist/raw/bcc8ae1299276392d1ce0b19dc77f990543b9e06/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/kmi-linguistics/ilist/raw/bcc8ae1299276392d1ce0b19dc77f990543b9e06/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/kmi-linguistics/ilist",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{zampieri-etal-2018-language,\n    title = \"Language Identification and Morphosyntactic Tagging: The Second {V}ar{D}ial Evaluation Campaign\",\n    author = {Zampieri, Marcos  and\n      Malmasi, Shervin  and\n      Nakov, Preslav  and\n      Ali, Ahmed  and\n      Shon, Suwon  and\n      Glass, James  and\n      Scherrer, Yves  and\n      Samard{\\v{z}}i{\\'c}, Tanja  and\n      Ljube{\\v{s}}i{\\'c}, Nikola  and\n      Tiedemann, J{\\\"o}rg  and\n      van der Lee, Chris  and\n      Grondelaers, Stefan  and\n      Oostdijk, Nelleke  and\n      Speelman, Dirk  and\n      van den Bosch, Antal  and\n      Kumar, Ritesh  and\n      Lahiri, Bornini  and\n      Jain, Mayank},\n    booktitle = \"Proceedings of the Fifth Workshop on {NLP} for Similar Languages, Varieties and Dialects ({V}ar{D}ial 2018)\",\n    month = aug,\n    year = \"2018\",\n    address = \"Santa Fe, New Mexico, USA\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/W18-3901\",\n    pages = \"1--17\",\n}",
+      "source": "https://huggingface.co/datasets/kmi-linguistics/ilist/raw/bcc8ae1299276392d1ce0b19dc77f990543b9e06/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/kmi-linguistics/ilist/raw/bcc8ae1299276392d1ce0b19dc77f990543b9e06/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:27.169Z",
+      "upstream_sha": "bcc8ae1299276392d1ce0b19dc77f990543b9e06"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "acl:W18-3901",
+      "title": "acl:W18-3901",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/W18-3901",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/kmi-linguistics/ilist/raw/bcc8ae1299276392d1ce0b19dc77f990543b9e06/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

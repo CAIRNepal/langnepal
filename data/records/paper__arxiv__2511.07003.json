@@ -1,0 +1,139 @@
+{
+  "id": "paper:arxiv:2511.07003",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "NiuTrans.LMT: Toward Inclusive and Scalable Multilingual Machine Translation with LLMs",
+  "url": "https://arxiv.org/abs/2511.07003",
+  "author": "Yingfeng Luo, Ziqiang Xu, Yuxuan Ouyang et al.",
+  "description": "Large language models have significantly advanced Multilingual Machine Translation (MMT), yet scaling to many languages while keeping quality robust across directions remains challenging. In this paper, we identify a failure mode of multilingual supervised fine-tuning (SFT) on multi-way parallel data: when such data are reused symmetrically around a pivot language (e.g., English), performance on reverse directions (X $\\to$ pivot) can drop substantially. We term this phenomenon Directional Degeneration and attribute it to excessive many-to-one mappings, which encourage shortcut learning. We propose Strategic Downsampling (SD), a simple yet effective method to mitigate this degeneration. In addition, we introduce Parallel Multilingual Prompting (PMP), which augments translation instructions with an auxiliary parallel sentence to promote cross-lingual transfer during training and enables op",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "translation",
+    "text-generation"
+  ],
+  "year": 2025,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2511.07003",
+    "arxiv": "2511.07003",
+    "title": "NiuTrans.LMT: Toward Inclusive and Scalable Multilingual Machine Translation with LLMs",
+    "abstract": "Large language models have significantly advanced Multilingual Machine Translation (MMT), yet scaling to many languages while keeping quality robust across directions remains challenging. In this paper, we identify a failure mode of multilingual supervised fine-tuning (SFT) on multi-way parallel data: when such data are reused symmetrically around a pivot language (e.g., English), performance on reverse directions (X $\\to$ pivot) can drop substantially. We term this phenomenon Directional Degeneration and attribute it to excessive many-to-one mappings, which encourage shortcut learning. We propose Strategic Downsampling (SD), a simple yet effective method to mitigate this degeneration. In addition, we introduce Parallel Multilingual Prompting (PMP), which augments translation instructions with an auxiliary parallel sentence to promote cross-lingual transfer during training and enables optional test-time enhancement when auxiliary translations are available. We further develop \\textbf{NiuTrans.LMT} (\\textbf{L}arge-scale \\textbf{M}ultilingual \\textbf{T}ranslation, abbreviated as \\textbf{LMT}), a Chinese-English-centric suite of multilingual translation models spanning four sizes (0.6B/1.7B/4B/8B) and covering 60 languages and 234 directions. Comprehensive evaluations show that LMT is competitive among open-source MMT systems, and that our 4B LMT model performs on par with or better than substantially larger baselines. We release our models and project resources to support inclusive and scalable MMT.",
+    "authors": [
+      "Yingfeng Luo",
+      "Ziqiang Xu",
+      "Yuxuan Ouyang",
+      "Murun Yang",
+      "Dingyang Lin",
+      "Kaiyan Chang",
+      "Tong Zheng",
+      "Bei Li",
+      "Peinan Feng",
+      "Quan Du",
+      "Tong Xiao",
+      "Jingbo Zhu"
+    ],
+    "published": "2025-11-10T11:54:53Z",
+    "year": 2025,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL"
+    ],
+    "url": "https://arxiv.org/abs/2511.07003",
+    "pdf": "https://arxiv.org/pdf/2511.07003",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2301.10472,1901.07291,2310.08232,2603.13320,1907.06292,2105.13626,2103.06874,2204.02311,2010.12821,2502.10362,2306.00107,2501.14273,2004.05150,2603.07554,2210.17323,2310.19923,1703.07737,2412.08802,2405.20204,2106.09685,2402.10422,2401.00096,2302.14231,2401.10695,2402.17733,2212.10551,2510.09189,2407.05975,1507.03196,2606.25674,2506.03487,2301.07597,2106.06103,2406.06371,2511.07003,2610.16601,2403.19522,2002.05202,2104.09864,2310.05344,2611.27673,2105.15203,2512.02711,2611.17846,2410.01201,2604.14168,2608.26449,2608.30092,2410.13267,2302.08387&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:27:54.542Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:NiuTrans/LMT-60-0.6B-Base",
+      "f": "hfm__NiuTrans__LMT-60-0.6B-Base",
+      "title": "LMT-60-0.6B-Base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:NiuTrans/LMT-60-0.6B",
+      "f": "hfm__NiuTrans__LMT-60-0.6B",
+      "title": "LMT-60-0.6B",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:NiuTrans/LMT-60-1.7B-Base",
+      "f": "hfm__NiuTrans__LMT-60-1.7B-Base",
+      "title": "LMT-60-1.7B-Base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:NiuTrans/LMT-60-1.7B",
+      "f": "hfm__NiuTrans__LMT-60-1.7B",
+      "title": "LMT-60-1.7B",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:NiuTrans/LMT-60-4B-Base",
+      "f": "hfm__NiuTrans__LMT-60-4B-Base",
+      "title": "LMT-60-4B-Base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:NiuTrans/LMT-60-4B",
+      "f": "hfm__NiuTrans__LMT-60-4B",
+      "title": "LMT-60-4B",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:NiuTrans/LMT-60-8B-Base",
+      "f": "hfm__NiuTrans__LMT-60-8B-Base",
+      "title": "LMT-60-8B-Base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:NiuTrans/LMT-60-8B",
+      "f": "hfm__NiuTrans__LMT-60-8B",
+      "title": "LMT-60-8B",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:qwerfcds/LMT-60-1.7B",
+      "f": "hfm__qwerfcds__LMT-60-1.7B",
+      "title": "LMT-60-1.7B",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:suzuvoice/LMT-60-0.6B-mlx-8bit",
+      "f": "hfm__suzuvoice__LMT-60-0.6B-mlx-8bit",
+      "title": "LMT-60-0.6B-mlx-8bit",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2301.10472,1901.07291,2310.08232,2603.13320,1907.06292,2105.13626,2103.06874,2204.02311,2010.12821,2502.10362,2306.00107,2501.14273,2004.05150,2603.07554,2210.17323,2310.19923,1703.07737,2412.08802,2405.20204,2106.09685,2402.10422,2401.00096,2302.14231,2401.10695,2402.17733,2212.10551,2510.09189,2407.05975,1507.03196,2606.25674,2506.03487,2301.07597,2106.06103,2406.06371,2511.07003,2610.16601,2403.19522,2002.05202,2104.09864,2310.05344,2611.27673,2105.15203,2512.02711,2611.17846,2410.01201,2604.14168,2608.26449,2608.30092,2410.13267,2302.08387&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2301.10472,1901.07291,2310.08232,2603.13320,1907.06292,2105.13626,2103.06874,2204.02311,2010.12821,2502.10362,2306.00107,2501.14273,2004.05150,2603.07554,2210.17323,2310.19923,1703.07737,2412.08802,2405.20204,2106.09685,2402.10422,2401.00096,2302.14231,2401.10695,2402.17733,2212.10551,2510.09189,2407.05975,1507.03196,2606.25674,2506.03487,2301.07597,2106.06103,2406.06371,2511.07003,2610.16601,2403.19522,2002.05202,2104.09864,2310.05344,2611.27673,2105.15203,2512.02711,2611.17846,2410.01201,2604.14168,2608.26449,2608.30092,2410.13267,2302.08387&max_results=50",
+    "fetched_at": "2026-11-27T06:27:54.542Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:27:54.542Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2301.10472,1901.07291,2310.08232,2603.13320,1907.06292,2105.13626,2103.06874,2204.02311,2010.12821,2502.10362,2306.00107,2501.14273,2004.05150,2603.07554,2210.17323,2310.19923,1703.07737,2412.08802,2405.20204,2106.09685,2402.10422,2401.00096,2302.14231,2401.10695,2402.17733,2212.10551,2510.09189,2407.05975,1507.03196,2606.25674,2506.03487,2301.07597,2106.06103,2406.06371,2511.07003,2610.16601,2403.19522,2002.05202,2104.09864,2310.05344,2611.27673,2105.15203,2512.02711,2611.17846,2410.01201,2604.14168,2608.26449,2608.30092,2410.13267,2302.08387&max_results=50"
+      }
+    ]
+  }
+}

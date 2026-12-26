@@ -1,0 +1,62 @@
+{
+  "id": "paper:doi:10.5281/zenodo.15322097",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "AffRoDB: Curated Mappings of affiliation strings to ROR identifiers",
+  "url": "https://zenodo.org/doi/10.5281/zenodo.15322097",
+  "author": "Myrto Kallipoliti, Serafeim Chatzopoulos, Thanasis Vergoulis",
+  "description": "AffRoDB is a curated dataset that contains mappings of raw affiliation strings from Crossref to Research Organization Registry (ROR) IDs. Each dataset record has been evaluated by multiple experts who mapped an affiliation string to a ROR ID that represents the respective organization or its parent. Each record includes the DOI of the respective publication, the affiliation string used, the expert judgments, and final IDs that have been assigned to the string based on the expert judgements. The aim of this dataset is to facilitate the evaluation and benchmarking of methodologies for institutional affiliation disambiguation by offering a high-quality, transparently created, and frequently updated ground truth dataset. This version of the dataset is based on the January 2024 release of the ROR database.\n\nDataset preparation\n\nWe randomly selected approximately ~1500 records from Crossref, e",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification",
+    "token-classification"
+  ],
+  "year": 2025,
+  "license": null,
+  "paper": {
+    "id": "doi:10.5281/zenodo.15322097",
+    "status": "resolved",
+    "resolved_via": "https://doi.org/10.5281/zenodo.15322097",
+    "title": "AffRoDB: Curated Mappings of affiliation strings to ROR identifiers",
+    "authors": [
+      "Myrto Kallipoliti",
+      "Serafeim Chatzopoulos",
+      "Thanasis Vergoulis"
+    ],
+    "year": 2025,
+    "venue": "Zenodo",
+    "abstract": "AffRoDB is a curated dataset that contains mappings of raw affiliation strings from Crossref to Research Organization Registry (ROR) IDs. Each dataset record has been evaluated by multiple experts who mapped an affiliation string to a ROR ID that represents the respective organization or its parent. Each record includes the DOI of the respective publication, the affiliation string used, the expert judgments, and final IDs that have been assigned to the string based on the expert judgements. The aim of this dataset is to facilitate the evaluation and benchmarking of methodologies for institutional affiliation disambiguation by offering a high-quality, transparently created, and frequently updated ground truth dataset. This version of the dataset is based on the January 2024 release of the ROR database.\n\nDataset preparation\n\nWe randomly selected approximately ~1500 records from Crossref, each with non-empty affiliation lists. Each affiliation string was evaluated by two experts (PhDs or PhD candidates) who were tasked to find any relevant ROR ID and assign a label to the string:\n\n\n\n\n\nEXACT: If the ROR ID found corresponded precisely to the most specific organization mentioned in the string.\n\n\n\n\nANCESTOR: If the ROR ID corresponded to a parent organization mentioned in the string.\n\n\n\n\nVAGUE: If no relevant ROR ID was detected or the expert could not confidently assign a corresponding ROR ID.\n\n\n\nIn cases of disagreement between the two experts, a third expert reviewed the affiliation string and finalized the ROR IDs and their labels.\n\nBy removing the affiliations labeled as VAGUE, we produced a dataset of raw affiliation strings along with their corresponding ROR links. A summary of key dataset statistics is provided in the table below.\n\n\n\n\nRaw affiliation strings\n1,374\n\n\nDOIs\n1,261\n\n\nROR IDs\n1,484\n\n\nUnique ROR IDs\n1,048\n\n\nExact matches\n381\n\n\nAncestor matches\n1,103\n\n\n\n\nDataset structure\n\nThe dataset is provided in a JSONL format, where each line represents a single JSON object. Each JSON object contains four main fields:\n\n\n\n\n\nraw_affiliation_string: A string representing the raw affiliation data.\n\n\n\n\nextracted_dois: An array of DOIs (Digital Object Identifiers) from which the affiliation was extracted.\n\n\n\n\nexpert_judgements: An array of objects representing evaluations by experts, where each object includes:\n\n\n\n\n\n\nexpert_id: The ID of the expert, a positive integer.\n\n\n\n\nmatches: An object with two fields:\n\n\n\n\n\n\nexact: An array of strings denoting exact matches.\n\n\n\n\nancestor: An array of strings denoting matches to parent organizations.\n\n\n\n\n\n\nfinal_judgement: An object representing the final evaluation that includes:\n\n\n\n\n\n\nexact: An array of strings denoting exact matches.\n\n\n\n\nancestor: An array of strings denoting matches to parent organizations.\n\n\n\n\n ",
+    "url": "https://zenodo.org/doi/10.5281/zenodo.15322097",
+    "doi": "10.5281/zenodo.15322097",
+    "type": "dataset",
+    "fetched_at": "2026-11-27T06:21:45.101Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:cometadata/ror-matching-train-validation-test",
+      "f": "hf__cometadata__ror-matching-train-validation-test",
+      "title": "ROR Affiliation Matching (DataCite + Crossref + AffRoDB + Synthetic OpenAlex)",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://doi.org/10.5281/zenodo.15322097",
+    "resolved_via": "https://doi.org/10.5281/zenodo.15322097",
+    "fetched_at": "2026-11-27T06:21:45.101Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:45.101Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from doi.org",
+        "ref": "https://doi.org/10.5281/zenodo.15322097"
+      }
+    ]
+  }
+}

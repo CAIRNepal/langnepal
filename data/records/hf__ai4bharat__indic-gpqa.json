@@ -1,0 +1,115 @@
+{
+  "id": "hf:ai4bharat/indic-gpqa",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "indic-gpqa",
+  "hf_id": "ai4bharat/indic-gpqa",
+  "url": "https://huggingface.co/datasets/ai4bharat/indic-gpqa",
+  "author": "ai4bharat",
+  "description": "indic-gpqa GPQA is a multiple-choice dataset of very hard, \"Google-proof\" questions in biology, physics and chemistry, written and validated by domain experts: experts with or pursuing PhDs in the field reach 65% accuracy, while skilled non-experts with unrestricted web access reach 34%. This dataset translates the 198-question Diamond subset. indic-gpqa is GPQA Diamond translated into 14 Indian languages by an LLM translation pipeline with automatic quality checks, with a…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 14,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "apache-2.0",
+  "gated": true,
+  "downloads": 814,
+  "likes": 0,
+  "created_at": "2026-09-22T14:31:04.000Z",
+  "last_modified": "2026-11-23T04:47:23.000Z",
+  "upstream_sha": "6e3e5abc438b6a7c2e51261ca4d490b5ab660cdd",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/ai4bharat/indic-gpqa",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "6e3e5abc438b6a7c2e51261ca4d490b5ab660cdd",
+    "upstream_last_modified": "2026-11-23T04:47:23.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 6e3e5ab)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/ai4bharat/indic-gpqa",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ai4bharat"
+      ],
+      "source": "https://huggingface.co/datasets/ai4bharat/indic-gpqa",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/ai4bharat/indic-gpqa",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/ai4bharat/indic-gpqa/raw/6e3e5abc438b6a7c2e51261ca4d490b5ab660cdd/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:49.259Z",
+      "upstream_sha": "6e3e5abc438b6a7c2e51261ca4d490b5ab660cdd"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

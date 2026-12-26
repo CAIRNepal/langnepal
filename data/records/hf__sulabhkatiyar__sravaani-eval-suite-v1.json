@@ -1,0 +1,129 @@
+{
+  "id": "hf:sulabhkatiyar/sravaani-eval-suite-v1",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "SraVaani eval suite v1",
+  "hf_id": "sulabhkatiyar/sravaani-eval-suite-v1",
+  "url": "https://huggingface.co/datasets/sulabhkatiyar/sravaani-eval-suite-v1",
+  "author": "sulabhkatiyar",
+  "description": "SraVaani eval suite v1 (A-min) EVALUATION ONLY. DO NOT TRAIN ON THIS DATA. Re-hosted eval material for measuring Indian-accent English, Hindi, Hindi-English code-mix and Indic retention of ASR models (campaign: SraVaani English extension). Re-hosting of gated / NC test sets here is a deliberate research-evaluation choice by the repo owner; each config keeps its upstream licence (table below). Obey the upstream terms (CoSHE is CC-BY-NC). The train_exclusions.json file lists…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 13,
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "other",
+  "gated": true,
+  "downloads": 14769,
+  "likes": 0,
+  "created_at": "2026-11-03T19:10:38.000Z",
+  "last_modified": "2026-12-15T08:17:35.000Z",
+  "upstream_sha": "6b5e6d4e5cfada0a06d55efc115079308aabebff",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/sulabhkatiyar/sravaani-eval-suite-v1",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "6b5e6d4e5cfada0a06d55efc115079308aabebff",
+    "upstream_last_modified": "2026-12-15T08:17:35.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha c76651a)",
+        "run_url": null
+      },
+      {
+        "at": "2026-12-04T04:19:32.656Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha c76651a → 92b2a9a",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47265627038"
+      },
+      {
+        "at": "2026-12-15T23:10:07.609Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 92b2a9a → 6b5e6d4",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49670749021"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/sulabhkatiyar/sravaani-eval-suite-v1",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "sulabhkatiyar"
+      ],
+      "source": "https://huggingface.co/datasets/sulabhkatiyar/sravaani-eval-suite-v1",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/datasets/sulabhkatiyar/sravaani-eval-suite-v1",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/sulabhkatiyar/sravaani-eval-suite-v1/raw/6b5e6d4e5cfada0a06d55efc115079308aabebff/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-12-15T23:10:41.883Z",
+      "upstream_sha": "6b5e6d4e5cfada0a06d55efc115079308aabebff"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

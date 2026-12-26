@@ -1,0 +1,134 @@
+{
+  "id": "paper:arxiv:2601.10161",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "AWED-PIPER: Agents, Web Applications &amp; Expert Detectors for Personally Identifiable Information Protection &amp; Fine-grained Named Entity Recognition across 36 languages for 6.6 Billion Speakers",
+  "url": "https://arxiv.org/abs/2601.10161",
+  "author": "Prachuryya Kaushik, Ashish Anand",
+  "description": "Named Entity Recognition (NER) and Personally Identifiable Information (PII) anonymization are critical tasks in Natural Language Processing (NLP) for information extraction and privacy preservation. We introduce AWED-PIPER, an open-source framework comprising agentic tools, interactive web applications, and 54 state-of-the-art expert detector models that provide unified Fine-grained Named Entity Recognition (FgNER) and reversible synthetic PII pseudonymization across 36 languages spoken by over 6.6 billion people. The system couples fine-grained multilingual sequence labeling with script-aware regex detectors to identify contextual entities (Person, Location, Organization, Medical) as well as structured technical PII (Emails, native-script Phone Numbers, IP Addresses, Credit Cards). AWED-PIPER offers a dual capability: full FgNER entity extraction and privacy-preserving reversible anony",
+  "languages": [
+    "mai",
+    "npi",
+    "sat",
+    "bho"
+  ],
+  "scope": "focused",
+  "tasks": [
+    "token-classification",
+    "other"
+  ],
+  "year": 2026,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2601.10161",
+    "arxiv": "2601.10161",
+    "title": "AWED-PIPER: Agents, Web Applications &amp; Expert Detectors for Personally Identifiable Information Protection &amp; Fine-grained Named Entity Recognition across 36 languages for 6.6 Billion Speakers",
+    "abstract": "Named Entity Recognition (NER) and Personally Identifiable Information (PII) anonymization are critical tasks in Natural Language Processing (NLP) for information extraction and privacy preservation. We introduce AWED-PIPER, an open-source framework comprising agentic tools, interactive web applications, and 54 state-of-the-art expert detector models that provide unified Fine-grained Named Entity Recognition (FgNER) and reversible synthetic PII pseudonymization across 36 languages spoken by over 6.6 billion people. The system couples fine-grained multilingual sequence labeling with script-aware regex detectors to identify contextual entities (Person, Location, Organization, Medical) as well as structured technical PII (Emails, native-script Phone Numbers, IP Addresses, Credit Cards). AWED-PIPER offers a dual capability: full FgNER entity extraction and privacy-preserving reversible anonymization with persistent placeholders and de-anonymization dictionary mappings. The suite spans global languages to extremely low-resource vulnerable languages like Bodo, Manipuri, Bishnupriya, and Mizo. The resources can be accessed here: PII Protector Agentic Tool: (https://github.com/PrachuryyaKaushik/AWED-PIPER), FgNER Agentic Tool: (https://github.com/PrachuryyaKaushik/AWED-FiNER), PII Web Application: (https://hf.co/spaces/prachuryyaIITG/AWED_PII_Protector), FgNER Web Application: (https://hf.co/spaces/prachuryyaIITG/AWED-FiNER), and Edge-deployable Expert Detector Models: (https://hf.co/collections/prachuryyaIITG/awed-piper).",
+    "authors": [
+      "Prachuryya Kaushik",
+      "Ashish Anand"
+    ],
+    "published": "2026-01-15T08:00:25Z",
+    "year": 2026,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.IR"
+    ],
+    "url": "https://arxiv.org/abs/2601.10161",
+    "pdf": "https://arxiv.org/pdf/2601.10161",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2306.12907,2405.05376,2508.03828,1905.07830,2109.07958,2603.00634,2504.02768,2511.21322,2605.18337,2409.08706,2608.15535,2603.02364,2607.23808,2512.09701,2505.14256,2112.11446,2412.04351,2608.28508,2610.39302,2605.19075,2410.15037,2107.03374,2004.09095,2509.21294,2605.25263,2609.00319,2512.04765,1911.11641,2304.09919,2301.06527,2606.09553,2311.05800,2610.15705,2502.11546,2103.12028,2201.06642,2502.20936,1803.05457,2603.17915,2601.10161,2510.06371,2504.05995,2305.05858,2610.06778,2504.13615,2311.10797,2610.08778,2305.15425,2509.17052,2212.05409&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:21:09.038Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:Souvik0006/SampurNER",
+      "f": "hf__Souvik0006__SampurNER",
+      "title": "SampurNER",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:prachuryyaIITG/APTFiNER",
+      "f": "hf__prachuryyaIITG__APTFiNER",
+      "title": "APTFiNER",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:prachuryyaIITG/CLASSER",
+      "f": "hf__prachuryyaIITG__CLASSER",
+      "title": "CLASSER",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:prachuryyaIITG/SampurNER",
+      "f": "hf__prachuryyaIITG__SampurNER",
+      "title": "SampurNER",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:prachuryyaIITG/APTFiNER_Nepali_MuRIL",
+      "f": "hfm__prachuryyaIITG__APTFiNER_Nepali_MuRIL",
+      "title": "APTFiNER_Nepali_MuRIL",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:prachuryyaIITG/CLASSER_Nepali_MuRIL",
+      "f": "hfm__prachuryyaIITG__CLASSER_Nepali_MuRIL",
+      "title": "CLASSER_Nepali_MuRIL",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:prachuryyaIITG/FiNE-MiBBiC_Bhojpuri_MuRIL",
+      "f": "hfm__prachuryyaIITG__FiNE-MiBBiC_Bhojpuri_MuRIL",
+      "title": "FiNE-MiBBiC_Bhojpuri_MuRIL",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:prachuryyaIITG/SampurNER_Maithili_IndicBERTv2",
+      "f": "hfm__prachuryyaIITG__SampurNER_Maithili_IndicBERTv2",
+      "title": "SampurNER_Maithili_IndicBERTv2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:prachuryyaIITG/SampurNER_Nepali_MuRIL",
+      "f": "hfm__prachuryyaIITG__SampurNER_Nepali_MuRIL",
+      "title": "SampurNER_Nepali_MuRIL",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:prachuryyaIITG/SampurNER_Santali_IndicBERTv2",
+      "f": "hfm__prachuryyaIITG__SampurNER_Santali_IndicBERTv2",
+      "title": "SampurNER_Santali_IndicBERTv2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2306.12907,2405.05376,2508.03828,1905.07830,2109.07958,2603.00634,2504.02768,2511.21322,2605.18337,2409.08706,2608.15535,2603.02364,2607.23808,2512.09701,2505.14256,2112.11446,2412.04351,2608.28508,2610.39302,2605.19075,2410.15037,2107.03374,2004.09095,2509.21294,2605.25263,2609.00319,2512.04765,1911.11641,2304.09919,2301.06527,2606.09553,2311.05800,2610.15705,2502.11546,2103.12028,2201.06642,2502.20936,1803.05457,2603.17915,2601.10161,2510.06371,2504.05995,2305.05858,2610.06778,2504.13615,2311.10797,2610.08778,2305.15425,2509.17052,2212.05409&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2306.12907,2405.05376,2508.03828,1905.07830,2109.07958,2603.00634,2504.02768,2511.21322,2605.18337,2409.08706,2608.15535,2603.02364,2607.23808,2512.09701,2505.14256,2112.11446,2412.04351,2608.28508,2610.39302,2605.19075,2410.15037,2107.03374,2004.09095,2509.21294,2605.25263,2609.00319,2512.04765,1911.11641,2304.09919,2301.06527,2606.09553,2311.05800,2610.15705,2502.11546,2103.12028,2201.06642,2502.20936,1803.05457,2603.17915,2601.10161,2510.06371,2504.05995,2305.05858,2610.06778,2504.13615,2311.10797,2610.08778,2305.15425,2509.17052,2212.05409&max_results=50",
+    "fetched_at": "2026-11-27T06:21:09.038Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:09.038Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2306.12907,2405.05376,2508.03828,1905.07830,2109.07958,2603.00634,2504.02768,2511.21322,2605.18337,2409.08706,2608.15535,2603.02364,2607.23808,2512.09701,2505.14256,2112.11446,2412.04351,2608.28508,2610.39302,2605.19075,2410.15037,2107.03374,2004.09095,2509.21294,2605.25263,2609.00319,2512.04765,1911.11641,2304.09919,2301.06527,2606.09553,2311.05800,2610.15705,2502.11546,2103.12028,2201.06642,2502.20936,1803.05457,2603.17915,2601.10161,2510.06371,2504.05995,2305.05858,2610.06778,2504.13615,2311.10797,2610.08778,2305.15425,2509.17052,2212.05409&max_results=50"
+      }
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "paper:arxiv:2402.07440",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Benchmarking and Building Long-Context Retrieval Models with LoCo and M2-BERT",
+  "url": "https://arxiv.org/abs/2402.07440",
+  "author": "Jon Saad-Falcon, Daniel Y. Fu, Simran Arora et al.",
+  "description": "Retrieval pipelines-an integral component of many machine learning systems-perform poorly in domains where documents are long (e.g., 10K tokens or more) and where identifying the relevant document requires synthesizing information across the entire text. Developing long-context retrieval encoders suitable for these domains raises three challenges: (1) how to evaluate long-context retrieval performance, (2) how to pretrain a base language model to represent both short contexts (corresponding to queries) and long contexts (corresponding to documents), and (3) how to fine-tune this model for retrieval under the batch size limitations imposed by GPU memory constraints. To address these challenges, we first introduce LoCoV1, a novel 12 task benchmark constructed to measure long-context retrieval where chunking is not possible or not effective. We next present the M2-BERT retrieval encoder, an",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "sentence-similarity"
+  ],
+  "year": 2024,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2402.07440",
+    "arxiv": "2402.07440",
+    "title": "Benchmarking and Building Long-Context Retrieval Models with LoCo and M2-BERT",
+    "abstract": "Retrieval pipelines-an integral component of many machine learning systems-perform poorly in domains where documents are long (e.g., 10K tokens or more) and where identifying the relevant document requires synthesizing information across the entire text. Developing long-context retrieval encoders suitable for these domains raises three challenges: (1) how to evaluate long-context retrieval performance, (2) how to pretrain a base language model to represent both short contexts (corresponding to queries) and long contexts (corresponding to documents), and (3) how to fine-tune this model for retrieval under the batch size limitations imposed by GPU memory constraints. To address these challenges, we first introduce LoCoV1, a novel 12 task benchmark constructed to measure long-context retrieval where chunking is not possible or not effective. We next present the M2-BERT retrieval encoder, an 80M parameter state-space encoder model built from the Monarch Mixer architecture, capable of scaling to documents up to 32K tokens long. We describe a pretraining data mixture which allows this encoder to process both short and long context sequences, and a finetuning approach that adapts this base model to retrieval with only single-sample batches. Finally, we validate the M2-BERT retrieval encoder on LoCoV1, finding that it outperforms competitive Transformer-based models by at least 23.3 points, despite containing upwards of 90x fewer parameters.",
+    "authors": [
+      "Jon Saad-Falcon",
+      "Daniel Y. Fu",
+      "Simran Arora",
+      "Neel Guha",
+      "Christopher Ré"
+    ],
+    "published": "2024-02-12T06:43:52Z",
+    "year": 2024,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.IR",
+      "cs.LG"
+    ],
+    "url": "https://arxiv.org/abs/2402.07440",
+    "pdf": "https://arxiv.org/pdf/2402.07440",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:27:54.542Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:Alibaba-NLP/gte-multilingual-base",
+      "f": "hfm__Alibaba-NLP__gte-multilingual-base",
+      "title": "gte-multilingual-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Maxthemacaque/onnx-gte-multilingual-base",
+      "f": "hfm__Maxthemacaque__onnx-gte-multilingual-base",
+      "title": "onnx-gte-multilingual-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alibaba-nlp-community/gte-multilingual-base",
+      "f": "hfm__alibaba-nlp-community__gte-multilingual-base",
+      "title": "gte-multilingual-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:leeloolee/intention",
+      "f": "hfm__leeloolee__intention",
+      "title": "intention",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:soprasteria/gte-multilingual-base",
+      "f": "hfm__soprasteria__gte-multilingual-base",
+      "title": "gte-multilingual-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:tuann2k5/job-bi-encoder",
+      "f": "hfm__tuann2k5__job-bi-encoder",
+      "title": "job-bi-encoder",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:yankexe/gte-multilingual-base-air-gapped",
+      "f": "hfm__yankexe__gte-multilingual-base-air-gapped",
+      "title": "gte-multilingual-base-air-gapped",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "fetched_at": "2026-11-27T06:27:54.542Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:27:54.542Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50"
+      }
+    ]
+  }
+}

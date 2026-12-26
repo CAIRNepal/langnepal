@@ -1,0 +1,114 @@
+{
+  "id": "hfm:Raghavan/indictrans2-indic-en-dist-200M",
+  "type": "model",
+  "source": "huggingface",
+  "title": "indictrans2-indic-en-dist-200M",
+  "hf_id": "Raghavan/indictrans2-indic-en-dist-200M",
+  "url": "https://huggingface.co/Raghavan/indictrans2-indic-en-dist-200M",
+  "author": "Raghavan",
+  "description": "",
+  "languages": [
+    "npi",
+    "mai",
+    "sat"
+  ],
+  "language_count": 26,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [],
+  "datasets_used": [
+    "flores-200",
+    "IN22-Gen",
+    "IN22-Conv"
+  ],
+  "license": "mit",
+  "gated": false,
+  "downloads": 180,
+  "likes": 0,
+  "created_at": "2023-12-04T12:21:51.000Z",
+  "last_modified": "2024-01-22T14:32:12.000Z",
+  "upstream_sha": "d7b3cdf33a8eb73518c8c12976ec822bc5de6892",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/Raghavan/indictrans2-indic-en-dist-200M",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:mai",
+      "model-tag:ne",
+      "model-tag:sat"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "d7b3cdf33a8eb73518c8c12976ec822bc5de6892",
+    "upstream_last_modified": "2024-01-22T14:32:12.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha d7b3cdf)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/Raghavan/indictrans2-indic-en-dist-200M",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Raghavan"
+      ],
+      "source": "https://huggingface.co/Raghavan/indictrans2-indic-en-dist-200M",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/Raghavan/indictrans2-indic-en-dist-200M",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

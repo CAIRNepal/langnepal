@@ -1,0 +1,70 @@
+{
+  "id": "paper:arxiv:2406.15481",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Code-Switching Red-Teaming: LLM Evaluation for Safety and Multilingual Understanding",
+  "url": "https://arxiv.org/abs/2406.15481",
+  "author": "Haneul Yoo, Yongjin Yang, Hwaran Lee",
+  "description": "As large language models (LLMs) have advanced rapidly, concerns regarding their safety have become prominent. In this paper, we discover that code-switching in red-teaming queries can effectively elicit undesirable behaviors of LLMs, which are common practices in natural language. We introduce a simple yet effective framework, CSRT, to synthesize codeswitching red-teaming queries and investigate the safety and multilingual understanding of LLMs comprehensively. Through extensive experiments with ten state-of-the-art LLMs and code-switching queries combining up to 10 languages, we demonstrate that the CSRT significantly outperforms existing multilingual red-teaming techniques, achieving 46.7% more attacks than standard attacks in English and being effective in conventional safety domains. We also examine the multilingual ability of those LLMs to generate and understand codeswitching texts",
+  "languages": [
+    "npi",
+    "mai",
+    "sat"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "text-classification"
+  ],
+  "year": 2024,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2406.15481",
+    "arxiv": "2406.15481",
+    "title": "Code-Switching Red-Teaming: LLM Evaluation for Safety and Multilingual Understanding",
+    "abstract": "As large language models (LLMs) have advanced rapidly, concerns regarding their safety have become prominent. In this paper, we discover that code-switching in red-teaming queries can effectively elicit undesirable behaviors of LLMs, which are common practices in natural language. We introduce a simple yet effective framework, CSRT, to synthesize codeswitching red-teaming queries and investigate the safety and multilingual understanding of LLMs comprehensively. Through extensive experiments with ten state-of-the-art LLMs and code-switching queries combining up to 10 languages, we demonstrate that the CSRT significantly outperforms existing multilingual red-teaming techniques, achieving 46.7% more attacks than standard attacks in English and being effective in conventional safety domains. We also examine the multilingual ability of those LLMs to generate and understand codeswitching texts. Additionally, we validate the extensibility of the CSRT by generating codeswitching attack prompts with monolingual data. We finally conduct detailed ablation studies exploring code-switching and propound unintended correlation between resource availability of languages and safety alignment in existing multilingual LLMs.",
+    "authors": [
+      "Haneul Yoo",
+      "Yongjin Yang",
+      "Hwaran Lee"
+    ],
+    "published": "2024-06-17T06:08:18Z",
+    "year": 2024,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "url": "https://arxiv.org/abs/2406.15481",
+    "pdf": "https://arxiv.org/pdf/2406.15481",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2406.16783,2412.13860,2601.18536,2308.11596,1911.02116,1911.00359,2608.16344,2410.17973,2602.08600,2610.40516,2611.34785,2406.13748,2407.13435,2209.07562,2406.15481,2103.01913,1512.03385,1905.00641,2403.01926,2410.00037,2212.04356,2309.01859,2004.09813,1907.05791,2512.13884,2502.12852,2501.06117,1911.04944,2010.11125,2507.11832&max_results=30",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:21:09.038Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:uchihamadara1816/tiny-aya-fire-telugu-safety-evals",
+      "f": "hf__uchihamadara1816__tiny-aya-fire-telugu-safety-evals",
+      "title": "Language-agnostic safety evals for Tiny Aya Fire",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2406.16783,2412.13860,2601.18536,2308.11596,1911.02116,1911.00359,2608.16344,2410.17973,2602.08600,2610.40516,2611.34785,2406.13748,2407.13435,2209.07562,2406.15481,2103.01913,1512.03385,1905.00641,2403.01926,2410.00037,2212.04356,2309.01859,2004.09813,1907.05791,2512.13884,2502.12852,2501.06117,1911.04944,2010.11125,2507.11832&max_results=30",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2406.16783,2412.13860,2601.18536,2308.11596,1911.02116,1911.00359,2608.16344,2410.17973,2602.08600,2610.40516,2611.34785,2406.13748,2407.13435,2209.07562,2406.15481,2103.01913,1512.03385,1905.00641,2403.01926,2410.00037,2212.04356,2309.01859,2004.09813,1907.05791,2512.13884,2502.12852,2501.06117,1911.04944,2010.11125,2507.11832&max_results=30",
+    "fetched_at": "2026-11-27T06:21:09.038Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:09.038Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2406.16783,2412.13860,2601.18536,2308.11596,1911.02116,1911.00359,2608.16344,2410.17973,2602.08600,2610.40516,2611.34785,2406.13748,2407.13435,2209.07562,2406.15481,2103.01913,1512.03385,1905.00641,2403.01926,2410.00037,2212.04356,2309.01859,2004.09813,1907.05791,2512.13884,2502.12852,2501.06117,1911.04944,2010.11125,2507.11832&max_results=30"
+      }
+    ]
+  }
+}

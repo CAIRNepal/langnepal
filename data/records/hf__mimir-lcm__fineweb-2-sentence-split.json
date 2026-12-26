@@ -1,0 +1,193 @@
+{
+  "id": "hf:mimir-lcm/fineweb-2-sentence-split",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "fineweb-2-sentence-split",
+  "hf_id": "mimir-lcm/fineweb-2-sentence-split",
+  "url": "https://huggingface.co/datasets/mimir-lcm/fineweb-2-sentence-split",
+  "author": "mimir-lcm",
+  "description": "Fineweb 2 split into sentences. Instances per languages were sampled by us to balance the data w.r.t. Fineweb-edu. To split the text into sentences we used the sat3-l model from the wtpsplit library. We fix a sentence threshold of 0.02 and a maximum sentence length of 256. If you use this dataset, you should cite: @misc{penedo2025fineweb2pipelinescale, title={FineWeb2: One Pipeline to Scale Them All -- Adapting Pre-Training Data Processing to Every Language}, author={Guilherme Penedo and…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 44,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100M<n<1B",
+  "license": "odc-by",
+  "gated": false,
+  "downloads": 2732,
+  "likes": 0,
+  "created_at": "2026-05-25T20:17:36.000Z",
+  "last_modified": "2026-05-26T07:11:14.000Z",
+  "upstream_sha": "c31bf20b0634eebc73517afd4f96f76d4722e0c1",
+  "arxiv": [
+    "2506.20920",
+    "2605.25263"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/mimir-lcm/fineweb-2-sentence-split",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "c31bf20b0634eebc73517afd4f96f76d4722e0c1",
+    "upstream_last_modified": "2026-05-26T07:11:14.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha c31bf20)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "odc-by",
+      "source": "https://huggingface.co/datasets/mimir-lcm/fineweb-2-sentence-split",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "mimir-lcm"
+      ],
+      "source": "https://huggingface.co/datasets/mimir-lcm/fineweb-2-sentence-split",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{penedo2025fineweb2pipelinescale,\n  title={FineWeb2: One Pipeline to Scale Them All -- Adapting Pre-Training Data Processing to Every Language}, \n  author={Guilherme Penedo and Hynek Kydlíček and Vinko Sabolčec and Bettina Messmer and Negar Foroutan and Amir Hossein Kargaran and Colin Raffel and Martin Jaggi and Leandro Von Werra and Thomas Wolf},\n  year={2025},\n  eprint={2506.20920},\n  archivePrefix={arXiv},\n  primaryClass={cs.CL},\n  url={https://arxiv.org/abs/2506.20920}, \n}\n\n@misc{musacchio2026mimirlargescalemultilingualconcept,\n      title={Mimir: Large-scale Multilingual Concept Modeling}, \n      author={Elio Musacchio and Lucia Siciliani and Pierpaolo Basile},\n      year={2026},\n      eprint={2605.25263},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2605.25263}, \n}",
+      "source": "https://huggingface.co/datasets/mimir-lcm/fineweb-2-sentence-split/raw/c31bf20b0634eebc73517afd4f96f76d4722e0c1/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/mimir-lcm/fineweb-2-sentence-split/raw/c31bf20b0634eebc73517afd4f96f76d4722e0c1/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:34.394Z",
+      "upstream_sha": "c31bf20b0634eebc73517afd4f96f76d4722e0c1"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2506.20920",
+      "title": "FineWeb2: One Pipeline to Scale Them All -- Adapting Pre-Training Data Processing to Every Language",
+      "year": 2025,
+      "authors": [
+        "Guilherme Penedo",
+        "Hynek Kydlíček",
+        "Vinko Sabolčec",
+        "Bettina Messmer",
+        "Negar Foroutan",
+        "Amir Hossein Kargaran",
+        "Colin Raffel",
+        "Martin Jaggi"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2506.20920",
+      "pdf": "https://arxiv.org/pdf/2506.20920",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/mimir-lcm/fineweb-2-sentence-split",
+          "https://huggingface.co/datasets/mimir-lcm/fineweb-2-sentence-split/raw/c31bf20b0634eebc73517afd4f96f76d4722e0c1/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2605.25263",
+      "title": "Mimir: Large-scale Multilingual Concept Modeling",
+      "year": 2026,
+      "authors": [
+        "Elio Musacchio",
+        "Lucia Siciliani",
+        "Pierpaolo Basile"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2605.25263",
+      "pdf": "https://arxiv.org/pdf/2605.25263",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/mimir-lcm/fineweb-2-sentence-split",
+          "https://huggingface.co/datasets/mimir-lcm/fineweb-2-sentence-split/raw/c31bf20b0634eebc73517afd4f96f76d4722e0c1/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

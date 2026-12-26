@@ -1,0 +1,82 @@
+{
+  "id": "paper:arxiv:2506.05176",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models",
+  "url": "https://arxiv.org/abs/2506.05176",
+  "author": "Yanzhao Zhang, Mingxin Li, Dingkun Long et al.",
+  "description": "In this work, we introduce the Qwen3 Embedding series, a significant advancement over its predecessor, the GTE-Qwen series, in text embedding and reranking capabilities, built upon the Qwen3 foundation models. Leveraging the Qwen3 LLMs' robust capabilities in multilingual text understanding and generation, our innovative multi-stage training pipeline combines large-scale unsupervised pre-training with supervised fine-tuning on high-quality datasets. Effective model merging strategies further ensure the robustness and adaptability of the Qwen3 Embedding series. During the training process, the Qwen3 LLMs serve not only as backbone models but also play a crucial role in synthesizing high-quality, rich, and diverse training data across multiple domains and languages, thus enhancing the training pipeline. The Qwen3 Embedding series offers a spectrum of model sizes (0.6B, 4B, 8B) for both emb",
+  "languages": [
+    "npi"
+  ],
+  "scope": "focused",
+  "tasks": [
+    "sentence-similarity"
+  ],
+  "year": 2025,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2506.05176",
+    "arxiv": "2506.05176",
+    "title": "Qwen3 Embedding: Advancing Text Embedding and Reranking Through Foundation Models",
+    "abstract": "In this work, we introduce the Qwen3 Embedding series, a significant advancement over its predecessor, the GTE-Qwen series, in text embedding and reranking capabilities, built upon the Qwen3 foundation models. Leveraging the Qwen3 LLMs' robust capabilities in multilingual text understanding and generation, our innovative multi-stage training pipeline combines large-scale unsupervised pre-training with supervised fine-tuning on high-quality datasets. Effective model merging strategies further ensure the robustness and adaptability of the Qwen3 Embedding series. During the training process, the Qwen3 LLMs serve not only as backbone models but also play a crucial role in synthesizing high-quality, rich, and diverse training data across multiple domains and languages, thus enhancing the training pipeline. The Qwen3 Embedding series offers a spectrum of model sizes (0.6B, 4B, 8B) for both embedding and reranking tasks, addressing diverse deployment scenarios where users can optimize for either efficiency or effectiveness. Empirical evaluations demonstrate that the Qwen3 Embedding series achieves state-of-the-art results across diverse benchmarks. Notably, it excels on the multilingual evaluation benchmark MTEB for text embedding, as well as in various retrieval tasks, including code retrieval, cross-lingual retrieval and multilingual retrieval. To facilitate reproducibility and promote community-driven research and development, the Qwen3 Embedding models are publicly available under the Apache 2.0 license.",
+    "authors": [
+      "Yanzhao Zhang",
+      "Mingxin Li",
+      "Dingkun Long",
+      "Xin Zhang",
+      "Huan Lin",
+      "Baosong Yang",
+      "Pengjun Xie",
+      "An Yang",
+      "Dayiheng Liu",
+      "Junyang Lin",
+      "Fei Huang",
+      "Jingren Zhou"
+    ],
+    "published": "2025-06-05T15:49:48Z",
+    "year": 2025,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL"
+    ],
+    "url": "https://arxiv.org/abs/2506.05176",
+    "pdf": "https://arxiv.org/pdf/2506.05176",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:27:54.542Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:alphaedge-ai/Qwen3-Embedding-nep-16384",
+      "f": "hfm__alphaedge-ai__Qwen3-Embedding-nep-16384",
+      "title": "Qwen3-Embedding-nep-16384",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/Qwen3-Embedding-nep-32768",
+      "f": "hfm__alphaedge-ai__Qwen3-Embedding-nep-32768",
+      "title": "Qwen3-Embedding-nep-32768",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "fetched_at": "2026-11-27T06:27:54.542Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:27:54.542Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50"
+      }
+    ]
+  }
+}

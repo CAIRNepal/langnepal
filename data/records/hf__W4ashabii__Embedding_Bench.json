@@ -1,0 +1,120 @@
+{
+  "id": "hf:W4ashabii/Embedding_Bench",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali Embedding Bench (legal, health, gov)",
+  "hf_id": "W4ashabii/Embedding_Bench",
+  "url": "https://huggingface.co/datasets/W4ashabii/Embedding_Bench",
+  "author": "W4ashabii",
+  "description": "Nepali Embedding Bench Three Nepali (Devanagari) retrieval sets for evaluating embedding and retrieval models: legal, health and Government of Nepal. Each set is a query file, a corpus of candidate passages and binary relevance judgements. The sets are test only. Please do not train on them. split queries passages author license legal 179 1,074 Siddhant Bhattarai CC BY 4.0 health 178 1,593 Siddhant Bhattarai CC BY 4.0 gov 171 1,533 Siddhant Bhattarai CC BY 4.0…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-retrieval"
+  ],
+  "task_ids": [
+    "document-retrieval"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 38,
+  "likes": 0,
+  "created_at": "2026-10-07T10:13:58.000Z",
+  "last_modified": "2026-10-08T06:14:18.000Z",
+  "upstream_sha": "1a5e66b72f36181e20893f656bd0c175c41250be",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/W4ashabii/Embedding_Bench",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "1a5e66b72f36181e20893f656bd0c175c41250be",
+    "upstream_last_modified": "2026-10-08T06:14:18.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 1a5e66b)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/W4ashabii/Embedding_Bench",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "W4ashabii"
+      ],
+      "source": "https://huggingface.co/datasets/W4ashabii/Embedding_Bench",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-retrieval"
+      ],
+      "source": "https://huggingface.co/datasets/W4ashabii/Embedding_Bench",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- These are small sets, so per-domain scores are noisy.\n- Only passages flagged by bge-m3 or BM25 were reviewed for being unmarked answers. A passage that answers a query but ranked low under both would still be scored as a miss.\n- Report scores per split; don't average across splits.\n- This dataset is not legal or medical advice.",
+      "source": "https://huggingface.co/datasets/W4ashabii/Embedding_Bench/raw/1a5e66b72f36181e20893f656bd0c175c41250be/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/W4ashabii/Embedding_Bench/raw/1a5e66b72f36181e20893f656bd0c175c41250be/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:00.211Z",
+      "upstream_sha": "1a5e66b72f36181e20893f656bd0c175c41250be"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

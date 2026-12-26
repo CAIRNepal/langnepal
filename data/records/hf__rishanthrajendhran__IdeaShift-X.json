@@ -1,0 +1,167 @@
+{
+  "id": "hf:rishanthrajendhran/IdeaShift-X",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "IdeaShift-X",
+  "hf_id": "rishanthrajendhran/IdeaShift-X",
+  "url": "https://huggingface.co/datasets/rishanthrajendhran/IdeaShift-X",
+  "author": "rishanthrajendhran",
+  "description": "IdeaShift-X IdeaShift-X tests idea-provenance detection outside English. It holds about 10,000 human-written web pages in 24 languages from FineWeb2. Each page has two AI versions in the same language, written by Gemini 3.7 Flash: Level 0: written from a brief naming only the document type, so the ideas are the AI's. Level 5: written from the page's full role-labelled outline with an instruction to add nothing, so the ideas are the page's and the prose is the AI's. A detector…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 24,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "mit",
+  "gated": false,
+  "downloads": 141,
+  "likes": 0,
+  "created_at": "2026-09-29T21:54:17.000Z",
+  "last_modified": "2026-12-24T01:39:08.000Z",
+  "upstream_sha": "23c15dd3c363c407ba24e84ddd4e5883bb89ca04",
+  "arxiv": [
+    "2610.06778"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/rishanthrajendhran/IdeaShift-X",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "23c15dd3c363c407ba24e84ddd4e5883bb89ca04",
+    "upstream_last_modified": "2026-12-24T01:39:08.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 519c1ac)",
+        "run_url": null
+      },
+      {
+        "at": "2026-12-24T10:26:07.011Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 519c1ac → 23c15dd",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51565167111"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/rishanthrajendhran/IdeaShift-X",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "The dataset is released under the [MIT License](https://opensource.org/license/mit). The human pages come from FineWeb2 (ODC-By 1.0) and remain subject to the terms of their original\nsources and of Common Crawl. The AI versions were produced with Google Gemini models.",
+      "source": "https://huggingface.co/datasets/rishanthrajendhran/IdeaShift-X/raw/23c15dd3c363c407ba24e84ddd4e5883bb89ca04/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "rishanthrajendhran"
+      ],
+      "source": "https://huggingface.co/datasets/rishanthrajendhran/IdeaShift-X",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{idealens2026,\n  title         = {IdeaLens: Detecting AI Ideas in Long-form Writing},\n  author        = {Rajendhran, Rishanth and Choi, Minjoon and Russell, Jenna and Namuduri, Ramya and B{\\\"o}l{\\\"o}ni-Turgut, Deniz and Karpinska, Marzena and Wieting, John and Iyyer, Mohit},\n  journal       = {arXiv preprint arXiv:2610.06778},\n  year          = {2026},\n  eprint        = {2610.06778},\n  archivePrefix = {arXiv},\n  primaryClass  = {cs.CL},\n  url           = {https://arxiv.org/abs/2610.06778}\n}",
+      "source": "https://huggingface.co/datasets/rishanthrajendhran/IdeaShift-X/raw/23c15dd3c363c407ba24e84ddd4e5883bb89ca04/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/rishanthrajendhran/IdeaShift-X/raw/23c15dd3c363c407ba24e84ddd4e5883bb89ca04/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-24T10:26:36.807Z",
+      "upstream_sha": "23c15dd3c363c407ba24e84ddd4e5883bb89ca04"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2610.06778",
+      "title": "IdeaLens: Detecting AI Ideas in Long-form Writing",
+      "year": 2026,
+      "authors": [
+        "Rishanth Rajendhran",
+        "Minjoon Choi",
+        "Jenna Russell",
+        "Ramya Namuduri",
+        "Deniz Bölöni-Turgut",
+        "Marzena Karpinska",
+        "John Wieting",
+        "Mohit Iyyer"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2610.06778",
+      "pdf": "https://arxiv.org/pdf/2610.06778",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/rishanthrajendhran/IdeaShift-X",
+          "https://huggingface.co/datasets/rishanthrajendhran/IdeaShift-X/raw/23c15dd3c363c407ba24e84ddd4e5883bb89ca04/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

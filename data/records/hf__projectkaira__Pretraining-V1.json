@@ -1,0 +1,144 @@
+{
+  "id": "hf:projectkaira/Pretraining-V1",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Pretraining-V1",
+  "hf_id": "projectkaira/Pretraining-V1",
+  "url": "https://huggingface.co/datasets/projectkaira/Pretraining-V1",
+  "author": "projectkaira",
+  "description": "Indic TTS Unified v1 A large-scale, unified collection of speech data for text-to-speech (TTS) and speech research. This dataset consolidates 17 distinct source datasets into a single, schema-normalized resource covering Indian / South Asian languages, plus major European, African, MENA, and Central Asian languages, with over 13.7 million utterances and 26,000+ hours of audio. All audio is resampled to 24 kHz mono. Every row follows an identical schema regardless of source…",
+  "languages": [
+    "npi",
+    "mai"
+  ],
+  "language_count": 29,
+  "scope": "multilingual",
+  "tasks": [
+    "text-to-speech",
+    "automatic-speech-recognition"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": {
+    "total": {
+      "rows": 14483188,
+      "bytes": 4645533934908.997
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10M<n<100M",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 7426,
+  "likes": 0,
+  "created_at": "2026-08-02T00:45:09.000Z",
+  "last_modified": "2026-08-02T00:45:10.000Z",
+  "upstream_sha": "b2c4ee89eb49d2f4c8e4494782ca18ab8eab6632",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/projectkaira/Pretraining-V1",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "b2c4ee89eb49d2f4c8e4494782ca18ab8eab6632",
+    "upstream_last_modified": "2026-08-02T00:45:10.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha b2c4ee8)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/projectkaira/Pretraining-V1",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Please refer to the individual source dataset licenses. This unified collection is provided under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/) for the aggregation and schema normalization work. The underlying audio and text data retain the licenses of their respective sources.",
+      "source": "https://huggingface.co/datasets/projectkaira/Pretraining-V1/raw/b2c4ee89eb49d2f4c8e4494782ca18ab8eab6632/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "projectkaira"
+      ],
+      "source": "https://huggingface.co/datasets/projectkaira/Pretraining-V1",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "This dataset is designed for:\n\n- **Text-to-speech (TTS)** model training across Indian languages\n- **Automatic speech recognition (ASR)** pretraining and fine-tuning\n- **Speaker verification** and **speaker embedding** research (for configs with reliable speaker IDs)\n- **Multilingual and cross-lingual** speech research\n- **Emotion-conditioned speech synthesis** (using the `rasa` config)\n\n---",
+      "source": "https://huggingface.co/datasets/projectkaira/Pretraining-V1/raw/b2c4ee89eb49d2f4c8e4494782ca18ab8eab6632/README.md",
+      "via": "dataset card § Intended Use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-to-speech",
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/datasets/projectkaira/Pretraining-V1",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Speaker IDs for shrutilipi, msft_indian, and indictts** are random UUIDs and do not represent actual speaker groupings. Do not use these for speaker-level analysis.\n- **Gender metadata** is `\"Unknown\"` for the entire `shrutilipi` config and may be incomplete in other configs.\n- **Duration is unfiltered**. Some utterances may be very short (sub-second) or very long. Apply duration filtering for TTS training.\n- **Text quality** varies across sources. Some transcripts may contain noise, transliteration inconsistencies, or incomplete sentences.\n- **Emotion tags in Rasa** are embedded in the transcript text and need to be parsed or stripped depending on the downstream task.\n\n---",
+      "source": "https://huggingface.co/datasets/projectkaira/Pretraining-V1/raw/b2c4ee89eb49d2f4c8e4494782ca18ab8eab6632/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "If you use this dataset, please cite the original source datasets as appropriate:\n\n- **IndicTTS**: SPRINGLab/IndicTTS\n- **Kathbath**: ai4bharat/Kathbath\n- **SYSPIN**: kenpath/tts-SYSPIN\n- **IndicVoices-R**: ai4bharat/indicvoices_r\n- **Rasa**: ai4bharat/Rasa\n- **Shrutilipi**: ai4bharat/Shrutilipi\n- **Microsoft Speech Corpus Indian**: deepdml/microsoft-speech-corpus-indian\n- **SpiCor**: kenpath/tts-SPICOR\n- **Common Voice 22 (SIDON)**: sarulab-speech/commonvoice22_sidon (derived from Mozilla Common Voice Corpus 22.0, CC-0)\n\n---",
+      "source": "https://huggingface.co/datasets/projectkaira/Pretraining-V1/raw/b2c4ee89eb49d2f4c8e4494782ca18ab8eab6632/README.md",
+      "via": "dataset card § Citation"
+    },
+    "audio_hours": {
+      "value": 26300,
+      "source": "https://huggingface.co/datasets/projectkaira/Pretraining-V1/raw/b2c4ee89eb49d2f4c8e4494782ca18ab8eab6632/README.md",
+      "via": "dataset card text: “-----------|-------| | Total utterances | 13,777,541 | | Total audio duration | 26,300+ hours | | Languages covered | 58+ | | Audio format | 24 kHz, mono, float32 | | Config”"
+    },
+    "card": {
+      "url": "https://huggingface.co/datasets/projectkaira/Pretraining-V1/raw/b2c4ee89eb49d2f4c8e4494782ca18ab8eab6632/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:54.599Z",
+      "upstream_sha": "b2c4ee89eb49d2f4c8e4494782ca18ab8eab6632"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  }
+}

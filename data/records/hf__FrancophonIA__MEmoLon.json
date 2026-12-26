@@ -1,0 +1,216 @@
+{
+  "id": "hf:FrancophonIA/MEmoLon",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "MEmoLon",
+  "hf_id": "FrancophonIA/MEmoLon",
+  "url": "https://huggingface.co/datasets/FrancophonIA/MEmoLon",
+  "author": "FrancophonIA",
+  "description": "[!NOTE] Dataset origin: https://zenodo.org/records/3756607 Description This deposit contains the resulting lexicons from our ACL 2020 paper \"Learning and Evaluating Emotion Lexicons for 91 Languages\". The main repository for this project – including models, experimental code, and analyses – can be found on GitHub or the associated zenodo deposit. This deposit includes four zip files, each one representing different versions of the lexicons. The one which we mainly refer to in…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 91,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": null,
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 41,
+  "likes": 0,
+  "created_at": "2025-01-04T17:13:08.000Z",
+  "last_modified": "2025-03-30T16:13:45.000Z",
+  "upstream_sha": "66eef8a8923212466b66ba7030467cf6253fa76c",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/FrancophonIA/MEmoLon",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "66eef8a8923212466b66ba7030467cf6253fa76c",
+    "upstream_last_modified": "2025-03-30T16:13:45.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 66eef8a)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/FrancophonIA/MEmoLon",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "FrancophonIA"
+      ],
+      "source": "https://huggingface.co/datasets/FrancophonIA/MEmoLon",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/FrancophonIA/MEmoLon",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{buechel-etal-2020-learning-evaluating,\n    title = \"Learning and Evaluating Emotion Lexicons for 91 Languages\",\n    author = {Buechel, Sven  and\n      R{\\\"u}cker, Susanna  and\n      Hahn, Udo},\n    editor = \"Jurafsky, Dan  and\n      Chai, Joyce  and\n      Schluter, Natalie  and\n      Tetreault, Joel\",\n    booktitle = \"Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics\",\n    month = jul,\n    year = \"2020\",\n    address = \"Online\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2020.acl-main.112/\",\n    doi = \"10.18653/v1/2020.acl-main.112\",\n    pages = \"1202--1217\",\n    abstract = \"Emotion lexicons describe the affective meaning of words and thus constitute a centerpiece for advanced sentiment and emotion analysis. Yet, manually curated lexicons are only available for a handful of languages, leaving most languages of the world without such a precious resource for downstream applications. Even worse, their coverage is often limited both in terms of the lexical units they contain and the emotional variables they feature. In order to break this bottleneck, we here introduce a methodology for creating almost arbitrarily large emotion lexicons for any target language. Our approach requires nothing but a source language emotion lexicon, a bilingual word translation model, and a target language embedding model. Fulfilling these requirements for 91 languages, we are able to generate representationally rich high-coverage lexicons comprising eight emotional variables with more than 100k lexical entries each. We evaluated the automatically generated lexicons against human judgment from 26 datasets, spanning 12 typologically diverse languages, and found that our approach produces results in line with state-of-the-art monolingual approaches to lexicon creation and even surpasses human reliability for some languages and variables. Code and data are available at \\url{https://github.com/JULIELab/MEmoLon} archived under DOI 10.5281/zenodo.3779901.\"\n}",
+      "source": "https://huggingface.co/datasets/FrancophonIA/MEmoLon/raw/66eef8a8923212466b66ba7030467cf6253fa76c/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/FrancophonIA/MEmoLon/raw/66eef8a8923212466b66ba7030467cf6253fa76c/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:33.817Z",
+      "upstream_sha": "66eef8a8923212466b66ba7030467cf6253fa76c"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "acl:2020.acl-main.112",
+      "title": "acl:2020.acl-main.112",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/2020.acl-main.112",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/FrancophonIA/MEmoLon/raw/66eef8a8923212466b66ba7030467cf6253fa76c/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.18653/v1/2020.acl-main.112",
+      "title": "Learning and Evaluating Emotion Lexicons for 91 Languages",
+      "year": 2020,
+      "authors": [
+        "Sven Buechel",
+        "Susanna Rücker",
+        "Udo Hahn"
+      ],
+      "venue": "Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics",
+      "url": "http://dx.doi.org/10.18653/v1/2020.acl-main.112",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/FrancophonIA/MEmoLon/raw/66eef8a8923212466b66ba7030467cf6253fa76c/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.5281/zenodo.3779901",
+      "title": "JULIELab/MEmoLon: ACL 2020",
+      "year": 2020,
+      "authors": [
+        "Sven Buechel"
+      ],
+      "venue": "Zenodo",
+      "url": "https://zenodo.org/record/3779901",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/FrancophonIA/MEmoLon/raw/66eef8a8923212466b66ba7030467cf6253fa76c/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

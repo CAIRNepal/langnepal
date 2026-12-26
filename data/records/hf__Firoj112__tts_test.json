@@ -1,0 +1,110 @@
+{
+  "id": "hf:Firoj112/tts_test",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "tts_test",
+  "hf_id": "Firoj112/tts_test",
+  "url": "https://huggingface.co/datasets/Firoj112/tts_test",
+  "author": "Firoj112",
+  "description": "WiseAI TTS Evaluation Dataset This dataset contains generated audio samples from the WiseAI TTS system. It is designed for evaluating the performance and quality of the Text-to-Speech engine across English, Nepali, and Code-mixed (Nepali-English) inputs. Dataset Details This is the reference dataset generated after running all tests and reports presented in the TTS Evaluation report. Source Data The text inputs were sourced from the following test…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "mit",
+  "gated": false,
+  "downloads": 33,
+  "likes": 0,
+  "created_at": "2026-01-01T07:32:46.000Z",
+  "last_modified": "2026-01-01T08:28:15.000Z",
+  "upstream_sha": "fd0a8d96377a1953b323d3fa9c3de3000a4aaea2",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Firoj112/tts_test",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "fd0a8d96377a1953b323d3fa9c3de3000a4aaea2",
+    "upstream_last_modified": "2026-01-01T08:28:15.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha fd0a8d9)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/Firoj112/tts_test",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Firoj112"
+      ],
+      "source": "https://huggingface.co/datasets/Firoj112/tts_test",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "The text inputs were sourced from the following test file in the WiseAI codebase:\n[test/test_dataset/jsonl_format/asr_test_data.jsonl](cci:7://file:///c:/Users/firoj/OneDrive/Desktop/WiseYak/wiseai-tts/test/test_dataset/jsonl_format/asr_test_data.jsonl:0:0-0:0)",
+      "source": "https://huggingface.co/datasets/Firoj112/tts_test/raw/fd0a8d96377a1953b323d3fa9c3de3000a4aaea2/README.md",
+      "via": "dataset card § Source Data"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Firoj112/tts_test/raw/fd0a8d96377a1953b323d3fa9c3de3000a4aaea2/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:28.496Z",
+      "upstream_sha": "fd0a8d96377a1953b323d3fa9c3de3000a4aaea2"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "uses",
+      "citation"
+    ]
+  }
+}

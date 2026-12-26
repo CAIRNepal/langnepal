@@ -1,0 +1,202 @@
+{
+  "id": "hf:himalaya-ai/nepali-ocr-corpus",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepali-ocr-corpus",
+  "hf_id": "himalaya-ai/nepali-ocr-corpus",
+  "url": "https://huggingface.co/datasets/himalaya-ai/nepali-ocr-corpus",
+  "author": "himalaya-ai",
+  "description": "nepali-ocr-corpus A fine-tuning corpus for Nepali (Devanagari) government-document OCR and layout analysis, built to adapt a vision-language model (dots.ocr) to Nepali paperwork without erasing what it already knows. About half the corpus by tokens is the target task: synthetic and real-layout Nepali pages. The other half is replay data from general VQA, English document QA, and handwritten math, mixed in on purpose. The split follows Fine-tuning VLMs Without Forgetting. The…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "image-to-text",
+    "image-text-to-text",
+    "visual-question-answering",
+    "document-question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "other",
+  "gated": true,
+  "downloads": 255,
+  "likes": 1,
+  "created_at": "2026-09-21T12:55:06.000Z",
+  "last_modified": "2026-09-26T15:04:19.000Z",
+  "upstream_sha": "dd69456b3163b91459b371a44788f8ccc92ffccb",
+  "arxiv": [
+    "2408.03326",
+    "2404.10690"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/himalaya-ai/nepali-ocr-corpus",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "dd69456b3163b91459b371a44788f8ccc92ffccb",
+    "upstream_last_modified": "2026-09-26T15:04:19.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha dd69456)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/himalaya-ai/nepali-ocr-corpus",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "himalaya-ai"
+      ],
+      "source": "https://huggingface.co/datasets/himalaya-ai/nepali-ocr-corpus",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "image-to-text",
+        "image-text-to-text",
+        "visual-question-answering",
+        "document-question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/himalaya-ai/nepali-ocr-corpus",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/himalaya-ai/nepali-ocr-corpus/raw/dd69456b3163b91459b371a44788f8ccc92ffccb/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:47.782Z",
+      "upstream_sha": "dd69456b3163b91459b371a44788f8ccc92ffccb"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2404.10690",
+      "title": "MathWriting: A Dataset For Handwritten Mathematical Expression Recognition",
+      "year": 2024,
+      "authors": [
+        "Philippe Gervais",
+        "Anastasiia Fadeeva",
+        "Andrii Maksai"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2404.10690",
+      "pdf": "https://arxiv.org/pdf/2404.10690",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/himalaya-ai/nepali-ocr-corpus"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2408.03326",
+      "title": "LLaVA-OneVision: Easy Visual Task Transfer",
+      "year": 2024,
+      "authors": [
+        "Bo Li",
+        "Yuanhan Zhang",
+        "Dong Guo",
+        "Renrui Zhang",
+        "Feng Li",
+        "Hao Zhang",
+        "Kaichen Zhang",
+        "Peiyuan Zhang"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2408.03326",
+      "pdf": "https://arxiv.org/pdf/2408.03326",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/himalaya-ai/nepali-ocr-corpus"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

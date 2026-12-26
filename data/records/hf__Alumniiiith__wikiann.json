@@ -1,0 +1,234 @@
+{
+  "id": "hf:Alumniiiith/wikiann",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "WikiANN",
+  "hf_id": "Alumniiiith/wikiann",
+  "url": "https://huggingface.co/datasets/Alumniiiith/wikiann",
+  "author": "Alumniiiith",
+  "description": "Dataset Card for WikiANN Dataset Summary WikiANN (sometimes called PAN-X) is a multilingual named entity recognition dataset consisting of Wikipedia articles annotated with LOC (location), PER (person), and ORG (organisation) tags in the IOB2 format. This version corresponds to the balanced train, dev, and test splits of Rahimi et al. (2019), which supports 176 of the 282 languages from the original WikiANN corpus. Supported Tasks and Leaderboards…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 173,
+  "scope": "multilingual",
+  "tasks": [
+    "token-classification"
+  ],
+  "task_ids": [
+    "named-entity-recognition"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 2003000,
+      "bytes": 568660182
+    },
+    "per_language": {
+      "npi": {
+        "rows": 300,
+        "bytes": 103248,
+        "configs": [
+          "ne"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1M<n<10M",
+  "license": "unknown",
+  "gated": false,
+  "downloads": 491,
+  "likes": 0,
+  "created_at": "2026-01-16T08:02:19.000Z",
+  "last_modified": "2026-01-16T08:02:21.000Z",
+  "upstream_sha": "7392da0339636f2823c06f8dcaf0f22e26e6a29c",
+  "arxiv": [
+    "1902.00193"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Alumniiiith/wikiann",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "7392da0339636f2823c06f8dcaf0f22e26e6a29c",
+    "upstream_last_modified": "2026-01-16T08:02:21.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 7392da0)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "unknown",
+      "source": "https://huggingface.co/datasets/Alumniiiith/wikiann",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Alumniiiith"
+      ],
+      "source": "https://huggingface.co/datasets/Alumniiiith/wikiann",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "machine-generated"
+      ],
+      "source": "https://huggingface.co/datasets/Alumniiiith/wikiann/raw/7392da0339636f2823c06f8dcaf0f22e26e6a29c/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "crowdsourced"
+      ],
+      "source": "https://huggingface.co/datasets/Alumniiiith/wikiann/raw/7392da0339636f2823c06f8dcaf0f22e26e6a29c/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/Alumniiiith/wikiann/raw/7392da0339636f2823c06f8dcaf0f22e26e6a29c/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": {
+      "value": "- `named-entity-recognition`: The dataset can be used to train a model for named entity recognition in many languages, or evaluate the zero-shot cross-lingual capabilities of multilingual models.",
+      "source": "https://huggingface.co/datasets/Alumniiiith/wikiann/raw/7392da0339636f2823c06f8dcaf0f22e26e6a29c/README.md",
+      "via": "dataset card § Supported Tasks and Leaderboards"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "token-classification"
+      ],
+      "source": "https://huggingface.co/datasets/Alumniiiith/wikiann",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{pan-etal-2017-cross,\n    title = \"Cross-lingual Name Tagging and Linking for 282 Languages\",\n    author = \"Pan, Xiaoman  and\n      Zhang, Boliang  and\n      May, Jonathan  and\n      Nothman, Joel  and\n      Knight, Kevin  and\n      Ji, Heng\",\n    booktitle = \"Proceedings of the 55th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)\",\n    month = jul,\n    year = \"2017\",\n    address = \"Vancouver, Canada\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://www.aclweb.org/anthology/P17-1178\",\n    doi = \"10.18653/v1/P17-1178\",\n    pages = \"1946--1958\",\n    abstract = \"The ambitious goal of this work is to develop a cross-lingual name tagging and linking framework for 282 languages that exist in Wikipedia. Given a document in any of these languages, our framework is able to identify name mentions, assign a coarse-grained or fine-grained type to each mention, and link it to an English Knowledge Base (KB) if it is linkable. We achieve this goal by performing a series of new KB mining methods: generating {``}silver-standard{''} annotations by transferring annotations from English to other languages through cross-lingual links and KB properties, refining annotations through self-training and topic selection, deriving language-specific morphology features from anchor links, and mining word translation pairs from cross-lingual links. Both name tagging and linking results for 282 languages are promising on Wikipedia data and on-Wikipedia data.\",\n}",
+      "source": "https://huggingface.co/datasets/Alumniiiith/wikiann/raw/7392da0339636f2823c06f8dcaf0f22e26e6a29c/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Alumniiiith/wikiann/raw/7392da0339636f2823c06f8dcaf0f22e26e6a29c/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:32.054Z",
+      "upstream_sha": "7392da0339636f2823c06f8dcaf0f22e26e6a29c"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:1902.00193",
+      "title": "Massively Multilingual Transfer for NER",
+      "year": 2019,
+      "authors": [
+        "Afshin Rahimi",
+        "Yuan Li",
+        "Trevor Cohn"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1902.00193",
+      "pdf": "https://arxiv.org/pdf/1902.00193",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.986Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/Alumniiiith/wikiann",
+          "https://huggingface.co/datasets/Alumniiiith/wikiann/raw/7392da0339636f2823c06f8dcaf0f22e26e6a29c/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.18653/v1/p17-1178",
+      "title": "Cross-lingual Name Tagging and Linking for 282 Languages",
+      "year": 2017,
+      "authors": [
+        "Xiaoman Pan",
+        "Boliang Zhang",
+        "Jonathan May",
+        "Joel Nothman",
+        "Kevin Knight",
+        "Heng Ji"
+      ],
+      "venue": "Proceedings of the 55th Annual Meeting of the Association for\n          Computational Linguistics (Volume 1: Long Papers)",
+      "url": "http://dx.doi.org/10.18653/v1/p17-1178",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.986Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/Alumniiiith/wikiann/raw/7392da0339636f2823c06f8dcaf0f22e26e6a29c/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

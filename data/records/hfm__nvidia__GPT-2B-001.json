@@ -1,0 +1,213 @@
+{
+  "id": "hfm:nvidia/GPT-2B-001",
+  "type": "model",
+  "source": "huggingface",
+  "title": "GPT-2B-001",
+  "hf_id": "nvidia/GPT-2B-001",
+  "url": "https://huggingface.co/nvidia/GPT-2B-001",
+  "author": "nvidia",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 53,
+  "scope": "multilingual",
+  "tasks": [],
+  "modalities": [],
+  "media": "text",
+  "library": "nemo",
+  "base_model": [],
+  "datasets_used": [],
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 131,
+  "likes": 192,
+  "created_at": "2023-04-10T21:28:33.000Z",
+  "last_modified": "2023-05-04T22:48:32.000Z",
+  "upstream_sha": "cd176cfb4aa64815b2cb414bedeeb3b9e323d158",
+  "arxiv": [
+    "1909.08053",
+    "2002.05202",
+    "2104.09864"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/nvidia/GPT-2B-001",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "cd176cfb4aa64815b2cb414bedeeb3b9e323d158",
+    "upstream_last_modified": "2023-05-04T22:48:32.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha cd176cf)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/nvidia/GPT-2B-001",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "nvidia"
+      ],
+      "source": "https://huggingface.co/nvidia/GPT-2B-001",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:1909.08053",
+      "title": "Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism",
+      "year": 2019,
+      "authors": [
+        "Mohammad Shoeybi",
+        "Mostofa Patwary",
+        "Raul Puri",
+        "Patrick LeGresley",
+        "Jared Casper",
+        "Bryan Catanzaro"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1909.08053",
+      "pdf": "https://arxiv.org/pdf/1909.08053",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.001Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/nvidia/GPT-2B-001"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2002.05202",
+      "title": "GLU Variants Improve Transformer",
+      "year": 2020,
+      "authors": [
+        "Noam Shazeer"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2002.05202",
+      "pdf": "https://arxiv.org/pdf/2002.05202",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.001Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/nvidia/GPT-2B-001"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2104.09864",
+      "title": "RoFormer: Enhanced Transformer with Rotary Position Embedding",
+      "year": 2021,
+      "authors": [
+        "Jianlin Su",
+        "Yu Lu",
+        "Shengfeng Pan",
+        "Ahmed Murtadha",
+        "Bo Wen",
+        "Yunfeng Liu"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2104.09864",
+      "pdf": "https://arxiv.org/pdf/2104.09864",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.001Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/nvidia/GPT-2B-001"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "id": "hf:bertin-project/mc4-sampling",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "mC4-sampling",
+  "hf_id": "bertin-project/mc4-sampling",
+  "url": "https://huggingface.co/datasets/bertin-project/mc4-sampling",
+  "author": "bertin-project",
+  "description": "A sampling-enabled version of mC4, the colossal, cleaned version of Common Crawl's web crawl corpus. Based on Common Crawl dataset: \"https://commoncrawl.org\". This is a version of the processed version of Google's mC4 dataset by AllenAI, in which sampling methods are implemented to perform on the fly.",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 102,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "fill-mask"
+  ],
+  "task_ids": [
+    "language-modeling"
+  ],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "odc-by",
+  "gated": false,
+  "downloads": 243,
+  "likes": 14,
+  "created_at": "2022-03-02T23:29:22.000Z",
+  "last_modified": "2024-10-31T12:10:41.000Z",
+  "upstream_sha": "0a9f2f6cdc740a2f1cee898fa7b3414e589c3695",
+  "arxiv": [
+    "1910.10683"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/bertin-project/mc4-sampling",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "0a9f2f6cdc740a2f1cee898fa7b3414e589c3695",
+    "upstream_last_modified": "2024-10-31T12:10:41.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 0a9f2f6)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "odc-by",
+      "source": "https://huggingface.co/datasets/bertin-project/mc4-sampling",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "BERTIN Project is releasing this dataset under the same terms AllenAI released mC4, that is, those of the ODC-BY. By using this, you are also bound by the Common Crawl terms of use in respect of the content contained in the dataset.",
+      "source": "https://huggingface.co/datasets/bertin-project/mc4-sampling/raw/0a9f2f6cdc740a2f1cee898fa7b3414e589c3695/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "bertin-project"
+      ],
+      "source": "https://huggingface.co/datasets/bertin-project/mc4-sampling",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "no-annotation"
+      ],
+      "source": "https://huggingface.co/datasets/bertin-project/mc4-sampling/raw/0a9f2f6cdc740a2f1cee898fa7b3414e589c3695/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/bertin-project/mc4-sampling/raw/0a9f2f6cdc740a2f1cee898fa7b3414e589c3695/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/bertin-project/mc4-sampling/raw/0a9f2f6cdc740a2f1cee898fa7b3414e589c3695/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": {
+      "value": "mC4-sampling is mainly intended to pretrain language models and word representations on a budget.",
+      "source": "https://huggingface.co/datasets/bertin-project/mc4-sampling/raw/0a9f2f6cdc740a2f1cee898fa7b3414e589c3695/README.md",
+      "via": "dataset card § Supported Tasks and Leaderboards"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "fill-mask"
+      ],
+      "source": "https://huggingface.co/datasets/bertin-project/mc4-sampling",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{BERTIN,\n\tauthor = {Javier De la Rosa y Eduardo G. Ponferrada y Manu Romero y Paulo Villegas y Pablo González de Prado Salas y María Grandury},\n\ttitle = {{BERTIN}: Efficient Pre-Training of a Spanish Language Model using Perplexity Sampling},\n\tjournal = {Procesamiento del Lenguaje Natural},\n\tvolume = {68},\n\tnumber = {0},\n\tyear = {2022},\n\tkeywords = {},\n\tabstract = {The pre-training of large language models usually requires massive amounts of resources, both in terms of computation and data. Frequently used web sources such as Common Crawl might contain enough noise to make this pretraining sub-optimal. In this work, we experiment with different sampling methods from the Spanish version of mC4, and present a novel data-centric technique which we name perplexity sampling that enables the pre-training of language models in roughly half the amount of steps and using one fifth of the data. The resulting models are comparable to the current state-of-the-art, and even achieve better results for certain tasks. Our work is proof of the versatility of Transformers, and paves the way for small teams to train their models on a limited budget.},\n\tissn = {1989-7553},\n\turl = {http://journal.sepln.org/sepln/ojs/ojs/index.php/pln/article/view/6403},\n\tpages = {13--23}\n}",
+      "source": "https://huggingface.co/datasets/bertin-project/mc4-sampling/raw/0a9f2f6cdc740a2f1cee898fa7b3414e589c3695/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/bertin-project/mc4-sampling/raw/0a9f2f6cdc740a2f1cee898fa7b3414e589c3695/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:48.584Z",
+      "upstream_sha": "0a9f2f6cdc740a2f1cee898fa7b3414e589c3695"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:1910.10683",
+      "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+      "year": 2019,
+      "authors": [
+        "Colin Raffel",
+        "Noam Shazeer",
+        "Adam Roberts",
+        "Katherine Lee",
+        "Sharan Narang",
+        "Michael Matena",
+        "Yanqi Zhou",
+        "Wei Li"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1910.10683",
+      "pdf": "https://arxiv.org/pdf/1910.10683",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/bertin-project/mc4-sampling"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "hfm:realsanjeev/results",
+  "type": "model",
+  "source": "huggingface",
+  "title": "results",
+  "hf_id": "realsanjeev/results",
+  "url": "https://huggingface.co/realsanjeev/results",
+  "author": "realsanjeev",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [
+    "pascalrai/nep-summ-BART"
+  ],
+  "datasets_used": [
+    "sanjeev-bhandari01/nepali-summarization-dataset",
+    "sanjeev-bhandari01/XLSum-nepali-summerization-dataset"
+  ],
+  "license": "mit",
+  "gated": false,
+  "downloads": 199,
+  "likes": 0,
+  "created_at": "2024-02-14T08:24:11.000Z",
+  "last_modified": "2024-03-06T11:50:43.000Z",
+  "upstream_sha": "87c0da283bbfd683f68bfdff217d13222569dded",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/realsanjeev/results",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "87c0da283bbfd683f68bfdff217d13222569dded",
+    "upstream_last_modified": "2024-03-06T11:50:43.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 87c0da2)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/realsanjeev/results",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "realsanjeev"
+      ],
+      "source": "https://huggingface.co/realsanjeev/results",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/realsanjeev/results",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

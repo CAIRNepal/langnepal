@@ -1,0 +1,114 @@
+{
+  "id": "hfm:RakshithFury/Anuvaad-e2b",
+  "type": "model",
+  "source": "huggingface",
+  "title": "Anuvaad-e2b",
+  "hf_id": "RakshithFury/Anuvaad-e2b",
+  "url": "https://huggingface.co/RakshithFury/Anuvaad-e2b",
+  "author": "RakshithFury",
+  "description": "",
+  "languages": [
+    "npi",
+    "mai",
+    "sat"
+  ],
+  "language_count": 23,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [
+    "google/gemma-4-E2B-it"
+  ],
+  "datasets_used": [
+    "ai4bharat/BPCC"
+  ],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 0,
+  "likes": 0,
+  "created_at": "2026-12-25T14:31:58.000Z",
+  "last_modified": "2026-12-25T16:08:40.000Z",
+  "upstream_sha": "2d4855afc016d6b5f88845ea18df59e2d25c4afb",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/RakshithFury/Anuvaad-e2b",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:mai",
+      "model-tag:ne",
+      "model-tag:sat"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-12-26T10:02:26.516Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "2d4855afc016d6b5f88845ea18df59e2d25c4afb",
+    "upstream_last_modified": "2026-12-25T16:08:40.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-12-26T10:02:26.516Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 2d4855a)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/RakshithFury/Anuvaad-e2b",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "RakshithFury"
+      ],
+      "source": "https://huggingface.co/RakshithFury/Anuvaad-e2b",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/RakshithFury/Anuvaad-e2b",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

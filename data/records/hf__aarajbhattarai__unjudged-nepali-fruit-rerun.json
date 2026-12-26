@@ -1,0 +1,110 @@
+{
+  "id": "hf:aarajbhattarai/unjudged-nepali-fruit-rerun",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "unjudged-nepali-fruit-rerun",
+  "hf_id": "aarajbhattarai/unjudged-nepali-fruit-rerun",
+  "url": "https://huggingface.co/datasets/aarajbhattarai/unjudged-nepali-fruit-rerun",
+  "author": "aarajbhattarai",
+  "description": "Nepali Source-Grounded Instruction Dataset — UNJUDGED Synthetic Nepali instruction-tuning data generated with NVIDIA NeMo Data Designer from authoritative Nepali documents (agriculture manuals, legal texts). Answers are grounded strictly in the source; unanswerable questions get an explicit refusal. Records use chat messages format plus metadata and per-record quality_scores (grounding / correctness / naturalness, 1-5, LLM-as-judge). One data/train-<shard>.jsonl per source…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": null,
+  "license": null,
+  "gated": false,
+  "downloads": 14,
+  "likes": 0,
+  "created_at": "2026-09-20T08:20:19.000Z",
+  "last_modified": "2026-09-21T02:04:56.000Z",
+  "upstream_sha": "062f49aa1fe2d840536320446d88fc3ca740b73c",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/aarajbhattarai/unjudged-nepali-fruit-rerun",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "062f49aa1fe2d840536320446d88fc3ca740b73c",
+    "upstream_last_modified": "2026-09-21T02:04:56.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 062f49a)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "aarajbhattarai"
+      ],
+      "source": "https://huggingface.co/datasets/aarajbhattarai/unjudged-nepali-fruit-rerun",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/aarajbhattarai/unjudged-nepali-fruit-rerun",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/aarajbhattarai/unjudged-nepali-fruit-rerun/raw/062f49aa1fe2d840536320446d88fc3ca740b73c/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:16:00.013Z",
+      "upstream_sha": "062f49aa1fe2d840536320446d88fc3ca740b73c"
+    },
+    "landing_page": null,
+    "score": 0,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

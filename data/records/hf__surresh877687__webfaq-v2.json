@@ -1,0 +1,176 @@
+{
+  "id": "hf:surresh877687/webfaq-v2",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "webfaq-v2",
+  "hf_id": "surresh877687/webfaq-v2",
+  "url": "https://huggingface.co/datasets/surresh877687/webfaq-v2",
+  "author": "surresh877687",
+  "description": "WebFAQ 2.0: Multilingual FAQ Q&A Dataset with Hard Negatives Overview | What's New in v2.0 | Dataset Statistics | Structure | Bitext Alignments | Hard Negatives | Training Strategies | Examples | Considerations | License | Citation | Contact Overview WebFAQ 2.0 is a large-scale multilingual dataset of 198 million natural question–answer pairs across 108 languages, mined from…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 108,
+  "scope": "multilingual",
+  "tasks": [
+    "text-retrieval"
+  ],
+  "task_ids": [
+    "document-retrieval"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 197871356,
+      "bytes": 0
+    },
+    "per_language": {
+      "npi": {
+        "rows": 28414,
+        "bytes": 0,
+        "configs": [
+          "nep"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100M<n<1B",
+  "license": null,
+  "gated": false,
+  "downloads": 120,
+  "likes": 0,
+  "created_at": "2026-06-19T14:32:15.000Z",
+  "last_modified": "2026-06-19T14:32:15.000Z",
+  "upstream_sha": "619d44db5d463e60ea229c548304afe6b03a0bb0",
+  "arxiv": [
+    "2502.20936"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/surresh877687/webfaq-v2",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:nep"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "619d44db5d463e60ea229c548304afe6b03a0bb0",
+    "upstream_last_modified": "2026-06-19T14:32:15.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 619d44d)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": {
+      "value": "[**Open Data Commons Attribution License (ODC-By)**](https://opendatacommons.org/licenses/by/)\n\n---",
+      "source": "https://huggingface.co/datasets/surresh877687/webfaq-v2/raw/619d44db5d463e60ea229c548304afe6b03a0bb0/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "surresh877687"
+      ],
+      "source": "https://huggingface.co/datasets/surresh877687/webfaq-v2",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-retrieval"
+      ],
+      "source": "https://huggingface.co/datasets/surresh877687/webfaq-v2",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{dinzinger2025webfaqv2,\n  title={WebFAQ 2.0: A Multilingual QA Dataset with Mined Hard Negatives for Dense Retrieval},\n  author={Dinzinger, Michael and Caspari, Laura and Salman, Ali and Topi, Irvin and Mitrović, Jelena and Granitzer, Michael},\n  year={2025}\n}",
+      "source": "https://huggingface.co/datasets/surresh877687/webfaq-v2/raw/619d44db5d463e60ea229c548304afe6b03a0bb0/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/surresh877687/webfaq-v2/raw/619d44db5d463e60ea229c548304afe6b03a0bb0/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:06.582Z",
+      "upstream_sha": "619d44db5d463e60ea229c548304afe6b03a0bb0"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2502.20936",
+      "title": "WebFAQ: A Multilingual Collection of Natural Q&amp;A Datasets for Dense Retrieval",
+      "year": 2025,
+      "authors": [
+        "Michael Dinzinger",
+        "Laura Caspari",
+        "Kanishka Ghosh Dastidar",
+        "Jelena Mitrović",
+        "Michael Granitzer"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2502.20936",
+      "pdf": "https://arxiv.org/pdf/2502.20936",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/surresh877687/webfaq-v2"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

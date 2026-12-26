@@ -1,0 +1,238 @@
+{
+  "id": "hf:oscar-corpus/OSCAR-2201",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "OSCAR",
+  "hf_id": "oscar-corpus/OSCAR-2201",
+  "url": "https://huggingface.co/datasets/oscar-corpus/OSCAR-2201",
+  "author": "oscar-corpus",
+  "description": "The Open Super-large Crawled Aggregated coRpus is a huge multilingual corpus obtained by language classification and filtering of the Common Crawl corpus using the Ungoliant architecture.\\",
+  "languages": [
+    "mai",
+    "npi",
+    "new"
+  ],
+  "language_count": 152,
+  "scope": "multilingual",
+  "tasks": [
+    "fill-mask",
+    "text-generation"
+  ],
+  "task_ids": [
+    "language-modeling"
+  ],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": null,
+  "license": "cc0-1.0",
+  "gated": true,
+  "downloads": 1843,
+  "likes": 138,
+  "created_at": "2022-03-14T23:09:14.000Z",
+  "last_modified": "2025-08-06T14:40:01.000Z",
+  "upstream_sha": "217af8f942bb943ea3ce27bab25c1674347d4790",
+  "arxiv": [
+    "2010.14571",
+    "2201.06642",
+    "2103.12028"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/oscar-corpus/OSCAR-2201",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:new"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "217af8f942bb943ea3ce27bab25c1674347d4790",
+    "upstream_last_modified": "2025-08-06T14:40:01.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 217af8f)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc0-1.0",
+      "source": "https://huggingface.co/datasets/oscar-corpus/OSCAR-2201",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "oscar-corpus"
+      ],
+      "source": "https://huggingface.co/datasets/oscar-corpus/OSCAR-2201",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "fill-mask",
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/oscar-corpus/OSCAR-2201",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/oscar-corpus/OSCAR-2201/raw/217af8f942bb943ea3ce27bab25c1674347d4790/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:51.587Z",
+      "upstream_sha": "217af8f942bb943ea3ce27bab25c1674347d4790"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2010.14571",
+      "title": "Language ID in the Wild: Unexpected Challenges on the Path to a Thousand-Language Web Text Corpus",
+      "year": 2020,
+      "authors": [
+        "Isaac Caswell",
+        "Theresa Breiner",
+        "Daan van Esch",
+        "Ankur Bapna"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2010.14571",
+      "pdf": "https://arxiv.org/pdf/2010.14571",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/oscar-corpus/OSCAR-2201"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2103.12028",
+      "title": "Quality at a Glance: An Audit of Web-Crawled Multilingual Datasets",
+      "year": 2021,
+      "authors": [
+        "Julia Kreutzer",
+        "Isaac Caswell",
+        "Lisa Wang",
+        "Ahsan Wahab",
+        "Daan van Esch",
+        "Nasanbayar Ulzii-Orshikh",
+        "Allahsera Tapo",
+        "Nishant Subramani"
+      ],
+      "venue": "Transactions of the Association for Computational Linguistics (2022) 10: 50-72",
+      "url": "https://arxiv.org/abs/2103.12028",
+      "pdf": "https://arxiv.org/pdf/2103.12028",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/oscar-corpus/OSCAR-2201"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2201.06642",
+      "title": "Towards a Cleaner Document-Oriented Multilingual Crawled Corpus",
+      "year": 2022,
+      "authors": [
+        "Julien Abadji",
+        "Pedro Ortiz Suarez",
+        "Laurent Romary",
+        "Benoît Sagot"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2201.06642",
+      "pdf": "https://arxiv.org/pdf/2201.06642",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/oscar-corpus/OSCAR-2201"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

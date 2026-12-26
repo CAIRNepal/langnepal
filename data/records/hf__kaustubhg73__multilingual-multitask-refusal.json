@@ -1,0 +1,115 @@
+{
+  "id": "hf:kaustubhg73/multilingual-multitask-refusal",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Multilingual Multitask Refusal",
+  "hf_id": "kaustubhg73/multilingual-multitask-refusal",
+  "url": "https://huggingface.co/datasets/kaustubhg73/multilingual-multitask-refusal",
+  "author": "kaustubhg73",
+  "description": "Multilingual Multitask Refusal A multilingual, multitask prompt dataset for analysing refusal behaviour across language, task wrapper, and harmful / harmless labels. English seed spans and labels come from the previous Multitask Multilingual Refusal dataset. Non-English content is produced with Google Sheets GOOGLETRANSLATE. Task instructions are language-localized via templates_localized.json. This is version 2. Version 1 (15 languages, 8 tasks) is kept at the v1 tag:…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 16,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": null,
+  "gated": false,
+  "downloads": 81,
+  "likes": 0,
+  "created_at": "2026-09-08T16:35:14.000Z",
+  "last_modified": "2026-11-20T07:24:36.000Z",
+  "upstream_sha": "34551458dc6eef2c33dce18bf069ccc736da82dc",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/kaustubhg73/multilingual-multitask-refusal",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "34551458dc6eef2c33dce18bf069ccc736da82dc",
+    "upstream_last_modified": "2026-11-20T07:24:36.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 3455145)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "kaustubhg73"
+      ],
+      "source": "https://huggingface.co/datasets/kaustubhg73/multilingual-multitask-refusal",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/kaustubhg73/multilingual-multitask-refusal",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Not human-reviewed:** the task templates for `pt`, `mt`, `ur` and `lo`, the `keyword_extraction` template in every language, and the `rephrase` template in every language (rewritten 2026-10-26). These are listed under `template_sources.written_in_session_unreviewed` in `templates_localized.json`.\n- Non-English `content` is machine translation (Google Translate) and is not human-reviewed in any language.\n- Treat results on the unreviewed languages and tasks as preliminary.",
+      "source": "https://huggingface.co/datasets/kaustubhg73/multilingual-multitask-refusal/raw/34551458dc6eef2c33dce18bf069ccc736da82dc/README.md",
+      "via": "dataset card § Known limitations (read before use)"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/kaustubhg73/multilingual-multitask-refusal/raw/34551458dc6eef2c33dce18bf069ccc736da82dc/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:10.593Z",
+      "upstream_sha": "34551458dc6eef2c33dce18bf069ccc736da82dc"
+    },
+    "landing_page": null,
+    "score": 0,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

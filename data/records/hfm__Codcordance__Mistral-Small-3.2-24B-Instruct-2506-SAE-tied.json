@@ -1,0 +1,112 @@
+{
+  "id": "hfm:Codcordance/Mistral-Small-3.2-24B-Instruct-2506-SAE-tied",
+  "type": "model",
+  "source": "huggingface",
+  "title": "Mistral-Small-3.2-24B-Instruct-2506-SAE-tied",
+  "hf_id": "Codcordance/Mistral-Small-3.2-24B-Instruct-2506-SAE-tied",
+  "url": "https://huggingface.co/Codcordance/Mistral-Small-3.2-24B-Instruct-2506-SAE-tied",
+  "author": "Codcordance",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 24,
+  "scope": "multilingual",
+  "tasks": [
+    "feature-extraction"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": null,
+  "base_model": [
+    "mistralai/Mistral-Small-3.2-24B-Instruct-2506"
+  ],
+  "datasets_used": [
+    "PleIAs/French-PD-Books",
+    "OpenLLM-France/Claire-Dialogue-French-0.1",
+    "allenai/tulu-3-sft-mixture"
+  ],
+  "license": "cc-by-nc-sa-4.0",
+  "gated": false,
+  "downloads": 10,
+  "likes": 0,
+  "created_at": "2026-03-21T15:46:19.000Z",
+  "last_modified": "2026-04-29T13:03:07.000Z",
+  "upstream_sha": "fdcab5136d0c99767bce1210770863f29317faa4",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/Codcordance/Mistral-Small-3.2-24B-Instruct-2506-SAE-tied",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "fdcab5136d0c99767bce1210770863f29317faa4",
+    "upstream_last_modified": "2026-04-29T13:03:07.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha fdcab51)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-sa-4.0",
+      "source": "https://huggingface.co/Codcordance/Mistral-Small-3.2-24B-Instruct-2506-SAE-tied",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Codcordance"
+      ],
+      "source": "https://huggingface.co/Codcordance/Mistral-Small-3.2-24B-Instruct-2506-SAE-tied",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "feature-extraction"
+      ],
+      "source": "https://huggingface.co/Codcordance/Mistral-Small-3.2-24B-Instruct-2506-SAE-tied",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

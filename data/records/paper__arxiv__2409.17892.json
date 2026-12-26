@@ -1,0 +1,77 @@
+{
+  "id": "paper:arxiv:2409.17892",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "EMMA-500: Enhancing Massively Multilingual Adaptation of Large Language Models",
+  "url": "https://arxiv.org/abs/2409.17892",
+  "author": "Shaoxiong Ji, Zihao Li, Jaakko Paavola et al.",
+  "description": "In this work, we introduce EMMA-500, a large-scale multilingual language model continue-trained on texts across 546 languages designed for enhanced multilingual performance, focusing on improving language coverage for low-resource languages. To facilitate continual pre-training, we compile the MaLA corpus, a comprehensive multilingual dataset enriched with curated datasets across diverse domains. Leveraging this corpus, we conduct extensive continual pre-training of the Llama 2 7B model, resulting in EMMA-500, which demonstrates robust performance across a wide collection of benchmarks, including a comprehensive set of multilingual tasks. Our results highlight the effectiveness of continual pre-training in expanding large language models' language capacity, particularly for underrepresented languages, demonstrating significant gains in cross-lingual transfer, task generalization, and lan",
+  "languages": [
+    "awa",
+    "bho",
+    "mai",
+    "npi",
+    "new"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "year": 2024,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2409.17892",
+    "arxiv": "2409.17892",
+    "title": "EMMA-500: Enhancing Massively Multilingual Adaptation of Large Language Models",
+    "abstract": "In this work, we introduce EMMA-500, a large-scale multilingual language model continue-trained on texts across 546 languages designed for enhanced multilingual performance, focusing on improving language coverage for low-resource languages. To facilitate continual pre-training, we compile the MaLA corpus, a comprehensive multilingual dataset enriched with curated datasets across diverse domains. Leveraging this corpus, we conduct extensive continual pre-training of the Llama 2 7B model, resulting in EMMA-500, which demonstrates robust performance across a wide collection of benchmarks, including a comprehensive set of multilingual tasks. Our results highlight the effectiveness of continual pre-training in expanding large language models' language capacity, particularly for underrepresented languages, demonstrating significant gains in cross-lingual transfer, task generalization, and language adaptability. We release the MaLA corpus, EMMA-500 model weights, scripts, and model generations.",
+    "authors": [
+      "Shaoxiong Ji",
+      "Zihao Li",
+      "Jaakko Paavola",
+      "Peiqin Lin",
+      "Pinzhen Chen",
+      "Dayyán O'Brien",
+      "Hengyu Luo",
+      "Hinrich Schütze",
+      "Jörg Tiedemann",
+      "Barry Haddow"
+    ],
+    "published": "2024-09-26T14:40:45Z",
+    "year": 2024,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL"
+    ],
+    "url": "https://arxiv.org/abs/2409.17892",
+    "pdf": "https://arxiv.org/pdf/2409.17892",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:21:09.038Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:Bretagne/PolyWrite_clean",
+      "f": "hf__Bretagne__PolyWrite_clean",
+      "title": "PolyWrite_clean",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50",
+    "fetched_at": "2026-11-27T06:21:09.038Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:09.038Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50"
+      }
+    ]
+  }
+}

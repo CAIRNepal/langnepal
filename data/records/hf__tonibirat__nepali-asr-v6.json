@@ -1,0 +1,116 @@
+{
+  "id": "hf:tonibirat/nepali-asr-v6",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Sagarmatha V6 Nepali ASR corpus (four transcription modes)",
+  "hf_id": "tonibirat/nepali-asr-v6",
+  "url": "https://huggingface.co/datasets/tonibirat/nepali-asr-v6",
+  "author": "tonibirat",
+  "description": "Sagarmatha V6 Nepali ASR corpus The corpus the Sagarmatha V6 Whisper fine-tune was trained and scored on: 1,270.6 hours of Nepali speech in 280,376 windows, each transcribed four ways. Access is granted manually. The audio is from YouTube and belongs to its creators; do not redistribute it. What this is 2,152 Nepali YouTube videos (1,505.4 h of audio, 1,347.3 h of it speech) were labelled by a teacher model, gemini-3.6-flash. The labels were force-aligned to the…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "other",
+  "gated": true,
+  "downloads": 346,
+  "likes": 0,
+  "created_at": "2026-09-25T12:09:08.000Z",
+  "last_modified": "2026-09-25T17:29:07.000Z",
+  "upstream_sha": "e879657871c14348454b583221d4334df877ddfc",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/tonibirat/nepali-asr-v6",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "e879657871c14348454b583221d4334df877ddfc",
+    "upstream_last_modified": "2026-09-25T17:29:07.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha e879657)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/tonibirat/nepali-asr-v6",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "tonibirat"
+      ],
+      "source": "https://huggingface.co/datasets/tonibirat/nepali-asr-v6",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/datasets/tonibirat/nepali-asr-v6",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/tonibirat/nepali-asr-v6/raw/e879657871c14348454b583221d4334df877ddfc/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:05.145Z",
+      "upstream_sha": "e879657871c14348454b583221d4334df877ddfc"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

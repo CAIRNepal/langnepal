@@ -1,0 +1,119 @@
+{
+  "id": "hf:herimor/voxtream3-prompts",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "voxtream3-prompts",
+  "hf_id": "herimor/voxtream3-prompts",
+  "url": "https://huggingface.co/datasets/herimor/voxtream3-prompts",
+  "author": "herimor",
+  "description": "VoXtream3 voice prompts One male and one female voice prompt per language of VoXtream3: 160 clips in 80 languages, stored as {language}/{gender}.flac. metadata.jsonl gives the transcript and source of each. How they were chosen Source: FLEURS-R (google/fleurs-r, CC-BY-4.0), its test and dev splits, which VoXtream3 was not trained on; its train split only where those have too few clips of a gender. The languages FLEURS-R does not have come from Common Voice 22…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 80,
+  "scope": "multilingual",
+  "tasks": [
+    "text-to-speech"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 2110,
+  "likes": 0,
+  "created_at": "2026-12-06T15:23:46.000Z",
+  "last_modified": "2026-12-06T15:28:07.000Z",
+  "upstream_sha": "4a5ec4e45db13c1f0c27c9b406fbe7f96dcc82e4",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/herimor/voxtream3-prompts",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-07T13:30:34.309Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "4a5ec4e45db13c1f0c27c9b406fbe7f96dcc82e4",
+    "upstream_last_modified": "2026-12-06T15:28:07.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-07T13:30:34.309Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 4a5ec4e)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47831154684"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/herimor/voxtream3-prompts",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "The dataset is released under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/).\nIts clips are modified versions of the source recordings: silence at the edges trimmed,\nresampled to 24 kHz and loudness-normalized. When you use it, credit the sources:\n\n- FLEURS-R (CC-BY-4.0): M. Ma, Y. Koizumi, S. Karita, H. Zen, J. Riesa, H. Ishikawa and\n  M. Bacchiani, \"FLEURS-R: A Restored Multilingual Speech Corpus for Generation Tasks\",\n  Interspeech 2024; built on FLEURS: A. Conneau et al., \"FLEURS: Few-Shot Learning\n  Evaluation of Universal Representations of Speech\", IEEE SLT 2022.\n- Common Voice 22 (CC0-1.0, released here under CC-BY-4.0 with the rest): R. Ardila et\n  al., \"Common Voice: A Massively-Multilingual Speech Corpus\", LREC 2020; restored with\n  Sidon: W. Nakata, Y. Saito, Y. Ueda and H. Saruwatari, \"Sidon: Fast and Robust\n  Open-Source Multilingual Speech Restoration for Large-Scale Dataset Cleansing\",\n  ICASSP 2026.\n\nCommon Voice speakers are anonymous: do not attempt to determine their identity.",
+      "source": "https://huggingface.co/datasets/herimor/voxtream3-prompts/raw/4a5ec4e45db13c1f0c27c9b406fbe7f96dcc82e4/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "herimor"
+      ],
+      "source": "https://huggingface.co/datasets/herimor/voxtream3-prompts",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-to-speech"
+      ],
+      "source": "https://huggingface.co/datasets/herimor/voxtream3-prompts",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/herimor/voxtream3-prompts/raw/4a5ec4e45db13c1f0c27c9b406fbe7f96dcc82e4/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-07T13:31:03.351Z",
+      "upstream_sha": "4a5ec4e45db13c1f0c27c9b406fbe7f96dcc82e4"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": "paper:arxiv:2608.12327",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Comparative Analysis of Multilingual Pre-trained Models for Nepali Automatic Speech Recognition",
+  "url": "https://arxiv.org/abs/2608.12327",
+  "author": "Suman Paudel, Sarbin Sayami",
+  "description": "Multilingual pretrained models nominally support Nepali, yet no controlled benchmark has compared them under a single fine-tuning protocol. We fine-tune six pretrained models (XLSR-53, IndicWav2Vec, MMS-1B, Whisper-Medium, Whisper-Large-v3-Turbo, and Conformer-Hi) spanning CTC self-supervised, autoregressive encoder-decoder, and hybrid Conformer-CTC architectures, on the OpenSLR SLR54 Nepali corpus (~165 hours) using identical preprocessing, splits, optimizer, and family-matched learning-rate schedules. We evaluate Word Error Rate (WER), Character Error Rate (CER), and Real-Time Factor (RTF) on three independent test sets (OpenSLR, FLEURS, Common Voice). Whisper-Large-v3-Turbo (14.76% WER) and IndicWav2Vec (14.89% WER) tie at the top despite a 9x parameter gap and 40x pretraining-data gap, providing direct empirical evidence that language-family proximity in pretraining can substitute fo",
+  "languages": [
+    "npi"
+  ],
+  "scope": "focused",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "year": 2026,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2608.12327",
+    "arxiv": "2608.12327",
+    "title": "Comparative Analysis of Multilingual Pre-trained Models for Nepali Automatic Speech Recognition",
+    "abstract": "Multilingual pretrained models nominally support Nepali, yet no controlled benchmark has compared them under a single fine-tuning protocol. We fine-tune six pretrained models (XLSR-53, IndicWav2Vec, MMS-1B, Whisper-Medium, Whisper-Large-v3-Turbo, and Conformer-Hi) spanning CTC self-supervised, autoregressive encoder-decoder, and hybrid Conformer-CTC architectures, on the OpenSLR SLR54 Nepali corpus (~165 hours) using identical preprocessing, splits, optimizer, and family-matched learning-rate schedules. We evaluate Word Error Rate (WER), Character Error Rate (CER), and Real-Time Factor (RTF) on three independent test sets (OpenSLR, FLEURS, Common Voice). Whisper-Large-v3-Turbo (14.76% WER) and IndicWav2Vec (14.89% WER) tie at the top despite a 9x parameter gap and 40x pretraining-data gap, providing direct empirical evidence that language-family proximity in pretraining can substitute for raw scale for in-domain Nepali. CTC decoders run up to 29x faster than autoregressive Whisper at the same accuracy, flipping the practical deployment preference toward CTC under any latency budget. Massively multilingual pretraining (MMS-1B) yields the smallest out-of-domain degradation on FLEURS (+12.55 pp), indicating that scale buys robustness rather than peak in-domain accuracy. The resulting benchmark provides the first standardized, multi-model, efficiency-aware reference numbers for Nepali ASR.",
+    "authors": [
+      "Suman Paudel",
+      "Sarbin Sayami"
+    ],
+    "published": "2026-05-31T12:05:48Z",
+    "year": 2026,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "url": "https://arxiv.org/abs/2608.12327",
+    "pdf": "https://arxiv.org/pdf/2608.12327",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1907.11692,2307.08720,2303.10512,2512.04844,2601.03496,2508.01691,2307.07331,2403.10691,2305.11938,2608.12327,2406.01835,2406.19892,2601.09648,2212.04089,2305.11806,2309.11925,2310.10482,2608.24053,2310.08754,2312.00752,2211.15613,2208.07339,2502.14429,2501.18251,2305.13303&max_results=25",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:27:54.542Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:tonibirat/sagarmatha-v6-nepali-asr",
+      "f": "hfm__tonibirat__sagarmatha-v6-nepali-asr",
+      "title": "sagarmatha-v6-nepali-asr",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=1907.11692,2307.08720,2303.10512,2512.04844,2601.03496,2508.01691,2307.07331,2403.10691,2305.11938,2608.12327,2406.01835,2406.19892,2601.09648,2212.04089,2305.11806,2309.11925,2310.10482,2608.24053,2310.08754,2312.00752,2211.15613,2208.07339,2502.14429,2501.18251,2305.13303&max_results=25",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1907.11692,2307.08720,2303.10512,2512.04844,2601.03496,2508.01691,2307.07331,2403.10691,2305.11938,2608.12327,2406.01835,2406.19892,2601.09648,2212.04089,2305.11806,2309.11925,2310.10482,2608.24053,2310.08754,2312.00752,2211.15613,2208.07339,2502.14429,2501.18251,2305.13303&max_results=25",
+    "fetched_at": "2026-11-27T06:27:54.542Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:27:54.542Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=1907.11692,2307.08720,2303.10512,2512.04844,2601.03496,2508.01691,2307.07331,2403.10691,2305.11938,2608.12327,2406.01835,2406.19892,2601.09648,2212.04089,2305.11806,2309.11925,2310.10482,2608.24053,2310.08754,2312.00752,2211.15613,2208.07339,2502.14429,2501.18251,2305.13303&max_results=25"
+      }
+    ]
+  }
+}

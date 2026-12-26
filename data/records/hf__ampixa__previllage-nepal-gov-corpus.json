@@ -1,0 +1,119 @@
+{
+  "id": "hf:ampixa/previllage-nepal-gov-corpus",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepal Government and Public Institution Web Corpus",
+  "hf_id": "ampixa/previllage-nepal-gov-corpus",
+  "url": "https://huggingface.co/datasets/ampixa/previllage-nepal-gov-corpus",
+  "author": "ampixa",
+  "description": "Nepal Government and Public Institution Web Corpus An auditable crawl snapshot prepared for Nepali-language search and retrieval augmented generation (RAG). The release includes source records, document metadata, all available extracted document text, and indexed chunks from the k2 crawler database. Snapshot contents See crawl_manifest.json for exact counts, the database timestamp, and the latest source fetch. The source registry includes official .gov.np domains…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "text-retrieval"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 212,
+  "likes": 0,
+  "created_at": "2026-10-01T19:05:02.000Z",
+  "last_modified": "2026-10-01T19:06:15.000Z",
+  "upstream_sha": "004ce5f80a21746c9d4788434b33896f97ecc860",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/ampixa/previllage-nepal-gov-corpus",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "004ce5f80a21746c9d4788434b33896f97ecc860",
+    "upstream_last_modified": "2026-10-01T19:06:15.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 004ce5f)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/ampixa/previllage-nepal-gov-corpus",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ampixa"
+      ],
+      "source": "https://huggingface.co/datasets/ampixa/previllage-nepal-gov-corpus",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-retrieval"
+      ],
+      "source": "https://huggingface.co/datasets/ampixa/previllage-nepal-gov-corpus",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "This is a snapshot, not a complete catalogue of all Nepali government publications. The crawler database’s latest recorded fetch is shown in the manifest; sites and procedures may have changed since then. Coverage, extraction quality, Nepali script handling, and source freshness vary by website. The crawler database contains documents without extracted text and documents without chunks; those records are retained and labeled rather than presented as searchable text.\n\nOriginal binary downloads, including PDFs, are not redistributed in this release because their source-specific reuse terms have not been established. The original document URLs and available extracted text/chunks are provided for traceability. The raw crawler database, filesystem paths, private human practical sources, chat logs, and model-training corpora are not included.",
+      "source": "https://huggingface.co/datasets/ampixa/previllage-nepal-gov-corpus/raw/004ce5f80a21746c9d4788434b33896f97ecc860/README.md",
+      "via": "dataset card § Scope and limitations"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/ampixa/previllage-nepal-gov-corpus/raw/004ce5f80a21746c9d4788434b33896f97ecc860/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:05.990Z",
+      "upstream_sha": "004ce5f80a21746c9d4788434b33896f97ecc860"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "id": "hf:chhatramani/nepal-court-judgements",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepal-court-judgements",
+  "hf_id": "chhatramani/nepal-court-judgements",
+  "url": "https://huggingface.co/datasets/chhatramani/nepal-court-judgements",
+  "author": "chhatramani",
+  "description": "Nepal Court Judgements Corpus Structured judgements from the courts of Nepal, built for NyayaLM pretraining and the NyayaDesk judgement database. Author: Chhatramani Yadav. Data curated using multi-agents from official public sources. Status: backfill complete for NKP and Supreme Court upload-report routes (2026-12-24). 37,136 documents / 327,682 chunks: NKP 10,539 (browse total 10,550; all 163 overflow months reconciled, residual 0), Supreme Court 26,203 with hearing-details…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": null,
+  "license": "other",
+  "gated": true,
+  "downloads": 10602,
+  "likes": 0,
+  "created_at": "2026-12-21T14:03:33.000Z",
+  "last_modified": "2026-12-26T09:56:43.000Z",
+  "upstream_sha": "7f48142a4cb50409fb7bd2c83b2b6238425bf908",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/nepal-court-judgements",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-24T10:26:07.011Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "7f48142a4cb50409fb7bd2c83b2b6238425bf908",
+    "upstream_last_modified": "2026-12-26T09:56:43.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-24T10:26:07.011Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha b07fb01)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51565167111"
+      },
+      {
+        "at": "2026-12-25T10:36:41.804Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha b07fb01 → 1bab013",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51771461777"
+      },
+      {
+        "at": "2026-12-26T10:02:26.516Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 1bab013 → 7f48142",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-court-judgements",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-court-judgements",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-court-judgements",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/nepal-court-judgements/raw/7f48142a4cb50409fb7bd2c83b2b6238425bf908/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-12-26T10:02:52.938Z",
+      "upstream_sha": "7f48142a4cb50409fb7bd2c83b2b6238425bf908"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

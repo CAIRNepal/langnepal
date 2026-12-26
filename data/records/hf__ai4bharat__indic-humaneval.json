@@ -1,0 +1,117 @@
+{
+  "id": "hf:ai4bharat/indic-humaneval",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "indic-humaneval",
+  "hf_id": "ai4bharat/indic-humaneval",
+  "url": "https://huggingface.co/datasets/ai4bharat/indic-humaneval",
+  "author": "ai4bharat",
+  "description": "indic-humaneval HumanEval, from OpenAI, is 164 hand-written Python programming problems, each a function signature and docstring with unit tests. It measures the functional correctness of code a model writes from the docstring (pass@k). indic-humaneval is HumanEval translated into 14 Indian languages by an LLM translation pipeline with automatic quality checks, with a portion of the translations reviewed and corrected by human annotators. It is part of the Indic-LLM-Eval-Suite.…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 14,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 74,
+  "likes": 0,
+  "created_at": "2026-09-22T14:31:19.000Z",
+  "last_modified": "2026-11-23T04:47:04.000Z",
+  "upstream_sha": "2ac8b5ef29cbb9fa52a74fe147a9f8ecb428d711",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/ai4bharat/indic-humaneval",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "2ac8b5ef29cbb9fa52a74fe147a9f8ecb428d711",
+    "upstream_last_modified": "2026-11-23T04:47:04.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 2ac8b5e)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/ai4bharat/indic-humaneval",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ai4bharat"
+      ],
+      "source": "https://huggingface.co/datasets/ai4bharat/indic-humaneval",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/ai4bharat/indic-humaneval",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{indicllmevalsuite2026blog,\n  title        = {Introducing Indic-LLM-Eval-Suite: Better Indic Models Need Better Benchmarks},\n  author       = {Kunchukuttan, Anoop and Kamath, Anusha and Khapra, Mitesh M. and\n                  Khan, Mohammed Safi Ur Rahman and Agarwal, Niket and Thethy, Rajpreet and\n                  Akkati, Ramani and Joshi, Raviraj and Murthy, Rudra and\n                  Jayakumar, Thanmay and Vaidya, Utkarsh},\n  year         = {2026},\n  month        = oct,\n  howpublished = {\\url{https://ai4bharat.github.io/indic-llm-eval-suite-blog/}},\n  note         = {AI4Bharat, IIT Madras and NVIDIA}\n}",
+      "source": "https://huggingface.co/datasets/ai4bharat/indic-humaneval/raw/2ac8b5ef29cbb9fa52a74fe147a9f8ecb428d711/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/ai4bharat/indic-humaneval/raw/2ac8b5ef29cbb9fa52a74fe147a9f8ecb428d711/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:23.702Z",
+      "upstream_sha": "2ac8b5ef29cbb9fa52a74fe147a9f8ecb428d711"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

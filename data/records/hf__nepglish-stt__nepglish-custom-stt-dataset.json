@@ -1,0 +1,115 @@
+{
+  "id": "hf:nepglish-stt/nepglish-custom-stt-dataset",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepglish Custom STT Dataset (Train & Test)",
+  "hf_id": "nepglish-stt/nepglish-custom-stt-dataset",
+  "url": "https://huggingface.co/datasets/nepglish-stt/nepglish-custom-stt-dataset",
+  "author": "nepglish-stt",
+  "description": "Nepglish Custom STT Dataset Multi-speaker Nepali–English code-switching (\"Nepglish\") speech dataset stored in standard Hugging Face Parquet format (16 kHz mono audio) for domain adaptation and unseen-speaker evaluation of Whisper ASR models. This dataset was used for Stage 2 domain adaptation of nepglish-stt/whisper-medium-nepglish-custom-domain and unseen test evaluation. Quick Start from datasets import load_dataset ds =…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 213,
+  "likes": 2,
+  "created_at": "2026-12-15T12:57:30.000Z",
+  "last_modified": "2026-12-15T13:23:08.000Z",
+  "upstream_sha": "205dda82907e2ce02a473e3a3b37de62fb839fc1",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/nepglish-stt/nepglish-custom-stt-dataset",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-15T23:10:07.609Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "205dda82907e2ce02a473e3a3b37de62fb839fc1",
+    "upstream_last_modified": "2026-12-15T13:23:08.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-15T23:10:07.609Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 205dda8)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49670749021"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/nepglish-stt/nepglish-custom-stt-dataset",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "nepglish-stt"
+      ],
+      "source": "https://huggingface.co/datasets/nepglish-stt/nepglish-custom-stt-dataset",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/datasets/nepglish-stt/nepglish-custom-stt-dataset",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/nepglish-stt/nepglish-custom-stt-dataset/raw/205dda82907e2ce02a473e3a3b37de62fb839fc1/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-15T23:10:40.499Z",
+      "upstream_sha": "205dda82907e2ce02a473e3a3b37de62fb839fc1"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

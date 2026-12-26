@@ -1,0 +1,121 @@
+{
+  "id": "hf:sagea-ai/krill-dataset-gold-v1",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "KRILL Dataset Gold v1",
+  "hf_id": "sagea-ai/krill-dataset-gold-v1",
+  "url": "https://huggingface.co/datasets/sagea-ai/krill-dataset-gold-v1",
+  "author": "sagea-ai",
+  "description": "KRILL Dataset Gold v1 A merged Nepali contextual-ambiguity speech-translation benchmark. Every ambiguous utterance appears in two rows: one per intended reading, each with its own context and its own gold English translation. 1,688 rows — 844 ambiguous utterance groups, two readings per group 1,588 rows with embedded audio (~68 minutes) 7 ambiguity types: discourse, homophonic, idiomatic, lexical, pragmatic, pronoun, syntactic_semantic Single split: test The central question…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "automatic-speech-recognition",
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "other",
+  "gated": false,
+  "downloads": 211,
+  "likes": 3,
+  "created_at": "2026-11-24T12:39:49.000Z",
+  "last_modified": "2026-11-24T12:40:02.000Z",
+  "upstream_sha": "df7d74b1ffb0ee074eeea2c55412eb34eea4d9b0",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/sagea-ai/krill-dataset-gold-v1",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "df7d74b1ffb0ee074eeea2c55412eb34eea4d9b0",
+    "upstream_last_modified": "2026-11-24T12:40:02.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha df7d74b)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/sagea-ai/krill-dataset-gold-v1",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "sagea-ai"
+      ],
+      "source": "https://huggingface.co/datasets/sagea-ai/krill-dataset-gold-v1",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition",
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/sagea-ai/krill-dataset-gold-v1",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Licensing varies by source.** This release does not relicense upstream content.\n  In particular, the Swar–Maya source states that redistribution rights must be\n  confirmed before public release. Check each source's terms before redistributing or\n  using commercially.\n- **Not uniformly human-validated.** The Swar–Maya corpus describes itself as\n  provisional and AI-assisted. Other sources do not document a validation protocol.\n- **100 pronoun rows have no audio.** In `itsmeanshu/nepali_pronoun_reference`,\n  groups `ref_151`–`ref_200` have no recording upstream. They are kept for text-only\n  evaluation, with `audio = null`.\n- **Two idiom groups** (`idiom_073`, `idiom_089`) have the same English string for both\n  readings in the source data. They cannot discriminate between readings as-is.\n- **Synthetic speech.** The pragmatic and Swar–Maya audio is TTS-generated; prosody may\n  cue one reading even when the text is ambiguous.\n- **No train/dev/test split by group.** This is a single evaluation split. Do not train\n  on it and then report scores on it.",
+      "source": "https://huggingface.co/datasets/sagea-ai/krill-dataset-gold-v1/raw/df7d74b1ffb0ee074eeea2c55412eb34eea4d9b0/README.md",
+      "via": "dataset card § Limitations and cautions"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/sagea-ai/krill-dataset-gold-v1/raw/df7d74b1ffb0ee074eeea2c55412eb34eea4d9b0/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:30.868Z",
+      "upstream_sha": "df7d74b1ffb0ee074eeea2c55412eb34eea4d9b0"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

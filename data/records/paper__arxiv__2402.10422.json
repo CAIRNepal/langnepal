@@ -1,0 +1,93 @@
+{
+  "id": "paper:arxiv:2402.10422",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Pushing the Limits of Zero-shot End-to-End Speech Translation",
+  "url": "https://arxiv.org/abs/2402.10422",
+  "author": "Ioannis Tsiamas, Gerard I. Gállego, José A. R. Fonollosa et al.",
+  "description": "Data scarcity and the modality gap between the speech and text modalities are two major obstacles of end-to-end Speech Translation (ST) systems, thus hindering their performance. Prior work has attempted to mitigate these challenges by leveraging external MT data and optimizing distance metrics that bring closer the speech-text representations. However, achieving competitive results typically requires some ST data. For this reason, we introduce ZeroSwot, a method for zero-shot ST that bridges the modality gap without any paired ST data. Leveraging a novel CTC compression and Optimal Transport, we train a speech encoder using only ASR data, to align with the representation space of a massively multilingual MT model. The speech encoder seamlessly integrates with the MT model at inference, enabling direct translation from speech to text, across all languages supported by the MT model. Our e",
+  "languages": [
+    "npi",
+    "mai",
+    "bho",
+    "awa",
+    "mag",
+    "sat"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "year": 2024,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2402.10422",
+    "arxiv": "2402.10422",
+    "title": "Pushing the Limits of Zero-shot End-to-End Speech Translation",
+    "abstract": "Data scarcity and the modality gap between the speech and text modalities are two major obstacles of end-to-end Speech Translation (ST) systems, thus hindering their performance. Prior work has attempted to mitigate these challenges by leveraging external MT data and optimizing distance metrics that bring closer the speech-text representations. However, achieving competitive results typically requires some ST data. For this reason, we introduce ZeroSwot, a method for zero-shot ST that bridges the modality gap without any paired ST data. Leveraging a novel CTC compression and Optimal Transport, we train a speech encoder using only ASR data, to align with the representation space of a massively multilingual MT model. The speech encoder seamlessly integrates with the MT model at inference, enabling direct translation from speech to text, across all languages supported by the MT model. Our experiments show that we can effectively close the modality gap without ST data, while our results on MuST-C and CoVoST demonstrate our method's superiority over not only previous zero-shot models, but also supervised ones, achieving state-of-the-art results.",
+    "authors": [
+      "Ioannis Tsiamas",
+      "Gerard I. Gállego",
+      "José A. R. Fonollosa",
+      "Marta R. Costa-jussà"
+    ],
+    "published": "2024-02-16T03:06:37Z",
+    "year": 2024,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL"
+    ],
+    "url": "https://arxiv.org/abs/2402.10422",
+    "pdf": "https://arxiv.org/pdf/2402.10422",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2301.10472,1901.07291,2310.08232,2603.13320,1907.06292,2105.13626,2103.06874,2204.02311,2010.12821,2502.10362,2306.00107,2501.14273,2004.05150,2603.07554,2210.17323,2310.19923,1703.07737,2412.08802,2405.20204,2106.09685,2402.10422,2401.00096,2302.14231,2401.10695,2402.17733,2212.10551,2510.09189,2407.05975,1507.03196,2606.25674,2506.03487,2301.07597,2106.06103,2406.06371,2511.07003,2610.16601,2403.19522,2002.05202,2104.09864,2310.05344,2611.27673,2105.15203,2512.02711,2611.17846,2410.01201,2604.14168,2608.26449,2608.30092,2410.13267,2302.08387&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:27:54.542Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:johntsi/ZeroSwot-Large_asr-cv_en-to-200",
+      "f": "hfm__johntsi__ZeroSwot-Large_asr-cv_en-to-200",
+      "title": "ZeroSwot-Large_asr-cv_en-to-200",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:johntsi/ZeroSwot-Large_asr-mustc_en-to-200",
+      "f": "hfm__johntsi__ZeroSwot-Large_asr-mustc_en-to-200",
+      "title": "ZeroSwot-Large_asr-mustc_en-to-200",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:johntsi/ZeroSwot-Medium_asr-cv_en-to-200",
+      "f": "hfm__johntsi__ZeroSwot-Medium_asr-cv_en-to-200",
+      "title": "ZeroSwot-Medium_asr-cv_en-to-200",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:johntsi/ZeroSwot-Medium_asr-mustc_en-to-200",
+      "f": "hfm__johntsi__ZeroSwot-Medium_asr-mustc_en-to-200",
+      "title": "ZeroSwot-Medium_asr-mustc_en-to-200",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2301.10472,1901.07291,2310.08232,2603.13320,1907.06292,2105.13626,2103.06874,2204.02311,2010.12821,2502.10362,2306.00107,2501.14273,2004.05150,2603.07554,2210.17323,2310.19923,1703.07737,2412.08802,2405.20204,2106.09685,2402.10422,2401.00096,2302.14231,2401.10695,2402.17733,2212.10551,2510.09189,2407.05975,1507.03196,2606.25674,2506.03487,2301.07597,2106.06103,2406.06371,2511.07003,2610.16601,2403.19522,2002.05202,2104.09864,2310.05344,2611.27673,2105.15203,2512.02711,2611.17846,2410.01201,2604.14168,2608.26449,2608.30092,2410.13267,2302.08387&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2301.10472,1901.07291,2310.08232,2603.13320,1907.06292,2105.13626,2103.06874,2204.02311,2010.12821,2502.10362,2306.00107,2501.14273,2004.05150,2603.07554,2210.17323,2310.19923,1703.07737,2412.08802,2405.20204,2106.09685,2402.10422,2401.00096,2302.14231,2401.10695,2402.17733,2212.10551,2510.09189,2407.05975,1507.03196,2606.25674,2506.03487,2301.07597,2106.06103,2406.06371,2511.07003,2610.16601,2403.19522,2002.05202,2104.09864,2310.05344,2611.27673,2105.15203,2512.02711,2611.17846,2410.01201,2604.14168,2608.26449,2608.30092,2410.13267,2302.08387&max_results=50",
+    "fetched_at": "2026-11-27T06:27:54.542Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:27:54.542Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2301.10472,1901.07291,2310.08232,2603.13320,1907.06292,2105.13626,2103.06874,2204.02311,2010.12821,2502.10362,2306.00107,2501.14273,2004.05150,2603.07554,2210.17323,2310.19923,1703.07737,2412.08802,2405.20204,2106.09685,2402.10422,2401.00096,2302.14231,2401.10695,2402.17733,2212.10551,2510.09189,2407.05975,1507.03196,2606.25674,2506.03487,2301.07597,2106.06103,2406.06371,2511.07003,2610.16601,2403.19522,2002.05202,2104.09864,2310.05344,2611.27673,2105.15203,2512.02711,2611.17846,2410.01201,2604.14168,2608.26449,2608.30092,2410.13267,2302.08387&max_results=50"
+      }
+    ]
+  }
+}

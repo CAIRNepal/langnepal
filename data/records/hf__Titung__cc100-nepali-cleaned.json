@@ -1,0 +1,130 @@
+{
+  "id": "hf:Titung/cc100-nepali-cleaned",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "CC-100 Nepali (Cleaned)",
+  "hf_id": "Titung/cc100-nepali-cleaned",
+  "url": "https://huggingface.co/datasets/Titung/cc100-nepali-cleaned",
+  "author": "Titung",
+  "description": "CC-100 Nepali — Cleaned & Deduplicated Cleaned, language-filtered, and deduplicated Nepali monolingual text from CC-100 suitable for transformer pretraining. Statistics Split Sentences train 4,736,157 validation 48,328 test 48,329 total 4,832,814 Created: 2026-04-02 Pipeline Unicode normalisation (NFC + ftfy) Rule-based filters (length, Devanagari ratio ≥ 0.5, boilerplate) Language ID — fastText lid.176.bin, confidence ≥ 0.7…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation",
+    "fill-mask"
+  ],
+  "task_ids": [
+    "language-modeling"
+  ],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 4832814,
+      "bytes": 0
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1M<n<10M",
+  "license": "cc0-1.0",
+  "gated": false,
+  "downloads": 70,
+  "likes": 2,
+  "created_at": "2026-04-02T04:02:27.000Z",
+  "last_modified": "2026-04-02T12:38:30.000Z",
+  "upstream_sha": "1bebe09c7f9370efc418b2e18c40ebbb1f235fbd",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Titung/cc100-nepali-cleaned",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "1bebe09c7f9370efc418b2e18c40ebbb1f235fbd",
+    "upstream_last_modified": "2026-04-02T12:38:30.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 1bebe09)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc0-1.0",
+      "source": "https://huggingface.co/datasets/Titung/cc100-nepali-cleaned",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Titung"
+      ],
+      "source": "https://huggingface.co/datasets/Titung/cc100-nepali-cleaned",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "fill-mask"
+      ],
+      "source": "https://huggingface.co/datasets/Titung/cc100-nepali-cleaned",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{conneau-etal-2020-unsupervised,\n  title  = {Unsupervised Cross-lingual Representation Learning at Scale},\n  author = {Conneau, Alexis et al.},\n  year   = {2020}\n}",
+      "source": "https://huggingface.co/datasets/Titung/cc100-nepali-cleaned/raw/1bebe09c7f9370efc418b2e18c40ebbb1f235fbd/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Titung/cc100-nepali-cleaned/raw/1bebe09c7f9370efc418b2e18c40ebbb1f235fbd/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:55.318Z",
+      "upstream_sha": "1bebe09c7f9370efc418b2e18c40ebbb1f235fbd"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

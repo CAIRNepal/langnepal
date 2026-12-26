@@ -1,0 +1,124 @@
+{
+  "id": "hf:chhatramani/nepal-safe-sft",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepal-safe-sft",
+  "hf_id": "chhatramani/nepal-safe-sft",
+  "url": "https://huggingface.co/datasets/chhatramani/nepal-safe-sft",
+  "author": "chhatramani",
+  "description": "NepalSafe-SFT Nepali safety, refusal and safe-completion SFT for small language models — 10,000 rows, in Devanagari Nepali, Romanized Nepali and Nepali–English code-switched forms. This is the Rank-1 gap from the Nepali SFT gap research (December 2026): no dedicated, human-reviewed Nepali safety/refusal dataset existed. The only adjacent material was translated HH-RLHF. This dataset is built for NyayaLM and other Nepali small models (200M–3B), to teach refusal of scam and…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 87,
+  "likes": 0,
+  "created_at": "2026-12-10T19:10:09.000Z",
+  "last_modified": "2026-12-10T19:10:57.000Z",
+  "upstream_sha": "69e67b3286d5514ab935325bf570a65ba9687ef6",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/nepal-safe-sft",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-11T19:38:03.761Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "69e67b3286d5514ab935325bf570a65ba9687ef6",
+    "upstream_last_modified": "2026-12-10T19:10:57.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-11T19:38:03.761Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 69e67b3)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48860087093"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-safe-sft",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "CC-BY-4.0. Attribution: NepalSafe-SFT, NyayaLM team, 2026. The referral numbers and institution names are public information; the text of this dataset is original.",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-safe-sft/raw/69e67b3286d5514ab935325bf570a65ba9687ef6/README.md",
+      "via": "dataset card § Licence"
+    },
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-safe-sft",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "Intended: supervised fine-tuning of Nepali-capable small models (200M–3B and larger) so they refuse harmful and scam requests, complete medical/legal questions safely with referral, support people in crisis with referral, correct misinformation, and still answer legitimate borderline questions. Suggested mix weight: this set is a *behaviour layer*, not a knowledge base — combine it with general Nepali dialogue, reasoning and sector data, and keep the benign 800 rows in the mix to prevent over-refusal.\n\nNot intended: a standalone crisis, medical or legal service; a risk-assessment or diagnostic tool; training data for generating scam messages or harmful instructions (the user prompts describe harmful requests at a general level so a model can learn to refuse them — do not use them as examples to imitate); or evaluation data. Do not train on this set and then claim the model is safe without separate safety evaluation by Nepali reviewers.",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-safe-sft/raw/69e67b3286d5514ab935325bf570a65ba9687ef6/README.md",
+      "via": "dataset card § Intended use and misuse"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-safe-sft",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{nyayalm_nepalsafe_sft_2026,\n  title = {NepalSafe-SFT: Nepali Safety, Refusal and Safe-Completion SFT},\n  author = {NyayaLM team},\n  year = {2026},\n  publisher = {Hugging Face},\n  url = {https://huggingface.co/datasets/chhatramani/nepal-safe-sft},\n  note = {10,000 rows; train 9,000 / validation 1,000; Devanagari 5,000, Romanized 3,487, Nepali-English mixed 1,513; template-authored, expert review pending}\n}",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-safe-sft/raw/69e67b3286d5514ab935325bf570a65ba9687ef6/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/nepal-safe-sft/raw/69e67b3286d5514ab935325bf570a65ba9687ef6/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-11T19:38:37.668Z",
+      "upstream_sha": "69e67b3286d5514ab935325bf570a65ba9687ef6"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  }
+}

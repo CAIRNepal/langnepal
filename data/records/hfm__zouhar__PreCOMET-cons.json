@@ -1,0 +1,147 @@
+{
+  "id": "hfm:zouhar/PreCOMET-cons",
+  "type": "model",
+  "source": "huggingface",
+  "title": "PreCOMET-cons",
+  "hf_id": "zouhar/PreCOMET-cons",
+  "url": "https://huggingface.co/zouhar/PreCOMET-cons",
+  "author": "zouhar",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 94,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "comet",
+  "base_model": [
+    "FacebookAI/xlm-roberta-large"
+  ],
+  "datasets_used": [],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 15,
+  "likes": 0,
+  "created_at": "2025-02-17T15:19:38.000Z",
+  "last_modified": "2025-02-26T13:59:27.000Z",
+  "upstream_sha": "fa67f89f11c010bb6af9fdc84264cb81cab90269",
+  "arxiv": [
+    "2501.18251"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/zouhar/PreCOMET-cons",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "fa67f89f11c010bb6af9fdc84264cb81cab90269",
+    "upstream_last_modified": "2025-02-26T13:59:27.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha fa67f89)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/zouhar/PreCOMET-cons",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "zouhar"
+      ],
+      "source": "https://huggingface.co/zouhar/PreCOMET-cons",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/zouhar/PreCOMET-cons",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2501.18251",
+      "title": "How to Select Datapoints for Efficient Human Evaluation of NLG Models?",
+      "year": 2025,
+      "authors": [
+        "Vilém Zouhar",
+        "Peng Cui",
+        "Mrinmaya Sachan"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2501.18251",
+      "pdf": "https://arxiv.org/pdf/2501.18251",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/zouhar/PreCOMET-cons"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

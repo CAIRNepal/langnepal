@@ -1,0 +1,219 @@
+{
+  "id": "hf:Helsinki-NLP/opus_paracrawl",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "OpusParaCrawl",
+  "hf_id": "Helsinki-NLP/opus_paracrawl",
+  "url": "https://huggingface.co/datasets/Helsinki-NLP/opus_paracrawl",
+  "author": "Helsinki-NLP",
+  "description": "Dataset Card for OpusParaCrawl Dataset Summary Parallel corpora from Web Crawls collected in the ParaCrawl project. Tha dataset contains: 42 languages, 43 bitexts total number of files: 59,996 total number of tokens: 56.11G total number of sentence fragments: 3.13G To load a language pair which isn't part of the config, all you need to do is specify the language code as pairs, e.g. dataset = load_dataset(\"opus_paracrawl\", lang1=\"en\", lang2=\"so\") You can find…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 41,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 27396203,
+      "bytes": 8679793583
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10M<n<100M",
+  "license": "cc0-1.0",
+  "gated": false,
+  "downloads": 941,
+  "likes": 6,
+  "created_at": "2022-03-02T23:29:22.000Z",
+  "last_modified": "2024-02-22T15:42:34.000Z",
+  "upstream_sha": "8bb0bcf0c038a0cb762690b4dbce088b861423ed",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Helsinki-NLP/opus_paracrawl",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "8bb0bcf0c038a0cb762690b4dbce088b861423ed",
+    "upstream_last_modified": "2024-02-22T15:42:34.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 8bb0bcf)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc0-1.0",
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/opus_paracrawl",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "- Creative commons CC0 (no rights reserved)",
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/opus_paracrawl/raw/8bb0bcf0c038a0cb762690b4dbce088b861423ed/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "Helsinki-NLP"
+      ],
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/opus_paracrawl",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/opus_paracrawl/raw/8bb0bcf0c038a0cb762690b4dbce088b861423ed/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/opus_paracrawl/raw/8bb0bcf0c038a0cb762690b4dbce088b861423ed/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/opus_paracrawl/raw/8bb0bcf0c038a0cb762690b4dbce088b861423ed/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/opus_paracrawl",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{banon-etal-2020-paracrawl,\n    title = \"{P}ara{C}rawl: Web-Scale Acquisition of Parallel Corpora\",\n    author = \"Ba{\\~n}{\\'o}n, Marta  and\n      Chen, Pinzhen  and\n      Haddow, Barry  and\n      Heafield, Kenneth  and\n      Hoang, Hieu  and\n      Espl{\\`a}-Gomis, Miquel  and\n      Forcada, Mikel L.  and\n      Kamran, Amir  and\n      Kirefu, Faheem  and\n      Koehn, Philipp  and\n      Ortiz Rojas, Sergio  and\n      Pla Sempere, Leopoldo  and\n      Ram{\\'\\i}rez-S{\\'a}nchez, Gema  and\n      Sarr{\\'\\i}as, Elsa  and\n      Strelec, Marek  and\n      Thompson, Brian  and\n      Waites, William  and\n      Wiggins, Dion  and\n      Zaragoza, Jaume\",\n    booktitle = \"Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics\",\n    month = jul,\n    year = \"2020\",\n    address = \"Online\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2020.acl-main.417\",\n    doi = \"10.18653/v1/2020.acl-main.417\",\n    pages = \"4555--4567\",\n}",
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/opus_paracrawl/raw/8bb0bcf0c038a0cb762690b4dbce088b861423ed/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Helsinki-NLP/opus_paracrawl/raw/8bb0bcf0c038a0cb762690b4dbce088b861423ed/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:04.798Z",
+      "upstream_sha": "8bb0bcf0c038a0cb762690b4dbce088b861423ed"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "acl:2020.acl-main.417",
+      "title": "acl:2020.acl-main.417",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/2020.acl-main.417",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/Helsinki-NLP/opus_paracrawl/raw/8bb0bcf0c038a0cb762690b4dbce088b861423ed/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.18653/v1/2020.acl-main.417",
+      "title": "ParaCrawl: Web-Scale Acquisition of Parallel Corpora",
+      "year": 2020,
+      "authors": [
+        "Marta Bañón",
+        "Pinzhen Chen",
+        "Barry Haddow",
+        "Kenneth Heafield",
+        "Hieu Hoang",
+        "Miquel Esplà-Gomis",
+        "Mikel L. Forcada",
+        "Amir Kamran"
+      ],
+      "venue": "Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics",
+      "url": "http://dx.doi.org/10.18653/v1/2020.acl-main.417",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/Helsinki-NLP/opus_paracrawl/raw/8bb0bcf0c038a0cb762690b4dbce088b861423ed/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

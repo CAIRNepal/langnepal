@@ -1,0 +1,152 @@
+{
+  "id": "hfm:JuliaKreutzerCohere/tiny-aya-fire-prompt",
+  "type": "model",
+  "source": "huggingface",
+  "title": "tiny-aya-fire-prompt",
+  "hf_id": "JuliaKreutzerCohere/tiny-aya-fire-prompt",
+  "url": "https://huggingface.co/JuliaKreutzerCohere/tiny-aya-fire-prompt",
+  "author": "JuliaKreutzerCohere",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 67,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [
+    "CohereLabs/tiny-aya-base"
+  ],
+  "datasets_used": [],
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 20,
+  "likes": 0,
+  "created_at": "2026-07-10T02:35:28.000Z",
+  "last_modified": "2026-07-10T02:43:59.000Z",
+  "upstream_sha": "b76f76d966de727f6face0c0079ee1f318511752",
+  "arxiv": [
+    "2603.11510"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/JuliaKreutzerCohere/tiny-aya-fire-prompt",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "b76f76d966de727f6face0c0079ee1f318511752",
+    "upstream_last_modified": "2026-07-10T02:43:59.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha b76f76d)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/JuliaKreutzerCohere/tiny-aya-fire-prompt",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "JuliaKreutzerCohere"
+      ],
+      "source": "https://huggingface.co/JuliaKreutzerCohere/tiny-aya-fire-prompt",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/JuliaKreutzerCohere/tiny-aya-fire-prompt",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2603.11510",
+      "title": "Tiny Aya: Bridging Scale and Multilingual Depth",
+      "year": 2026,
+      "authors": [
+        "Alejandro R. Salamanca",
+        "Diana Abagyan",
+        "Daniel D'souza",
+        "Ammar Khairi",
+        "David Mora",
+        "Saurabh Dash",
+        "Viraat Aryabumi",
+        "Sara Rajaee"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2603.11510",
+      "pdf": "https://arxiv.org/pdf/2603.11510",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.993Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/JuliaKreutzerCohere/tiny-aya-fire-prompt"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

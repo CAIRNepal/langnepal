@@ -1,0 +1,139 @@
+{
+  "id": "hf:chhatramani/nepal-government-services-qa",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepal Government Services Q&A Dataset (Sarkari Sewa QA)",
+  "hf_id": "chhatramani/nepal-government-services-qa",
+  "url": "https://huggingface.co/datasets/chhatramani/nepal-government-services-qa",
+  "author": "chhatramani",
+  "description": "Nepal Government Services Q&A Dataset (Sarkari Sewa QA) Author: Chhatramani Yadav Size: 5,000 examples · 20 government service sectors · train 4,750 / validation 250 Format: Alpaca-style (id, instruction, input, output, task + metadata), answers in structured Markdown Companion datasets: GNLB Benchmark · Nepali SFT — 20 Tasks · Romanized Nepali SFT ⚠️ This is not an official government publication. Procedures, fees, and eligibility rules change over time. Information was…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "question-answering",
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 90,
+  "likes": 0,
+  "created_at": "2026-12-08T19:39:16.000Z",
+  "last_modified": "2026-12-08T19:39:43.000Z",
+  "upstream_sha": "487a835fe83f6738bff39b41c8a2b4ab0638123b",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/nepal-government-services-qa",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-09T16:48:11.208Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "487a835fe83f6738bff39b41c8a2b4ab0638123b",
+    "upstream_last_modified": "2026-12-08T19:39:43.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-09T16:48:11.208Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 487a835)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48353458412"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-government-services-qa",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "**CC BY-SA 4.0**",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-government-services-qa/raw/487a835fe83f6738bff39b41c8a2b4ab0638123b/README.md",
+      "via": "dataset card § Licence"
+    },
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-government-services-qa",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "machine-generated"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-government-services-qa/raw/487a835fe83f6738bff39b41c8a2b4ab0638123b/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "machine-generated"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-government-services-qa/raw/487a835fe83f6738bff39b41c8a2b4ab0638123b/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering",
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-government-services-qa",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **No human/expert validation.** Construction and review were AI-assisted with online verification against official and secondary sources; a residual factual error rate is possible, especially for facts resting on secondary sources.\n- **Facts go stale.** Fees and procedures change (the driving-licence system changed in 2026; allowance eligibility ages shift with budgets); provincial fees and taxes vary. Treat answers as guidance, not authority.\n- Answers follow a fixed per-service structure, so surface diversity is lower than hand-written data; template families remain within services.\n- All citizen situations are fictional; no real personal data is included.",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-government-services-qa/raw/487a835fe83f6738bff39b41c8a2b4ab0638123b/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{yadav2026nepal_govt_qa,\n  author       = {Chhatramani Yadav},\n  title        = {Nepal Government Services Q\\&A Dataset (Sarkari Sewa QA)},\n  year         = {2026},\n  howpublished = {Hugging Face Datasets}\n}",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-government-services-qa/raw/487a835fe83f6738bff39b41c8a2b4ab0638123b/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/nepal-government-services-qa/raw/487a835fe83f6738bff39b41c8a2b4ab0638123b/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-09T16:48:41.019Z",
+      "upstream_sha": "487a835fe83f6738bff39b41c8a2b4ab0638123b"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "id": "hf:coild-dataset/COILD-MT-Corpus",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "COILD-MT-Corpus",
+  "hf_id": "coild-dataset/COILD-MT-Corpus",
+  "url": "https://huggingface.co/datasets/coild-dataset/COILD-MT-Corpus",
+  "author": "coild-dataset",
+  "description": "COILD-MT-Corpus is a collection of sentence-aligned parallel text corpora across 20 language pairs, covering Hindi- and Tamil-centric pairings with other Indian languages. Each pair is stored as two line-aligned plain-text files (one sentence per line, same line count on both sides). Access to this dataset is gated. Requesting access requires agreeing to the non-commercial research-use terms below; requests are reviewed by the maintainers. Dataset Structure Each top-level…",
+  "languages": [
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 21,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "cc-by-nc-4.0",
+  "gated": true,
+  "downloads": 436,
+  "likes": 2,
+  "created_at": "2026-09-10T15:30:21.000Z",
+  "last_modified": "2026-09-11T15:23:10.000Z",
+  "upstream_sha": "e2bb1d1140a3dcc5a29c52db83733fa032a1f347",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/coild-dataset/COILD-MT-Corpus",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "e2bb1d1140a3dcc5a29c52db83733fa032a1f347",
+    "upstream_last_modified": "2026-09-11T15:23:10.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha e2bb1d1)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/datasets/coild-dataset/COILD-MT-Corpus",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "coild-dataset"
+      ],
+      "source": "https://huggingface.co/datasets/coild-dataset/COILD-MT-Corpus",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/coild-dataset/COILD-MT-Corpus",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/coild-dataset/COILD-MT-Corpus/raw/e2bb1d1140a3dcc5a29c52db83733fa032a1f347/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:25.478Z",
+      "upstream_sha": "e2bb1d1140a3dcc5a29c52db83733fa032a1f347"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

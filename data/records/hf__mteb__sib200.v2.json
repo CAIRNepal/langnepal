@@ -1,0 +1,228 @@
+{
+  "id": "hf:mteb/sib200.v2",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "sib200",
+  "hf_id": "mteb/sib200.v2",
+  "url": "https://huggingface.co/datasets/mteb/sib200.v2",
+  "author": "mteb",
+  "description": "SIB-200 v2 SIB-200 is the largest publicly available topic classification dataset based on Flores-200 covering 205 languages and dialects annotated. The original SIB-200 v1 dataset (mteb/sib200) includes only seven labels. This v2 dataset includes all 14 labels (excluding \"uncategorized\"), making it more challenging. As stated in the original paper (Section 2.3): \"While the SIB-200 dataset only includes seven labels, we are also releasing another version of the dataset that is…",
+  "languages": [
+    "awa",
+    "bho",
+    "mag",
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 197,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 181746,
+      "bytes": 37206979.67218911
+    },
+    "per_language": {
+      "awa": {
+        "rows": 1434,
+        "bytes": 483810,
+        "configs": [
+          "awa_Deva"
+        ]
+      },
+      "bho": {
+        "rows": 1434,
+        "bytes": 478664,
+        "configs": [
+          "bho_Deva"
+        ]
+      },
+      "mag": {
+        "rows": 1434,
+        "bytes": 475861,
+        "configs": [
+          "mag_Deva"
+        ]
+      },
+      "mai": {
+        "rows": 1434,
+        "bytes": 487416,
+        "configs": [
+          "mai_Deva"
+        ]
+      },
+      "npi": {
+        "rows": 1433,
+        "bytes": 492280.0236734694,
+        "configs": [
+          "npi_Deva"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100K<n<1M",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 423,
+  "likes": 0,
+  "created_at": "2026-04-19T14:02:18.000Z",
+  "last_modified": "2026-04-19T14:08:34.000Z",
+  "upstream_sha": "4d46813bbbb029383bbc385c0eb7a5a638686bdd",
+  "arxiv": [
+    "2309.07445"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/mteb/sib200.v2",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bho",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:npi",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "4d46813bbbb029383bbc385c0eb7a5a638686bdd",
+    "upstream_last_modified": "2026-04-19T14:08:34.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 4d46813)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/mteb/sib200.v2",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "mteb"
+      ],
+      "source": "https://huggingface.co/datasets/mteb/sib200.v2",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "expert-annotated"
+      ],
+      "source": "https://huggingface.co/datasets/mteb/sib200.v2/raw/4d46813bbbb029383bbc385c0eb7a5a638686bdd/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "expert-generated"
+      ],
+      "source": "https://huggingface.co/datasets/mteb/sib200.v2/raw/4d46813bbbb029383bbc385c0eb7a5a638686bdd/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/mteb/sib200.v2",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{adelani2023sib,\n  author = {Adelani, David Ifeoluwa and Liu, Hannah and Shen, Xiaoyu and Vassilyev, Nikita and Alabi, Jesujoba O and Mao, Yanke and Gao, Haonan and Lee, Annie En-Shiun},\n  journal = {arXiv preprint arXiv:2309.07445},\n  title = {SIB-200: A simple, inclusive, and big evaluation dataset for topic classification in 200+ languages and dialects},\n  year = {2023},\n}",
+      "source": "https://huggingface.co/datasets/mteb/sib200.v2/raw/4d46813bbbb029383bbc385c0eb7a5a638686bdd/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/mteb/sib200.v2/raw/4d46813bbbb029383bbc385c0eb7a5a638686bdd/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:24.617Z",
+      "upstream_sha": "4d46813bbbb029383bbc385c0eb7a5a638686bdd"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2309.07445",
+      "title": "SIB-200: A Simple, Inclusive, and Big Evaluation Dataset for Topic Classification in 200+ Languages and Dialects",
+      "year": 2023,
+      "authors": [
+        "David Ifeoluwa Adelani",
+        "Hannah Liu",
+        "Xiaoyu Shen",
+        "Nikita Vassilyev",
+        "Jesujoba O. Alabi",
+        "Yanke Mao",
+        "Haonan Gao",
+        "Annie En-Shiun Lee"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2309.07445",
+      "pdf": "https://arxiv.org/pdf/2309.07445",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/mteb/sib200.v2",
+          "https://huggingface.co/datasets/mteb/sib200.v2/raw/4d46813bbbb029383bbc385c0eb7a5a638686bdd/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "paper:arxiv:2610.06778",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "IdeaLens: Detecting AI Ideas in Long-form Writing",
+  "url": "https://arxiv.org/abs/2610.06778",
+  "author": "Rishanth Rajendhran, Minjoon Choi, Jenna Russell et al.",
+  "description": "While modern AI detectors identify who wrote the words, emerging policies on AI use increasingly hinge on a different question: who came up with the ideas? We introduce IdeaLens, a detector that identifies whether a document's ideas came from a human or AI (idea provenance), regardless of who wrote its words. To focus IdeaLens on ideas rather than prose, we represent documents as outlines: lists of items that each pair a discourse role with a brief, paraphrased description of the content, minimizing word-level overlap with the raw text. We train IdeaLens on 1M FineWeb documents with silver labels from Pangram, a prose provenance detector. Since the outlines are largely stripped of surface-level information, the labels must be fit mainly through the ideas. In a controlled study, IdeaLens's AI flag rate drops from 95% to 7% as models write from increasingly detailed human plans, while Pang",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [],
+  "year": 2026,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2610.06778",
+    "arxiv": "2610.06778",
+    "title": "IdeaLens: Detecting AI Ideas in Long-form Writing",
+    "abstract": "While modern AI detectors identify who wrote the words, emerging policies on AI use increasingly hinge on a different question: who came up with the ideas? We introduce IdeaLens, a detector that identifies whether a document's ideas came from a human or AI (idea provenance), regardless of who wrote its words. To focus IdeaLens on ideas rather than prose, we represent documents as outlines: lists of items that each pair a discourse role with a brief, paraphrased description of the content, minimizing word-level overlap with the raw text. We train IdeaLens on 1M FineWeb documents with silver labels from Pangram, a prose provenance detector. Since the outlines are largely stripped of surface-level information, the labels must be fit mainly through the ideas. In a controlled study, IdeaLens's AI flag rate drops from 95% to 7% as models write from increasingly detailed human plans, while Pangram 4 still flags 92%; from AI-derived plans, IdeaLens stays above 96%. Conversely, on a new dataset of 50 stories that human authors wrote from AI-generated plans, IdeaLens flags 68% of the stories as AI, compared to 8% for Pangram 4. On a comprehensive suite of 19 existing detection benchmarks, we show that IdeaLens maintains strong detection rates at low false positive rates, suggesting that ideas themselves provide a powerful discriminative signal, and its performance holds across domains, formats, and languages. Finally, we examine 90K predictions from IdeaLens to characterize systematic differences between human and AI ideation. We release our models and labeled datasets to facilitate future research on idea provenance detection.",
+    "authors": [
+      "Rishanth Rajendhran",
+      "Minjoon Choi",
+      "Jenna Russell",
+      "Ramya Namuduri",
+      "Deniz Bölöni-Turgut",
+      "Marzena Karpinska",
+      "John Wieting",
+      "Mohit Iyyer"
+    ],
+    "published": "2026-10-05T17:43:33Z",
+    "year": 2026,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "url": "https://arxiv.org/abs/2610.06778",
+    "pdf": "https://arxiv.org/pdf/2610.06778",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2306.12907,2405.05376,2508.03828,1905.07830,2109.07958,2603.00634,2504.02768,2511.21322,2605.18337,2409.08706,2608.15535,2603.02364,2607.23808,2512.09701,2505.14256,2112.11446,2412.04351,2608.28508,2610.39302,2605.19075,2410.15037,2107.03374,2004.09095,2509.21294,2605.25263,2609.00319,2512.04765,1911.11641,2304.09919,2301.06527,2606.09553,2311.05800,2610.15705,2502.11546,2103.12028,2201.06642,2502.20936,1803.05457,2603.17915,2601.10161,2510.06371,2504.05995,2305.05858,2610.06778,2504.13615,2311.10797,2610.08778,2305.15425,2509.17052,2212.05409&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:21:09.038Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:rishanthrajendhran/IdeaShift-X",
+      "f": "hf__rishanthrajendhran__IdeaShift-X",
+      "title": "IdeaShift-X",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2306.12907,2405.05376,2508.03828,1905.07830,2109.07958,2603.00634,2504.02768,2511.21322,2605.18337,2409.08706,2608.15535,2603.02364,2607.23808,2512.09701,2505.14256,2112.11446,2412.04351,2608.28508,2610.39302,2605.19075,2410.15037,2107.03374,2004.09095,2509.21294,2605.25263,2609.00319,2512.04765,1911.11641,2304.09919,2301.06527,2606.09553,2311.05800,2610.15705,2502.11546,2103.12028,2201.06642,2502.20936,1803.05457,2603.17915,2601.10161,2510.06371,2504.05995,2305.05858,2610.06778,2504.13615,2311.10797,2610.08778,2305.15425,2509.17052,2212.05409&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2306.12907,2405.05376,2508.03828,1905.07830,2109.07958,2603.00634,2504.02768,2511.21322,2605.18337,2409.08706,2608.15535,2603.02364,2607.23808,2512.09701,2505.14256,2112.11446,2412.04351,2608.28508,2610.39302,2605.19075,2410.15037,2107.03374,2004.09095,2509.21294,2605.25263,2609.00319,2512.04765,1911.11641,2304.09919,2301.06527,2606.09553,2311.05800,2610.15705,2502.11546,2103.12028,2201.06642,2502.20936,1803.05457,2603.17915,2601.10161,2510.06371,2504.05995,2305.05858,2610.06778,2504.13615,2311.10797,2610.08778,2305.15425,2509.17052,2212.05409&max_results=50",
+    "fetched_at": "2026-11-27T06:21:09.038Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:09.038Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2306.12907,2405.05376,2508.03828,1905.07830,2109.07958,2603.00634,2504.02768,2511.21322,2605.18337,2409.08706,2608.15535,2603.02364,2607.23808,2512.09701,2505.14256,2112.11446,2412.04351,2608.28508,2610.39302,2605.19075,2410.15037,2107.03374,2004.09095,2509.21294,2605.25263,2609.00319,2512.04765,1911.11641,2304.09919,2301.06527,2606.09553,2311.05800,2610.15705,2502.11546,2103.12028,2201.06642,2502.20936,1803.05457,2603.17915,2601.10161,2510.06371,2504.05995,2305.05858,2610.06778,2504.13615,2311.10797,2610.08778,2305.15425,2509.17052,2212.05409&max_results=50"
+      }
+    ]
+  }
+}

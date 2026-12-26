@@ -1,0 +1,66 @@
+{
+  "id": "paper:arxiv:2312.00752",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+  "url": "https://arxiv.org/abs/2312.00752",
+  "author": "Albert Gu, Tri Dao",
+  "description": "Foundation models, now powering most of the exciting applications in deep learning, are almost universally based on the Transformer architecture and its core attention module. Many subquadratic-time architectures such as linear attention, gated convolution and recurrent models, and structured state space models (SSMs) have been developed to address Transformers' computational inefficiency on long sequences, but they have not performed as well as attention on important modalities such as language. We identify that a key weakness of such models is their inability to perform content-based reasoning, and make several improvements. First, simply letting the SSM parameters be functions of the input addresses their weakness with discrete modalities, allowing the model to selectively propagate or forget information along the sequence length dimension depending on the current token. Second, even ",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "year": 2023,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2312.00752",
+    "arxiv": "2312.00752",
+    "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+    "abstract": "Foundation models, now powering most of the exciting applications in deep learning, are almost universally based on the Transformer architecture and its core attention module. Many subquadratic-time architectures such as linear attention, gated convolution and recurrent models, and structured state space models (SSMs) have been developed to address Transformers' computational inefficiency on long sequences, but they have not performed as well as attention on important modalities such as language. We identify that a key weakness of such models is their inability to perform content-based reasoning, and make several improvements. First, simply letting the SSM parameters be functions of the input addresses their weakness with discrete modalities, allowing the model to selectively propagate or forget information along the sequence length dimension depending on the current token. Second, even though this change prevents the use of efficient convolutions, we design a hardware-aware parallel algorithm in recurrent mode. We integrate these selective SSMs into a simplified end-to-end neural network architecture without attention or even MLP blocks (Mamba). Mamba enjoys fast inference (5$\\times$ higher throughput than Transformers) and linear scaling in sequence length, and its performance improves on real data up to million-length sequences. As a general sequence model backbone, Mamba achieves state-of-the-art performance across several modalities such as language, audio, and genomics. On language modeling, our Mamba-3B model outperforms Transformers of the same size and matches Transformers twice its size, both in pretraining and downstream evaluation.",
+    "authors": [
+      "Albert Gu",
+      "Tri Dao"
+    ],
+    "published": "2023-12-01T18:01:34Z",
+    "year": 2023,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "url": "https://arxiv.org/abs/2312.00752",
+    "pdf": "https://arxiv.org/pdf/2312.00752",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1907.11692,2307.08720,2303.10512,2512.04844,2601.03496,2508.01691,2307.07331,2403.10691,2305.11938,2608.12327,2406.01835,2406.19892,2601.09648,2212.04089,2305.11806,2309.11925,2310.10482,2608.24053,2310.08754,2312.00752,2211.15613,2208.07339,2502.14429,2501.18251,2305.13303&max_results=25",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:27:54.542Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:wayyresearch/aetheris",
+      "f": "hfm__wayyresearch__aetheris",
+      "title": "aetheris",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=1907.11692,2307.08720,2303.10512,2512.04844,2601.03496,2508.01691,2307.07331,2403.10691,2305.11938,2608.12327,2406.01835,2406.19892,2601.09648,2212.04089,2305.11806,2309.11925,2310.10482,2608.24053,2310.08754,2312.00752,2211.15613,2208.07339,2502.14429,2501.18251,2305.13303&max_results=25",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1907.11692,2307.08720,2303.10512,2512.04844,2601.03496,2508.01691,2307.07331,2403.10691,2305.11938,2608.12327,2406.01835,2406.19892,2601.09648,2212.04089,2305.11806,2309.11925,2310.10482,2608.24053,2310.08754,2312.00752,2211.15613,2208.07339,2502.14429,2501.18251,2305.13303&max_results=25",
+    "fetched_at": "2026-11-27T06:27:54.542Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:27:54.542Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=1907.11692,2307.08720,2303.10512,2512.04844,2601.03496,2508.01691,2307.07331,2403.10691,2305.11938,2608.12327,2406.01835,2406.19892,2601.09648,2212.04089,2305.11806,2309.11925,2310.10482,2608.24053,2310.08754,2312.00752,2211.15613,2208.07339,2502.14429,2501.18251,2305.13303&max_results=25"
+      }
+    ]
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "id": "hf:HYUKI5/ai4bharat__IndicCOPA",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "ai4bharat/IndicCOPA (mirror)",
+  "hf_id": "HYUKI5/ai4bharat__IndicCOPA",
+  "url": "https://huggingface.co/datasets/HYUKI5/ai4bharat__IndicCOPA",
+  "author": "HYUKI5",
+  "description": "ai4bharat/IndicCOPA（複製） データの内容 ai4bharat の IndicCOPA のデータで、ファイルは jsonl 形式である。行数と列は、ビューアで読めない形式のため分かっていない。元のカードは空で、この説明は列名と調査メモから書いた。 データの概要 項目 値 行数・列数 不明（データセットビューアで読めない形式。ファイルの内訳だけを示す） 容量 3.22 MB（ファイル 24 本） ファイルの形式 jsonl 19、py 1 言語 as, bn, en, gom, gu, hi, kn, mai, ml, mr, ne, or, pa, sa, sat, sd, ta, te, ur 公開 public 全データセットの一覧は HYUKI5/dataset-catalog にある。 複製について ai4bharat/IndicCOPA をリビジョン…",
+  "languages": [
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 19,
+  "scope": "multilingual",
+  "tasks": [
+    "multiple-choice"
+  ],
+  "task_ids": [
+    "multiple-choice-qa"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 55,
+  "likes": 0,
+  "created_at": "2026-11-12T04:31:01.000Z",
+  "last_modified": "2026-11-12T07:33:47.000Z",
+  "upstream_sha": "3c51875501661cc2d34d8646e56ea76fd5b6289d",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/HYUKI5/ai4bharat__IndicCOPA",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "3c51875501661cc2d34d8646e56ea76fd5b6289d",
+    "upstream_last_modified": "2026-11-12T07:33:47.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 3c51875)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/HYUKI5/ai4bharat__IndicCOPA",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "HYUKI5"
+      ],
+      "source": "https://huggingface.co/datasets/HYUKI5/ai4bharat__IndicCOPA",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "ai4bharat/IndicCOPA"
+      ],
+      "source": "https://huggingface.co/datasets/HYUKI5/ai4bharat__IndicCOPA/raw/3c51875501661cc2d34d8646e56ea76fd5b6289d/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "multiple-choice"
+      ],
+      "source": "https://huggingface.co/datasets/HYUKI5/ai4bharat__IndicCOPA",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/HYUKI5/ai4bharat__IndicCOPA/raw/3c51875501661cc2d34d8646e56ea76fd5b6289d/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:23.231Z",
+      "upstream_sha": "3c51875501661cc2d34d8646e56ea76fd5b6289d"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

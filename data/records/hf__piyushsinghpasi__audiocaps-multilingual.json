@@ -1,0 +1,188 @@
+{
+  "id": "hf:piyushsinghpasi/audiocaps-multilingual",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "audiocaps-multilingual",
+  "hf_id": "piyushsinghpasi/audiocaps-multilingual",
+  "url": "https://huggingface.co/datasets/piyushsinghpasi/audiocaps-multilingual",
+  "author": "piyushsinghpasi",
+  "description": "AudioCaps Multilingual Evaluation Dataset Description This dataset extends AudioCaps with multilingual captions in 33 language variants (34 caption columns as we have 2 version of translation for Hindi, one from IndicTrans2 and other from AYA). Each audio clip is paired with the original English AudioCaps caption and machine-translated or curated captions in multiple languages. The dataset is intended primarily for evaluation and analysis of multilingual and…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 33,
+  "scope": "multilingual",
+  "tasks": [
+    "audio-text-to-text"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 126,
+  "likes": 1,
+  "created_at": "2026-01-09T20:58:40.000Z",
+  "last_modified": "2026-04-12T18:13:40.000Z",
+  "upstream_sha": "6d74f0a52927fb4c776fb344de0b01db851b07d9",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/piyushsinghpasi/audiocaps-multilingual",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "6d74f0a52927fb4c776fb344de0b01db851b07d9",
+    "upstream_last_modified": "2026-04-12T18:13:40.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 6d74f0a)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/datasets/piyushsinghpasi/audiocaps-multilingual",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "We release this data under CC by NC 4.0 as it comply with the original AudioCaps dataset, AYA and IndicTrans2 model licences at the time of data creation Feb 2025 and release Jan 2025. We request users should also independently verify license compliance.\n\nCitation: The data is part of work accepted into EACL 2026. \n\n```\n@inproceedings{pasi-2026-multilingual,\n    title = \"Multilingual-To-Multimodal ({M}2{M}): Unlocking New Languages with Monolingual Text\",\n    author = \"Pasi, Piyush Singh\",\n    editor = \"Demberg, Vera  and\n      Inui, Kentaro  and\n      Marquez, Llu{\\'i}s\",\n    booktitle = \"Findings of the {A}ssociation for {C}omputational {L}inguistics: {EACL} 2026\",\n    month = mar,\n    year = \"2026\",\n    address = \"Rabat, Morocco\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2026.findings-eacl.143/\",\n    doi = \"10.18653/v1/2026.findings-eacl.143\",\n    pages = \"2750--2771\",\n    ISBN = \"979-8-89176-386-9\",\n    abstract = \"Multimodal models excel in English, supported by abundant image-text and audio-text data, but performance drops sharply for other languages due to limited multilingual multimodal resources. Existing solutions rely on machine translation, while advances in multilingual text modeling remain underutilized. We introduce M2M, a lightweight alignment method that learns only a few linear layers{--}using English text alone{--}to map multilingual text embeddings into multimodal space. Despite its simplicity, M2M m…",
+      "source": "https://huggingface.co/datasets/piyushsinghpasi/audiocaps-multilingual/raw/6d74f0a52927fb4c776fb344de0b01db851b07d9/README.md",
+      "via": "dataset card § License & Citation"
+    },
+    "curators": {
+      "value": [
+        "piyushsinghpasi"
+      ],
+      "source": "https://huggingface.co/datasets/piyushsinghpasi/audiocaps-multilingual",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "audio-text-to-text"
+      ],
+      "source": "https://huggingface.co/datasets/piyushsinghpasi/audiocaps-multilingual",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{pasi-2026-multilingual,\n    title = \"Multilingual-To-Multimodal ({M}2{M}): Unlocking New Languages with Monolingual Text\",\n    author = \"Pasi, Piyush Singh\",\n    editor = \"Demberg, Vera  and\n      Inui, Kentaro  and\n      Marquez, Llu{\\'i}s\",\n    booktitle = \"Findings of the {A}ssociation for {C}omputational {L}inguistics: {EACL} 2026\",\n    month = mar,\n    year = \"2026\",\n    address = \"Rabat, Morocco\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2026.findings-eacl.143/\",\n    doi = \"10.18653/v1/2026.findings-eacl.143\",\n    pages = \"2750--2771\",\n    ISBN = \"979-8-89176-386-9\",\n    abstract = \"Multimodal models excel in English, supported by abundant image-text and audio-text data, but performance drops sharply for other languages due to limited multilingual multimodal resources. Existing solutions rely on machine translation, while advances in multilingual text modeling remain underutilized. We introduce M2M, a lightweight alignment method that learns only a few linear layers{--}using English text alone{--}to map multilingual text embeddings into multimodal space. Despite its simplicity, M2M matches baseline performance in English (94.9{\\%} Recall@10) and achieves strong zero-shot transfer (89.5{\\%} Recall@10 averaged across 11 languages, 10 unseen) on XTD Text-to-Image retrieval. Qualitative t-SNE visualizations show that multilingual embeddings align tightly with multimodal representations, while weight analysis reveals that the transformation reshapes embedding geometry rather than performing trivial rotations. Beyond image-text retrieval, M2M demonstrates robustness across datasets and tasks, extending to Audio-Text retrieval and Text-to-Image generation. We release [code and checkpoints](https://github.com/piyushsinghpasi/M2M) along with multilingual evaluation datasets: [MSCOCO Multilingual 30K](https://huggingface.co/datasets/piyushsinghpasi/mscoco-multilingual-30k), [AudioCaps Multilingual](https://huggingface.co/datasets/piyushsinghpasi/audiocaps-multilingual), and [Clotho Multilingual](https://huggingface.co/datasets/piyushsinghpasi/clotho-multilingual).\"\n}",
+      "source": "https://huggingface.co/datasets/piyushsinghpasi/audiocaps-multilingual/raw/6d74f0a52927fb4c776fb344de0b01db851b07d9/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/piyushsinghpasi/audiocaps-multilingual/raw/6d74f0a52927fb4c776fb344de0b01db851b07d9/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:25:07.621Z",
+      "upstream_sha": "6d74f0a52927fb4c776fb344de0b01db851b07d9"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "acl:2026.findings-eacl.143",
+      "title": "acl:2026.findings-eacl.143",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/2026.findings-eacl.143",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/piyushsinghpasi/audiocaps-multilingual/raw/6d74f0a52927fb4c776fb344de0b01db851b07d9/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.18653/v1/2026.findings-eacl.143",
+      "title": "Multilingual-To-Multimodal (M2M): Unlocking New Languages with Monolingual Text",
+      "year": 2026,
+      "authors": [
+        "Piyush Singh Pasi"
+      ],
+      "venue": "Findings of the Association for Computational Linguistics: EACL 2026",
+      "url": "http://dx.doi.org/10.18653/v1/2026.findings-eacl.143",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/piyushsinghpasi/audiocaps-multilingual/raw/6d74f0a52927fb4c776fb344de0b01db851b07d9/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

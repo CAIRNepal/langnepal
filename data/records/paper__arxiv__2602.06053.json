@@ -1,0 +1,82 @@
+{
+  "id": "paper:arxiv:2602.06053",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "PersonaPlex: Voice and Role Control for Full Duplex Conversational Speech Models",
+  "url": "https://arxiv.org/abs/2602.06053",
+  "author": "Rajarshi Roy, Jonathan Raiman, Sang-gil Lee et al.",
+  "description": "Recent advances in duplex speech models have enabled natural, low-latency speech-to-speech interactions. However, existing models are restricted to a fixed role and voice, limiting their ability to support structured, role-driven real-world applications and personalized interactions. In this work, we introduce PersonaPlex, a duplex conversational speech model that incorporates hybrid system prompts, combining role conditioning with text prompts and voice cloning with speech samples. PersonaPlex is trained on a large-scale synthetic dataset of paired prompts and user-agent conversations, generated with open-source large language models (LLM) and text-to-speech (TTS) models. To evaluate role conditioning in real-world settings, we extend the Full-Duplex-Bench benchmark beyond a single assistant role to multi-role customer service scenarios. Experiments show that PersonaPlex achieves strong",
+  "languages": [
+    "npi",
+    "mai",
+    "bho",
+    "awa",
+    "mag"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "year": 2026,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2602.06053",
+    "arxiv": "2602.06053",
+    "title": "PersonaPlex: Voice and Role Control for Full Duplex Conversational Speech Models",
+    "abstract": "Recent advances in duplex speech models have enabled natural, low-latency speech-to-speech interactions. However, existing models are restricted to a fixed role and voice, limiting their ability to support structured, role-driven real-world applications and personalized interactions. In this work, we introduce PersonaPlex, a duplex conversational speech model that incorporates hybrid system prompts, combining role conditioning with text prompts and voice cloning with speech samples. PersonaPlex is trained on a large-scale synthetic dataset of paired prompts and user-agent conversations, generated with open-source large language models (LLM) and text-to-speech (TTS) models. To evaluate role conditioning in real-world settings, we extend the Full-Duplex-Bench benchmark beyond a single assistant role to multi-role customer service scenarios. Experiments show that PersonaPlex achieves strong role-conditioned behavior, voice-conditioned speech, and natural conversational responsiveness, surpassing state-of-the-art duplex speech models and hybrid large language model-based speech systems in role adherence, speaker similarity, latency, and naturalness.",
+    "authors": [
+      "Rajarshi Roy",
+      "Jonathan Raiman",
+      "Sang-gil Lee",
+      "Teodor-Dumitru Ene",
+      "Robert Kirby",
+      "Sungwon Kim",
+      "Jaehyeon Kim",
+      "Bryan Catanzaro"
+    ],
+    "published": "2026-01-14T07:47:46Z",
+    "year": 2026,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL"
+    ],
+    "url": "https://arxiv.org/abs/2602.06053",
+    "pdf": "https://arxiv.org/pdf/2602.06053",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2509.25149,1908.04319,2602.06053&max_results=3",
+    "status": "resolved",
+    "fetched_at": "2026-12-16T14:27:01.674Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:RetentionLabs/PolyPlex-16B-Dense",
+      "f": "hfm__RetentionLabs__PolyPlex-16B-Dense",
+      "title": "PolyPlex-16B-Dense",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:RetentionLabs/PolyPlex-16B-Duplex-KE",
+      "f": "hfm__RetentionLabs__PolyPlex-16B-Duplex-KE",
+      "title": "PolyPlex-16B-Duplex-KE",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2509.25149,1908.04319,2602.06053&max_results=3",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2509.25149,1908.04319,2602.06053&max_results=3",
+    "fetched_at": "2026-12-16T14:27:01.674Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-12-16T14:27:01.674Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2509.25149,1908.04319,2602.06053&max_results=3"
+      }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "paper:arxiv:1612.03651",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "FastText.zip: Compressing text classification models",
+  "url": "https://arxiv.org/abs/1612.03651",
+  "author": "Armand Joulin, Edouard Grave, Piotr Bojanowski et al.",
+  "description": "We consider the problem of producing compact architectures for text classification, such that the full model fits in a limited amount of memory. After considering different solutions inspired by the hashing literature, we propose a method built upon product quantization to store word embeddings. While the original technique leads to a loss in accuracy, we adapt this method to circumvent quantization artefacts. Our experiments carried out on several benchmarks show that our approach typically requires two orders of magnitude less memory than fastText while being only slightly inferior with respect to accuracy. As a result, it outperforms the state of the art by a good margin in terms of the compromise between memory usage and accuracy.",
+  "languages": [
+    "mai",
+    "npi",
+    "new"
+  ],
+  "scope": "focused",
+  "tasks": [
+    "feature-extraction"
+  ],
+  "year": 2016,
+  "license": null,
+  "paper": {
+    "id": "arxiv:1612.03651",
+    "arxiv": "1612.03651",
+    "title": "FastText.zip: Compressing text classification models",
+    "abstract": "We consider the problem of producing compact architectures for text classification, such that the full model fits in a limited amount of memory. After considering different solutions inspired by the hashing literature, we propose a method built upon product quantization to store word embeddings. While the original technique leads to a loss in accuracy, we adapt this method to circumvent quantization artefacts. Our experiments carried out on several benchmarks show that our approach typically requires two orders of magnitude less memory than fastText while being only slightly inferior with respect to accuracy. As a result, it outperforms the state of the art by a good margin in terms of the compromise between memory usage and accuracy.",
+    "authors": [
+      "Armand Joulin",
+      "Edouard Grave",
+      "Piotr Bojanowski",
+      "Matthijs Douze",
+      "Hérve Jégou",
+      "Tomas Mikolov"
+    ],
+    "published": "2016-12-12T12:51:03Z",
+    "year": 2016,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "url": "https://arxiv.org/abs/1612.03651",
+    "pdf": "https://arxiv.org/pdf/1612.03651",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2608.08235,2509.14882,2412.04003,2205.13147,2406.16678,1810.04805,2604.02045,2007.01852,2101.06983,1909.00161,2609.09554,2311.00430,2610.20327,2610.20263,2602.16516,2605.15081,2402.07827,2603.11510,2609.28826,2506.10910,2305.11442,2006.03654,2111.09543,2409.18193,2510.13580,2507.22608,2502.10140,1910.01108,2103.10730,2505.24722,2203.15556,2407.01290,2212.03533,2210.15497,2505.17589,2103.12528,2001.08210,2610.11585,2508.17148,2005.07143,2309.15317,1804.00015,2305.10615,2210.00077,2106.07447,2111.09296,1607.04606,1802.06893,1612.03651,2105.00572&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:27:54.542Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:facebook/fasttext-mai-vectors",
+      "f": "hfm__facebook__fasttext-mai-vectors",
+      "title": "fasttext-mai-vectors",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:facebook/fasttext-ne-vectors",
+      "f": "hfm__facebook__fasttext-ne-vectors",
+      "title": "fasttext-ne-vectors",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:facebook/fasttext-new-vectors",
+      "f": "hfm__facebook__fasttext-new-vectors",
+      "title": "fasttext-new-vectors",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2608.08235,2509.14882,2412.04003,2205.13147,2406.16678,1810.04805,2604.02045,2007.01852,2101.06983,1909.00161,2609.09554,2311.00430,2610.20327,2610.20263,2602.16516,2605.15081,2402.07827,2603.11510,2609.28826,2506.10910,2305.11442,2006.03654,2111.09543,2409.18193,2510.13580,2507.22608,2502.10140,1910.01108,2103.10730,2505.24722,2203.15556,2407.01290,2212.03533,2210.15497,2505.17589,2103.12528,2001.08210,2610.11585,2508.17148,2005.07143,2309.15317,1804.00015,2305.10615,2210.00077,2106.07447,2111.09296,1607.04606,1802.06893,1612.03651,2105.00572&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2608.08235,2509.14882,2412.04003,2205.13147,2406.16678,1810.04805,2604.02045,2007.01852,2101.06983,1909.00161,2609.09554,2311.00430,2610.20327,2610.20263,2602.16516,2605.15081,2402.07827,2603.11510,2609.28826,2506.10910,2305.11442,2006.03654,2111.09543,2409.18193,2510.13580,2507.22608,2502.10140,1910.01108,2103.10730,2505.24722,2203.15556,2407.01290,2212.03533,2210.15497,2505.17589,2103.12528,2001.08210,2610.11585,2508.17148,2005.07143,2309.15317,1804.00015,2305.10615,2210.00077,2106.07447,2111.09296,1607.04606,1802.06893,1612.03651,2105.00572&max_results=50",
+    "fetched_at": "2026-11-27T06:27:54.542Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:27:54.542Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2608.08235,2509.14882,2412.04003,2205.13147,2406.16678,1810.04805,2604.02045,2007.01852,2101.06983,1909.00161,2609.09554,2311.00430,2610.20327,2610.20263,2602.16516,2605.15081,2402.07827,2603.11510,2609.28826,2506.10910,2305.11442,2006.03654,2111.09543,2409.18193,2510.13580,2507.22608,2502.10140,1910.01108,2103.10730,2505.24722,2203.15556,2407.01290,2212.03533,2210.15497,2505.17589,2103.12528,2001.08210,2610.11585,2508.17148,2005.07143,2309.15317,1804.00015,2305.10615,2210.00077,2106.07447,2111.09296,1607.04606,1802.06893,1612.03651,2105.00572&max_results=50"
+      }
+    ]
+  }
+}

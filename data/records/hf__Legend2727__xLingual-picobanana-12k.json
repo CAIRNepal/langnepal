@@ -1,0 +1,126 @@
+{
+  "id": "hf:Legend2727/xLingual-picobanana-12k",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "xLingual-picobanana-12k",
+  "hf_id": "Legend2727/xLingual-picobanana-12k",
+  "url": "https://huggingface.co/datasets/Legend2727/xLingual-picobanana-12k",
+  "author": "Legend2727",
+  "description": "xLingual-PicoBanana-12K A multilingual image editing instruction dataset derived from Apple's Pico-Banana-400K, containing 12,424 triplets (source image, edited image, instruction) with instructions translated into 4 languages: English, Nepali, Bengali, and Hindi. Dataset Structure images/ source/ # 12,424 source images (PNG, 512px) target/ # 12,424 edited images (PNG, 512px) metadata.jsonl # Full metadata with translations Fields in…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 4,
+  "scope": "focused",
+  "tasks": [
+    "image-to-image",
+    "translation",
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": null,
+  "license": "cc-by-nc-nd-4.0",
+  "gated": false,
+  "downloads": 255,
+  "likes": 0,
+  "created_at": "2026-03-08T17:31:24.000Z",
+  "last_modified": "2026-03-23T16:48:26.000Z",
+  "upstream_sha": "a3758633d3348b66928b8397cd2b6a0ebb543550",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Legend2727/xLingual-picobanana-12k",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "a3758633d3348b66928b8397cd2b6a0ebb543550",
+    "upstream_last_modified": "2026-03-23T16:48:26.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha a375863)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-nd-4.0",
+      "source": "https://huggingface.co/datasets/Legend2727/xLingual-picobanana-12k",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This dataset inherits the [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) license from the source Pico-Banana-400K dataset.",
+      "source": "https://huggingface.co/datasets/Legend2727/xLingual-picobanana-12k/raw/a3758633d3348b66928b8397cd2b6a0ebb543550/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "Legend2727"
+      ],
+      "source": "https://huggingface.co/datasets/Legend2727/xLingual-picobanana-12k",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "This dataset is designed for research on:\n1. **Multilingual instruction-following image editing evaluation**\n2. **Cross-lingual error classification** of image edits\n3. **Low-resource language NLP** applied to vision-language tasks",
+      "source": "https://huggingface.co/datasets/Legend2727/xLingual-picobanana-12k/raw/a3758633d3348b66928b8397cd2b6a0ebb543550/README.md",
+      "via": "dataset card § Intended Use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "image-to-image",
+        "translation",
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/Legend2727/xLingual-picobanana-12k",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{xlingual_picobanana_2026,\n  title={xLingual-PicoBanana-12K: A Multilingual Image Editing Instruction Dataset},\n  author={Legend2727},\n  year={2026},\n  url={https://huggingface.co/datasets/Legend2727/xLingual-picobanana-12k},\n  note={Derived from Apple Pico-Banana-400K}\n}",
+      "source": "https://huggingface.co/datasets/Legend2727/xLingual-picobanana-12k/raw/a3758633d3348b66928b8397cd2b6a0ebb543550/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Legend2727/xLingual-picobanana-12k/raw/a3758633d3348b66928b8397cd2b6a0ebb543550/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:02.872Z",
+      "upstream_sha": "a3758633d3348b66928b8397cd2b6a0ebb543550"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  }
+}

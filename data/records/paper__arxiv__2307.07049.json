@@ -1,0 +1,92 @@
+{
+  "id": "paper:arxiv:2307.07049",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "MegaWika: Millions of reports and their sources across 50 diverse languages",
+  "url": "https://arxiv.org/abs/2307.07049",
+  "author": "Samuel Barham, Orion Weller, Michelle Yuan et al.",
+  "description": "To foster the development of new models for collaborative AI-assisted report generation, we introduce MegaWika, consisting of 13 million Wikipedia articles in 50 diverse languages, along with their 71 million referenced source materials. We process this dataset for a myriad of applications, going beyond the initial Wikipedia citation extraction and web scraping of content, including translating non-English articles for cross-lingual applications and providing FrameNet parses for automated semantic analysis. MegaWika is the largest resource for sentence-level report generation and the only report generation dataset that is multilingual. We manually analyze the quality of this resource through a semantically stratified sample. Finally, we provide baseline results and trained models for crucial steps in automated report generation: cross-lingual question answering and citation retrieval.",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "summarization",
+    "text-retrieval",
+    "text-generation",
+    "question-answering"
+  ],
+  "year": 2023,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2307.07049",
+    "arxiv": "2307.07049",
+    "title": "MegaWika: Millions of reports and their sources across 50 diverse languages",
+    "abstract": "To foster the development of new models for collaborative AI-assisted report generation, we introduce MegaWika, consisting of 13 million Wikipedia articles in 50 diverse languages, along with their 71 million referenced source materials. We process this dataset for a myriad of applications, going beyond the initial Wikipedia citation extraction and web scraping of content, including translating non-English articles for cross-lingual applications and providing FrameNet parses for automated semantic analysis. MegaWika is the largest resource for sentence-level report generation and the only report generation dataset that is multilingual. We manually analyze the quality of this resource through a semantically stratified sample. Finally, we provide baseline results and trained models for crucial steps in automated report generation: cross-lingual question answering and citation retrieval.",
+    "authors": [
+      "Samuel Barham",
+      "Orion Weller",
+      "Michelle Yuan",
+      "Kenton Murray",
+      "Mahsa Yarmohammadi",
+      "Zhengping Jiang",
+      "Siddharth Vashishtha",
+      "Alexander Martin",
+      "Anqi Liu",
+      "Aaron Steven White",
+      "Jordan Boyd-Graber",
+      "Benjamin Van Durme"
+    ],
+    "published": "2023-07-13T20:04:02Z",
+    "year": 2023,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL"
+    ],
+    "url": "https://arxiv.org/abs/2307.07049",
+    "pdf": "https://arxiv.org/pdf/2307.07049",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2412.03304,2411.19799,2504.07072,2610.29968,2611.10044,2112.08804,2610.03367,2309.07445,2605.29637,2603.14563,2010.14571,2004.11867,1912.06670,2604.20549,2412.08274,2502.04314,2603.16309,2205.08533,2511.09690,2303.15265,2610.19190,2408.10441,2404.16816,2502.12301,2203.10752,2101.00390,2007.10310,2104.08524,2410.03115,2408.03326,2404.10690,2307.07049,2508.13079,2503.10267,2602.13139,2305.13820,2506.18421,2009.03300,2307.16039,1801.07779,2510.24081,2502.13595,2210.07316,2004.10643,2603.17512,2602.23940,2607.13081,2008.00401,2305.15011,2411.15734&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:21:09.038Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:hltcoe/megawika-report-generation",
+      "f": "hf__hltcoe__megawika-report-generation",
+      "title": "MegaWika-Report-Generation",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:hltcoe/megawika",
+      "f": "hf__hltcoe__megawika",
+      "title": "MegaWika",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:jhu-clsp/megawika-2",
+      "f": "hf__jhu-clsp__megawika-2",
+      "title": "MegaWika 2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2412.03304,2411.19799,2504.07072,2610.29968,2611.10044,2112.08804,2610.03367,2309.07445,2605.29637,2603.14563,2010.14571,2004.11867,1912.06670,2604.20549,2412.08274,2502.04314,2603.16309,2205.08533,2511.09690,2303.15265,2610.19190,2408.10441,2404.16816,2502.12301,2203.10752,2101.00390,2007.10310,2104.08524,2410.03115,2408.03326,2404.10690,2307.07049,2508.13079,2503.10267,2602.13139,2305.13820,2506.18421,2009.03300,2307.16039,1801.07779,2510.24081,2502.13595,2210.07316,2004.10643,2603.17512,2602.23940,2607.13081,2008.00401,2305.15011,2411.15734&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2412.03304,2411.19799,2504.07072,2610.29968,2611.10044,2112.08804,2610.03367,2309.07445,2605.29637,2603.14563,2010.14571,2004.11867,1912.06670,2604.20549,2412.08274,2502.04314,2603.16309,2205.08533,2511.09690,2303.15265,2610.19190,2408.10441,2404.16816,2502.12301,2203.10752,2101.00390,2007.10310,2104.08524,2410.03115,2408.03326,2404.10690,2307.07049,2508.13079,2503.10267,2602.13139,2305.13820,2506.18421,2009.03300,2307.16039,1801.07779,2510.24081,2502.13595,2210.07316,2004.10643,2603.17512,2602.23940,2607.13081,2008.00401,2305.15011,2411.15734&max_results=50",
+    "fetched_at": "2026-11-27T06:21:09.038Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:09.038Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2412.03304,2411.19799,2504.07072,2610.29968,2611.10044,2112.08804,2610.03367,2309.07445,2605.29637,2603.14563,2010.14571,2004.11867,1912.06670,2604.20549,2412.08274,2502.04314,2603.16309,2205.08533,2511.09690,2303.15265,2610.19190,2408.10441,2404.16816,2502.12301,2203.10752,2101.00390,2007.10310,2104.08524,2410.03115,2408.03326,2404.10690,2307.07049,2508.13079,2503.10267,2602.13139,2305.13820,2506.18421,2009.03300,2307.16039,1801.07779,2510.24081,2502.13595,2210.07316,2004.10643,2603.17512,2602.23940,2607.13081,2008.00401,2305.15011,2411.15734&max_results=50"
+      }
+    ]
+  }
+}

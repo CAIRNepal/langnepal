@@ -1,0 +1,115 @@
+{
+  "id": "hf:brograrnmer/nepali-fineweb2-pretraining-90k",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali FineWeb2 Pretraining Corpus (90K)",
+  "hf_id": "brograrnmer/nepali-fineweb2-pretraining-90k",
+  "url": "https://huggingface.co/datasets/brograrnmer/nepali-fineweb2-pretraining-90k",
+  "author": "brograrnmer",
+  "description": "Nepali FineWeb2 Pretraining Corpus (90K) This collection contains 89,644 Nepali web documents for training tokenizers and experimenting with language model pretraining. It draws from the Nepali Devanagari subset (npi_Deva) of Hugging Face FineWeb2. The single training split contains 30,647,874 whitespace-separated words. Token counts depend on the tokenizer. Each line in Training_data.jsonl represents one document encoded in UTF-8. Field Type Description id string…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "odc-by",
+  "gated": false,
+  "downloads": 42,
+  "likes": 0,
+  "created_at": "2026-12-12T09:33:02.000Z",
+  "last_modified": "2026-12-12T09:35:32.000Z",
+  "upstream_sha": "98c80bdd19490973da8fb82b6a31409a8e355ef3",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/brograrnmer/nepali-fineweb2-pretraining-90k",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-12T18:17:23.607Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "98c80bdd19490973da8fb82b6a31409a8e355ef3",
+    "upstream_last_modified": "2026-12-12T09:35:32.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-12T18:17:23.607Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 98c80bd)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49008890092"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "odc-by",
+      "source": "https://huggingface.co/datasets/brograrnmer/nepali-fineweb2-pretraining-90k",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "brograrnmer"
+      ],
+      "source": "https://huggingface.co/datasets/brograrnmer/nepali-fineweb2-pretraining-90k",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/brograrnmer/nepali-fineweb2-pretraining-90k",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/brograrnmer/nepali-fineweb2-pretraining-90k/raw/98c80bdd19490973da8fb82b6a31409a8e355ef3/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-12T18:17:49.292Z",
+      "upstream_sha": "98c80bdd19490973da8fb82b6a31409a8e355ef3"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

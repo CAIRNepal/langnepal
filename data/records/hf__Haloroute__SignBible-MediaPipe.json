@@ -1,0 +1,164 @@
+{
+  "id": "hf:Haloroute/SignBible-MediaPipe",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "SignBible-MediaPipe",
+  "hf_id": "Haloroute/SignBible-MediaPipe",
+  "url": "https://huggingface.co/datasets/Haloroute/SignBible-MediaPipe",
+  "author": "Haloroute",
+  "description": "SignBible-MediaPipe MediaPipe Holistic 3D keypoint dataset extracted from the .pose-mediapipe.pose files of bible-nlp/sign-bibles across 17 sign languages, 21 Bible translation projects, and 1,653 source WebDataset .tar shards (~8,103 estimated samples). Storage format: zstd-compressed Parquet shards (data/shard_XXXXX-{split}.parquet), capped at 25 videos per shard to keep memory bounded on long Bible passages. Array encoding: The 8 keypoint and confidence tensors are stored as…",
+  "languages": [
+    "nsp"
+  ],
+  "language_count": 17,
+  "scope": "multilingual",
+  "tasks": [
+    "translation",
+    "video-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 631,
+  "likes": 0,
+  "created_at": "2026-11-19T18:11:28.000Z",
+  "last_modified": "2026-11-20T13:07:10.000Z",
+  "upstream_sha": "f7102b10cee30d4008b15004208cf6bf81d732d8",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Haloroute/SignBible-MediaPipe",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:nsp"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "f7102b10cee30d4008b15004208cf6bf81d732d8",
+    "upstream_last_modified": "2026-11-20T13:07:10.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha f7102b1)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/Haloroute/SignBible-MediaPipe",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Derived from [`bible-nlp/sign-bibles`](https://huggingface.co/datasets/bible-nlp/sign-bibles) under **CC BY-SA 4.0**. Please check individual sample `metadata` (`copyright`, `license`, `source`) for specific attribution requirements and cite:\r\n\r\n```bibtex\r\n@misc{leong2026osb,\r\n  title        = {Open Sign Bibles ({OSB}): An Open-Access Multilingual Sign Language Bibles Dataset},\r\n  author       = {Leong, Colin and Nemecek, Joshua and Raju, Kavitha and Mathew, Joel and Asari, Vijayan and Leong, Elisabeth},\r\n  year         = {2026},\r\n  howpublished = {Research Square preprint},\r\n  doi          = {10.21203/rs.3.rs-7918028/v1}\r\n}\r\n```",
+      "source": "https://huggingface.co/datasets/Haloroute/SignBible-MediaPipe/raw/f7102b10cee30d4008b15004208cf6bf81d732d8/README.md",
+      "via": "dataset card § License & Citation"
+    },
+    "curators": {
+      "value": [
+        "Haloroute"
+      ],
+      "source": "https://huggingface.co/datasets/Haloroute/SignBible-MediaPipe",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation",
+        "video-classification"
+      ],
+      "source": "https://huggingface.co/datasets/Haloroute/SignBible-MediaPipe",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{leong2026osb,\r\n  title        = {Open Sign Bibles ({OSB}): An Open-Access Multilingual Sign Language Bibles Dataset},\r\n  author       = {Leong, Colin and Nemecek, Joshua and Raju, Kavitha and Mathew, Joel and Asari, Vijayan and Leong, Elisabeth},\r\n  year         = {2026},\r\n  howpublished = {Research Square preprint},\r\n  doi          = {10.21203/rs.3.rs-7918028/v1}\r\n}",
+      "source": "https://huggingface.co/datasets/Haloroute/SignBible-MediaPipe/raw/f7102b10cee30d4008b15004208cf6bf81d732d8/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Haloroute/SignBible-MediaPipe/raw/f7102b10cee30d4008b15004208cf6bf81d732d8/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:28.715Z",
+      "upstream_sha": "f7102b10cee30d4008b15004208cf6bf81d732d8"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.21203/rs.3.rs-7918028/v1",
+      "title": "Open Sign Bibles (OSB): An Open-Access Multilingual Sign Language Bibles Dataset",
+      "year": 2026,
+      "authors": [
+        "Colin Leong",
+        "Joshua Nemecek",
+        "Kavitha Raju",
+        "Joel Mathew",
+        "Vijayan Asari",
+        "Elisabeth Leong"
+      ],
+      "venue": [],
+      "url": "http://dx.doi.org/10.21203/rs.3.rs-7918028/v1",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/Haloroute/SignBible-MediaPipe/raw/f7102b10cee30d4008b15004208cf6bf81d732d8/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

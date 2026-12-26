@@ -1,0 +1,135 @@
+{
+  "id": "hf:rajeshrai577/nepali_food_500_dishes",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepali_food_500_dishes",
+  "hf_id": "rajeshrai577/nepali_food_500_dishes",
+  "url": "https://huggingface.co/datasets/rajeshrai577/nepali_food_500_dishes",
+  "author": "rajeshrai577",
+  "description": "Nepali Gastronomy: 500 Traditional and Modern Dishes Overview This dataset provides a comprehensive list of 500 food items from Nepal, representing the country's vast culinary landscape. It spans traditional staples, regional specialties from various ethnic groups (Newari, Tharu, Sherpa, Rai, Limbu, etc.), and modern street foods popular in urban centers. Unlike smaller datasets, this collection includes detailed information on Primary Ingredients and…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-classification",
+    "feature-extraction",
+    "table-to-text"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 500,
+      "bytes": 0
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "n<1K",
+  "license": "mit",
+  "gated": false,
+  "downloads": 37,
+  "likes": 0,
+  "created_at": "2026-01-31T09:34:03.000Z",
+  "last_modified": "2026-01-31T09:34:40.000Z",
+  "upstream_sha": "637e8f21a5aabd1b9c310f884c6bf6b33a92b32f",
+  "arxiv": [],
+  "doi": null,
+  "inferred_languages": [
+    "npi"
+  ],
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/rajeshrai577/nepali_food_500_dishes",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "637e8f21a5aabd1b9c310f884c6bf6b33a92b32f",
+    "upstream_last_modified": "2026-01-31T09:34:40.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 637e8f2)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/rajeshrai577/nepali_food_500_dishes",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This dataset is released under the **MIT License**. You are free to use, modify, and distribute it for personal, educational, or commercial purposes.",
+      "source": "https://huggingface.co/datasets/rajeshrai577/nepali_food_500_dishes/raw/637e8f21a5aabd1b9c310f884c6bf6b33a92b32f/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "rajeshrai577"
+      ],
+      "source": "https://huggingface.co/datasets/rajeshrai577/nepali_food_500_dishes",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "- **Culinary NLP:** Fine-tuning LLMs to understand South Asian cuisine and regional variations.\n- **Food Classification:** Training models to categorize dishes based on ingredients or descriptions.\n- **Knowledge Graphs:** Building a graph of ingredients and their relationship to specific Nepali regions.\n- **Dietary Analysis:** Identifying protein or carbohydrate sources in traditional diets based on primary ingredients.",
+      "source": "https://huggingface.co/datasets/rajeshrai577/nepali_food_500_dishes/raw/637e8f21a5aabd1b9c310f884c6bf6b33a92b32f/README.md",
+      "via": "dataset card § Potential Use Cases"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification",
+        "feature-extraction",
+        "table-to-text"
+      ],
+      "source": "https://huggingface.co/datasets/rajeshrai577/nepali_food_500_dishes",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/rajeshrai577/nepali_food_500_dishes/raw/637e8f21a5aabd1b9c310f884c6bf6b33a92b32f/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:16.007Z",
+      "upstream_sha": "637e8f21a5aabd1b9c310f884c6bf6b33a92b32f"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "citation"
+    ]
+  }
+}

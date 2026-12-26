@@ -1,0 +1,152 @@
+{
+  "id": "hfm:onnx-community/bert-base-multilingual-cased-ONNX",
+  "type": "model",
+  "source": "huggingface",
+  "title": "bert-base-multilingual-cased-ONNX",
+  "hf_id": "onnx-community/bert-base-multilingual-cased-ONNX",
+  "url": "https://huggingface.co/onnx-community/bert-base-multilingual-cased-ONNX",
+  "author": "onnx-community",
+  "description": "",
+  "languages": [
+    "npi",
+    "new"
+  ],
+  "language_count": 104,
+  "scope": "multilingual",
+  "tasks": [
+    "fill-mask"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers.js",
+  "base_model": [
+    "google-bert/bert-base-multilingual-cased"
+  ],
+  "datasets_used": [
+    "wikipedia"
+  ],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 40,
+  "likes": 0,
+  "created_at": "2025-08-07T17:39:47.000Z",
+  "last_modified": "2025-12-07T20:44:52.000Z",
+  "upstream_sha": "1277dbe7269aec6bd3637d74c83c93051711f54f",
+  "arxiv": [
+    "1810.04805"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/onnx-community/bert-base-multilingual-cased-ONNX",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne",
+      "model-tag:new"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "1277dbe7269aec6bd3637d74c83c93051711f54f",
+    "upstream_last_modified": "2025-12-07T20:44:52.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 1277dbe)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/onnx-community/bert-base-multilingual-cased-ONNX",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "onnx-community"
+      ],
+      "source": "https://huggingface.co/onnx-community/bert-base-multilingual-cased-ONNX",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "fill-mask"
+      ],
+      "source": "https://huggingface.co/onnx-community/bert-base-multilingual-cased-ONNX",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:1810.04805",
+      "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "year": 2018,
+      "authors": [
+        "Jacob Devlin",
+        "Ming-Wei Chang",
+        "Kenton Lee",
+        "Kristina Toutanova"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1810.04805",
+      "pdf": "https://arxiv.org/pdf/1810.04805",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.001Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/onnx-community/bert-base-multilingual-cased-ONNX"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

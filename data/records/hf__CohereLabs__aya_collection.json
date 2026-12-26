@@ -1,0 +1,181 @@
+{
+  "id": "hf:CohereLabs/aya_collection",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Aya Collection",
+  "hf_id": "CohereLabs/aya_collection",
+  "url": "https://huggingface.co/datasets/CohereLabs/aya_collection",
+  "author": "CohereLabs",
+  "description": "This dataset is uploaded in two places: here and additionally here as 'Aya Collection Language Split.' These datasets are identical in content but differ in structure of upload. This dataset is structured by folders split according to dataset name. The version here instead divides the Aya collection into folders split by language. We recommend you use the language split version if you are only interested in downloading data for a single or smaller set of languages, and this version if you…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 115,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification",
+    "summarization",
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 513758189,
+      "bytes": 377705080659
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100M<n<1B",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 19273,
+  "likes": 248,
+  "created_at": "2024-01-31T21:40:43.000Z",
+  "last_modified": "2025-04-15T08:52:39.000Z",
+  "upstream_sha": "09069079fad96ad9c7f8781be8c1d70471dfa768",
+  "arxiv": [
+    "2402.06619"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/CohereLabs/aya_collection",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:nep"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "09069079fad96ad9c7f8781be8c1d70471dfa768",
+    "upstream_last_modified": "2025-04-15T08:52:39.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 0906907)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/CohereLabs/aya_collection",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This dataset can be used for any purpose, whether academic or commercial, under the terms of the [Apache 2.0](https://opensource.org/license/apache-2-0) License.",
+      "source": "https://huggingface.co/datasets/CohereLabs/aya_collection/raw/09069079fad96ad9c7f8781be8c1d70471dfa768/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "CohereLabs"
+      ],
+      "source": "https://huggingface.co/datasets/CohereLabs/aya_collection",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": {
+      "value": "- **Curation Rationale:** Automatic augmentation of existing datasets serves to enhance the available linguistic resources for multiple languages. The list of languages was initially established from mT5 and aligned with the annotators’ language list and NLLB translation model. The datasets were translated directly from English for all languages.",
+      "source": "https://huggingface.co/datasets/CohereLabs/aya_collection/raw/09069079fad96ad9c7f8781be8c1d70471dfa768/README.md",
+      "via": "dataset card § Motivations & Intentions"
+    },
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification",
+        "summarization",
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/CohereLabs/aya_collection",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{singh2024aya,\n      title={Aya Dataset: An Open-Access Collection for Multilingual Instruction Tuning}, \n      author={Shivalika Singh and Freddie Vargus and Daniel Dsouza and Börje F. Karlsson and Abinaya Mahendiran and Wei-Yin Ko and Herumb Shandilya and Jay Patel and Deividas Mataciunas and Laura OMahony and Mike Zhang and Ramith Hettiarachchi and Joseph Wilson and Marina Machado and Luisa Souza Moura and Dominik Krzemiński and Hakimeh Fadaei and Irem Ergün and Ifeoma Okoh and Aisha Alaagib and Oshan Mudannayake and Zaid Alyafeai and Vu Minh Chien and Sebastian Ruder and Surya Guthikonda and Emad A. Alghamdi and Sebastian Gehrmann and Niklas Muennighoff and Max Bartolo and Julia Kreutzer and Ahmet Üstün and Marzieh Fadaee and Sara Hooker},\n      year={2024},\n      eprint={2402.06619},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL}\n}",
+      "source": "https://huggingface.co/datasets/CohereLabs/aya_collection/raw/09069079fad96ad9c7f8781be8c1d70471dfa768/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/CohereLabs/aya_collection/raw/09069079fad96ad9c7f8781be8c1d70471dfa768/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:25.776Z",
+      "upstream_sha": "09069079fad96ad9c7f8781be8c1d70471dfa768"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2402.06619",
+      "title": "Aya Dataset: An Open-Access Collection for Multilingual Instruction Tuning",
+      "year": 2024,
+      "authors": [
+        "Shivalika Singh",
+        "Freddie Vargus",
+        "Daniel Dsouza",
+        "Börje F. Karlsson",
+        "Abinaya Mahendiran",
+        "Wei-Yin Ko",
+        "Herumb Shandilya",
+        "Jay Patel"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2402.06619",
+      "pdf": "https://arxiv.org/pdf/2402.06619",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/CohereLabs/aya_collection"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

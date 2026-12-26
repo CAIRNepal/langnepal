@@ -1,0 +1,212 @@
+{
+  "id": "hf:pujanpaudel/nepali_speech_to_text",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepali_speech_to_text",
+  "hf_id": "pujanpaudel/nepali_speech_to_text",
+  "url": "https://huggingface.co/datasets/pujanpaudel/nepali_speech_to_text",
+  "author": "pujanpaudel",
+  "description": "Nepali Speech-to-Text Dataset This repository contains a dataset for Automatic Speech Recognition (ASR) in the Nepali language. The dataset is designed for supervised learning tasks and includes audio files along with their corresponding transcriptions. The audio samples have been collected from various open-source platforms and other publicly available sources on the internet. Each audio file has an average length of 15 seconds and has been converted into a consistent WAV…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": {
+    "total": {
+      "rows": 8207,
+      "bytes": 6370654784.902
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1K<n<10K",
+  "license": "mit",
+  "gated": false,
+  "downloads": 215,
+  "likes": 1,
+  "created_at": "2025-02-26T07:44:33.000Z",
+  "last_modified": "2025-03-09T11:40:27.000Z",
+  "upstream_sha": "1bb301b5b39f7a36c1a4b8985ca5f491037a1df4",
+  "arxiv": [
+    "2205.12446"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/pujanpaudel/nepali_speech_to_text",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "1bb301b5b39f7a36c1a4b8985ca5f491037a1df4",
+    "upstream_last_modified": "2025-03-09T11:40:27.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 1bb301b)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/pujanpaudel/nepali_speech_to_text",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "pujanpaudel"
+      ],
+      "source": "https://huggingface.co/datasets/pujanpaudel/nepali_speech_to_text",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/datasets/pujanpaudel/nepali_speech_to_text",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": {
+      "value": 22.87,
+      "source": "https://huggingface.co/datasets/pujanpaudel/nepali_speech_to_text/raw/1bb301b5b39f7a36c1a4b8985ca5f491037a1df4/README.md",
+      "via": "dataset card text: “aluation consistency. ## Audio Data Overview The total dataset contains **approximately 22.87 hours** of audio. Below is the breakdown of the dataset: ### Table 1: Audio data l”"
+    },
+    "card": {
+      "url": "https://huggingface.co/datasets/pujanpaudel/nepali_speech_to_text/raw/1bb301b5b39f7a36c1a4b8985ca5f491037a1df4/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:09.407Z",
+      "upstream_sha": "1bb301b5b39f7a36c1a4b8985ca5f491037a1df4"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2205.12446",
+      "title": "FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech",
+      "year": 2022,
+      "authors": [
+        "Alexis Conneau",
+        "Min Ma",
+        "Simran Khanuja",
+        "Yu Zhang",
+        "Vera Axelrod",
+        "Siddharth Dalmia",
+        "Jason Riesa",
+        "Clara Rivera"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2205.12446",
+      "pdf": "https://arxiv.org/pdf/2205.12446",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/pujanpaudel/nepali_speech_to_text",
+          "https://huggingface.co/datasets/pujanpaudel/nepali_speech_to_text/raw/1bb301b5b39f7a36c1a4b8985ca5f491037a1df4/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.21437/sltu.2018-14",
+      "title": "A Step-by-Step Process for Building TTS Voices Using Open Source Data and Frameworks for Bangla, Javanese, Khmer, Nepali, Sinhala, and Sundanese",
+      "year": 2018,
+      "authors": [
+        "Keshan Sodimana",
+        "Pasindu De Silva",
+        "Supheakmungkol Sarin",
+        "Oddur Kjartansson",
+        "Martin Jansche",
+        "Knot Pipatsrisawat",
+        "Linne Ha"
+      ],
+      "venue": "6th Workshop on Spoken Language Technologies for Under-Resourced Languages (SLTU 2018)",
+      "url": "http://dx.doi.org/10.21437/sltu.2018-14",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/pujanpaudel/nepali_speech_to_text/raw/1bb301b5b39f7a36c1a4b8985ca5f491037a1df4/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

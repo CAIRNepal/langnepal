@@ -1,0 +1,147 @@
+{
+  "id": "hfm:dilit/VoXtream3-MLX",
+  "type": "model",
+  "source": "huggingface",
+  "title": "VoXtream3-MLX",
+  "hf_id": "dilit/VoXtream3-MLX",
+  "url": "https://huggingface.co/dilit/VoXtream3-MLX",
+  "author": "dilit",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 80,
+  "scope": "multilingual",
+  "tasks": [
+    "text-to-speech"
+  ],
+  "modalities": [],
+  "media": "audio",
+  "library": "mlx",
+  "base_model": [
+    "herimor/voxtream3"
+  ],
+  "datasets_used": [],
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 211,
+  "likes": 4,
+  "created_at": "2026-12-12T04:43:18.000Z",
+  "last_modified": "2026-12-12T09:55:25.000Z",
+  "upstream_sha": "49da70495d7c4fbc472d2f21b3afb64a1031788f",
+  "arxiv": [
+    "2612.07804"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/dilit/VoXtream3-MLX",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-12-12T18:17:23.607Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "49da70495d7c4fbc472d2f21b3afb64a1031788f",
+    "upstream_last_modified": "2026-12-12T09:55:25.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-12-12T18:17:23.607Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 49da704)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49008890092"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/dilit/VoXtream3-MLX",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "dilit"
+      ],
+      "source": "https://huggingface.co/dilit/VoXtream3-MLX",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-to-speech"
+      ],
+      "source": "https://huggingface.co/dilit/VoXtream3-MLX",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2612.07804",
+      "title": "VoXtream3: Efficient Streaming Multilingual TTS",
+      "year": 2026,
+      "authors": [
+        "Nikita Torgashov",
+        "Gustav Eje Henter",
+        "Gabriel Skantze"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2612.07804",
+      "pdf": "https://arxiv.org/pdf/2612.07804",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.997Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/dilit/VoXtream3-MLX"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

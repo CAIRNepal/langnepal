@@ -1,0 +1,166 @@
+{
+  "id": "hf:omarkamali/wikipedia-monthly",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "wikipedia-monthly",
+  "hf_id": "omarkamali/wikipedia-monthly",
+  "url": "https://huggingface.co/datasets/omarkamali/wikipedia-monthly",
+  "author": "omarkamali",
+  "description": "🚀 Wikipedia Monthly Last updated: October 19, 2026, 06:34 UTC This repository provides monthly, multilingual dumps of Wikipedia, processed and prepared for easy use in NLP projects. 📊 Current Statistics Metric Current Export (October 2026) All Exports (Total) Languages 348 363 Articles 66.8M 333.7M Usage Load any language with a single line of code using 🤗 datasets. latest always refers to the most recent dump, while dated…",
+  "languages": [
+    "awa",
+    "dty",
+    "mai",
+    "npi",
+    "new",
+    "sat",
+    "mag"
+  ],
+  "language_count": 359,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100M<n<1B",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 44452,
+  "likes": 91,
+  "created_at": "2025-07-13T20:14:04.000Z",
+  "last_modified": "2026-10-22T04:03:12.000Z",
+  "upstream_sha": "155cc6a7906ee0cfa0e4f80ad5dd77630e29720c",
+  "arxiv": [],
+  "doi": "10.57967/hf/6575",
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/omarkamali/wikipedia-monthly",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:dty",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:new",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "155cc6a7906ee0cfa0e4f80ad5dd77630e29720c",
+    "upstream_last_modified": "2026-10-22T04:03:12.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 155cc6a)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/omarkamali/wikipedia-monthly",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Wikipedia Monthly is built on top of the incredible work by the Wikimedia Foundation and the open-source community. All content maintains the original CC-BY-SA-4.0 license.",
+      "source": "https://huggingface.co/datasets/omarkamali/wikipedia-monthly/raw/155cc6a7906ee0cfa0e4f80ad5dd77630e29720c/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": "Wikipedia Monthly is compiled, processed and published by [Omar Kamali](https://omarkama.li) based on the official Wikipedia dumps.",
+      "source": "https://huggingface.co/datasets/omarkamali/wikipedia-monthly/raw/155cc6a7906ee0cfa0e4f80ad5dd77630e29720c/README.md",
+      "via": "dataset card § Maintainer"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/omarkamali/wikipedia-monthly",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{wikipedia_kamali_2025,\n\tauthor       = { Omar Kamali and Omneity Labs },\n\ttitle        = { Wikipedia Monthly },\n\tyear         = { 2025 },\n\turl          = { https://huggingface.co/datasets/omarkamali/wikipedia-monthly },\n\tdoi          = { 10.57967/hf/6575 },\n\tpublisher    = { Hugging Face }\n}",
+      "source": "https://huggingface.co/datasets/omarkamali/wikipedia-monthly/raw/155cc6a7906ee0cfa0e4f80ad5dd77630e29720c/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/omarkamali/wikipedia-monthly/raw/155cc6a7906ee0cfa0e4f80ad5dd77630e29720c/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:26.287Z",
+      "upstream_sha": "155cc6a7906ee0cfa0e4f80ad5dd77630e29720c"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.57967/hf/6575",
+      "title": "wikipedia-monthly",
+      "year": 2025,
+      "authors": [
+        "Omar Kamali",
+        "Omneity Labs"
+      ],
+      "venue": "Hugging Face",
+      "url": "https://huggingface.co/datasets/omarkamali/wikipedia-monthly",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/omarkamali/wikipedia-monthly"
+        ],
+        "method": [
+          "hf-tag:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

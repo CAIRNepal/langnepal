@@ -1,0 +1,177 @@
+{
+  "id": "hf:zhuzhu2dandan/auto_dataset",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "auto_dataset",
+  "hf_id": "zhuzhu2dandan/auto_dataset",
+  "url": "https://huggingface.co/datasets/zhuzhu2dandan/auto_dataset",
+  "author": "zhuzhu2dandan",
+  "description": "Dataset Summary Global-MMLU 🌍 is a multilingual evaluation set spanning 42 languages, including English. This dataset combines machine translations for MMLU questions along with professional translations and crowd-sourced post-edits. It also includes cultural sensitivity annotations for a subset of the questions (2850 questions per language) and classifies them as Culturally Sensitive (CS) 🗽 or Culturally Agnostic (CA) ⚖️. These annotations were collected as part of an open…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 42,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 601734,
+      "bytes": 464404005
+    },
+    "per_language": {
+      "npi": {
+        "rows": 14327,
+        "bytes": 17266900,
+        "configs": [
+          "ne"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": null,
+  "license": null,
+  "gated": false,
+  "downloads": 20,
+  "likes": 0,
+  "created_at": "2024-12-21T09:43:24.000Z",
+  "last_modified": "2024-12-21T09:48:40.000Z",
+  "upstream_sha": "dadcbef561ca1f1a6486a078edd6e4a8852cbc67",
+  "arxiv": [
+    "2412.03304"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/zhuzhu2dandan/auto_dataset",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "dadcbef561ca1f1a6486a078edd6e4a8852cbc67",
+    "upstream_last_modified": "2024-12-21T09:48:40.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha dadcbef)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": {
+      "value": "This dataset can be used for any purpose, under the terms of the [Apache 2.0](https://opensource.org/license/apache-2-0) License.",
+      "source": "https://huggingface.co/datasets/zhuzhu2dandan/auto_dataset/raw/dadcbef561ca1f1a6486a078edd6e4a8852cbc67/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "zhuzhu2dandan"
+      ],
+      "source": "https://huggingface.co/datasets/zhuzhu2dandan/auto_dataset",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": {
+      "value": "The following is the breakdown of CS🗽, CA⚖️ and MA📝 samples in the final dataset.\n\n| Type of Annotation | Instances per language | No. of languages | Total instances\n|--------------------|------------------------|------------------|----------------|\n| Culturally Sensitive 🗽 | 792 | 42 | 33,264 |\n| Culturally Agnostic ⚖️ | 2058 |42 | 86,436 |\n| MMLU Annotated 📝| 2850 |42 | 119,700 |",
+      "source": "https://huggingface.co/datasets/zhuzhu2dandan/auto_dataset/raw/dadcbef561ca1f1a6486a078edd6e4a8852cbc67/README.md",
+      "via": "dataset card § Annotation Types"
+    },
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": {
+      "value": "A brief overview of limitations of this dataset is provided below.\n\n show limitations \n  \n- **Language and dialect coverage:** Global-MMLU focusses on 42 languages. However, this is still only a tiny fraction of the world’s linguistic diversity. Future work is needed to continue to improve evaluations beyond these 42 languages and take into account how technology serves different dialects.\n- **Uneven distribution of contributions:** The dataset contains translation post-edits from community volunteers, with a 'long tail' of volunteers making only one or two contributions. Similarly, there is a huge gap between languages with the highest number of contributions and ones with the lowest number of contributions. \n- **Toxic or offensive speech:** Our annotation process did not focus on flagging for toxic,harmful, or offensive speech, so it is possible that Global-MMLU contains some data that could be considered harmful. We believe this is of relatively low risk because of the nature of the original MMLU and the focus on examination material.\n- **Region Category Assignment:** For the annotation of geographically sensitive questions, we classified regions into six geographic regions (Africa, Asia, Europe, North America, Oceania,and South America). However, based upon discussions we would going forward recommend switching to the taxonomy proposed by the World Bank which is more granular and includes separate designations for Central America and Sub-Saharan Africa.\n- **Identifying c…",
+      "source": "https://huggingface.co/datasets/zhuzhu2dandan/auto_dataset/raw/dadcbef561ca1f1a6486a078edd6e4a8852cbc67/README.md",
+      "via": "dataset card § Known Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{singh2024globalmmluunderstandingaddressing,\n      title={Global MMLU: Understanding and Addressing Cultural and Linguistic Biases in Multilingual Evaluation}, \n      author={Shivalika Singh and Angelika Romanou and Clémentine Fourrier and David I. Adelani and Jian Gang Ngui and Daniel Vila-Suero and Peerat Limkonchotiwat and Kelly Marchisio and Wei Qi Leong and Yosephine Susanto and Raymond Ng and Shayne Longpre and Wei-Yin Ko and Madeline Smith and Antoine Bosselut and Alice Oh and Andre F. T. Martins and Leshem Choshen and Daphne Ippolito and Enzo Ferrante and Marzieh Fadaee and Beyza Ermis and Sara Hooker},\n      year={2024},\n      eprint={2412.03304},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2412.03304}, \n}",
+      "source": "https://huggingface.co/datasets/zhuzhu2dandan/auto_dataset/raw/dadcbef561ca1f1a6486a078edd6e4a8852cbc67/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/zhuzhu2dandan/auto_dataset/raw/dadcbef561ca1f1a6486a078edd6e4a8852cbc67/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:37.343Z",
+      "upstream_sha": "dadcbef561ca1f1a6486a078edd6e4a8852cbc67"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2412.03304",
+      "title": "Global MMLU: Understanding and Addressing Cultural and Linguistic Biases in Multilingual Evaluation",
+      "year": 2024,
+      "authors": [
+        "Shivalika Singh",
+        "Angelika Romanou",
+        "Clémentine Fourrier",
+        "David I. Adelani",
+        "Jian Gang Ngui",
+        "Daniel Vila-Suero",
+        "Peerat Limkonchotiwat",
+        "Kelly Marchisio"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2412.03304",
+      "pdf": "https://arxiv.org/pdf/2412.03304",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.991Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/zhuzhu2dandan/auto_dataset",
+          "https://huggingface.co/datasets/zhuzhu2dandan/auto_dataset/raw/dadcbef561ca1f1a6486a078edd6e4a8852cbc67/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

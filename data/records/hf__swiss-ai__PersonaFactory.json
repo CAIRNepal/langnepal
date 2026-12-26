@@ -1,0 +1,175 @@
+{
+  "id": "hf:swiss-ai/PersonaFactory",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "PersonaFactory",
+  "hf_id": "swiss-ai/PersonaFactory",
+  "url": "https://huggingface.co/datasets/swiss-ai/PersonaFactory",
+  "author": "swiss-ai",
+  "description": "PersonaFactory PersonaFactory is the dataset of \"PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank\" by Bich Ngoc Doan, Hanna Yukhymenko and Imanol Schlag. It has two subsets: Subset Content Splits Rows persona_bank synthetic user personas with a background and a style layer train 743,010 chats multi-turn conversations whose user turns are rewritten in a persona's voice and whose assistant turns are regenerated for that user train 1…",
+  "languages": [
+    "bho",
+    "mai",
+    "npi",
+    "new"
+  ],
+  "language_count": 286,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 1280,
+  "likes": 6,
+  "created_at": "2026-11-05T02:40:00.000Z",
+  "last_modified": "2026-11-26T09:22:23.000Z",
+  "upstream_sha": "d3d17a22f2ad0245cedb3d01f92f70cc8aa75b3a",
+  "arxiv": [
+    "2611.34785"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/swiss-ai/PersonaFactory",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:bho",
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:new"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "d3d17a22f2ad0245cedb3d01f92f70cc8aa75b3a",
+    "upstream_last_modified": "2026-11-26T09:22:23.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha d3d17a2)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/swiss-ai/PersonaFactory",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Released under the Apache 2.0 license. The seed conversations come from WildChat, UltraChat and Nemotron Instruction-Following Chat, and the text was generated with `google/gemma-4-31B-it`, `mistralai/Ministral-3-14B-Instruct-2512` and `zai-org/GLM-4.7-Flash`; please also follow the terms of these sources and models.",
+      "source": "https://huggingface.co/datasets/swiss-ai/PersonaFactory/raw/d3d17a22f2ad0245cedb3d01f92f70cc8aa75b3a/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "swiss-ai"
+      ],
+      "source": "https://huggingface.co/datasets/swiss-ai/PersonaFactory",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "The bank is meant for user simulation and for augmenting chat data with realistic, diverse user voices. The profiles are synthetic and do not describe real people. The bank is not a representative sample of any population: it is younger, more highly educated and more digitally fluent than the general population, and occupations concentrate on students and technology roles. Dialect labels are free text and not a validated dialect taxonomy.",
+      "source": "https://huggingface.co/datasets/swiss-ai/PersonaFactory/raw/d3d17a22f2ad0245cedb3d01f92f70cc8aa75b3a/README.md",
+      "via": "dataset card § Intended use and limitations"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/swiss-ai/PersonaFactory",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "The dataset is meant for supervised fine-tuning and evaluation of assistants on diverse, realistically written user messages, and for research on user simulation. User turns are synthetic rewrites of real prompts, and assistant turns are model generations that passed an automatic gate; they can still contain errors. Casual style markers (greetings, slang, emoji, repeated punctuation) occur more often than in real user messages. Languages, regions and seed sources are not evenly represented.",
+      "source": "https://huggingface.co/datasets/swiss-ai/PersonaFactory/raw/d3d17a22f2ad0245cedb3d01f92f70cc8aa75b3a/README.md",
+      "via": "dataset card § Intended use and limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{doan2026personafactorystylisticuserprompt,\n      title={PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank}, \n      author={Bich Ngoc Doan and Hanna Yukhymenko and Imanol Schlag},\n      year={2026},\n      eprint={2611.34785},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2611.34785}, \n}",
+      "source": "https://huggingface.co/datasets/swiss-ai/PersonaFactory/raw/d3d17a22f2ad0245cedb3d01f92f70cc8aa75b3a/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/swiss-ai/PersonaFactory/raw/d3d17a22f2ad0245cedb3d01f92f70cc8aa75b3a/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:47.550Z",
+      "upstream_sha": "d3d17a22f2ad0245cedb3d01f92f70cc8aa75b3a"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2611.34785",
+      "title": "PersonaFactory: Stylistic User Prompt Augmentation with Synthetic Persona Bank",
+      "year": 2026,
+      "authors": [
+        "Bich Ngoc Doan",
+        "Hanna Yukhymenko",
+        "Imanol Schlag"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2611.34785",
+      "pdf": "https://arxiv.org/pdf/2611.34785",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/swiss-ai/PersonaFactory",
+          "https://huggingface.co/datasets/swiss-ai/PersonaFactory/raw/d3d17a22f2ad0245cedb3d01f92f70cc8aa75b3a/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

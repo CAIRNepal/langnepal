@@ -1,0 +1,119 @@
+{
+  "id": "hf:basis-ai/basis-global-emotions",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Basis Global Emotions",
+  "hf_id": "basis-ai/basis-global-emotions",
+  "url": "https://huggingface.co/datasets/basis-ai/basis-global-emotions",
+  "author": "basis-ai",
+  "description": "Basis Global Emotions Listen first: speech samples Overview 525.17 hours · 137,696 recordings · 54,575 series · 10,420 speakers · 108 locales Each recording is one native speaker performing a line in a described situation according to a steer, which is an emotion (e.g. happy, frustrated) or a direction (e.g., whispering, screaming). Recordings are organized into what we call series: the same speaker reads the same line multiple times to control for speaker…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 83,
+  "scope": "multilingual",
+  "tasks": [
+    "text-to-speech",
+    "audio-classification"
+  ],
+  "task_ids": [
+    "audio-emotion-recognition"
+  ],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "other",
+  "gated": true,
+  "downloads": 26635,
+  "likes": 141,
+  "created_at": "2026-10-08T18:01:58.000Z",
+  "last_modified": "2026-10-12T22:21:56.000Z",
+  "upstream_sha": "57f26ff90a6240e54df94a2fabaf0f744df02575",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/basis-ai/basis-global-emotions",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "57f26ff90a6240e54df94a2fabaf0f744df02575",
+    "upstream_last_modified": "2026-10-12T22:21:56.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 57f26ff)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/basis-ai/basis-global-emotions",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "basis-ai"
+      ],
+      "source": "https://huggingface.co/datasets/basis-ai/basis-global-emotions",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-to-speech",
+        "audio-classification"
+      ],
+      "source": "https://huggingface.co/datasets/basis-ai/basis-global-emotions",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/basis-ai/basis-global-emotions/raw/57f26ff90a6240e54df94a2fabaf0f744df02575/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:54.183Z",
+      "upstream_sha": "57f26ff90a6240e54df94a2fabaf0f744df02575"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

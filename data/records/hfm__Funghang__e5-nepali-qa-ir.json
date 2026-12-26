@@ -1,0 +1,262 @@
+{
+  "id": "hfm:Funghang/e5-nepali-qa-ir",
+  "type": "model",
+  "source": "huggingface",
+  "title": "e5-nepali-qa-ir",
+  "hf_id": "Funghang/e5-nepali-qa-ir",
+  "url": "https://huggingface.co/Funghang/e5-nepali-qa-ir",
+  "author": "Funghang",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "sentence-similarity"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "sentence-transformers",
+  "base_model": [
+    "intfloat/multilingual-e5-base"
+  ],
+  "datasets_used": [],
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 12,
+  "likes": 3,
+  "created_at": "2026-04-08T12:35:13.000Z",
+  "last_modified": "2026-06-11T10:05:12.000Z",
+  "upstream_sha": "7b9b5c30a3ea7996f33f820d74c3475318c75a33",
+  "arxiv": [
+    "1908.10084",
+    "1705.00652",
+    "2603.13320",
+    "2402.05672"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/Funghang/e5-nepali-qa-ir",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "7b9b5c30a3ea7996f33f820d74c3475318c75a33",
+    "upstream_last_modified": "2026-06-11T10:05:12.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 7b9b5c3)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/Funghang/e5-nepali-qa-ir",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Funghang"
+      ],
+      "source": "https://huggingface.co/Funghang/e5-nepali-qa-ir",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "sentence-similarity"
+      ],
+      "source": "https://huggingface.co/Funghang/e5-nepali-qa-ir",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:1705.00652",
+      "title": "Efficient Natural Language Response Suggestion for Smart Reply",
+      "year": 2017,
+      "authors": [
+        "Matthew Henderson",
+        "Rami Al-Rfou",
+        "Brian Strope",
+        "Yun-hsuan Sung",
+        "Laszlo Lukacs",
+        "Ruiqi Guo",
+        "Sanjiv Kumar",
+        "Balint Miklos"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1705.00652",
+      "pdf": "https://arxiv.org/pdf/1705.00652",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.992Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/Funghang/e5-nepali-qa-ir"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:1908.10084",
+      "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+      "year": 2019,
+      "authors": [
+        "Nils Reimers",
+        "Iryna Gurevych"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1908.10084",
+      "pdf": "https://arxiv.org/pdf/1908.10084",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.992Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/Funghang/e5-nepali-qa-ir"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2402.05672",
+      "title": "Multilingual E5 Text Embeddings: A Technical Report",
+      "year": 2024,
+      "authors": [
+        "Liang Wang",
+        "Nan Yang",
+        "Xiaolong Huang",
+        "Linjun Yang",
+        "Rangan Majumder",
+        "Furu Wei"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2402.05672",
+      "pdf": "https://arxiv.org/pdf/2402.05672",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.992Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/Funghang/e5-nepali-qa-ir"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2603.13320",
+      "title": "Nepali Passport Question Answering: A Low-Resource Dataset for Public Service Applications",
+      "year": 2026,
+      "authors": [
+        "Funghang Limbu Begha",
+        "Praveen Acharya",
+        "Bal Krishna Bal"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2603.13320",
+      "pdf": "https://arxiv.org/pdf/2603.13320",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.992Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/Funghang/e5-nepali-qa-ir"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": "hf:data-is-better-together/fineweb-c",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "FineWeb-c",
+  "hf_id": "data-is-better-together/fineweb-c",
+  "url": "https://huggingface.co/datasets/data-is-better-together/fineweb-c",
+  "author": "data-is-better-together",
+  "description": "FineWeb-C: Educational content in many languages, labelled by the community Multilingual data is better together! Note: We are not actively working on this project anymore. You can continue to contribute annotations and we'll occasionally refresh the exported data. What is this? FineWeb-C is a collaborative, community-driven project that expands upon the FineWeb2 dataset. The goal is to create high-quality educational content annotations across…",
+  "languages": [
+    "bho",
+    "npi"
+  ],
+  "language_count": 86,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 89699,
+      "bytes": 417416644
+    },
+    "per_language": {
+      "bho": {
+        "rows": 643,
+        "bytes": 3215299,
+        "configs": [
+          "bho_Deva"
+        ]
+      },
+      "npi": {
+        "rows": 399,
+        "bytes": 2155771,
+        "configs": [
+          "npi_Deva",
+          "npi_Latn"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100K<n<1M",
+  "license": null,
+  "gated": false,
+  "downloads": 74593,
+  "likes": 61,
+  "created_at": "2024-12-20T16:18:40.000Z",
+  "last_modified": "2026-09-16T13:53:47.000Z",
+  "upstream_sha": "913fc6250ca94f032bce31a6e5fa9363ea27ba73",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/data-is-better-together/fineweb-c",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:bho",
+      "tag:language:npi"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "913fc6250ca94f032bce31a6e5fa9363ea27ba73",
+    "upstream_last_modified": "2026-09-16T13:53:47.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 913fc62)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": {
+      "value": "The dataset is released under the Open Data Commons Attribution License (ODC-By) v1.0 license. The use of this dataset is also subject to CommonCrawl's Terms of Use.",
+      "source": "https://huggingface.co/datasets/data-is-better-together/fineweb-c/raw/913fc6250ca94f032bce31a6e5fa9363ea27ba73/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "data-is-better-together"
+      ],
+      "source": "https://huggingface.co/datasets/data-is-better-together/fineweb-c",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": {
+      "value": "The `with_metadata` config contains the same 45,160 annotation rows as `default`,\nwith 58 columns including source URLs, language scores, duplicate-cluster sizes,\ncomplete selected-source records and versioned join provenance. All eight original\nannotation columns are preserved. Existing default and language configs keep their current data.\n\n```python\nfrom datasets import load_dataset\n\ndataset = load_dataset(\n    \"data-is-better-together/fineweb-c\", name=\"with_metadata\", split=\"train\"\n)\n```\n\nSource metadata is recovered for 43,086 rows (95.4%); 2,073 unmatched rows and one\nambiguous row are retained with null selected-source fields. Most links refer to\npinned historical sample datasets. Full-FineWeb2 membership was separately checked\nonly for Kinyarwanda and Tatar. Labels continue to describe the original `text`,\nincluding when a later source version differs.\n\nSee [metadata documentation](metadata/README.md) for join rules, every added column,\ncoverage by language, pinned sources and downloadable candidate audit tables.",
+      "source": "https://huggingface.co/datasets/data-is-better-together/fineweb-c/raw/913fc6250ca94f032bce31a6e5fa9363ea27ba73/README.md",
+      "via": "dataset card § Annotations with source metadata"
+    },
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/data-is-better-together/fineweb-c",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "_Citation information needs to be added_",
+      "source": "https://huggingface.co/datasets/data-is-better-together/fineweb-c/raw/913fc6250ca94f032bce31a6e5fa9363ea27ba73/README.md",
+      "via": "dataset card § Citation"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/data-is-better-together/fineweb-c/raw/913fc6250ca94f032bce31a6e5fa9363ea27ba73/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:24.005Z",
+      "upstream_sha": "913fc6250ca94f032bce31a6e5fa9363ea27ba73"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

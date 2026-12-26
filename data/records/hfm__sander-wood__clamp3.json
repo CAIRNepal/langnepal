@@ -1,0 +1,234 @@
+{
+  "id": "hfm:sander-wood/clamp3",
+  "type": "model",
+  "source": "huggingface",
+  "title": "clamp3",
+  "hf_id": "sander-wood/clamp3",
+  "url": "https://huggingface.co/sander-wood/clamp3",
+  "author": "sander-wood",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 95,
+  "scope": "multilingual",
+  "tasks": [
+    "feature-extraction"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": null,
+  "base_model": [
+    "FacebookAI/xlm-roberta-base"
+  ],
+  "datasets_used": [],
+  "license": "mit",
+  "gated": false,
+  "downloads": 0,
+  "likes": 16,
+  "created_at": "2025-02-10T07:41:53.000Z",
+  "last_modified": "2025-02-24T05:33:57.000Z",
+  "upstream_sha": "355625cc1c6f73726bbcd0eb9276ac7152d56426",
+  "arxiv": [
+    "2502.10362",
+    "2306.00107",
+    "1911.02116"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/sander-wood/clamp3",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "355625cc1c6f73726bbcd0eb9276ac7152d56426",
+    "upstream_last_modified": "2025-02-24T05:33:57.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 355625c)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/sander-wood/clamp3",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "sander-wood"
+      ],
+      "source": "https://huggingface.co/sander-wood/clamp3",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "feature-extraction"
+      ],
+      "source": "https://huggingface.co/sander-wood/clamp3",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:1911.02116",
+      "title": "Unsupervised Cross-lingual Representation Learning at Scale",
+      "year": 2019,
+      "authors": [
+        "Alexis Conneau",
+        "Kartikay Khandelwal",
+        "Naman Goyal",
+        "Vishrav Chaudhary",
+        "Guillaume Wenzek",
+        "Francisco Guzmán",
+        "Edouard Grave",
+        "Myle Ott"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1911.02116",
+      "pdf": "https://arxiv.org/pdf/1911.02116",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.002Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/sander-wood/clamp3"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2306.00107",
+      "title": "MERT: Acoustic Music Understanding Model with Large-Scale Self-supervised Training",
+      "year": 2023,
+      "authors": [
+        "Yizhi Li",
+        "Ruibin Yuan",
+        "Ge Zhang",
+        "Yinghao Ma",
+        "Xingran Chen",
+        "Hanzhi Yin",
+        "Chenghao Xiao",
+        "Chenghua Lin"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2306.00107",
+      "pdf": "https://arxiv.org/pdf/2306.00107",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.002Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/sander-wood/clamp3"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2502.10362",
+      "title": "CLaMP 3: Universal Music Information Retrieval Across Unaligned Modalities and Unseen Languages",
+      "year": 2025,
+      "authors": [
+        "Shangda Wu",
+        "Zhancheng Guo",
+        "Ruibin Yuan",
+        "Junyan Jiang",
+        "Seungheon Doh",
+        "Gus Xia",
+        "Juhan Nam",
+        "Xiaobing Li"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2502.10362",
+      "pdf": "https://arxiv.org/pdf/2502.10362",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.002Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/sander-wood/clamp3"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

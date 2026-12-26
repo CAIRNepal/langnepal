@@ -1,0 +1,112 @@
+{
+  "id": "hf:HPLT/hplt_monolingual_v1_2",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "HPLT Monolingual Release v1.2",
+  "hf_id": "HPLT/hplt_monolingual_v1_2",
+  "url": "https://huggingface.co/datasets/HPLT/hplt_monolingual_v1_2",
+  "author": "HPLT",
+  "description": "Data release 1.2 of the monolingual portion of HPLT (December 2023) There are 75 languages in this release (22 TB of raw files, 11 TB of deduped files and 8.4 TB of clean files) provided as JSONL files compressed with zstd. For convenience, data is split into multiple shards, a few GB each. The number of shards per language depends on the size of the specific corpus.",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 75,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": "n>1T",
+  "license": "cc0-1.0",
+  "gated": false,
+  "downloads": 145,
+  "likes": 21,
+  "created_at": "2024-03-07T19:30:56.000Z",
+  "last_modified": "2026-07-08T12:44:04.000Z",
+  "upstream_sha": "dbe88820461dd953a4094e1bb32c88b55c325f1e",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/HPLT/hplt_monolingual_v1_2",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "dbe88820461dd953a4094e1bb32c88b55c325f1e",
+    "upstream_last_modified": "2026-07-08T12:44:04.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha dbe8882)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc0-1.0",
+      "source": "https://huggingface.co/datasets/HPLT/hplt_monolingual_v1_2",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "HPLT"
+      ],
+      "source": "https://huggingface.co/datasets/HPLT/hplt_monolingual_v1_2",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/HPLT/hplt_monolingual_v1_2",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/HPLT/hplt_monolingual_v1_2/raw/dbe88820461dd953a4094e1bb32c88b55c325f1e/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:09.016Z",
+      "upstream_sha": "dbe88820461dd953a4094e1bb32c88b55c325f1e"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

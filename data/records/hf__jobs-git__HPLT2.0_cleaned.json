@@ -1,0 +1,126 @@
+{
+  "id": "hf:jobs-git/HPLT2.0_cleaned",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "HPLT2.0_cleaned",
+  "hf_id": "jobs-git/HPLT2.0_cleaned",
+  "url": "https://huggingface.co/datasets/jobs-git/HPLT2.0_cleaned",
+  "author": "jobs-git",
+  "description": "This is a large-scale collection of web-crawled documents in 191 world languages, produced by the HPLT project. The source of the data is mostly Internet Archive with some additions from Common Crawl. For a detailed description of the dataset, please refer to https://hplt-project.org/datasets/v2.0 The Cleaned variant of HPLT Datasets v2.0 This is the cleaned variant of the HPLT Datasets v2.0 converted to the Parquet format semi-automatically when being uploaded here. The original JSONL files…",
+  "languages": [
+    "awa",
+    "bho",
+    "mag",
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 186,
+  "scope": "multilingual",
+  "tasks": [
+    "fill-mask",
+    "text-generation"
+  ],
+  "task_ids": [
+    "language-modeling"
+  ],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": "n>1T",
+  "license": "cc0-1.0",
+  "gated": false,
+  "downloads": 4286,
+  "likes": 2,
+  "created_at": "2025-03-07T10:25:20.000Z",
+  "last_modified": "2025-03-07T10:25:22.000Z",
+  "upstream_sha": "66fe8f0134f3a854556184697e4d1de959e70965",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/jobs-git/HPLT2.0_cleaned",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bho",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:npi",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "66fe8f0134f3a854556184697e4d1de959e70965",
+    "upstream_last_modified": "2025-03-07T10:25:22.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 66fe8f0)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc0-1.0",
+      "source": "https://huggingface.co/datasets/jobs-git/HPLT2.0_cleaned",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "jobs-git"
+      ],
+      "source": "https://huggingface.co/datasets/jobs-git/HPLT2.0_cleaned",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "fill-mask",
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/jobs-git/HPLT2.0_cleaned",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/jobs-git/HPLT2.0_cleaned/raw/66fe8f0134f3a854556184697e4d1de959e70965/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:56.625Z",
+      "upstream_sha": "66fe8f0134f3a854556184697e4d1de959e70965"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "id": "hf:jangedoo/nepali-qa-9k",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepali-qa-9k",
+  "hf_id": "jangedoo/nepali-qa-9k",
+  "url": "https://huggingface.co/datasets/jangedoo/nepali-qa-9k",
+  "author": "jangedoo",
+  "description": "Nepali-Qa-9k nepali-qa-9k is a synthetic Nepali question-answer pairs designed for training and evaluating retrieval models, embedding models, rerankers, and FAQ-style search systems. Each example consists of a realistic user question, a concise helpful answer, and a domain/category label. The questions are written in natural Nepali and are designed to resemble common real-world queries that users might ask in FAQ pages, help centers, customer-support chatbots, search interfaces, or…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 9000,
+      "bytes": 6470981
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1K<n<10K",
+  "license": null,
+  "gated": false,
+  "downloads": 53,
+  "likes": 0,
+  "created_at": "2026-06-08T14:33:21.000Z",
+  "last_modified": "2026-06-11T15:40:23.000Z",
+  "upstream_sha": "33f9defac3c4991494d10cc5ad6acb0b5236c9b0",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/jangedoo/nepali-qa-9k",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "33f9defac3c4991494d10cc5ad6acb0b5236c9b0",
+    "upstream_last_modified": "2026-06-11T15:40:23.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 33f9def)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "jangedoo"
+      ],
+      "source": "https://huggingface.co/datasets/jangedoo/nepali-qa-9k",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "This dataset is intended for:\n\n- Training Nepali retrieval models\n- Fine-tuning sentence embedding models\n- Building FAQ search systems\n- Training question-answer matching models\n- Developing customer-support or help-center retrieval pipelines\n\nThe dataset can be used to train models that retrieve relevant answers or documents given a Nepali user query.",
+      "source": "https://huggingface.co/datasets/jangedoo/nepali-qa-9k/raw/33f9defac3c4991494d10cc5ad6acb0b5236c9b0/README.md",
+      "via": "dataset card § Intended Use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/jangedoo/nepali-qa-9k",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "This is a synthetic dataset and may contain imperfections, repeated patterns, or answers that are too general for some real-world situations. The answers should not be treated as professional medical, legal, financial, or government advice.\n\nFor sensitive topics such as health, law, insurance, immigration, banking, or government procedures, users should verify important information with qualified professionals or official sources.\n\n---",
+      "source": "https://huggingface.co/datasets/jangedoo/nepali-qa-9k/raw/33f9defac3c4991494d10cc5ad6acb0b5236c9b0/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{subedi_nepali_nli_dataset,\n  author = {Subedi, Sanjaya},\n  title = {Nepali Question Answer Dataset},\n  year = {2026},\n  publisher = {Hugging Face},\n  url = {https://huggingface.co/datasets/jangedoo/nepali-qa-9k}\n}",
+      "source": "https://huggingface.co/datasets/jangedoo/nepali-qa-9k/raw/33f9defac3c4991494d10cc5ad6acb0b5236c9b0/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/jangedoo/nepali-qa-9k/raw/33f9defac3c4991494d10cc5ad6acb0b5236c9b0/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:20.476Z",
+      "upstream_sha": "33f9defac3c4991494d10cc5ad6acb0b5236c9b0"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "license",
+      "curators",
+      "collection"
+    ]
+  }
+}

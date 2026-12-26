@@ -1,0 +1,146 @@
+{
+  "id": "hfm:Shivlal6660/dgrgtgf",
+  "type": "model",
+  "source": "huggingface",
+  "title": "dgrgtgf",
+  "hf_id": "Shivlal6660/dgrgtgf",
+  "url": "https://huggingface.co/Shivlal6660/dgrgtgf",
+  "author": "Shivlal6660",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 18,
+  "scope": "multilingual",
+  "tasks": [
+    "text-to-speech"
+  ],
+  "modalities": [],
+  "media": "audio",
+  "library": "transformers",
+  "base_model": [],
+  "datasets_used": [
+    "ai4b-hf/GLOBE-annotated"
+  ],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 44,
+  "likes": 0,
+  "created_at": "2026-09-19T11:40:45.000Z",
+  "last_modified": "2026-09-19T12:01:31.000Z",
+  "upstream_sha": "e9f7c52c69cef88a163dda6472de4059b7bb04c7",
+  "arxiv": [
+    "2402.01912"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/Shivlal6660/dgrgtgf",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "e9f7c52c69cef88a163dda6472de4059b7bb04c7",
+    "upstream_last_modified": "2026-09-19T12:01:31.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha e9f7c52)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/Shivlal6660/dgrgtgf",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Shivlal6660"
+      ],
+      "source": "https://huggingface.co/Shivlal6660/dgrgtgf",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-to-speech"
+      ],
+      "source": "https://huggingface.co/Shivlal6660/dgrgtgf",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2402.01912",
+      "title": "Natural language guidance of high-fidelity text-to-speech with synthetic annotations",
+      "year": 2024,
+      "authors": [
+        "Dan Lyth",
+        "Simon King"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2402.01912",
+      "pdf": "https://arxiv.org/pdf/2402.01912",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.994Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/Shivlal6660/dgrgtgf"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "id": "paper:arxiv:2305.13516",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Scaling Speech Technology to 1,000+ Languages",
+  "url": "https://arxiv.org/abs/2305.13516",
+  "author": "Vineel Pratap, Andros Tjandra, Bowen Shi et al.",
+  "description": "Expanding the language coverage of speech technology has the potential to improve access to information for many more people. However, current speech technology is restricted to about one hundred languages which is a small fraction of the over 7,000 languages spoken around the world. The Massively Multilingual Speech (MMS) project increases the number of supported languages by 10-40x, depending on the task. The main ingredients are a new dataset based on readings of publicly available religious texts and effectively leveraging self-supervised learning. We built pre-trained wav2vec 2.0 models covering 1,406 languages, a single multilingual automatic speech recognition model for 1,107 languages, speech synthesis models for the same number of languages, as well as a language identification model for 4,017 languages. Experiments show that our multilingual speech recognition model more than h",
+  "languages": [
+    "awa",
+    "bap",
+    "bee",
+    "bho",
+    "cdm",
+    "dhi",
+    "dhw",
+    "dry",
+    "dty",
+    "gvr",
+    "jul",
+    "kif",
+    "kle",
+    "klr",
+    "kra",
+    "kru",
+    "lep",
+    "lif",
+    "mag",
+    "mai",
+    "mgp",
+    "mjz",
+    "new",
+    "npi",
+    "rab",
+    "rji",
+    "rjs",
+    "sat",
+    "scp",
+    "suz",
+    "taj",
+    "tdh",
+    "thl",
+    "ths",
+    "wme",
+    "xsr",
+    "ybh"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "audio-to-audio",
+    "audio-classification",
+    "automatic-speech-recognition",
+    "text-to-speech"
+  ],
+  "year": 2023,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2305.13516",
+    "arxiv": "2305.13516",
+    "title": "Scaling Speech Technology to 1,000+ Languages",
+    "abstract": "Expanding the language coverage of speech technology has the potential to improve access to information for many more people. However, current speech technology is restricted to about one hundred languages which is a small fraction of the over 7,000 languages spoken around the world. The Massively Multilingual Speech (MMS) project increases the number of supported languages by 10-40x, depending on the task. The main ingredients are a new dataset based on readings of publicly available religious texts and effectively leveraging self-supervised learning. We built pre-trained wav2vec 2.0 models covering 1,406 languages, a single multilingual automatic speech recognition model for 1,107 languages, speech synthesis models for the same number of languages, as well as a language identification model for 4,017 languages. Experiments show that our multilingual speech recognition model more than halves the word error rate of Whisper on 54 languages of the FLEURS benchmark while being trained on a small fraction of the labeled data.",
+    "authors": [
+      "Vineel Pratap",
+      "Andros Tjandra",
+      "Bowen Shi",
+      "Paden Tomasello",
+      "Arun Babu",
+      "Sayani Kundu",
+      "Ali Elkahky",
+      "Zhaoheng Ni",
+      "Apoorv Vyas",
+      "Maryam Fazel-Zarandi",
+      "Alexei Baevski",
+      "Yossi Adi",
+      "Xiaohui Zhang",
+      "Wei-Ning Hsu",
+      "Alexis Conneau",
+      "Michael Auli"
+    ],
+    "published": "2023-05-22T22:09:41Z",
+    "year": 2023,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL",
+      "cs.SD",
+      "eess.AS"
+    ],
+    "url": "https://arxiv.org/abs/2305.13516",
+    "pdf": "https://arxiv.org/pdf/2305.13516",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:21:09.037Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:amine-khelif/mms_ulab_v2",
+      "f": "hf__amine-khelif__mms_ulab_v2",
+      "title": "mms_ulab_v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:espnet/mms_ulab_v2",
+      "f": "hf__espnet__mms_ulab_v2",
+      "title": "mms_ulab_v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:sundram1996/mms_ulab_v2",
+      "f": "hf__sundram1996__mms_ulab_v2",
+      "title": "mms_ulab_v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:viai957/omnivoxtral-data",
+      "f": "hf__viai957__omnivoxtral-data",
+      "title": "OmniVoxtral Data (Indic speech-LM corpus, working backup)",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Asakrg/hausa-fine-tune-facebook-mms",
+      "f": "hfm__Asakrg__hausa-fine-tune-facebook-mms",
+      "title": "hausa-fine-tune-facebook-mms",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:AxonPod/voxalign-mms-300m",
+      "f": "hfm__AxonPod__voxalign-mms-300m",
+      "title": "voxalign-mms-300m",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Coco-18/mms-asr-tgl-en-safetensor",
+      "f": "hfm__Coco-18__mms-asr-tgl-en-safetensor",
+      "title": "mms-asr-tgl-en-safetensor",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:codebucketsolutions/bolo-mms-tts-awadhi",
+      "f": "hfm__codebucketsolutions__bolo-mms-tts-awadhi",
+      "title": "bolo-mms-tts-awadhi",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:codebucketsolutions/bolo-mms-tts-magahi",
+      "f": "hfm__codebucketsolutions__bolo-mms-tts-magahi",
+      "title": "bolo-mms-tts-magahi",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:codebucketsolutions/bolo-mms-tts-maithili",
+      "f": "hfm__codebucketsolutions__bolo-mms-tts-maithili",
+      "title": "bolo-mms-tts-maithili",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:espnet/xeus",
+      "f": "hfm__espnet__xeus",
+      "title": "xeus",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:facebook/mms-1b-all",
+      "f": "hfm__facebook__mms-1b-all",
+      "title": "mms-1b-all",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:facebook/mms-1b-fl102",
+      "f": "hfm__facebook__mms-1b-fl102",
+      "title": "mms-1b-fl102",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:facebook/mms-1b-l1107",
+      "f": "hfm__facebook__mms-1b-l1107",
+      "title": "mms-1b-l1107",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:facebook/mms-1b",
+      "f": "hfm__facebook__mms-1b",
+      "title": "mms-1b",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:facebook/mms-300m",
+      "f": "hfm__facebook__mms-300m",
+      "title": "mms-300m",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:facebook/mms-lid-1024",
+      "f": "hfm__facebook__mms-lid-1024",
+      "title": "mms-lid-1024",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:facebook/mms-lid-126",
+      "f": "hfm__facebook__mms-lid-126",
+      "title": "mms-lid-126",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:facebook/mms-lid-2048",
+      "f": "hfm__facebook__mms-lid-2048",
+      "title": "mms-lid-2048",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:facebook/mms-lid-256",
+      "f": "hfm__facebook__mms-lid-256",
+      "title": "mms-lid-256",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:facebook/mms-lid-4017",
+      "f": "hfm__facebook__mms-lid-4017",
+      "title": "mms-lid-4017",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:facebook/mms-lid-512",
+      "f": "hfm__facebook__mms-lid-512",
+      "title": "mms-lid-512",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:onnx-community/mms-300m-ONNX",
+      "f": "hfm__onnx-community__mms-300m-ONNX",
+      "title": "mms-300m-ONNX",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:vivekrathan/mms-lid-1024",
+      "f": "hfm__vivekrathan__mms-lid-1024",
+      "title": "mms-lid-1024",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50",
+    "fetched_at": "2026-11-27T06:21:09.037Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:09.037Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50"
+      }
+    ]
+  }
+}

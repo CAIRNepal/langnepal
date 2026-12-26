@@ -1,0 +1,138 @@
+{
+  "id": "hf:KiteFishAI/kf-embed-pretrain-corpus-700M-raw",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "KF-Embed Pretrain Corpus 700M",
+  "hf_id": "KiteFishAI/kf-embed-pretrain-corpus-700M-raw",
+  "url": "https://huggingface.co/datasets/KiteFishAI/kf-embed-pretrain-corpus-700M-raw",
+  "author": "KiteFishAI",
+  "description": "KF-Embed Pretraining Corpus 710 Million (query, positive) pairs · 128 GB · 50+ Languages · 16 Sources Pretraining data for Minnow-Em-v1 — part of KiteFishAI's Minnow family of sovereign small language models Overview This dataset is the stage-1 pretraining corpus used to train Minnow-Em-v1, KiteFishAI's multilingual embedding model and part of the Minnow family of sovereign small language models (SLMs). It aggregates 16 diverse open-source datasets into a…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 46,
+  "scope": "multilingual",
+  "tasks": [
+    "text-retrieval",
+    "sentence-similarity",
+    "feature-extraction"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 710388432,
+      "bytes": 0
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100M<n<1B",
+  "license": "mit",
+  "gated": false,
+  "downloads": 993,
+  "likes": 1,
+  "created_at": "2026-04-03T04:22:18.000Z",
+  "last_modified": "2026-04-13T14:19:48.000Z",
+  "upstream_sha": "cc0cf2a2cf25b91e19e016125601cc6c4366019f",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/KiteFishAI/kf-embed-pretrain-corpus-700M-raw",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "cc0cf2a2cf25b91e19e016125601cc6c4366019f",
+    "upstream_last_modified": "2026-04-13T14:19:48.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha cc0cf2a)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/KiteFishAI/kf-embed-pretrain-corpus-700M-raw",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This dataset is released under the [MIT License](https://opensource.org/licenses/MIT). Individual source datasets retain their original licenses. Users are responsible for ensuring compliance with the licenses of constituent sources before use in downstream applications.\n\n---",
+      "source": "https://huggingface.co/datasets/KiteFishAI/kf-embed-pretrain-corpus-700M-raw/raw/cc0cf2a2cf25b91e19e016125601cc6c4366019f/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "KiteFishAI"
+      ],
+      "source": "https://huggingface.co/datasets/KiteFishAI/kf-embed-pretrain-corpus-700M-raw",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "| # | Source | HuggingFace / Origin | Query Field | Positive Field |\n|---|--------|----------------------|-------------|----------------|\n| 1 | Amazon Reviews 2023 | `McAuley-Lab/Amazon-Reviews-2023` | Review title | Review text |\n| 2 | Semantic Scholar ORC | `sentence-transformers/s2orc` | Paper title | Citation text |\n| 3 | PAQ Pairs | `embedding-data/PAQ_pairs` | Question | Answer |\n| 4 | xP3all | `bigscience/xP3all` | Prompt input | Target output |\n| 5 | Wikipedia (EN) | `wikimedia/wikipedia` | Article title | First section |\n| 6 | ArXiv | Cornell University / Kaggle | Paper title | Abstract |\n| 7 | Hindi News | `harshitkaran/Hindi` | Headline | Article |\n| 8 | Tamil News | `livinNector/tamil_news_dataset` | News title | Article |\n| 9 | CodeSearchNet | `code-search-net/code_search_net` | Docstring | Function code |\n| 10 | SWIM-IR Monolingual | `nthakur/swim-ir-monolingual` | Query | Passage |\n| 11 | Multilingual CC News | `intfloat/multilingual_cc_news` | Title | Main text |\n| 12 | Telugu News | `saidines12/telugu_news_dataset` | Headline | Article |\n| 13 | SWIM-IR Cross-Lingual | `nthakur/swim-ir-cross-lingual` | Language | Query |\n| 14 | Bengali News | `Hiraishin/BengaliNews` | Headline | Highlights |\n| 15 | Marathi Orca | `amitagh/marathi-orca-v05` | Question (Mar) | Response (Mar) |\n| 16 | Falcon RefinedWeb | `andersonbcdefg/falcon-refinedweb-labeled` | URL-derived title | Web content |\n\n---",
+      "source": "https://huggingface.co/datasets/KiteFishAI/kf-embed-pretrain-corpus-700M-raw/raw/cc0cf2a2cf25b91e19e016125601cc6c4366019f/README.md",
+      "via": "dataset card § Source Datasets"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "This corpus is intended for:\n\n- **Contrastive pretraining** of embedding models like Minnow-Em-v1 (e.g., using InfoNCE / NT-Xent losses)\n- **Multilingual dense retrieval** model training\n- **Sentence similarity** and **semantic search** model development\n- **Indic NLP** research requiring large-scale multilingual training data\n\nIt is **not** intended for:\n- Direct use as a question-answering or generative LLM training corpus\n- Any use that violates the licenses of the constituent source datasets\n\n---",
+      "source": "https://huggingface.co/datasets/KiteFishAI/kf-embed-pretrain-corpus-700M-raw/raw/cc0cf2a2cf25b91e19e016125601cc6c4366019f/README.md",
+      "via": "dataset card § Intended Use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-retrieval",
+        "sentence-similarity",
+        "feature-extraction"
+      ],
+      "source": "https://huggingface.co/datasets/KiteFishAI/kf-embed-pretrain-corpus-700M-raw",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{kitefishai_kfembed_corpus_2026,\n  author       = {KiteFishAI},\n  title        = {KF-Embed Pretraining Corpus},\n  year         = {2026},\n  publisher    = {Hugging Face},\n  url          = {https://huggingface.co/datasets/KiteFishAI/kf-embed-pretrain-corpus-700M},\n  note         = {Aggregated pretraining corpus for KF-Embed multilingual embedding models. 710M (query, positive) pairs across 16 source datasets.}\n}",
+      "source": "https://huggingface.co/datasets/KiteFishAI/kf-embed-pretrain-corpus-700M-raw/raw/cc0cf2a2cf25b91e19e016125601cc6c4366019f/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/KiteFishAI/kf-embed-pretrain-corpus-700M-raw/raw/cc0cf2a2cf25b91e19e016125601cc6c4366019f/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:54.259Z",
+      "upstream_sha": "cc0cf2a2cf25b91e19e016125601cc6c4366019f"
+    },
+    "landing_page": null,
+    "score": 4,
+    "missing": [
+      "curators"
+    ]
+  }
+}

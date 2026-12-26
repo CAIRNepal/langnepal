@@ -1,0 +1,393 @@
+{
+  "id": "hf:mteb/sib200",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "sib200",
+  "hf_id": "mteb/sib200",
+  "url": "https://huggingface.co/datasets/mteb/sib200",
+  "author": "mteb",
+  "description": "SIB200ClusteringS2S An MTEB dataset Massive Text Embedding Benchmark SIB-200 is the largest publicly available topic classification dataset based on Flores-200 covering 205 languages and dialects annotated. The dataset is annotated in English for the topics, science/technology, travel, politics, sports, health, entertainment, and geography. The labels are then transferred to the other languages in Flores-200 which are human-translated.…",
+  "languages": [
+    "awa",
+    "bho",
+    "mag",
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 197,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 173331,
+      "bytes": 39109271.46323433
+    },
+    "per_language": {
+      "awa": {
+        "rows": 899,
+        "bytes": 319589,
+        "configs": [
+          "awa_Deva"
+        ]
+      },
+      "bho": {
+        "rows": 899,
+        "bytes": 317290,
+        "configs": [
+          "bho_Deva"
+        ]
+      },
+      "mag": {
+        "rows": 899,
+        "bytes": 315963,
+        "configs": [
+          "mag_Deva"
+        ]
+      },
+      "mai": {
+        "rows": 899,
+        "bytes": 323016,
+        "configs": [
+          "mai_Deva"
+        ]
+      },
+      "npi": {
+        "rows": 899,
+        "bytes": 323778,
+        "configs": [
+          "npi_Deva"
+        ]
+      },
+      "sat": {
+        "rows": 899,
+        "bytes": 353388,
+        "configs": [
+          "sat_Olck"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100K<n<1M",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 15114,
+  "likes": 4,
+  "created_at": "2024-05-07T14:07:00.000Z",
+  "last_modified": "2026-02-24T21:18:51.000Z",
+  "upstream_sha": "83d0320451aff3cf268beb963bf6b5f2f0bcbc3a",
+  "arxiv": [
+    "2309.07445",
+    "2502.13595",
+    "2210.07316"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/mteb/sib200",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bho",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:npi",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "83d0320451aff3cf268beb963bf6b5f2f0bcbc3a",
+    "upstream_last_modified": "2026-02-24T21:18:51.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 83d0320)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/mteb/sib200",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "mteb"
+      ],
+      "source": "https://huggingface.co/datasets/mteb/sib200",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "expert-annotated"
+      ],
+      "source": "https://huggingface.co/datasets/mteb/sib200/raw/83d0320451aff3cf268beb963bf6b5f2f0bcbc3a/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "expert-generated"
+      ],
+      "source": "https://huggingface.co/datasets/mteb/sib200/raw/83d0320451aff3cf268beb963bf6b5f2f0bcbc3a/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/mteb/sib200",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{adelani2023sib,\n  author = {Adelani, David Ifeoluwa and Liu, Hannah and Shen, Xiaoyu and Vassilyev, Nikita and Alabi, Jesujoba O and Mao, Yanke and Gao, Haonan and Lee, Annie En-Shiun},\n  journal = {arXiv preprint arXiv:2309.07445},\n  title = {SIB-200: A simple, inclusive, and big evaluation dataset for topic classification in 200+ languages and dialects},\n  year = {2023},\n}\n\n\n@article{enevoldsen2025mmtebmassivemultilingualtext,\n  title={MMTEB: Massive Multilingual Text Embedding Benchmark},\n  author={Kenneth Enevoldsen and Isaac Chung and Imene Kerboua and Márton Kardos and Ashwin Mathur and David Stap and Jay Gala and Wissam Siblini and Dominik Krzemiński and Genta Indra Winata and Saba Sturua and Saiteja Utpala and Mathieu Ciancone and Marion Schaeffer and Gabriel Sequeira and Diganta Misra and Shreeya Dhakal and Jonathan Rystrøm and Roman Solomatin and Ömer Çağatan and Akash Kundu and Martin Bernstorff and Shitao Xiao and Akshita Sukhlecha and Bhavish Pahwa and Rafał Poświata and Kranthi Kiran GV and Shawon Ashraf and Daniel Auras and Björn Plüster and Jan Philipp Harries and Loïc Magne and Isabelle Mohr and Mariya Hendriksen and Dawei Zhu and Hippolyte Gisserot-Boukhlef and Tom Aarsen and Jan Kostkan and Konrad Wojtasik and Taemin Lee and Marek Šuppa and Crystina Zhang and Roberta Rocca and Mohammed Hamdy and Andrianos Michail and John Yang and Manuel Faysse and Aleksei Vatolin and Nandan Thakur and Manan Dey and Dipam Vasani and Pranjal Chitale and Simone Tedeschi and Nguyen Tai and Artem Snegirev and Michael Günther and Mengzhou Xia and Weijia Shi and Xing Han Lù and Jordan Clive and Gayatri Krishnakumar and Anna Maksimova and Silvan Wehrli and Maria Tikhonova and Henil Panchal and Aleksandr Abramov and Malte Ostendorff and Zheng Liu and Simon Clematide and Lester James Miranda and Alena Fenogenova and Guangyu Song and Ruqiya Bin Safi and Wen-Ding Li and Alessia Borghini and Federico Cassano and Hongjin Su and Jimmy Lin and Howard Yen and Lasse Hansen and Sara Hooker and Chenghao Xiao and Vaibhav Adlakha and Orion Weller and Siva Reddy and Niklas Muennighoff},\n  publisher = {arXiv},\n  journal={arXiv preprint arXiv:2502.13595},\n  year={2025},\n  url={https://arxiv.org/abs/2502.13595},\n  doi = {10.48550/arXiv.2502.13595},\n}\n\n@article{muennighoff2022mteb,\n  author = {Muennighoff, Niklas and Tazi, Nouamane and Magne, Lo{\\\"\\i}c and Reimers, Nils},\n  title = {MTEB: Massive Text Embedding Benchmark},\n  publisher = {arXiv},\n  journal={arXiv preprint arXiv:2210.07316},\n  year = {2022}\n  url = {https://arxiv.org/abs/2210.07316},\n  doi = {10.48550/ARXIV.2210.07316},\n}",
+      "source": "https://huggingface.co/datasets/mteb/sib200/raw/83d0320451aff3cf268beb963bf6b5f2f0bcbc3a/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/mteb/sib200/raw/83d0320451aff3cf268beb963bf6b5f2f0bcbc3a/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:25.172Z",
+      "upstream_sha": "83d0320451aff3cf268beb963bf6b5f2f0bcbc3a"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2210.07316",
+      "title": "MTEB: Massive Text Embedding Benchmark",
+      "year": 2022,
+      "authors": [
+        "Niklas Muennighoff",
+        "Nouamane Tazi",
+        "Loïc Magne",
+        "Nils Reimers"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2210.07316",
+      "pdf": "https://arxiv.org/pdf/2210.07316",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/mteb/sib200",
+          "https://huggingface.co/datasets/mteb/sib200/raw/83d0320451aff3cf268beb963bf6b5f2f0bcbc3a/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2309.07445",
+      "title": "SIB-200: A Simple, Inclusive, and Big Evaluation Dataset for Topic Classification in 200+ Languages and Dialects",
+      "year": 2023,
+      "authors": [
+        "David Ifeoluwa Adelani",
+        "Hannah Liu",
+        "Xiaoyu Shen",
+        "Nikita Vassilyev",
+        "Jesujoba O. Alabi",
+        "Yanke Mao",
+        "Haonan Gao",
+        "Annie En-Shiun Lee"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2309.07445",
+      "pdf": "https://arxiv.org/pdf/2309.07445",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/mteb/sib200",
+          "https://huggingface.co/datasets/mteb/sib200/raw/83d0320451aff3cf268beb963bf6b5f2f0bcbc3a/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2502.13595",
+      "title": "MMTEB: Massive Multilingual Text Embedding Benchmark",
+      "year": 2025,
+      "authors": [
+        "Kenneth Enevoldsen",
+        "Isaac Chung",
+        "Imene Kerboua",
+        "Márton Kardos",
+        "Ashwin Mathur",
+        "David Stap",
+        "Jay Gala",
+        "Wissam Siblini"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2502.13595",
+      "pdf": "https://arxiv.org/pdf/2502.13595",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/mteb/sib200",
+          "https://huggingface.co/datasets/mteb/sib200/raw/83d0320451aff3cf268beb963bf6b5f2f0bcbc3a/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.48550/arxiv.2210.07316",
+      "title": "MTEB: Massive Text Embedding Benchmark",
+      "year": 2022,
+      "authors": [
+        "Niklas Muennighoff",
+        "Nouamane Tazi",
+        "Loïc Magne",
+        "Nils Reimers"
+      ],
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2210.07316",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/mteb/sib200/raw/83d0320451aff3cf268beb963bf6b5f2f0bcbc3a/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.48550/arxiv.2502.13595",
+      "title": "MMTEB: Massive Multilingual Text Embedding Benchmark",
+      "year": 2025,
+      "authors": [
+        "Kenneth Enevoldsen",
+        "Isaac Chung",
+        "Imene Kerboua",
+        "Márton Kardos",
+        "Ashwin Mathur",
+        "David Stap",
+        "Jay Gala",
+        "Wissam Siblini"
+      ],
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2502.13595",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/mteb/sib200/raw/83d0320451aff3cf268beb963bf6b5f2f0bcbc3a/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

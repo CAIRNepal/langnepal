@@ -1,0 +1,121 @@
+{
+  "id": "hf:LumiOpen/hpltv2-llama33-edu-annotation",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "hpltv2-llama33-edu-annotation",
+  "hf_id": "LumiOpen/hpltv2-llama33-edu-annotation",
+  "url": "https://huggingface.co/datasets/LumiOpen/hpltv2-llama33-edu-annotation",
+  "author": "LumiOpen",
+  "description": "HPLT version 2.0 educational annotations This dataset contains annotations derived from HPLT v2 cleaned samples. There are 500,000 annotations for each language if the source contains at least 500,000 samples. We prompt Llama-3.3-70B-Instruct to score web pages based on their educational value following FineWeb-Edu classifier. Note 1: The dataset contains the prompt (using the first 1500 characters of the text sample), the scores, and the full Llama 3 generation. The column…",
+  "languages": [
+    "mag",
+    "mai",
+    "awa",
+    "bho",
+    "npi",
+    "sat"
+  ],
+  "language_count": 186,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10M<n<100M",
+  "license": "other",
+  "gated": false,
+  "downloads": 3736,
+  "likes": 3,
+  "created_at": "2025-01-22T09:59:16.000Z",
+  "last_modified": "2025-08-05T09:28:07.000Z",
+  "upstream_sha": "8064a16c4ad934fe4dcf40c76ddb5b570e58b9d2",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/LumiOpen/hpltv2-llama33-edu-annotation",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bho",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:npi",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "8064a16c4ad934fe4dcf40c76ddb5b570e58b9d2",
+    "upstream_last_modified": "2025-08-05T09:28:07.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 8064a16)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/LumiOpen/hpltv2-llama33-edu-annotation",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "LumiOpen"
+      ],
+      "source": "https://huggingface.co/datasets/LumiOpen/hpltv2-llama33-edu-annotation",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": {
+      "value": "This dataset contains annotations derived from [HPLT v2 cleaned samples](https://data.hplt-project.org/two/cleaned_samples/per_lang_1M_map.txt). \nThere are 500,000 annotations for each language if the source contains at least 500,000 samples.\nWe prompt [Llama-3.3-70B-Instruct](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct) to score web pages based on their educational value following [FineWeb-Edu classifier](https://huggingface.co/HuggingFaceFW/fineweb-edu-classifier).\n\n**Note 1:** The dataset contains the prompt (using the first 1500 characters of the text sample), the scores, and the full Llama 3 generation. The column \"idx\" refers to the shard index and should not be used for indexing.\n\n**Note 2:** According to [Llama 3.3 Community License](https://www.llama.com/llama3_3/license/), if you use the Llama Materials or any outputs or results of the Llama Materials to create, train, fine-tune, or otherwise improve an AI model, which is distributed or made available, you shall also include “Llama” at the beginning of any such AI model name.",
+      "source": "https://huggingface.co/datasets/LumiOpen/hpltv2-llama33-edu-annotation/raw/8064a16c4ad934fe4dcf40c76ddb5b570e58b9d2/README.md",
+      "via": "dataset card § HPLT version 2.0 educational annotations"
+    },
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/LumiOpen/hpltv2-llama33-edu-annotation/raw/8064a16c4ad934fe4dcf40c76ddb5b570e58b9d2/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:40.416Z",
+      "upstream_sha": "8064a16c4ad934fe4dcf40c76ddb5b570e58b9d2"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

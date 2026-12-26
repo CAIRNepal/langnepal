@@ -1,0 +1,147 @@
+{
+  "id": "hfm:espnet/lid_voxlingua107_mms_ecapa",
+  "type": "model",
+  "source": "huggingface",
+  "title": "lid_voxlingua107_mms_ecapa",
+  "hf_id": "espnet/lid_voxlingua107_mms_ecapa",
+  "url": "https://huggingface.co/espnet/lid_voxlingua107_mms_ecapa",
+  "author": "espnet",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 107,
+  "scope": "multilingual",
+  "tasks": [
+    "audio-classification"
+  ],
+  "modalities": [],
+  "media": "audio",
+  "library": "espnet",
+  "base_model": [],
+  "datasets_used": [
+    "VoxLingua107"
+  ],
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 22,
+  "likes": 0,
+  "created_at": "2025-06-26T04:13:36.000Z",
+  "last_modified": "2026-09-18T04:21:46.000Z",
+  "upstream_sha": "ca4b2dcb318a0cc9f48898e2b7357808e184621c",
+  "arxiv": [
+    "2005.07143"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/espnet/lid_voxlingua107_mms_ecapa",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:nep"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "ca4b2dcb318a0cc9f48898e2b7357808e184621c",
+    "upstream_last_modified": "2026-09-18T04:21:46.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha ca4b2dc)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/espnet/lid_voxlingua107_mms_ecapa",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "espnet"
+      ],
+      "source": "https://huggingface.co/espnet/lid_voxlingua107_mms_ecapa",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "audio-classification"
+      ],
+      "source": "https://huggingface.co/espnet/lid_voxlingua107_mms_ecapa",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2005.07143",
+      "title": "ECAPA-TDNN: Emphasized Channel Attention, Propagation and Aggregation in TDNN Based Speaker Verification",
+      "year": 2020,
+      "authors": [
+        "Brecht Desplanques",
+        "Jenthe Thienpondt",
+        "Kris Demuynck"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2005.07143",
+      "pdf": "https://arxiv.org/pdf/2005.07143",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.997Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/espnet/lid_voxlingua107_mms_ecapa"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

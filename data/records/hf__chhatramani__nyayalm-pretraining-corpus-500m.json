@@ -1,0 +1,129 @@
+{
+  "id": "hf:chhatramani/nyayalm-pretraining-corpus-500m",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "NyayaLM Pretraining Corpus 500M",
+  "hf_id": "chhatramani/nyayalm-pretraining-corpus-500m",
+  "url": "https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-500m",
+  "author": "chhatramani",
+  "description": "NyayaLM Pretraining Corpus — 500M (estimated tokens) A ~500M estimated-token pretraining corpus for NyayaLM, a small Nepal-legal language model: Nepal legal text at the core, surrounded by general Nepali (Devanagari), Romanized Nepali, English legal, and English educational text. Built and published by Chhatramani Yadav (2026). Train: 543,137 rows, 497,020,365 est. tokens seen (497.02M), of which 439,530,221 est. tokens are unique (epoch 1) and the rest are deliberate epoch-2…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "other",
+  "gated": false,
+  "downloads": 64,
+  "likes": 0,
+  "created_at": "2026-12-16T09:25:46.000Z",
+  "last_modified": "2026-12-16T09:33:02.000Z",
+  "upstream_sha": "857cf111e0f5f3e5d14e1b5d8424afdc9c218a9a",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-500m",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-16T14:26:22.782Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "857cf111e0f5f3e5d14e1b5d8424afdc9c218a9a",
+    "upstream_last_modified": "2026-12-16T09:33:02.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-16T14:26:22.782Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 857cf11)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49819322498"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-500m",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Dataset-level license is `other` (mixed). Per-row `license` values govern.\nSummary by source:\n\n- **FineWeb-2 (Nepali) & FineWeb-Edu:** ODC-By-1.0 — attribution required.\n- **Sangraha (verified Nepali):** CC-BY-4.0.\n- **Nepali Wikipedia:** CC-BY-SA-3.0 / GFDL — share-alike applies to that\n  portion; keep attribution and share-alike notices if you redistribute it.\n- **Nepal legal dictionary** (Nepal Law Commission, *Kanuni Shabdakosh*):\n  CC-BY-SA-4.0 as labelled in the source dataset — share-alike applies.\n- **Romanized Nepali corpus 50K:** CC-BY-SA-4.0 (synthetic); the\n  final-medium Romanized slice is synthetic-derived, labelled `other`.\n- **Indian Supreme Court judgments:** CC-BY-4.0 via AWS Open Data / public\n  court judgments (source repo `therajasekhar/india-public-supreme-court-judgments`);\n  OCR text of Supreme Court Reports, English judgments 1950–1997.\n- **Nepal flagship / foreign flagship corpora:** mixed per-row bases, mostly\n  Government of Nepal / public official publications with no explicit open\n  licence stated on the source site; see per-row `license`.\n- Some foreign-flagship rows carry explicit flags in their per-row\n  `license` (e.g. Law Commission of India permission-by-mail; India Code\n  commercial-reproduction restriction) — review those rows before commercial\n  redistribution.\n- ⚠️ **`asal10/nepal-supremecourt-judgments-cleaned` and\n  `gahann/Nepali_law_articles_corpus` carry no explicit license** in their\n  source repos (`other`). They are included he…",
+      "source": "https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-500m/raw/857cf111e0f5f3e5d14e1b5d8424afdc9c218a9a/README.md",
+      "via": "dataset card § Licenses"
+    },
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-500m",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "| Group | Rows | Est. tokens | % of split tokens |\n|---|---:|---:|---:|\n| HuggingFaceFW/fineweb-2 | 218,554 | 173,430,259 (173.43M) | 34.9% |\n| HuggingFaceFW/fineweb-edu | 35,753 | 40,000,714 (40.00M) | 8.0% |\n| ai4bharat/sangraha | 55,478 | 44,767,922 (44.77M) | 9.0% |\n| asal10/nepal-supremecourt-judgments-cleaned | 60,945 | 60,076,203 (60.08M) | 12.1% |\n| chhatramani/Nepal_Legal_Acts_Regulation_Corpus_Structured | 23,558 | 20,584,446 (20.58M) | 4.1% |\n| chhatramani/NyayaLM_final_pretraning_dataset_medium | 10,164 | 8,777,900 (8.78M) | 1.8% |\n| chhatramani/foreign-legal-pretraining-corpus | 6,357 | 6,612,332 (6.61M) | 1.3% |\n| chhatramani/nepal-legal-dictionary-pretraining-corpus | 8,756 | 11,308,644 (11.31M) | 2.3% |\n| chhatramani/nepal-legal-pretraining-corpus | 52,116 | 60,839,500 (60.84M) | 12.2% |\n| chhatramani/romanized-nepali-corpus-50k | 10,482 | 10,897,890 (10.90M) | 2.2% |\n| gahann/Nepali_law_articles_corpus | 2,126 | 2,191,304 (2.19M) | 0.4% |\n| therajasekhar/india-public-supreme-court-judgments | 39,931 | 47,730,756 (47.73M) | 9.6% |\n| wikimedia/wikipedia | 18,917 | 9,802,495 (9.80M) | 2.0% |",
+      "source": "https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-500m/raw/857cf111e0f5f3e5d14e1b5d8424afdc9c218a9a/README.md",
+      "via": "dataset card § By source dataset"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-500m",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- Token counts are estimator-based, not tokenizer-exact; true counts under\n  your tokenizer will differ, especially for Devanagari.\n- Indian Supreme Court text is OCR of Supreme Court Reports (1950–1997\n  English judgments); residual OCR noise remains despite filtering.\n- Web slices (FineWeb-2/Edu, Sangraha) retain some web noise after filtering.\n- A slice of the Nepal flagship corpus derives from legacy-font documents;\n  some garbled text may remain.\n- Romanized Nepali is largely synthetic.\n- No human validation of the assembled corpus; quality numbers are automated.\n- This is pretraining text, **not legal advice** and not an authoritative\n  source of law. Verify legal content against official sources.",
+      "source": "https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-500m/raw/857cf111e0f5f3e5d14e1b5d8424afdc9c218a9a/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{yadav2026nyayalm500m,\n  author = {Chhatramani Yadav},\n  title  = {NyayaLM Pretraining Corpus 500M},\n  year   = {2026},\n  howpublished = {Hugging Face dataset},\n  url    = {https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-500m}\n}",
+      "source": "https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-500m/raw/857cf111e0f5f3e5d14e1b5d8424afdc9c218a9a/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-500m/raw/857cf111e0f5f3e5d14e1b5d8424afdc9c218a9a/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-16T14:26:55.607Z",
+      "upstream_sha": "857cf111e0f5f3e5d14e1b5d8424afdc9c218a9a"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "uses"
+    ]
+  }
+}

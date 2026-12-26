@@ -1,0 +1,140 @@
+{
+  "id": "hf:chhatramani/nepali-vyakaran-sft-dataset",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali Vyakaran Explanation SFT Dataset",
+  "hf_id": "chhatramani/nepali-vyakaran-sft-dataset",
+  "url": "https://huggingface.co/datasets/chhatramani/nepali-vyakaran-sft-dataset",
+  "author": "chhatramani",
+  "description": "Nepali Vyakaran Explanation SFT Dataset Author: Chhatramani Yadav Size: 5,000 examples · 17 grammar categories · train 4,750 / validation 250 Format: Alpaca-style SFT (id, instruction, input, output, task + metadata) Purpose: Teach a small model to chat nicely and explain Nepali grammar (व्याकरण) beautifully — answering learners' grammar questions in well-arranged, ChatGPT-style Markdown explanations in Nepali, with English meanings mixed in where they help. What the…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "question-answering",
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 78,
+  "likes": 0,
+  "created_at": "2026-12-10T19:28:13.000Z",
+  "last_modified": "2026-12-10T19:29:01.000Z",
+  "upstream_sha": "9a2a2f295bf1662363d032405d1c990c38d248ad",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/nepali-vyakaran-sft-dataset",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-11T19:38:03.761Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "9a2a2f295bf1662363d032405d1c990c38d248ad",
+    "upstream_last_modified": "2026-12-10T19:29:01.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-11T19:38:03.761Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 9a2a2f2)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48860087093"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/chhatramani/nepali-vyakaran-sft-dataset",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "**CC BY-SA 4.0**",
+      "source": "https://huggingface.co/datasets/chhatramani/nepali-vyakaran-sft-dataset/raw/9a2a2f295bf1662363d032405d1c990c38d248ad/README.md",
+      "via": "dataset card § Licence"
+    },
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepali-vyakaran-sft-dataset",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "machine-generated"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepali-vyakaran-sft-dataset/raw/9a2a2f295bf1662363d032405d1c990c38d248ad/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "machine-generated"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepali-vyakaran-sft-dataset/raw/9a2a2f295bf1662363d032405d1c990c38d248ad/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering",
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepali-vyakaran-sft-dataset",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **No human/native-speaker/linguist validation.** AI-generated and AI-reviewed only; not a gold-standard grammar reference.\n- Residual defect rate around the last measured ~16.5% (before the final patch round) under strict criteria; reviewer strictness varied between rounds, so rates are indicative.\n- Sibling/template similarity persists (same-concept rows share the explanation scaffold); difficulty labels are generator-assigned and uncalibrated; spoken/regional variation coverage is incomplete. Formal gender/number agreement markings follow the standard written-Nepali teaching norm.",
+      "source": "https://huggingface.co/datasets/chhatramani/nepali-vyakaran-sft-dataset/raw/9a2a2f295bf1662363d032405d1c990c38d248ad/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{yadav2026nepali_vyakaran_sft,\n  author       = {Chhatramani Yadav},\n  title        = {Nepali Vyakaran Explanation SFT Dataset},\n  year         = {2026},\n  howpublished = {Hugging Face Datasets}\n}",
+      "source": "https://huggingface.co/datasets/chhatramani/nepali-vyakaran-sft-dataset/raw/9a2a2f295bf1662363d032405d1c990c38d248ad/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/nepali-vyakaran-sft-dataset/raw/9a2a2f295bf1662363d032405d1c990c38d248ad/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-11T19:38:37.169Z",
+      "upstream_sha": "9a2a2f295bf1662363d032405d1c990c38d248ad"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

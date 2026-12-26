@@ -1,0 +1,175 @@
+{
+  "id": "hf:eldad-akhaumere/common_voice_16_0",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Common Voice Corpus 16",
+  "hf_id": "eldad-akhaumere/common_voice_16_0",
+  "url": "https://huggingface.co/datasets/eldad-akhaumere/common_voice_16_0",
+  "author": "eldad-akhaumere",
+  "description": "Dataset Card for Common Voice Corpus 16 Dataset Summary The Common Voice dataset consists of a unique MP3 and corresponding text file. Many of the 30328 recorded hours in the dataset also include demographic metadata like age, sex, and accent that can help improve the accuracy of speech recognition engines. The dataset currently consists of 19673 validated hours in 120 languages, but more voices and languages are always added. Take a look at the Languages page…",
+  "languages": [
+    "npi",
+    "sat"
+  ],
+  "language_count": 117,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": null,
+  "license": "cc0-1.0",
+  "gated": false,
+  "downloads": 149,
+  "likes": 1,
+  "created_at": "2024-05-16T15:51:59.000Z",
+  "last_modified": "2024-05-28T18:51:27.000Z",
+  "upstream_sha": "f69bf6a32a6475863a8bc8a99d46fbd61ff51a78",
+  "arxiv": [
+    "1912.06670"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/eldad-akhaumere/common_voice_16_0",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "f69bf6a32a6475863a8bc8a99d46fbd61ff51a78",
+    "upstream_last_modified": "2024-05-28T18:51:27.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha f69bf6a)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc0-1.0",
+      "source": "https://huggingface.co/datasets/eldad-akhaumere/common_voice_16_0",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Public Domain, [CC-0](https://creativecommons.org/share-your-work/public-domain/cc0/)",
+      "source": "https://huggingface.co/datasets/eldad-akhaumere/common_voice_16_0/raw/f69bf6a32a6475863a8bc8a99d46fbd61ff51a78/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "eldad-akhaumere"
+      ],
+      "source": "https://huggingface.co/datasets/eldad-akhaumere/common_voice_16_0",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "crowdsourced"
+      ],
+      "source": "https://huggingface.co/datasets/eldad-akhaumere/common_voice_16_0/raw/f69bf6a32a6475863a8bc8a99d46fbd61ff51a78/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "crowdsourced"
+      ],
+      "source": "https://huggingface.co/datasets/eldad-akhaumere/common_voice_16_0/raw/f69bf6a32a6475863a8bc8a99d46fbd61ff51a78/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": {
+      "value": "The dataset consists of people who have donated their voice online.  You agree to not attempt to determine the identity of speakers in the Common Voice dataset.",
+      "source": "https://huggingface.co/datasets/eldad-akhaumere/common_voice_16_0/raw/f69bf6a32a6475863a8bc8a99d46fbd61ff51a78/README.md",
+      "via": "dataset card § Personal and Sensitive Information"
+    },
+    "citation": {
+      "value": "@inproceedings{commonvoice:2020,\n  author = {Ardila, R. and Branson, M. and Davis, K. and Henretty, M. and Kohler, M. and Meyer, J. and Morais, R. and Saunders, L. and Tyers, F. M. and Weber, G.},\n  title = {Common Voice: A Massively-Multilingual Speech Corpus},\n  booktitle = {Proceedings of the 12th Conference on Language Resources and Evaluation (LREC 2020)},\n  pages = {4211--4215},\n  year = 2020\n}",
+      "source": "https://huggingface.co/datasets/eldad-akhaumere/common_voice_16_0/raw/f69bf6a32a6475863a8bc8a99d46fbd61ff51a78/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/eldad-akhaumere/common_voice_16_0/raw/f69bf6a32a6475863a8bc8a99d46fbd61ff51a78/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:26.192Z",
+      "upstream_sha": "f69bf6a32a6475863a8bc8a99d46fbd61ff51a78"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:1912.06670",
+      "title": "Common Voice: A Massively-Multilingual Speech Corpus",
+      "year": 2019,
+      "authors": [
+        "Rosana Ardila",
+        "Megan Branson",
+        "Kelly Davis",
+        "Michael Henretty",
+        "Michael Kohler",
+        "Josh Meyer",
+        "Reuben Morais",
+        "Lindsay Saunders"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1912.06670",
+      "pdf": "https://arxiv.org/pdf/1912.06670",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/eldad-akhaumere/common_voice_16_0",
+          "https://huggingface.co/datasets/eldad-akhaumere/common_voice_16_0/raw/f69bf6a32a6475863a8bc8a99d46fbd61ff51a78/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

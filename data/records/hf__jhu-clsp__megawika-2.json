@@ -1,0 +1,185 @@
+{
+  "id": "hf:jhu-clsp/megawika-2",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "MegaWika 2",
+  "hf_id": "jhu-clsp/megawika-2",
+  "url": "https://huggingface.co/datasets/jhu-clsp/megawika-2",
+  "author": "jhu-clsp",
+  "description": "MegaWika 2 MegaWika 2 is an improved multilingual text dataset containing a structured view of Wikipedia articles, the web sources they cite, source text quality estimates, article text translations, and additional article enrichments. Note: Web citations (sources) in the HuggingFace dataset do not include scraped source text; use rehydrate-citations.py to rehydrate them. The initial data release is based on Wikipedia dumps from May 1, 2024. In total, the data contains about 77…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 50,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": "10M<n<100M",
+  "license": null,
+  "gated": false,
+  "downloads": 14184,
+  "likes": 7,
+  "created_at": "2025-07-30T19:07:38.000Z",
+  "last_modified": "2026-03-03T20:20:33.000Z",
+  "upstream_sha": "4ebd41c37564ffe97e22cc18398f142740fcb0af",
+  "arxiv": [
+    "2508.03828",
+    "2307.07049"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/jhu-clsp/megawika-2",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "4ebd41c37564ffe97e22cc18398f142740fcb0af",
+    "upstream_last_modified": "2026-03-03T20:20:33.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 4ebd41c)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "jhu-clsp"
+      ],
+      "source": "https://huggingface.co/datasets/jhu-clsp/megawika-2",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/jhu-clsp/megawika-2/raw/4ebd41c37564ffe97e22cc18398f142740fcb0af/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:31.717Z",
+      "upstream_sha": "4ebd41c37564ffe97e22cc18398f142740fcb0af"
+    },
+    "landing_page": null,
+    "score": 0,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2307.07049",
+      "title": "MegaWika: Millions of reports and their sources across 50 diverse languages",
+      "year": 2023,
+      "authors": [
+        "Samuel Barham",
+        "Orion Weller",
+        "Michelle Yuan",
+        "Kenton Murray",
+        "Mahsa Yarmohammadi",
+        "Zhengping Jiang",
+        "Siddharth Vashishtha",
+        "Alexander Martin"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2307.07049",
+      "pdf": "https://arxiv.org/pdf/2307.07049",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/jhu-clsp/megawika-2",
+          "https://huggingface.co/datasets/jhu-clsp/megawika-2/raw/4ebd41c37564ffe97e22cc18398f142740fcb0af/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2508.03828",
+      "title": "MegaWika 2: A More Comprehensive Multilingual Collection of Articles and their Sources",
+      "year": 2025,
+      "authors": [
+        "Samuel Barham",
+        "Chandler May",
+        "Benjamin Van Durme"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2508.03828",
+      "pdf": "https://arxiv.org/pdf/2508.03828",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/jhu-clsp/megawika-2",
+          "https://huggingface.co/datasets/jhu-clsp/megawika-2/raw/4ebd41c37564ffe97e22cc18398f142740fcb0af/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

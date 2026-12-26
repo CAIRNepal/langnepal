@@ -1,0 +1,189 @@
+{
+  "id": "hf:baoanhtran/guanaco-llama2-200",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "CulturaX",
+  "hf_id": "baoanhtran/guanaco-llama2-200",
+  "url": "https://huggingface.co/datasets/baoanhtran/guanaco-llama2-200",
+  "author": "baoanhtran",
+  "description": "CulturaX: A Cleaned, Enormous, and Multilingual Dataset for Large Language Models in 167 Languages \\",
+  "languages": [
+    "mai",
+    "npi",
+    "new"
+  ],
+  "language_count": 167,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "fill-mask"
+  ],
+  "task_ids": [
+    "language-modeling",
+    "masked-language-modeling"
+  ],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": null,
+  "gated": false,
+  "downloads": 100,
+  "likes": 4,
+  "created_at": "2023-08-26T16:33:33.000Z",
+  "last_modified": "2023-09-24T12:48:00.000Z",
+  "upstream_sha": "e2e17a1dbdf93aa8ea7274fd9910b0321a155a3c",
+  "arxiv": [
+    "2309.09400"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/baoanhtran/guanaco-llama2-200",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:new"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "e2e17a1dbdf93aa8ea7274fd9910b0321a155a3c",
+    "upstream_last_modified": "2023-09-24T12:48:00.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha e2e17a1)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": {
+      "value": "The licence terms for CulturaX strictly follows those of `mC4` and `OSCAR`. Please refer to both below licenses when using this dataset.\n\n- [mC4 license](https://huggingface.co/datasets/allenai/c4#license)\n- [OSCAR license](https://huggingface.co/datasets/oscar-corpus/OSCAR-2301#licensing-information)",
+      "source": "https://huggingface.co/datasets/baoanhtran/guanaco-llama2-200/raw/e2e17a1dbdf93aa8ea7274fd9910b0321a155a3c/README.md",
+      "via": "dataset card § License Information"
+    },
+    "curators": {
+      "value": [
+        "baoanhtran"
+      ],
+      "source": "https://huggingface.co/datasets/baoanhtran/guanaco-llama2-200",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "no-annotation"
+      ],
+      "source": "https://huggingface.co/datasets/baoanhtran/guanaco-llama2-200/raw/e2e17a1dbdf93aa8ea7274fd9910b0321a155a3c/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/baoanhtran/guanaco-llama2-200/raw/e2e17a1dbdf93aa8ea7274fd9910b0321a155a3c/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/baoanhtran/guanaco-llama2-200/raw/e2e17a1dbdf93aa8ea7274fd9910b0321a155a3c/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "fill-mask"
+      ],
+      "source": "https://huggingface.co/datasets/baoanhtran/guanaco-llama2-200",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{nguyen2023culturax,\n      title={CulturaX: A Cleaned, Enormous, and Multilingual Dataset for Large Language Models in 167 Languages}, \n      author={Thuat Nguyen and Chien Van Nguyen and Viet Dac Lai and Hieu Man and Nghia Trung Ngo and Franck Dernoncourt and Ryan A. Rossi and Thien Huu Nguyen},\n      year={2023},\n      eprint={2309.09400},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL}\n}",
+      "source": "https://huggingface.co/datasets/baoanhtran/guanaco-llama2-200/raw/e2e17a1dbdf93aa8ea7274fd9910b0321a155a3c/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/baoanhtran/guanaco-llama2-200/raw/e2e17a1dbdf93aa8ea7274fd9910b0321a155a3c/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:05.393Z",
+      "upstream_sha": "e2e17a1dbdf93aa8ea7274fd9910b0321a155a3c"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2309.09400",
+      "title": "CulturaX: A Cleaned, Enormous, and Multilingual Dataset for Large Language Models in 167 Languages",
+      "year": 2023,
+      "authors": [
+        "Thuat Nguyen",
+        "Chien Van Nguyen",
+        "Viet Dac Lai",
+        "Hieu Man",
+        "Nghia Trung Ngo",
+        "Franck Dernoncourt",
+        "Ryan A. Rossi",
+        "Thien Huu Nguyen"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2309.09400",
+      "pdf": "https://arxiv.org/pdf/2309.09400",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/baoanhtran/guanaco-llama2-200",
+          "https://huggingface.co/datasets/baoanhtran/guanaco-llama2-200/raw/e2e17a1dbdf93aa8ea7274fd9910b0321a155a3c/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

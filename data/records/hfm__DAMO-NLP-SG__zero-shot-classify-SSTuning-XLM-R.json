@@ -1,0 +1,149 @@
+{
+  "id": "hfm:DAMO-NLP-SG/zero-shot-classify-SSTuning-XLM-R",
+  "type": "model",
+  "source": "huggingface",
+  "title": "zero-shot-classify-SSTuning-XLM-R",
+  "hf_id": "DAMO-NLP-SG/zero-shot-classify-SSTuning-XLM-R",
+  "url": "https://huggingface.co/DAMO-NLP-SG/zero-shot-classify-SSTuning-XLM-R",
+  "author": "DAMO-NLP-SG",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 94,
+  "scope": "multilingual",
+  "tasks": [
+    "zero-shot-classification"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [],
+  "datasets_used": [],
+  "license": "mit",
+  "gated": false,
+  "downloads": 70,
+  "likes": 10,
+  "created_at": "2023-08-14T03:29:20.000Z",
+  "last_modified": "2023-11-19T15:34:38.000Z",
+  "upstream_sha": "8e8aa4d4e1b2884c7c59721ef97ad2e150ae4255",
+  "arxiv": [
+    "2305.11442"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/DAMO-NLP-SG/zero-shot-classify-SSTuning-XLM-R",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "8e8aa4d4e1b2884c7c59721ef97ad2e150ae4255",
+    "upstream_last_modified": "2023-11-19T15:34:38.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 8e8aa4d)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/DAMO-NLP-SG/zero-shot-classify-SSTuning-XLM-R",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "DAMO-NLP-SG"
+      ],
+      "source": "https://huggingface.co/DAMO-NLP-SG/zero-shot-classify-SSTuning-XLM-R",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "zero-shot-classification"
+      ],
+      "source": "https://huggingface.co/DAMO-NLP-SG/zero-shot-classify-SSTuning-XLM-R",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2305.11442",
+      "title": "Zero-Shot Text Classification via Self-Supervised Tuning",
+      "year": 2023,
+      "authors": [
+        "Chaoqun Liu",
+        "Wenxuan Zhang",
+        "Guizhen Chen",
+        "Xiaobao Wu",
+        "Anh Tuan Luu",
+        "Chip Hong Chang",
+        "Lidong Bing"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2305.11442",
+      "pdf": "https://arxiv.org/pdf/2305.11442",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.992Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/DAMO-NLP-SG/zero-shot-classify-SSTuning-XLM-R"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

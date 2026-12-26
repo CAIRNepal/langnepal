@@ -1,0 +1,155 @@
+{
+  "id": "hf:Firoj112/highquality_nepali_female_asr",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "highquality_nepali_female_asr",
+  "hf_id": "Firoj112/highquality_nepali_female_asr",
+  "url": "https://huggingface.co/datasets/Firoj112/highquality_nepali_female_asr",
+  "author": "Firoj112",
+  "description": "🗣️ Nepali Female Speech Dataset (SLR43 Subset) 📖 Dataset Summary This dataset is a restructured and Hugging Face–ready version of the OpenSLR SLR43: Multi-speaker TTS Data for Nepali (ne-NP). It consists of high-quality speech recordings from Nepali female speakers, originally curated by Google LLC. The dataset has been reformatted for Automatic Speech Recognition (ASR) and Speech-to-Text (STT) fine-tuning, maintaining full Nepali (Devanagari) transcriptions and…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 0,
+  "scope": "focused",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": {
+    "total": {
+      "rows": 2064,
+      "bytes": 970063630.168
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1K<n<10K",
+  "license": null,
+  "gated": false,
+  "downloads": 35,
+  "likes": 2,
+  "created_at": "2025-11-08T11:52:11.000Z",
+  "last_modified": "2025-11-08T12:01:20.000Z",
+  "upstream_sha": "13257de37b119a40d61d0b0ac6435a1f4b9f422f",
+  "arxiv": [],
+  "doi": null,
+  "inferred_languages": [
+    "npi"
+  ],
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Firoj112/highquality_nepali_female_asr",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "13257de37b119a40d61d0b0ac6435a1f4b9f422f",
+    "upstream_last_modified": "2025-11-08T12:01:20.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 13257de)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": "* Converted to **Hugging Face–compatible ASR dataset format**\n* Audio normalized to **16kHz**\n* Text preserved in **Devanagari script (Nepali)**\n* Pre-split into **train/test** for rapid experimentation\n\n---\n\n> 📦 Reformatted and prepared for educational use by **Firoj112**.",
+      "source": "https://huggingface.co/datasets/Firoj112/highquality_nepali_female_asr/raw/13257de37b119a40d61d0b0ac6435a1f4b9f422f/README.md",
+      "via": "dataset card § 👩‍💻 Maintainer Notes"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{kjartansson-etal-tts-sltu2018,\n  title = {{A Step-by-Step Process for Building TTS Voices Using Open Source Data and Framework for Bangla, Javanese, Khmer, Nepali, Sinhala, and Sundanese}},\n  author = {Keshan Sodimana and Knot Pipatsrisawat and Linne Ha and Martin Jansche and Oddur Kjartansson and Pasindu De Silva and Supheakmungkol Sarin},\n  booktitle = {Proc. The 6th Intl. Workshop on Spoken Language Technologies for Under-Resourced Languages (SLTU)},\n  year  = {2018},\n  address = {Gurugram, India},\n  month = aug,\n  pages = {66--70},\n  URL   = {http://dx.doi.org/10.21437/SLTU.2018-14}\n}",
+      "source": "https://huggingface.co/datasets/Firoj112/highquality_nepali_female_asr/raw/13257de37b119a40d61d0b0ac6435a1f4b9f422f/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Firoj112/highquality_nepali_female_asr/raw/13257de37b119a40d61d0b0ac6435a1f4b9f422f/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:27.133Z",
+      "upstream_sha": "13257de37b119a40d61d0b0ac6435a1f4b9f422f"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "license",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.21437/sltu.2018-14",
+      "title": "A Step-by-Step Process for Building TTS Voices Using Open Source Data and Frameworks for Bangla, Javanese, Khmer, Nepali, Sinhala, and Sundanese",
+      "year": 2018,
+      "authors": [
+        "Keshan Sodimana",
+        "Pasindu De Silva",
+        "Supheakmungkol Sarin",
+        "Oddur Kjartansson",
+        "Martin Jansche",
+        "Knot Pipatsrisawat",
+        "Linne Ha"
+      ],
+      "venue": "6th Workshop on Spoken Language Technologies for Under-Resourced Languages (SLTU 2018)",
+      "url": "http://dx.doi.org/10.21437/sltu.2018-14",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/Firoj112/highquality_nepali_female_asr/raw/13257de37b119a40d61d0b0ac6435a1f4b9f422f/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "hf:altslate/indic-call-asr-bench",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Indic call ASR benchmark",
+  "hf_id": "altslate/indic-call-asr-bench",
+  "url": "https://huggingface.co/datasets/altslate/indic-call-asr-bench",
+  "author": "altslate",
+  "description": "Indic call ASR benchmark How well does a speech recogniser transcribe real Indian phone calls? Most Indic ASR results are on read or wideband speech. This is a small, fixed test of 8 kHz telephone conversations in 13 languages, with a scoring script and measured baselines, so you can check a model for a call-centre or voice-agent use in a few minutes. 1,950 clips: 150 per language (hi bn mr ta te kn gu ml pa or as ur ne), 2-15 s, 3.1 hours in total. Source: IndicVoices VALID…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 13,
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text",
+    "audio"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 167,
+  "likes": 0,
+  "created_at": "2026-12-08T06:21:01.000Z",
+  "last_modified": "2026-12-08T06:21:28.000Z",
+  "upstream_sha": "0b5e41b6af06ed7627573f3720e876510fc8daa3",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/altslate/indic-call-asr-bench",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-08T14:29:43.157Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "0b5e41b6af06ed7627573f3720e876510fc8daa3",
+    "upstream_last_modified": "2026-12-08T06:21:28.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-08T14:29:43.157Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 0b5e41b)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48081896085"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/altslate/indic-call-asr-bench",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "CC BY 4.0. Audio and transcripts from [IndicVoices](https://huggingface.co/datasets/ai4bharat/IndicVoices) (© AI4Bharat,\nCC BY 4.0), selected and re-encoded (FLAC) by AltSlate Labs; selection code in `build/pack_asr_bench.py`.",
+      "source": "https://huggingface.co/datasets/altslate/indic-call-asr-bench/raw/0b5e41b6af06ed7627573f3720e876510fc8daa3/README.md",
+      "via": "dataset card § Licence and attribution"
+    },
+    "curators": {
+      "value": [
+        "altslate"
+      ],
+      "source": "https://huggingface.co/datasets/altslate/indic-call-asr-bench",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/datasets/altslate/indic-call-asr-bench",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- 150 clips per language: differences under about 2 WER points are within noise.\n- References are IndicVoices transcripts (single annotation pass); some spellings vary.\n- Clips are single utterances cut from calls, not full conversations.",
+      "source": "https://huggingface.co/datasets/altslate/indic-call-asr-bench/raw/0b5e41b6af06ed7627573f3720e876510fc8daa3/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/altslate/indic-call-asr-bench/raw/0b5e41b6af06ed7627573f3720e876510fc8daa3/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-08T14:30:11.877Z",
+      "upstream_sha": "0b5e41b6af06ed7627573f3720e876510fc8daa3"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

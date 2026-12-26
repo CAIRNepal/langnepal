@@ -1,0 +1,132 @@
+{
+  "id": "hf:Polygl0t/MMLU-poly",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "MMLU Polyglot",
+  "hf_id": "Polygl0t/MMLU-poly",
+  "url": "https://huggingface.co/datasets/Polygl0t/MMLU-poly",
+  "author": "Polygl0t",
+  "description": "MMLU Polyglot This dataset is a multilingual version of the original MMLU (Measuring Massive Multitask Language Understanding) dataset, which consists of multiple-choice questions designed to test the reasoning abilities of AI systems. The polyglot version includes translations of the original English questions into various languages, allowing for evaluation of language models across different linguistic contexts. All languages supported * ar (Arabic) * bn (Bengali) * ca…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 31,
+  "scope": "multilingual",
+  "tasks": [
+    "question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 443181,
+      "bytes": 1279211481
+    },
+    "per_language": {
+      "npi": {
+        "rows": 14061,
+        "bytes": 55652406,
+        "configs": [
+          "ne"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100K<n<1M",
+  "license": "mit",
+  "gated": false,
+  "downloads": 588,
+  "likes": 1,
+  "created_at": "2025-11-05T14:11:21.000Z",
+  "last_modified": "2025-11-05T14:12:26.000Z",
+  "upstream_sha": "63069b7b0fdc3c3ea417ccffea2745d037f92da3",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Polygl0t/MMLU-poly",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "63069b7b0fdc3c3ea417ccffea2745d037f92da3",
+    "upstream_last_modified": "2025-11-05T14:12:26.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 63069b7)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/Polygl0t/MMLU-poly",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Polygl0t"
+      ],
+      "source": "https://huggingface.co/datasets/Polygl0t/MMLU-poly",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/Polygl0t/MMLU-poly",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{hendryckstest2021,\r\n  title={Measuring Massive Multitask Language Understanding},\r\n  author={Dan Hendrycks and Collin Burns and Steven Basart and Andy Zou and Mantas Mazeika and Dawn Song and Jacob Steinhardt},\r\n  journal={Proceedings of the International Conference on Learning Representations (ICLR)},\r\n  year={2021}\r\n}\r\n\r\n@article{hendrycks2021ethics,\r\n  title={Aligning AI With Shared Human Values},\r\n  author={Dan Hendrycks and Collin Burns and Steven Basart and Andrew Critch and Jerry Li and Dawn Song and Jacob Steinhardt},\r\n  journal={Proceedings of the International Conference on Learning Representations (ICLR)},\r\n  year={2021}\r\n}",
+      "source": "https://huggingface.co/datasets/Polygl0t/MMLU-poly/raw/63069b7b0fdc3c3ea417ccffea2745d037f92da3/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Polygl0t/MMLU-poly/raw/63069b7b0fdc3c3ea417ccffea2745d037f92da3/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:40.017Z",
+      "upstream_sha": "63069b7b0fdc3c3ea417ccffea2745d037f92da3"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

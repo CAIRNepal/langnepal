@@ -1,0 +1,123 @@
+{
+  "id": "hf:Somtharu181coder/cyber_security",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Digital Literacy and Cybersecurity Nepali SFT Dataset",
+  "hf_id": "Somtharu181coder/cyber_security",
+  "url": "https://huggingface.co/datasets/Somtharu181coder/cyber_security",
+  "author": "Somtharu181coder",
+  "description": "Digital Literacy & Cybersecurity Nepali SFT Dataset Dataset Overview This dataset is a Nepali-language Supervised Fine-Tuning (SFT) dataset focused on digital literacy and cybersecurity. The dataset contains 1,000 valid JSONL records designed for instruction-following tasks. Each record contains a human instruction and a corresponding GPT-generated response. Dataset Statistics Property Value Total records 1,000 Valid JSONL rows 1,000…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 27,
+  "likes": 0,
+  "created_at": "2026-08-11T02:57:27.000Z",
+  "last_modified": "2026-08-11T02:59:25.000Z",
+  "upstream_sha": "900cbe64c09ea90467cea2a253b52b25c0b6f037",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Somtharu181coder/cyber_security",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "900cbe64c09ea90467cea2a253b52b25c0b6f037",
+    "upstream_last_modified": "2026-08-11T02:59:25.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 900cbe6)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/Somtharu181coder/cyber_security",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "The dataset specifies the following license:\n\n**Apache-2.0**\n\nPlease review the repository's licensing and provenance information before redistribution or downstream use.\n\n---",
+      "source": "https://huggingface.co/datasets/Somtharu181coder/cyber_security/raw/900cbe64c09ea90467cea2a253b52b25c0b6f037/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "Somtharu181coder"
+      ],
+      "source": "https://huggingface.co/datasets/Somtharu181coder/cyber_security",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/Somtharu181coder/cyber_security",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "The quality assessment is based primarily on structural and textual heuristics.\n\nThe automated analysis does **not establish**:\n\n* factual correctness of responses\n* semantic relevance between every instruction and response\n* absence of hallucinations\n* educational quality of every response\n* cybersecurity factual accuracy\n* complete absence of sensitive information\n\nTherefore, automated quality analysis should be complemented by **manual or model-assisted semantic evaluation** before final training use.\n\n---",
+      "source": "https://huggingface.co/datasets/Somtharu181coder/cyber_security/raw/900cbe64c09ea90467cea2a253b52b25c0b6f037/README.md",
+      "via": "dataset card § Limitations of Automated Analysis"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Somtharu181coder/cyber_security/raw/900cbe64c09ea90467cea2a253b52b25c0b6f037/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:35.504Z",
+      "upstream_sha": "900cbe64c09ea90467cea2a253b52b25c0b6f037"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

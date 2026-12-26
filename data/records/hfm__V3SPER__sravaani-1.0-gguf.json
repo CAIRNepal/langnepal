@@ -1,0 +1,151 @@
+{
+  "id": "hfm:V3SPER/sravaani-1.0-gguf",
+  "type": "model",
+  "source": "huggingface",
+  "title": "sravaani-1.0-gguf",
+  "hf_id": "V3SPER/sravaani-1.0-gguf",
+  "url": "https://huggingface.co/V3SPER/sravaani-1.0-gguf",
+  "author": "V3SPER",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 14,
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "modalities": [],
+  "media": "audio",
+  "library": "transcribe.cpp",
+  "base_model": [
+    "ARTPARK-IISc/SraVaani-1.0"
+  ],
+  "datasets_used": [],
+  "license": "mit",
+  "gated": false,
+  "downloads": 372,
+  "likes": 0,
+  "created_at": "2026-12-09T07:08:59.000Z",
+  "last_modified": "2026-12-09T07:10:30.000Z",
+  "upstream_sha": "28989d6c7e9dea41d41b234a5afada7aa6db82c9",
+  "arxiv": [
+    "2608.08235"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/V3SPER/sravaani-1.0-gguf",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-12-09T16:48:11.208Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "28989d6c7e9dea41d41b234a5afada7aa6db82c9",
+    "upstream_last_modified": "2026-12-09T07:10:30.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-12-09T16:48:11.208Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 28989d6)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48353458412"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/V3SPER/sravaani-1.0-gguf",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "V3SPER"
+      ],
+      "source": "https://huggingface.co/V3SPER/sravaani-1.0-gguf",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/V3SPER/sravaani-1.0-gguf",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2608.08235",
+      "title": "SraVaani 1.0: Scaling Inclusive Speech Recognition for Indic Languages",
+      "year": 2026,
+      "authors": [
+        "Sujith Pulikodan",
+        "Agneedh Basu",
+        "Pavan Kumar J",
+        "Pranav D Bhat",
+        "Suryansh Shukla",
+        "Nihar Desai",
+        "Prasanta Kumar Ghosh"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2608.08235",
+      "pdf": "https://arxiv.org/pdf/2608.08235",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.995Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/V3SPER/sravaani-1.0-gguf"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

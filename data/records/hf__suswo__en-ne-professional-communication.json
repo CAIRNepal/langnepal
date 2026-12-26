@@ -1,0 +1,120 @@
+{
+  "id": "hf:suswo/en-ne-professional-communication",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "English to Nepali Professional Communication Dataset",
+  "hf_id": "suswo/en-ne-professional-communication",
+  "url": "https://huggingface.co/datasets/suswo/en-ne-professional-communication",
+  "author": "suswo",
+  "description": "English to Nepali Professional Communication Dataset Part of Project Bhasa by Suswo, an open initiative to improve AI support for the Nepali language. What's inside 100 English workplace sentences (status updates, requests, meetings, approvals, testing, deployment, client communication) paired with natural, polite Nepali translations, in instruction / input / output format. Fields id: row number instruction: the task prompt input: English sentence…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "translation",
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 24,
+  "likes": 0,
+  "created_at": "2026-11-09T10:40:23.000Z",
+  "last_modified": "2026-11-09T10:44:59.000Z",
+  "upstream_sha": "ac4a60a5969d010e3ce871af7734315f28eb9d57",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/suswo/en-ne-professional-communication",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "ac4a60a5969d010e3ce871af7734315f28eb9d57",
+    "upstream_last_modified": "2026-11-09T10:44:59.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha ac4a60a)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/suswo/en-ne-professional-communication",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "suswo"
+      ],
+      "source": "https://huggingface.co/datasets/suswo/en-ne-professional-communication",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation",
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/suswo/en-ne-professional-communication",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- Small V1 (100 rows); best for evaluation or few-shot prompting, not full model training.\n- Focused on professional/workplace register; not representative of casual or regional Nepali.\n- Some English loanwords (अपडेट, टास्क, डिप्लोय) are kept intentionally, reflecting how Nepali professionals actually speak.\n-",
+      "source": "https://huggingface.co/datasets/suswo/en-ne-professional-communication/raw/ac4a60a5969d010e3ce871af7734315f28eb9d57/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/suswo/en-ne-professional-communication/raw/ac4a60a5969d010e3ce871af7734315f28eb9d57/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:01.843Z",
+      "upstream_sha": "ac4a60a5969d010e3ce871af7734315f28eb9d57"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

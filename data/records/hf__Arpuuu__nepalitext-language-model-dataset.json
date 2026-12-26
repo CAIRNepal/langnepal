@@ -1,0 +1,183 @@
+{
+  "id": "hf:Arpuuu/nepalitext-language-model-dataset",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepalitext-language-model-dataset",
+  "hf_id": "Arpuuu/nepalitext-language-model-dataset",
+  "url": "https://huggingface.co/datasets/Arpuuu/nepalitext-language-model-dataset",
+  "author": "Arpuuu",
+  "description": "Dataset Card for \"nepalitext-language-model-dataset\" Dataset Summary \"NepaliText\" language modeling dataset is a collection of over 13 million Nepali text sequences (phrases/sentences/paragraphs) extracted by combining the datasets: OSCAR , cc100 and a set of scraped Nepali articles on Wikipedia. Supported Tasks and Leaderboards This dataset is intended to pre-train language models and word representations on Nepali Language. Languages…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [
+    "language-modeling"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10M<n<100M",
+  "license": "cc0-1.0",
+  "gated": false,
+  "downloads": 80,
+  "likes": 0,
+  "created_at": "2026-03-30T10:04:04.000Z",
+  "last_modified": "2026-03-30T10:04:05.000Z",
+  "upstream_sha": "deb8064df68504253286a209fed0200d9c709b5f",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Arpuuu/nepalitext-language-model-dataset",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "deb8064df68504253286a209fed0200d9c709b5f",
+    "upstream_last_modified": "2026-03-30T10:04:05.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha deb8064)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc0-1.0",
+      "source": "https://huggingface.co/datasets/Arpuuu/nepalitext-language-model-dataset",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Arpuuu"
+      ],
+      "source": "https://huggingface.co/datasets/Arpuuu/nepalitext-language-model-dataset",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": {
+      "value": "The dataset does not contain any additional annotations.",
+      "source": "https://huggingface.co/datasets/Arpuuu/nepalitext-language-model-dataset/raw/deb8064df68504253286a209fed0200d9c709b5f/README.md",
+      "via": "dataset card § Annotations"
+    },
+    "annotations_creators": {
+      "value": [
+        "no-annotation"
+      ],
+      "source": "https://huggingface.co/datasets/Arpuuu/nepalitext-language-model-dataset/raw/deb8064df68504253286a209fed0200d9c709b5f/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "found",
+        "other"
+      ],
+      "source": "https://huggingface.co/datasets/Arpuuu/nepalitext-language-model-dataset/raw/deb8064df68504253286a209fed0200d9c709b5f/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "extended|oscar",
+        "extended|cc100"
+      ],
+      "source": "https://huggingface.co/datasets/Arpuuu/nepalitext-language-model-dataset/raw/deb8064df68504253286a209fed0200d9c709b5f/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": {
+      "value": "This dataset is intended to pre-train language models and word representations on Nepali Language.",
+      "source": "https://huggingface.co/datasets/Arpuuu/nepalitext-language-model-dataset/raw/deb8064df68504253286a209fed0200d9c709b5f/README.md",
+      "via": "dataset card § Supported Tasks and Leaderboards"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/Arpuuu/nepalitext-language-model-dataset",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": {
+      "value": "Being extracted and scraped from variety of internet sources, Personal and sensitive information might be present. This must be considered before training deep learning models, specially in the case of text-generation models.",
+      "source": "https://huggingface.co/datasets/Arpuuu/nepalitext-language-model-dataset/raw/deb8064df68504253286a209fed0200d9c709b5f/README.md",
+      "via": "dataset card § Personal and Sensitive Information"
+    },
+    "citation": {
+      "value": "@inproceedings{maskey-etal-2022-nepali,\n    title = \"{N}epali Encoder Transformers: An Analysis of Auto Encoding Transformer Language Models for {N}epali Text Classification\",\n    author = \"Maskey, Utsav  and\n      Bhatta, Manish  and\n      Bhatt, Shiva  and\n      Dhungel, Sanket  and\n      Bal, Bal Krishna\",\n    editor = \"Melero, Maite  and\n      Sakti, Sakriani  and\n      Soria, Claudia\",\n    booktitle = \"Proceedings of the 1st Annual Meeting of the ELRA/ISCA Special Interest Group on Under-Resourced Languages\",\n    month = jun,\n    year = \"2022\",\n    address = \"Marseille, France\",\n    publisher = \"European Language Resources Association\",\n    url = \"https://aclanthology.org/2022.sigul-1.14/\",\n    pages = \"106--111\",\n    abstract = \"Language model pre-training has significantly impacted NLP and resulted in performance gains on many NLP-related tasks, but comparative study of different approaches on many low-resource languages seems to be missing. This paper attempts to investigate appropriate methods for pretraining a Transformer-based model for the Nepali language. We focus on the language-specific aspects that need to be considered for modeling. Although some language models have been trained for Nepali, the study is far from sufficient. We train three distinct Transformer-based masked language models for Nepali text sequences: distilbert-base (Sanh et al., 2019) for its efficiency and minuteness, deberta-base (P. He et al., 2020) for its capability of modeling the dependency of nearby token pairs and XLM-ROBERTa (Conneau et al., 2020) for its capabilities to handle multilingual downstream tasks. We evaluate and compare these models with other Transformer-based models on a downstream classification task with an aim to suggest an effective strategy for training low-resource language models and their fine-tuning.\"\n}",
+      "source": "https://huggingface.co/datasets/Arpuuu/nepalitext-language-model-dataset/raw/deb8064df68504253286a209fed0200d9c709b5f/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Arpuuu/nepalitext-language-model-dataset/raw/deb8064df68504253286a209fed0200d9c709b5f/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:21.088Z",
+      "upstream_sha": "deb8064df68504253286a209fed0200d9c709b5f"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  },
+  "papers": [
+    {
+      "id": "acl:2022.sigul-1.14",
+      "title": "acl:2022.sigul-1.14",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/2022.sigul-1.14",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/Arpuuu/nepalitext-language-model-dataset/raw/deb8064df68504253286a209fed0200d9c709b5f/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

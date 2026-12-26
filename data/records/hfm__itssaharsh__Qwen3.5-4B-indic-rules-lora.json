@@ -1,0 +1,151 @@
+{
+  "id": "hfm:itssaharsh/Qwen3.5-4B-indic-rules-lora",
+  "type": "model",
+  "source": "huggingface",
+  "title": "Qwen3.5-4B-indic-rules-lora",
+  "hf_id": "itssaharsh/Qwen3.5-4B-indic-rules-lora",
+  "url": "https://huggingface.co/itssaharsh/Qwen3.5-4B-indic-rules-lora",
+  "author": "itssaharsh",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 15,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "peft",
+  "base_model": [
+    "Qwen/Qwen3.5-4B"
+  ],
+  "datasets_used": [
+    "itssaharsh/indic-rules-verified"
+  ],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 18,
+  "likes": 0,
+  "created_at": "2026-12-10T03:00:25.000Z",
+  "last_modified": "2026-12-14T10:53:45.000Z",
+  "upstream_sha": "49a77419db2b9fc40024348c5c28fabfbbde2fc2",
+  "arxiv": [
+    "2602.22125"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/itssaharsh/Qwen3.5-4B-indic-rules-lora",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-12-14T19:19:59.718Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "49a77419db2b9fc40024348c5c28fabfbbde2fc2",
+    "upstream_last_modified": "2026-12-14T10:53:45.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-12-14T19:19:59.718Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 49a7741)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49371011821"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/itssaharsh/Qwen3.5-4B-indic-rules-lora",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "itssaharsh"
+      ],
+      "source": "https://huggingface.co/itssaharsh/Qwen3.5-4B-indic-rules-lora",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/itssaharsh/Qwen3.5-4B-indic-rules-lora",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2602.22125",
+      "title": "IndicIFEval: A Benchmark for Verifiable Instruction-Following Evaluation in 14 Indic Languages",
+      "year": 2026,
+      "authors": [
+        "Thanmay Jayakumar",
+        "Mohammed Safi Ur Rahman Khan",
+        "Raj Dabre",
+        "Ratish Puduppully",
+        "Anoop Kunchukuttan"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2602.22125",
+      "pdf": "https://arxiv.org/pdf/2602.22125",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.999Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/itssaharsh/Qwen3.5-4B-indic-rules-lora"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

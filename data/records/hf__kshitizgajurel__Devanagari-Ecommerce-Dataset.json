@@ -1,0 +1,123 @@
+{
+  "id": "hf:kshitizgajurel/Devanagari-Ecommerce-Dataset",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Devanagari-Nepali-Ecommerce",
+  "hf_id": "kshitizgajurel/Devanagari-Ecommerce-Dataset",
+  "url": "https://huggingface.co/datasets/kshitizgajurel/Devanagari-Ecommerce-Dataset",
+  "author": "kshitizgajurel",
+  "description": "Dataset Card for Dataset Name यो देवनागरी नेपाली भाषाको डेटासेट विशेषगरी च्याटबोट प्रणालीहरू बनाउनको लागि डिजाइन गरिएको हो। यसमा विभिन्न श्रेणीहरूको डेटासेटहरू समावेश गरिएको छ, जसलाई JSON मा ढाँचा बनाईएको छ, जसले नेपाली वार्तालाप एआई अनुप्रयोगहरूको लागि भाषा मोडेलहरूलाई तालिम र फाइन-ट्यून गर्नको लागि व्यापक स्रोत प्रदान गर्दछ। This dataset card aims to be a base template for new datasets. It has been generated using this raw template. Dataset Prepared by: Aakash…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation",
+    "question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 36,
+  "likes": 1,
+  "created_at": "2024-07-02T10:16:54.000Z",
+  "last_modified": "2024-07-08T08:22:38.000Z",
+  "upstream_sha": "69f1370a0a73984766860a6b7ce14efd60e834ef",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/kshitizgajurel/Devanagari-Ecommerce-Dataset",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "69f1370a0a73984766860a6b7ce14efd60e834ef",
+    "upstream_last_modified": "2024-07-08T08:22:38.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 69f1370)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/kshitizgajurel/Devanagari-Ecommerce-Dataset",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "kshitizgajurel"
+      ],
+      "source": "https://huggingface.co/datasets/kshitizgajurel/Devanagari-Ecommerce-Dataset",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "यो डेटासेट विभिन्न उपयोगहरूको लागि उपयुक्त छ:\n\n- **च्याटबोट प्रशिक्षण:** नेपाली भाषामा कुशल च्याटबोट बनाउन यो डेटासेट प्रयोग गर्न सकिन्छ, जसले ग्राहकहरूको प्रश्नहरूको सही उत्तर दिन सक्छ।\n- **भाषा मोडेल फाइन-ट्यूनिङ:** पूर्वनिर्मित भाषा मोडेलहरूलाई नेपाली भाषामा फाइन-ट्यून गर्नका लागि यो डेटासेट उपयोगी छ।\n- **ग्राहक सेवा सुधार:** नेपाली भाषामा ग्राहक सेवा प्रदान गर्ने संस्थाहरूले यो डेटासेट प्रयोग गरेर आफ्ना सेवा सुधार गर्न सक्छन्।\n- **शैक्षिक अनुसन्धान:** भाषा प्रविधि र एआई अनुसन्धानकर्ताहरूले यो डेटासेटको प्रयोग गरेर नेपाली भाषामा विभिन्न अध्ययन र अनुसन्धान गर्न सक्छन्।\n- **स्वत: उत्तर प्रणाली विकास:** विभिन्न एप्लिकेशनहरूमा स्वत: उत्तर प्रणाली विकास गर्न यो डेटासेट उपयोगी छ, जसले नेपाली भाषामा प्रयोगकर्ताहरूसँग कुराकानी गर्न सक्षम बनाउँछ।",
+      "source": "https://huggingface.co/datasets/kshitizgajurel/Devanagari-Ecommerce-Dataset/raw/69f1370a0a73984766860a6b7ce14efd60e834ef/README.md",
+      "via": "dataset card § Uses"
+    },
+    "out_of_scope": {
+      "value": "यो डेटासेटका निम्न प्रयोगहरू उचित छैनन्:\n\n- **वैयक्तिक डाटा विश्लेषण:** व्यक्तिगत जानकारी र गोपनीय डाटा विश्लेषणका लागि यो डेटासेट प्रयोग गर्नु उपयुक्त छैन।\n- **नकारात्मक प्रचार:** गलत जानकारी फैलाउन वा नकारात्मक प्रचार गर्न यो डेटासेट प्रयोग गर्नु हुँदैन।\n- **अनुचित सामग्री निर्माण:** यो डेटासेटको प्रयोग गरेर अनुचित, अपमानजनक, वा हानिकारक सामग्री निर्माण गर्नु अनुचित हो।\n- **कानूनी परामर्श:** कानूनी परामर्श र निर्णयहरूको लागि यो डेटासेट प्रयोग गर्न मिल्दैन।\n- **भाषा अनुवाद प्रणाली:** यो डेटासेट विशिष्ट रूपमा च्याटबोट र ग्राहक सेवा सम्बन्धी प्रश्नहरूको लागि डिजाइन गरिएको हो, त्यसैले भाषाको व्यापक अनुवाद प्रणाली विकासको लागि यसको प्रयोग गर्न मिल्दैन।",
+      "source": "https://huggingface.co/datasets/kshitizgajurel/Devanagari-Ecommerce-Dataset/raw/69f1370a0a73984766860a6b7ce14efd60e834ef/README.md",
+      "via": "dataset card § Out-of-Scope Use"
+    },
+    "tasks": {
+      "value": [
+        "text-generation",
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/kshitizgajurel/Devanagari-Ecommerce-Dataset",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/kshitizgajurel/Devanagari-Ecommerce-Dataset/raw/69f1370a0a73984766860a6b7ce14efd60e834ef/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:48.634Z",
+      "upstream_sha": "69f1370a0a73984766860a6b7ce14efd60e834ef"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "citation"
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "id": "hf:Reubencf/Adaption-low-resource-doc-qa",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Adaption Low-Resource Document Q/A",
+  "hf_id": "Reubencf/Adaption-low-resource-doc-qa",
+  "url": "https://huggingface.co/datasets/Reubencf/Adaption-low-resource-doc-qa",
+  "author": "Reubencf",
+  "description": "Adaption Low-Resource Document Q/A This dataset is a remastered version of Reubencf/magazines-multilingual-vqa prepared using Adaption's Adaptive Data platform, with a deliberate focus on low-resource source languages — the languages that are underrepresented in most open multimodal datasets. What's inside 10,200 rows of multilingual document question-answer pairs grounded in public-domain magazine / newspaper pages from archive.org. Every row carries verbatim…",
+  "languages": [
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 53,
+  "scope": "multilingual",
+  "tasks": [
+    "visual-question-answering",
+    "question-answering",
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "image",
+    "text"
+  ],
+  "media": "image",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 983,
+  "likes": 0,
+  "created_at": "2026-04-23T16:40:11.000Z",
+  "last_modified": "2026-04-24T06:33:36.000Z",
+  "upstream_sha": "20ad623dbad922fe0c5a46d4645e6a8902248d04",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Reubencf/Adaption-low-resource-doc-qa",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "20ad623dbad922fe0c5a46d4645e6a8902248d04",
+    "upstream_last_modified": "2026-04-24T06:33:36.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 20ad623)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/Reubencf/Adaption-low-resource-doc-qa",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "CC-BY-4.0. Source images and OCR trace back to public-domain archive.org\nmaterial. Please credit both this dataset and the source pages when you\nuse it.",
+      "source": "https://huggingface.co/datasets/Reubencf/Adaption-low-resource-doc-qa/raw/20ad623dbad922fe0c5a46d4645e6a8902248d04/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "Reubencf"
+      ],
+      "source": "https://huggingface.co/datasets/Reubencf/Adaption-low-resource-doc-qa",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "extended|https://huggingface.co/datasets/Reubencf/magazines-multilingual-vqa"
+      ],
+      "source": "https://huggingface.co/datasets/Reubencf/Adaption-low-resource-doc-qa/raw/20ad623dbad922fe0c5a46d4645e6a8902248d04/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": {
+      "value": "- Evaluating and training **document-understanding / OCR-VQA** models on\n  low-resource languages.\n- Benchmarking cross-lingual question answering where the *document* and\n  the *query* are in different languages.\n- As a supervised fine-tuning set that specifically stresses the long tail\n  of world languages, rather than the English-centric default.",
+      "source": "https://huggingface.co/datasets/Reubencf/Adaption-low-resource-doc-qa/raw/20ad623dbad922fe0c5a46d4645e6a8902248d04/README.md",
+      "via": "dataset card § Intended use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "visual-question-answering",
+        "question-answering",
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/Reubencf/Adaption-low-resource-doc-qa",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{adaption_low_resource_doc_qa_2026,\n  author       = {Fernandes, Reuben Chagas},\n  title        = {Adaption Low-Resource Document Q/A: Magazine Pages in 45+ Low-Resource Languages},\n  year         = {2026},\n  publisher    = {Hugging Face},\n  howpublished = {\\url{https://huggingface.co/datasets/Reubencf/Adaption-low-resource-doc-qa}}\n}",
+      "source": "https://huggingface.co/datasets/Reubencf/Adaption-low-resource-doc-qa/raw/20ad623dbad922fe0c5a46d4645e6a8902248d04/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Reubencf/Adaption-low-resource-doc-qa/raw/20ad623dbad922fe0c5a46d4645e6a8902248d04/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:39.140Z",
+      "upstream_sha": "20ad623dbad922fe0c5a46d4645e6a8902248d04"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  }
+}

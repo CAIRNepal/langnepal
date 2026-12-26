@@ -1,0 +1,156 @@
+{
+  "id": "hf:techvadodara/gemma4-indicparam-all-languages",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "gemma4-indicparam-all-languages",
+  "hf_id": "techvadodara/gemma4-indicparam-all-languages",
+  "url": "https://huggingface.co/datasets/techvadodara/gemma4-indicparam-all-languages",
+  "author": "techvadodara",
+  "description": "Gemma 4 E4B on all of IndicParam (12 language sets) Tech Vadodara Frontier Lab, result #2. First full per-language results for Google's Gemma 4 on IndicParam, a benchmark of real UGC-NET exam questions in 11 low- and extremely low-resource Indic languages (4-option multiple choice, random guessing = 25%). The IndicParam paper does not include Gemma 4. This repo covers the 12,163 non-Gujarati questions. Gujarati (1,044 questions, 31.6%) is result #1:…",
+  "languages": [
+    "npi",
+    "mai",
+    "sat"
+  ],
+  "language_count": 10,
+  "scope": "focused",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 57,
+  "likes": 0,
+  "created_at": "2026-12-06T07:46:54.000Z",
+  "last_modified": "2026-12-06T07:47:22.000Z",
+  "upstream_sha": "8c8befa70f389a3f9d18924ebad653179ad88b62",
+  "arxiv": [
+    "2512.00333"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/techvadodara/gemma4-indicparam-all-languages",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-12-06T11:58:11.952Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "8c8befa70f389a3f9d18924ebad653179ad88b62",
+    "upstream_last_modified": "2026-12-06T07:47:22.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-06T11:58:11.952Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 8c8befa)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47646525554"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/datasets/techvadodara/gemma4-indicparam-all-languages",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Benchmark: IndicParam (BharatGen / IIM Indore), CC BY-NC 4.0. These predictions are released under the same license.\n\nEvaluation by Bhautik Kapadiya, [Tech Vadodara](https://techvadodara.com), Vadodara, India.",
+      "source": "https://huggingface.co/datasets/techvadodara/gemma4-indicparam-all-languages/raw/8c8befa70f389a3f9d18924ebad653179ad88b62/README.md",
+      "via": "dataset card § License and credit"
+    },
+    "curators": {
+      "value": [
+        "techvadodara"
+      ],
+      "source": "https://huggingface.co/datasets/techvadodara/gemma4-indicparam-all-languages",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/techvadodara/gemma4-indicparam-all-languages/raw/8c8befa70f389a3f9d18924ebad653179ad88b62/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-06T11:58:44.332Z",
+      "upstream_sha": "8c8befa70f389a3f9d18924ebad653179ad88b62"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2512.00333",
+      "title": "IndicParam: Benchmark to evaluate LLMs on low-resource Indic Languages",
+      "year": 2025,
+      "authors": [
+        "Ayush Maheshwari",
+        "Kaushal Sharma",
+        "Vivek Patel",
+        "Aditya Maheshwari"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2512.00333",
+      "pdf": "https://arxiv.org/pdf/2512.00333",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/techvadodara/gemma4-indicparam-all-languages",
+          "https://huggingface.co/datasets/techvadodara/gemma4-indicparam-all-languages/raw/8c8befa70f389a3f9d18924ebad653179ad88b62/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

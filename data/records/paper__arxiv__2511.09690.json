@@ -1,0 +1,253 @@
+{
+  "id": "paper:arxiv:2511.09690",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Omnilingual ASR: Open-Source Multilingual Speech Recognition for 1600+ Languages",
+  "url": "https://arxiv.org/abs/2511.09690",
+  "author": "Omnilingual ASR team, Gil Keren, Artyom Kozhevnikov et al.",
+  "description": "Automatic speech recognition (ASR) has advanced in high-resource languages, but most of the world's 7,000+ languages remain unsupported, leaving thousands of long-tail languages behind. Expanding ASR coverage has been costly and limited by architectures that restrict language support, making extension inaccessible to most--all while entangled with ethical concerns when pursued without community collaboration. To transcend these limitations, we introduce Omnilingual ASR, the first large-scale ASR system designed for extensibility. Omnilingual ASR enables communities to introduce unserved languages with only a handful of data samples. It scales self-supervised pre-training to 7B parameters to learn robust speech representations and introduces an encoder-decoder architecture designed for zero-shot generalization, leveraging a LLM-inspired decoder. This capability is grounded in a massive an",
+  "languages": [
+    "bho",
+    "dty",
+    "thl",
+    "npi",
+    "mai",
+    "taj",
+    "awa",
+    "new",
+    "lif",
+    "gvr",
+    "rjs",
+    "xsr",
+    "mag",
+    "suz",
+    "kle",
+    "dhi",
+    "kru"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition",
+    "audio-classification"
+  ],
+  "year": 2025,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2511.09690",
+    "arxiv": "2511.09690",
+    "title": "Omnilingual ASR: Open-Source Multilingual Speech Recognition for 1600+ Languages",
+    "abstract": "Automatic speech recognition (ASR) has advanced in high-resource languages, but most of the world's 7,000+ languages remain unsupported, leaving thousands of long-tail languages behind. Expanding ASR coverage has been costly and limited by architectures that restrict language support, making extension inaccessible to most--all while entangled with ethical concerns when pursued without community collaboration. To transcend these limitations, we introduce Omnilingual ASR, the first large-scale ASR system designed for extensibility. Omnilingual ASR enables communities to introduce unserved languages with only a handful of data samples. It scales self-supervised pre-training to 7B parameters to learn robust speech representations and introduces an encoder-decoder architecture designed for zero-shot generalization, leveraging a LLM-inspired decoder. This capability is grounded in a massive and diverse training corpus; by combining breadth of coverage with linguistic variety, the model learns representations robust enough to adapt to unseen languages. Incorporating public resources with community-sourced recordings gathered through compensated local partnerships, Omnilingual ASR expands coverage to over 1,600 languages, the largest such effort to date--including over 500 never before served by ASR. Automatic evaluations show substantial gains over prior systems, especially in low-resource conditions, and strong generalization. We release Omnilingual ASR as a family of models, from 300M variants for low-power devices to 7B for maximum accuracy. We reflect on the ethical considerations shaping this design and conclude by discussing its societal impact. In particular, we highlight how open-sourcing models and tools can lower barriers for researchers and communities, inviting new forms of participation. Open-source artifacts are available at https://github.com/facebookresearch/omnilingual-asr.",
+    "authors": [
+      "Omnilingual ASR team",
+      "Gil Keren",
+      "Artyom Kozhevnikov",
+      "Yen Meng",
+      "Christophe Ropers",
+      "Matthew Setzler",
+      "Skyler Wang",
+      "Ife Adebara",
+      "Michael Auli",
+      "Can Balioglu",
+      "Kevin Chan",
+      "Chierh Cheng",
+      "Joe Chuang",
+      "Caley Droof",
+      "Mark Duppenthaler",
+      "Paul-Ambroise Duquenne",
+      "Alexander Erben",
+      "Cynthia Gao",
+      "Gabriel Mejia Gonzalez",
+      "Kehan Lyu",
+      "Sagar Miglani",
+      "Vineel Pratap",
+      "Kaushik Ram Sadagopan",
+      "Safiyyah Saleem",
+      "Arina Turkatenko",
+      "Albert Ventayol-Boada",
+      "Zheng-Xin Yong",
+      "Yu-An Chung",
+      "Jean Maillard",
+      "Rashel Moritz",
+      "Alexandre Mourachko",
+      "Mary Williamson",
+      "Shireen Yates"
+    ],
+    "published": "2025-11-12T19:48:09Z",
+    "year": 2025,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL"
+    ],
+    "url": "https://arxiv.org/abs/2511.09690",
+    "pdf": "https://arxiv.org/pdf/2511.09690",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2412.03304,2411.19799,2504.07072,2610.29968,2611.10044,2112.08804,2610.03367,2309.07445,2605.29637,2603.14563,2010.14571,2004.11867,1912.06670,2604.20549,2412.08274,2502.04314,2603.16309,2205.08533,2511.09690,2303.15265,2610.19190,2408.10441,2404.16816,2502.12301,2203.10752,2101.00390,2007.10310,2104.08524,2410.03115,2408.03326,2404.10690,2307.07049,2508.13079,2503.10267,2602.13139,2305.13820,2506.18421,2009.03300,2307.16039,1801.07779,2510.24081,2502.13595,2210.07316,2004.10643,2603.17512,2602.23940,2607.13081,2008.00401,2305.15011,2411.15734&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:21:09.038Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:KathleenKunLiu/omnilingual-asr-corpus",
+      "f": "hf__KathleenKunLiu__omnilingual-asr-corpus",
+      "title": "Omnilingual ASR Corpus",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:Sellopale/omnilingualpaleoi",
+      "f": "hf__Sellopale__omnilingualpaleoi",
+      "title": "Omnilingual ASR Corpus",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:facebook/omnilingual-asr-corpus",
+      "f": "hf__facebook__omnilingual-asr-corpus",
+      "title": "Omnilingual ASR Corpus",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:lindonghello/omnilingual-asr-corpus",
+      "f": "hf__lindonghello__omnilingual-asr-corpus",
+      "title": "Omnilingual ASR Corpus",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:SajayR/omniasr-ctc-300m-forced-aligner",
+      "f": "hfm__SajayR__omniasr-ctc-300m-forced-aligner",
+      "title": "omniasr-ctc-300m-forced-aligner",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bezzam/omniasr-ctc-1b-v2",
+      "f": "hfm__bezzam__omniasr-ctc-1b-v2",
+      "title": "omniasr-ctc-1b-v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bezzam/omniasr-ctc-300m-v2",
+      "f": "hfm__bezzam__omniasr-ctc-300m-v2",
+      "title": "omniasr-ctc-300m-v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bezzam/omniasr-ctc-3b-v2",
+      "f": "hfm__bezzam__omniasr-ctc-3b-v2",
+      "title": "omniasr-ctc-3b-v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bezzam/omniasr-ctc-7b-v2",
+      "f": "hfm__bezzam__omniasr-ctc-7b-v2",
+      "title": "omniasr-ctc-7b-v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bezzam/omniasr-llm-1b-v2",
+      "f": "hfm__bezzam__omniasr-llm-1b-v2",
+      "title": "omniasr-llm-1b-v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bezzam/omniasr-llm-300m-v2",
+      "f": "hfm__bezzam__omniasr-llm-300m-v2",
+      "title": "omniasr-llm-300m-v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bezzam/omniasr-llm-3b-v2",
+      "f": "hfm__bezzam__omniasr-llm-3b-v2",
+      "title": "omniasr-llm-3b-v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bezzam/omniasr-llm-7b-v2",
+      "f": "hfm__bezzam__omniasr-llm-7b-v2",
+      "title": "omniasr-llm-7b-v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:hf-audio/omniasr-ctc-1b-v2",
+      "f": "hfm__hf-audio__omniasr-ctc-1b-v2",
+      "title": "omniasr-ctc-1b-v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:hf-audio/omniasr-ctc-300m-v2",
+      "f": "hfm__hf-audio__omniasr-ctc-300m-v2",
+      "title": "omniasr-ctc-300m-v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:hf-audio/omniasr-ctc-3b-v2",
+      "f": "hfm__hf-audio__omniasr-ctc-3b-v2",
+      "title": "omniasr-ctc-3b-v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:hf-audio/omniasr-ctc-7b-v2",
+      "f": "hfm__hf-audio__omniasr-ctc-7b-v2",
+      "title": "omniasr-ctc-7b-v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:hf-audio/omniasr-llm-1b-v2",
+      "f": "hfm__hf-audio__omniasr-llm-1b-v2",
+      "title": "omniasr-llm-1b-v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:hf-audio/omniasr-llm-300m-v2",
+      "f": "hfm__hf-audio__omniasr-llm-300m-v2",
+      "title": "omniasr-llm-300m-v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:hf-audio/omniasr-llm-3b-v2",
+      "f": "hfm__hf-audio__omniasr-llm-3b-v2",
+      "title": "omniasr-llm-3b-v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:hf-audio/omniasr-llm-7b-v2",
+      "f": "hfm__hf-audio__omniasr-llm-7b-v2",
+      "title": "omniasr-llm-7b-v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2412.03304,2411.19799,2504.07072,2610.29968,2611.10044,2112.08804,2610.03367,2309.07445,2605.29637,2603.14563,2010.14571,2004.11867,1912.06670,2604.20549,2412.08274,2502.04314,2603.16309,2205.08533,2511.09690,2303.15265,2610.19190,2408.10441,2404.16816,2502.12301,2203.10752,2101.00390,2007.10310,2104.08524,2410.03115,2408.03326,2404.10690,2307.07049,2508.13079,2503.10267,2602.13139,2305.13820,2506.18421,2009.03300,2307.16039,1801.07779,2510.24081,2502.13595,2210.07316,2004.10643,2603.17512,2602.23940,2607.13081,2008.00401,2305.15011,2411.15734&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2412.03304,2411.19799,2504.07072,2610.29968,2611.10044,2112.08804,2610.03367,2309.07445,2605.29637,2603.14563,2010.14571,2004.11867,1912.06670,2604.20549,2412.08274,2502.04314,2603.16309,2205.08533,2511.09690,2303.15265,2610.19190,2408.10441,2404.16816,2502.12301,2203.10752,2101.00390,2007.10310,2104.08524,2410.03115,2408.03326,2404.10690,2307.07049,2508.13079,2503.10267,2602.13139,2305.13820,2506.18421,2009.03300,2307.16039,1801.07779,2510.24081,2502.13595,2210.07316,2004.10643,2603.17512,2602.23940,2607.13081,2008.00401,2305.15011,2411.15734&max_results=50",
+    "fetched_at": "2026-11-27T06:21:09.038Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:09.038Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2412.03304,2411.19799,2504.07072,2610.29968,2611.10044,2112.08804,2610.03367,2309.07445,2605.29637,2603.14563,2010.14571,2004.11867,1912.06670,2604.20549,2412.08274,2502.04314,2603.16309,2205.08533,2511.09690,2303.15265,2610.19190,2408.10441,2404.16816,2502.12301,2203.10752,2101.00390,2007.10310,2104.08524,2410.03115,2408.03326,2404.10690,2307.07049,2508.13079,2503.10267,2602.13139,2305.13820,2506.18421,2009.03300,2307.16039,1801.07779,2510.24081,2502.13595,2210.07316,2004.10643,2603.17512,2602.23940,2607.13081,2008.00401,2305.15011,2411.15734&max_results=50"
+      }
+    ]
+  }
+}

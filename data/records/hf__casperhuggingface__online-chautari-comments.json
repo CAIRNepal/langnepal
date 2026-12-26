@@ -1,0 +1,124 @@
+{
+  "id": "hf:casperhuggingface/online-chautari-comments",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Online Chautari comments",
+  "hf_id": "casperhuggingface/online-chautari-comments",
+  "url": "https://huggingface.co/datasets/casperhuggingface/online-chautari-comments",
+  "author": "casperhuggingface",
+  "description": "Online Chautari comments What it is 7,033 short comments in Nepali and English, each labelled hide or keep under a written moderation policy, plus 1,500 preference pairs of moderation notices. Every row is synthetic. The comments were generated on 9 October 2026 with gemini-2.5-flash through Puter, for the Programiz ML Engineering course. Online Chautari is a fictional Nepali comment platform used in that course. Chapter 4 fine-tunes a classifier on the comments…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 47,
+  "likes": 0,
+  "created_at": "2026-10-09T10:53:29.000Z",
+  "last_modified": "2026-10-09T10:53:31.000Z",
+  "upstream_sha": "630b7ba2a5b0c88d840e3d11e0eabecad8471324",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/casperhuggingface/online-chautari-comments",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "630b7ba2a5b0c88d840e3d11e0eabecad8471324",
+    "upstream_last_modified": "2026-10-09T10:53:31.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 630b7ba)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/casperhuggingface/online-chautari-comments",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "casperhuggingface"
+      ],
+      "source": "https://huggingface.co/datasets/casperhuggingface/online-chautari-comments",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "Teaching: tokenization of Nepali scripts, fine-tuning a small classifier, data leaks through near-duplicates, per-script evaluation, and preference training on the notices. It was built for the Programiz ML Engineering course.",
+      "source": "https://huggingface.co/datasets/casperhuggingface/online-chautari-comments/raw/630b7ba2a5b0c88d840e3d11e0eabecad8471324/README.md",
+      "via": "dataset card § Intended use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/casperhuggingface/online-chautari-comments",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- Synthetic. The text was written by a language model following briefs, so its range of topics, phrasing and abuse is narrower than real comments.\n- The abuse is mild and stylised. There are no slurs, and caste, ethnic, religious and gender-identity terms were removed by design. A model trained on this data has not seen the hardest real cases.\n- `topic` comes from the brief and is imperfect; some comments drift to another topic.\n- The `script` boundary between romanised, mixed and English is loose.\n- Spam rows contain made-up web addresses. Most use the reserved `example.com`. Seventeen other invented addresses were replaced before publication with names ending in `-chautari-demo` (on .club, .site, .online and .fun), each checked to have no DNS record on 9 October 2026, so a real site is not labelled as a scam. The course's models were trained on the text before this replacement; it touches 84 spam strings and no labels.\n- Not suitable for training or evaluating a production moderation system.",
+      "source": "https://huggingface.co/datasets/casperhuggingface/online-chautari-comments/raw/630b7ba2a5b0c88d840e3d11e0eabecad8471324/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "Programiz (2026). Online Chautari comments: a synthetic Nepali and English moderation dataset for the Programiz ML Engineering course. https://huggingface.co/datasets/casperhuggingface/online-chautari-comments",
+      "source": "https://huggingface.co/datasets/casperhuggingface/online-chautari-comments/raw/630b7ba2a5b0c88d840e3d11e0eabecad8471324/README.md",
+      "via": "dataset card § Citation"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/casperhuggingface/online-chautari-comments/raw/630b7ba2a5b0c88d840e3d11e0eabecad8471324/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:25.221Z",
+      "upstream_sha": "630b7ba2a5b0c88d840e3d11e0eabecad8471324"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  }
+}

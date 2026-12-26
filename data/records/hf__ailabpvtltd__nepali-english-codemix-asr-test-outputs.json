@@ -1,0 +1,123 @@
+{
+  "id": "hf:ailabpvtltd/nepali-english-codemix-asr-test-outputs",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali–English code-mixed ASR test outputs",
+  "hf_id": "ailabpvtltd/nepali-english-codemix-asr-test-outputs",
+  "url": "https://huggingface.co/datasets/ailabpvtltd/nepali-english-codemix-asr-test-outputs",
+  "author": "ailabpvtltd",
+  "description": "Nepali–English code-mixed ASR: test-set outputs of 7 systems Released by AI Lab Pvt. Ltd., Nepal. Our own test set is text only (no audio). The fleurs split also includes the public FLEURS recordings, so you can listen to every clip. For every clip of our Nepali–English code-mixed test set (4,610 clips, 9.1 h) and of the FLEURS Nepali test set (586 digit-free clips), this dataset gives the reference transcript and the output of 7 speech recognition systems: SraVaani-1.0…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "other",
+  "gated": false,
+  "downloads": 123,
+  "likes": 0,
+  "created_at": "2026-10-15T02:41:19.000Z",
+  "last_modified": "2026-10-15T07:16:09.000Z",
+  "upstream_sha": "04c18168d1ebd9daabc3af04fe3db091fccf0d6d",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/ailabpvtltd/nepali-english-codemix-asr-test-outputs",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "04c18168d1ebd9daabc3af04fe3db091fccf0d6d",
+    "upstream_last_modified": "2026-10-15T07:16:09.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 04c1816)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/ailabpvtltd/nepali-english-codemix-asr-test-outputs",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "The text comes from sources with different terms:\n\n| Part | Terms |\n|---|---|\n| OpenSLR read speech references | CC BY-SA 4.0 ([OpenSLR 54](https://openslr.org/54/)) |\n| Lecture references | CC BY-NC 4.0 ([saileshbro/nepali-cs-asr](https://huggingface.co/datasets/saileshbro/nepali-cs-asr)) |\n| FLEURS audio and references | CC BY 4.0 ([google/fleurs](https://huggingface.co/datasets/google/fleurs)); the code-mixed references are our adaptation |\n| Podcast, news & talk, conversation, interview references | transcripts of public videos; the spoken content belongs to its owners. Research and non-commercial use only. |\n| Model outputs | CC BY-NC 4.0 |\n\nUse the dataset for research and non-commercial purposes. **Content removal:** if your content appears here and you\nwant it removed, write to jeevanneupane@ailab.com.np.",
+      "source": "https://huggingface.co/datasets/ailabpvtltd/nepali-english-codemix-asr-test-outputs/raw/04c18168d1ebd9daabc3af04fe3db091fccf0d6d/README.md",
+      "via": "dataset card § Licence"
+    },
+    "curators": {
+      "value": [
+        "ailabpvtltd"
+      ],
+      "source": "https://huggingface.co/datasets/ailabpvtltd/nepali-english-codemix-asr-test-outputs",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/datasets/ailabpvtltd/nepali-english-codemix-asr-test-outputs",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{neupane2026codemix,\n  title  = {Nepali--English Code-Mixed Speech Recognition: From Data Collection to Fine-Tuning Speech Foundation Models},\n  author = {Neupane, Jeevan and Bhetwal, Janardan and Paudel, Kshitiz and Aryal, Anup and Bashyal, Bipin},\n  year   = {2026},\n  note   = {AI Lab Pvt. Ltd., manuscript in preparation}\n}",
+      "source": "https://huggingface.co/datasets/ailabpvtltd/nepali-english-codemix-asr-test-outputs/raw/04c18168d1ebd9daabc3af04fe3db091fccf0d6d/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/ailabpvtltd/nepali-english-codemix-asr-test-outputs/raw/04c18168d1ebd9daabc3af04fe3db091fccf0d6d/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:15.480Z",
+      "upstream_sha": "04c18168d1ebd9daabc3af04fe3db091fccf0d6d"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

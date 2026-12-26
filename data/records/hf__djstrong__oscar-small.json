@@ -1,0 +1,240 @@
+{
+  "id": "hf:djstrong/oscar-small",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "OSCAR",
+  "hf_id": "djstrong/oscar-small",
+  "url": "https://huggingface.co/datasets/djstrong/oscar-small",
+  "author": "djstrong",
+  "description": "The Open Super-large Crawled ALMAnaCH coRpus is a huge multilingual corpus obtained by language classification and filtering of the Common Crawl corpus using the goclassy architecture.\\",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 106,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [
+    "language-modeling"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10M<n<100M",
+  "license": "cc0-1.0",
+  "gated": false,
+  "downloads": 990,
+  "likes": 1,
+  "created_at": "2023-03-07T19:55:38.000Z",
+  "last_modified": "2023-03-07T19:57:38.000Z",
+  "upstream_sha": "fc47ed5a1804d8dd398255fa33da745ccb060d0e",
+  "arxiv": [
+    "2010.14571"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/djstrong/oscar-small",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "fc47ed5a1804d8dd398255fa33da745ccb060d0e",
+    "upstream_last_modified": "2023-03-07T19:57:38.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha fc47ed5)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc0-1.0",
+      "source": "https://huggingface.co/datasets/djstrong/oscar-small",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "These data are released under this licensing scheme\n    We do not own any of the text from which these data has been extracted.\n    We license the actual packaging of these data under the Creative Commons CC0 license (\"no rights reserved\") http://creativecommons.org/publicdomain/zero/1.0/\n    To the extent possible under law, Inria has waived all copyright and related or neighboring rights to OSCAR\n    This work is published from: France.\n\n    Should you consider that our data contains material that is owned by you and should therefore not be reproduced here, please:\n    * Clearly identify yourself, with detailed contact data such as an address, telephone number or email address at which you can be contacted.\n    * Clearly identify the copyrighted work claimed to be infringed.\n    * Clearly identify the material that is claimed to be infringing and information reasonably sufficient to allow us to locate the material.\n\n    We will comply to legitimate requests by removing the affected sources from the next release of the corpus.",
+      "source": "https://huggingface.co/datasets/djstrong/oscar-small/raw/fc47ed5a1804d8dd398255fa33da745ccb060d0e/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": "The corpus was put together by [Pedro J. Ortiz](https://pjortiz.eu/), [BenoÃ®t Sagot](http://pauillac.inria.fr/~sagot/), and [Laurent Romary](https://cv.archives-ouvertes.fr/laurentromary), during work done at [Inria](https://www.inria.fr/en), particularly at the [ALMAnaCH team](https://team.inria.fr/almanach/).",
+      "source": "https://huggingface.co/datasets/djstrong/oscar-small/raw/fc47ed5a1804d8dd398255fa33da745ccb060d0e/README.md",
+      "via": "dataset card § Dataset Curators"
+    },
+    "curation_rationale": {
+      "value": "OSCAR was constructed new pipeline derived from the [fastText's one](https://github.com/facebookresearch/fastText), called [_goclassy_](https://github.com/pjox/goclassy). Goclassy reuses the [fastText linear classifier](https://fasttext.cc) and the pre-trained fastText model for language recognition, but it completely rewrites and parallelises their pipeline in an asynchronous manner.\n\nThe order of operations is more or less the same as in the fastText pre-processing pipeline but instead of clustering multiple operations into a single blocking process, a worker is launched for each operation but bounding the number of possible parallel operations at a given time by the number of available threads instead of the number of CPUs. Goclassy is implemented in the [Go programming language](https://golang.org/) so it lets the [Go runtime](https://golang.org/src/runtime/mprof.go) handle the scheduling of the processes. Thus the goclassy's pipeline one does not have to wait for a whole WET file to download, decompress and classify in order to start downloading and processing the next one, a new file will start downloading and processing as soon as the scheduler is able to allocate a new process.\n\nFiltering and cleaning processes at line level are done before feeding each line to the classifier. Lines shorter than 100 UTF-8 characters and lines containing invalid UTF-8 characters are discarted and are not classified. After all files are proccesed the deduplicated versions are construct…",
+      "source": "https://huggingface.co/datasets/djstrong/oscar-small/raw/fc47ed5a1804d8dd398255fa33da745ccb060d0e/README.md",
+      "via": "dataset card § Curation Rationale"
+    },
+    "collection": {
+      "value": "[Common Crawl](https://commoncrawl.org/) is a non-profit foundation which produces and maintains an open repository of web crawled data that is both accessible and analysable. Common Crawl's complete web archive consists of petabytes of data collected over 8 years of web crawling. The repository contains raw web page HTML data (WARC files), metdata extracts (WAT files) and plain text extracts (WET files). The organisation's crawlers has always respected [nofollow](http://microformats.org/wiki/rel-nofollow) and [robots.txt](https://www.robotstxt.org/) policies.\n\nEach monthly Common Crawl snapshot is in itself a massive multilingual corpus, where every single file contains data coming from multiple web pages written in a large variety of languages and covering all possible types of topics.\n\nTo construct OSCAR the WET files of Common Crawl were used. These contain the extracted plain texts from the websites mostly converted to UTF-8, as well as headers containing the metatada of each crawled document. Each WET file comes compressed in gzip format and is stored on Amazon Web Services. In the case of OSCAR, the **November 2018** snapshot was used. It surpasses 20TB of uncompressed data and contains more than 50 thousand plain text files where each file consists of the plain text from multiple websites along its metadata header.",
+      "source": "https://huggingface.co/datasets/djstrong/oscar-small/raw/fc47ed5a1804d8dd398255fa33da745ccb060d0e/README.md",
+      "via": "dataset card § Initial Data Collection and Normalization"
+    },
+    "source_producers": {
+      "value": "The data comes from multiple web pages in a large variety of languages.",
+      "source": "https://huggingface.co/datasets/djstrong/oscar-small/raw/fc47ed5a1804d8dd398255fa33da745ccb060d0e/README.md",
+      "via": "dataset card § Who are the source language producers?"
+    },
+    "annotation": {
+      "value": "The dataset does not contain any additional annotations.",
+      "source": "https://huggingface.co/datasets/djstrong/oscar-small/raw/fc47ed5a1804d8dd398255fa33da745ccb060d0e/README.md",
+      "via": "dataset card § Annotations"
+    },
+    "annotations_creators": {
+      "value": [
+        "no-annotation"
+      ],
+      "source": "https://huggingface.co/datasets/djstrong/oscar-small/raw/fc47ed5a1804d8dd398255fa33da745ccb060d0e/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/djstrong/oscar-small/raw/fc47ed5a1804d8dd398255fa33da745ccb060d0e/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "oscar"
+      ],
+      "source": "https://huggingface.co/datasets/djstrong/oscar-small/raw/fc47ed5a1804d8dd398255fa33da745ccb060d0e/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": {
+      "value": "OSCAR is mainly inteded to pretrain language models and word represantations.",
+      "source": "https://huggingface.co/datasets/djstrong/oscar-small/raw/fc47ed5a1804d8dd398255fa33da745ccb060d0e/README.md",
+      "via": "dataset card § Supported Tasks and Leaderboards"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/djstrong/oscar-small",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "OSCAR is not properly filtered yet and this can be reflected on the models trained with it. Care is advised specially concerning biases of the resulting models.",
+      "source": "https://huggingface.co/datasets/djstrong/oscar-small/raw/fc47ed5a1804d8dd398255fa33da745ccb060d0e/README.md",
+      "via": "dataset card § Discussion of Biases"
+    },
+    "personal_info": {
+      "value": "Being constructed from Common Crawl, Personal and sensitive information might be present. This **must** be considered before training deep learning models with OSCAR, specially in the case of text-generation models.",
+      "source": "https://huggingface.co/datasets/djstrong/oscar-small/raw/fc47ed5a1804d8dd398255fa33da745ccb060d0e/README.md",
+      "via": "dataset card § Personal and Sensitive Information"
+    },
+    "citation": {
+      "value": "@inproceedings{ortiz-suarez-etal-2020-monolingual,\n    title = \"A Monolingual Approach to Contextualized Word Embeddings for Mid-Resource Languages\",\n    author = \"Ortiz Su{'a}rez, Pedro Javier  and\n      Romary, Laurent  and\n      Sagot, Benoit\",\n    booktitle = \"Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics\",\n    month = jul,\n    year = \"2020\",\n    address = \"Online\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://www.aclweb.org/anthology/2020.acl-main.156\",\n    pages = \"1703--1714\",\n    abstract = \"We use the multilingual OSCAR corpus, extracted from Common Crawl via language classification, filtering and cleaning, to train monolingual contextualized word embeddings (ELMo) for five mid-resource languages. We then compare the performance of OSCAR-based and Wikipedia-based ELMo embeddings for these languages on the part-of-speech tagging and parsing tasks. We show that, despite the noise in the Common-Crawl-based OSCAR data, embeddings trained on OSCAR perform much better than monolingual embeddings trained on Wikipedia. They actually equal or improve the current state of the art in tagging and parsing for all five languages. In particular, they also improve over multilingual Wikipedia-based contextual embeddings (multilingual BERT), which almost always constitutes the previous state of the art, thereby showing that the benefit of a larger, more diverse corpus surpasses the cross-lingual benefit of multilingual embedding architectures.\",\n}\n\n@inproceedings{OrtizSuarezSagotRomary2019,\n  author    = {Pedro Javier {Ortiz Su{'a}rez} and Benoit Sagot and Laurent Romary},\n  title     = {Asynchronous pipelines for processing huge corpora on medium to low resource infrastructures},\n  series = {Proceedings of the Workshop on Challenges in the Management of Large Corpora (CMLC-7) 2019. Cardiff, 22nd July 2019},\n  editor    = {Piotr BaÅ„ski and Adrien Barbaresi and Hanno Biber and Evelyn Breiteneder and Simon Clematide and Marc Kupietz and Harald L{\"u}ngen and Caroline Iliadi},\n  publisher = {Leibniz-Institut f{\"u}r Deutsche Sprache},\n  address   = {Mannheim},\n  doi       = {10.14618/ids-pub-9021},\n  url       = {http://nbn-resolving.de/urn:nbn:de:bsz:mh39-90215},\n  pages     = {9 -- 16},\n  year      = {2019},\n  abstract  = {Common Crawl is a considerably large, heterogeneous multilingual corpus comprised of crawled documents from the internet, surpassing 20TB of data and distributed as a set of more than 50 thousand plain text files where each contains many documents written in a wide variety of languages. Even though each document has a metadata block associated to it, this data lacks any information about the language in which each document is written, making it extremely difficult to use Common Crawl for monolingual applications. We propose a general, highly parallel, multithreaded pipeline to clean and classify Common Crawl by language; we specifically design it so that it runs efficiently on medium to low resource infrastructures where I/O speeds are the main constraint. We develop the pipeline so that it can be easily reapplied to any kind of heterogeneous corpus and so that it can be parameterised to a wide range of infrastructures. We also distribute a 6.3TB version of Common Crawl, filtered, classified by language, shuffled at line level in order to avoid copyright issues, and ready to be used for NLP applications.},\n  language  = {en}\n}",
+      "source": "https://huggingface.co/datasets/djstrong/oscar-small/raw/fc47ed5a1804d8dd398255fa33da745ccb060d0e/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/djstrong/oscar-small/raw/fc47ed5a1804d8dd398255fa33da745ccb060d0e/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:23.044Z",
+      "upstream_sha": "fc47ed5a1804d8dd398255fa33da745ccb060d0e"
+    },
+    "landing_page": null,
+    "score": 5,
+    "missing": []
+  },
+  "papers": [
+    {
+      "id": "arxiv:2010.14571",
+      "title": "Language ID in the Wild: Unexpected Challenges on the Path to a Thousand-Language Web Text Corpus",
+      "year": 2020,
+      "authors": [
+        "Isaac Caswell",
+        "Theresa Breiner",
+        "Daan van Esch",
+        "Ankur Bapna"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2010.14571",
+      "pdf": "https://arxiv.org/pdf/2010.14571",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/djstrong/oscar-small",
+          "https://huggingface.co/datasets/djstrong/oscar-small/raw/fc47ed5a1804d8dd398255fa33da745ccb060d0e/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.14618/ids-pub-9021",
+      "title": "Asynchronous pipelines for processing huge corpora on medium to low resource infrastructures",
+      "year": 2019,
+      "authors": [
+        "Pedro Javier Ortiz Suárez",
+        "Benoît Sagot",
+        "Laurent Romary"
+      ],
+      "venue": "Leibniz-Institut für Deutsche Sprache",
+      "url": "https://ids-pub.bsz-bw.de/9021",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/djstrong/oscar-small/raw/fc47ed5a1804d8dd398255fa33da745ccb060d0e/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

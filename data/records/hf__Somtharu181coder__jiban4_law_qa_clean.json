@@ -1,0 +1,127 @@
+{
+  "id": "hf:Somtharu181coder/jiban4_law_qa_clean",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "jiban4_law_qa_clean",
+  "hf_id": "Somtharu181coder/jiban4_law_qa_clean",
+  "url": "https://huggingface.co/datasets/Somtharu181coder/jiban4_law_qa_clean",
+  "author": "Somtharu181coder",
+  "description": "Nepali Law QA Dataset A Nepali (Devanagari) question-answering dataset built from Nepali legal and official documents. Each record contains a question (query), a correct answer (positive), and two negative texts (negatives). The dataset is intended for: Nepali legal question answering Text retrieval Sentence similarity Embedding-model training Contrastive learning with negative examples Hard-negative evaluation Note: This dataset is intended for research and machine-learning…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "question-answering",
+    "sentence-similarity",
+    "text-retrieval"
+  ],
+  "task_ids": [
+    "closed-domain-qa"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 28,
+  "likes": 0,
+  "created_at": "2026-10-05T10:47:17.000Z",
+  "last_modified": "2026-10-09T02:12:00.000Z",
+  "upstream_sha": "a6d40317834c787f17fc79156689b5922715a3b7",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Somtharu181coder/jiban4_law_qa_clean",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "a6d40317834c787f17fc79156689b5922715a3b7",
+    "upstream_last_modified": "2026-10-09T02:12:00.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha a6d4031)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/Somtharu181coder/jiban4_law_qa_clean",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Somtharu181coder"
+      ],
+      "source": "https://huggingface.co/datasets/Somtharu181coder/jiban4_law_qa_clean",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "This dataset may be useful for:\n\n* Nepali embedding models\n* Dense retrieval\n* Legal information retrieval\n* Sentence similarity\n* Contrastive learning\n* Hard-negative mining\n* Nepali question-answering systems\n* Retrieval-augmented generation (RAG)\n* Evaluation of Nepali legal retrieval systems",
+      "source": "https://huggingface.co/datasets/Somtharu181coder/jiban4_law_qa_clean/raw/a6d40317834c787f17fc79156689b5922715a3b7/README.md",
+      "via": "dataset card § Intended Use"
+    },
+    "out_of_scope": {
+      "value": "The dataset should not be used as the sole source for:\n\n* Legal advice\n* Legal decisions\n* Court decisions\n* Compliance decisions\n* Professional legal conclusions\n\nApplications involving legal decisions should verify information against current official legal sources.",
+      "source": "https://huggingface.co/datasets/Somtharu181coder/jiban4_law_qa_clean/raw/a6d40317834c787f17fc79156689b5922715a3b7/README.md",
+      "via": "dataset card § Out-of-Scope Use"
+    },
+    "tasks": {
+      "value": [
+        "question-answering",
+        "sentence-similarity",
+        "text-retrieval"
+      ],
+      "source": "https://huggingface.co/datasets/Somtharu181coder/jiban4_law_qa_clean",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Somtharu181coder/jiban4_law_qa_clean/raw/a6d40317834c787f17fc79156689b5922715a3b7/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:11.749Z",
+      "upstream_sha": "a6d40317834c787f17fc79156689b5922715a3b7"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "citation"
+    ]
+  }
+}

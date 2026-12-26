@@ -1,0 +1,153 @@
+{
+  "id": "hfm:ARTPARK-IISc/SraVaani-1.0-live",
+  "type": "model",
+  "source": "huggingface",
+  "title": "SraVaani-1.0-live",
+  "hf_id": "ARTPARK-IISc/SraVaani-1.0-live",
+  "url": "https://huggingface.co/ARTPARK-IISc/SraVaani-1.0-live",
+  "author": "ARTPARK-IISc",
+  "description": "",
+  "languages": [
+    "npi",
+    "mai",
+    "sat"
+  ],
+  "language_count": 21,
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "modalities": [],
+  "media": "audio",
+  "library": "transformers",
+  "base_model": [],
+  "datasets_used": [],
+  "license": "mit",
+  "gated": true,
+  "downloads": 253,
+  "likes": 6,
+  "created_at": "2026-12-09T05:15:13.000Z",
+  "last_modified": "2026-12-15T15:50:44.000Z",
+  "upstream_sha": "291201c5d96db78d8dcad2ad1f94d381a9fa10c4",
+  "arxiv": [
+    "2608.08235"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/ARTPARK-IISc/SraVaani-1.0-live",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:mai",
+      "model-tag:ne",
+      "model-tag:sat"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-12-15T23:10:07.609Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "291201c5d96db78d8dcad2ad1f94d381a9fa10c4",
+    "upstream_last_modified": "2026-12-15T15:50:44.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-12-15T23:10:07.609Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 291201c)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49670749021"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/ARTPARK-IISc/SraVaani-1.0-live",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ARTPARK-IISc"
+      ],
+      "source": "https://huggingface.co/ARTPARK-IISc/SraVaani-1.0-live",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/ARTPARK-IISc/SraVaani-1.0-live",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2608.08235",
+      "title": "SraVaani 1.0: Scaling Inclusive Speech Recognition for Indic Languages",
+      "year": 2026,
+      "authors": [
+        "Sujith Pulikodan",
+        "Agneedh Basu",
+        "Pavan Kumar J",
+        "Pranav D Bhat",
+        "Suryansh Shukla",
+        "Nihar Desai",
+        "Prasanta Kumar Ghosh"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2608.08235",
+      "pdf": "https://arxiv.org/pdf/2608.08235",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.991Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/ARTPARK-IISc/SraVaani-1.0-live"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

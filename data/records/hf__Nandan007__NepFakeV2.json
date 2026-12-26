@@ -1,0 +1,185 @@
+{
+  "id": "hf:Nandan007/NepFakeV2",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "NepFakeV2",
+  "hf_id": "Nandan007/NepFakeV2",
+  "url": "https://huggingface.co/datasets/Nandan007/NepFakeV2",
+  "author": "Nandan007",
+  "description": "NepFakeV2 🇳🇵 A live, weekly-updated dataset of real Nepali fact-checks, taken directly from the articles of two professional Nepali fact-checkers (TechPana and NepalFactCheck). Nothing is machine-translated or LLM-generated. Read this (GitHub) For FIELD_RULES.md How every field is built, per outlet, in plain words DATASHEET.md Motivation, composition, known problems, intended uses CHANGELOG.md Every change to the data and the rules, with dates VERSIONING.md…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [
+    "fact-checking"
+  ],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 250,
+  "likes": 1,
+  "created_at": "2026-09-12T13:59:16.000Z",
+  "last_modified": "2026-12-21T05:30:26.000Z",
+  "upstream_sha": "0099609d8ee3de3ea5e564ae0c1a91312467aa49",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Nandan007/NepFakeV2",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "0099609d8ee3de3ea5e564ae0c1a91312467aa49",
+    "upstream_last_modified": "2026-12-21T05:30:26.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 93dc12c)",
+        "run_url": null
+      },
+      {
+        "at": "2026-11-28T11:48:31.006Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 93dc12c → 8ffde1f",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/46141522818"
+      },
+      {
+        "at": "2026-11-30T13:44:16.849Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 8ffde1f → 9c072b2",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/46431274653"
+      },
+      {
+        "at": "2026-12-07T13:30:34.309Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 9c072b2 → c1605a7",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47831154684"
+      },
+      {
+        "at": "2026-12-14T19:19:59.718Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha c1605a7 → d6ac48e",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49371011821"
+      },
+      {
+        "at": "2026-12-21T10:38:40.525Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha d6ac48e → 0099609",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50782055557"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/Nandan007/NepFakeV2",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "- **Data**: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)\n- **Code**: [MIT](https://github.com/Nandansingh007/NepFakeV2/blob/main/LICENSE)\n\nThe CC BY 4.0 licence covers the labels, the metadata and the dataset's structure. The article text in `claim_text`, `evidence_text`, `headline` and `conclusion_text` is quoted from TechPana and NepalFactCheck, who keep its copyright; every row links to the original article. Rights holders can ask for removal through a GitHub issue.\n\nGitHub: [github.com/Nandansingh007/NepFakeV2](https://github.com/Nandansingh007/NepFakeV2)",
+      "source": "https://huggingface.co/datasets/Nandan007/NepFakeV2/raw/0099609d8ee3de3ea5e564ae0c1a91312467aa49/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "Nandan007"
+      ],
+      "source": "https://huggingface.co/datasets/Nandan007/NepFakeV2",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/Nandan007/NepFakeV2/raw/0099609d8ee3de3ea5e564ae0c1a91312467aa49/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/Nandan007/NepFakeV2/raw/0099609d8ee3de3ea5e564ae0c1a91312467aa49/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/Nandan007/NepFakeV2/raw/0099609d8ee3de3ea5e564ae0c1a91312467aa49/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/Nandan007/NepFakeV2",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Mostly debunks.** Fact-checkers publish few TRUE verdicts, so almost every row is FALSE or MISLEADING. This is the source, not a collection error.\n- **The evidence still hints at the label.** Verdict sentences are removed, but the investigation itself (\"old video\", \"AI-made\", \"different context\") stays, and each outlet's convention maps these types to FALSE or MISLEADING. Always report a keyword baseline and the majority baseline next to a model.\n- **Some evidence still states the answer.** The rules and a separate check catch every case FIELD_RULES.md describes, but articles state their answer in more ways than the rules list. A random hand check (9 Dec 2026) found it in about 12% of benchmark rows (95% upper bound 25%). Report evidence-only and claim-only scores next to claim+evidence. Details: [DATASHEET.md](https://github.com/Nandansingh007/NepFakeV2/blob/main/DATASHEET.md), Known problems, item 8.\n- **One row, one verdict.** An article that checks several claims gets one row with the outlet's overall verdict.\n- **Weaker claims.** `claim_text` from the fallback sources (`lead`, `claim_section`, `headline`; mostly NepalFactCheck 2020) is weaker than `claim_box`.\n- **Claim groups are a heuristic** (shared rare words within 30 days). They miss some cross-outlet pairs and join some unrelated claims.\n- **Provisional splits.** Do not report numbers before the v2.0 freeze.",
+      "source": "https://huggingface.co/datasets/Nandan007/NepFakeV2/raw/0099609d8ee3de3ea5e564ae0c1a91312467aa49/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": {
+      "value": "Rows quote public fact-checks. They name public figures (mostly politicians) and link to the posts and accounts that spread a claim, some of them private people. `claimant` repeats the names the fact-checker gives. Do not use the data to profile or target anyone named or linked. To have a row removed, open a GitHub issue with its `source_url`.",
+      "source": "https://huggingface.co/datasets/Nandan007/NepFakeV2/raw/0099609d8ee3de3ea5e564ae0c1a91312467aa49/README.md",
+      "via": "dataset card § Personal and sensitive information"
+    },
+    "citation": {
+      "value": "@dataset{singh2026nepfakev2,\n  author    = {Singh, Nandan},\n  title     = {NepFakeV2: A Live, auto-updating Dataset for Nepali Misinformation Detection},\n  version   = {v2.0},\n  year      = {2026},\n  publisher = {Hugging Face},\n  url       = {https://huggingface.co/datasets/Nandan007/NepFakeV2},\n  note      = {Benchmark release v2.0. For live data, give the run-YYYY-MM-DD tag instead.}\n}",
+      "source": "https://huggingface.co/datasets/Nandan007/NepFakeV2/raw/0099609d8ee3de3ea5e564ae0c1a91312467aa49/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Nandan007/NepFakeV2/raw/0099609d8ee3de3ea5e564ae0c1a91312467aa49/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-21T10:39:08.242Z",
+      "upstream_sha": "0099609d8ee3de3ea5e564ae0c1a91312467aa49"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "id": "hfm:efederici/multilingual-e5-small-4096",
+  "type": "model",
+  "source": "huggingface",
+  "title": "multilingual-e5-small-4096",
+  "hf_id": "efederici/multilingual-e5-small-4096",
+  "url": "https://huggingface.co/efederici/multilingual-e5-small-4096",
+  "author": "efederici",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 94,
+  "scope": "multilingual",
+  "tasks": [
+    "sentence-similarity"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [],
+  "datasets_used": [],
+  "license": null,
+  "gated": false,
+  "downloads": 46,
+  "likes": 1,
+  "created_at": "2023-08-07T13:50:59.000Z",
+  "last_modified": "2023-08-07T16:17:55.000Z",
+  "upstream_sha": "1322631ab15c3f6e7fb1f9df0d7bbb8aa80a7b82",
+  "arxiv": [
+    "2210.15497",
+    "2212.03533"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/efederici/multilingual-e5-small-4096",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "1322631ab15c3f6e7fb1f9df0d7bbb8aa80a7b82",
+    "upstream_last_modified": "2023-08-07T16:17:55.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 1322631)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "efederici"
+      ],
+      "source": "https://huggingface.co/efederici/multilingual-e5-small-4096",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "sentence-similarity"
+      ],
+      "source": "https://huggingface.co/efederici/multilingual-e5-small-4096",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 0,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2210.15497",
+      "title": "LSG Attention: Extrapolation of pretrained Transformers to long sequences",
+      "year": 2022,
+      "authors": [
+        "Charles Condevaux",
+        "Sébastien Harispe"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2210.15497",
+      "pdf": "https://arxiv.org/pdf/2210.15497",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.997Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/efederici/multilingual-e5-small-4096"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2212.03533",
+      "title": "Text Embeddings by Weakly-Supervised Contrastive Pre-training",
+      "year": 2022,
+      "authors": [
+        "Liang Wang",
+        "Nan Yang",
+        "Xiaolong Huang",
+        "Binxing Jiao",
+        "Linjun Yang",
+        "Daxin Jiang",
+        "Rangan Majumder",
+        "Furu Wei"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2212.03533",
+      "pdf": "https://arxiv.org/pdf/2212.03533",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.997Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/efederici/multilingual-e5-small-4096"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

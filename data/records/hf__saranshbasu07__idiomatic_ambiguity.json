@@ -1,0 +1,122 @@
+{
+  "id": "hf:saranshbasu07/idiomatic_ambiguity",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali Idiomatic Ambiguity Dataset",
+  "hf_id": "saranshbasu07/idiomatic_ambiguity",
+  "url": "https://huggingface.co/datasets/saranshbasu07/idiomatic_ambiguity",
+  "author": "saranshbasu07",
+  "description": "Nepali Idiomatic Ambiguity Dataset Overview This dataset contains Nepali expressions with literal and idiomatic interpretations. It is designed to support research on linguistic ambiguity, contextual interpretation, and the distinction between literal and figurative meaning in Nepali. Dataset Structure The current dataset spreadsheet contains: 300 data rows 150 expression groups Two interpretations per group: literal and idiomatic The dataset…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": null,
+  "gated": false,
+  "downloads": 49,
+  "likes": 0,
+  "created_at": "2026-11-13T12:46:52.000Z",
+  "last_modified": "2026-11-21T11:26:04.000Z",
+  "upstream_sha": "37d075ba1d12a624652c84855d55f1080913cb13",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/saranshbasu07/idiomatic_ambiguity",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "37d075ba1d12a624652c84855d55f1080913cb13",
+    "upstream_last_modified": "2026-11-21T11:26:04.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 37d075b)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "saranshbasu07"
+      ],
+      "source": "https://huggingface.co/datasets/saranshbasu07/idiomatic_ambiguity",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "- Nepali natural language processing\n- Literal versus idiomatic meaning classification\n- Contextual language understanding\n- Linguistic ambiguity research\n- Multimodal speech and language research",
+      "source": "https://huggingface.co/datasets/saranshbasu07/idiomatic_ambiguity/raw/37d075ba1d12a624652c84855d55f1080913cb13/README.md",
+      "via": "dataset card § Intended Applications"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/saranshbasu07/idiomatic_ambiguity",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "This is a research dataset currently undergoing development.\nThe audio collection is incomplete, with one recording pending.\n\nUsers should verify audio-to-record alignment before conducting\nexperiments.",
+      "source": "https://huggingface.co/datasets/saranshbasu07/idiomatic_ambiguity/raw/37d075ba1d12a624652c84855d55f1080913cb13/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "If you use this dataset in research, please cite the dataset\nrepository:\n\nhttps://huggingface.co/datasets/saranshbasu07/idiomatic_ambiguity",
+      "source": "https://huggingface.co/datasets/saranshbasu07/idiomatic_ambiguity/raw/37d075ba1d12a624652c84855d55f1080913cb13/README.md",
+      "via": "dataset card § Citation"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/saranshbasu07/idiomatic_ambiguity/raw/37d075ba1d12a624652c84855d55f1080913cb13/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:12.547Z",
+      "upstream_sha": "37d075ba1d12a624652c84855d55f1080913cb13"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "license",
+      "curators",
+      "collection"
+    ]
+  }
+}

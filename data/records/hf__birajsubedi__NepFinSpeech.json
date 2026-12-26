@@ -1,0 +1,139 @@
+{
+  "id": "hf:birajsubedi/NepFinSpeech",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "NepFinSpeech-403",
+  "hf_id": "birajsubedi/NepFinSpeech",
+  "url": "https://huggingface.co/datasets/birajsubedi/NepFinSpeech",
+  "author": "birajsubedi",
+  "description": "NepFinSpeech-403: A Domain-Specific Nepali Financial Speech Dataset Overview NepFinSpeech-403 is a transcribed speech dataset of 403 Nepali financial voice commands, built as part of the SpeakPay research project — a voice-first digital wallet designed for visually impaired individuals in Nepal. Existing Nepali ASR resources (OpenSLR, Common Voice) cover general-domain speech but contain very few financial utterances. Financial commands have distinct…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": {
+    "total": {
+      "rows": 403,
+      "bytes": 0
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "n<1K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 67,
+  "likes": 0,
+  "created_at": "2026-06-20T12:02:52.000Z",
+  "last_modified": "2026-06-24T15:37:50.000Z",
+  "upstream_sha": "326b1cdd1887319d4ca04ab9bb89ca0d097b3c17",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/birajsubedi/NepFinSpeech",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "326b1cdd1887319d4ca04ab9bb89ca0d097b3c17",
+    "upstream_last_modified": "2026-06-24T15:37:50.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 326b1cd)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/birajsubedi/NepFinSpeech",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This dataset is released under [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/).",
+      "source": "https://huggingface.co/datasets/birajsubedi/NepFinSpeech/raw/326b1cdd1887319d4ca04ab9bb89ca0d097b3c17/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "birajsubedi"
+      ],
+      "source": "https://huggingface.co/datasets/birajsubedi/NepFinSpeech",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "Audio was collected through a purpose-built web data-collection platform. Contributors recorded spoken Nepali financial commands guided by written prompts covering three operation types:\n\n1. **Fund transfers** — recipient name, amount, and optionally a financial institution\n2. **Wallet load/deposit** — amount to load into a digital wallet\n3. **Balance enquiries** — checking current account balance\n\nTranscripts were manually verified against the recorded audio by the dataset author. Note: transcripts were not independently double-annotated, so no inter-annotator agreement statistic is available. This is a known limitation documented in the accompanying paper.",
+      "source": "https://huggingface.co/datasets/birajsubedi/NepFinSpeech/raw/326b1cdd1887319d4ca04ab9bb89ca0d097b3c17/README.md",
+      "via": "dataset card § Collection Methodology"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "- Benchmarking Nepali ASR systems on financial/transactional speech\n- Domain adaptation experiments for low-resource ASR\n- Research on accessible financial technology",
+      "source": "https://huggingface.co/datasets/birajsubedi/NepFinSpeech/raw/326b1cdd1887319d4ca04ab9bb89ca0d097b3c17/README.md",
+      "via": "dataset card § Intended Use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/datasets/birajsubedi/NepFinSpeech",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Scale**: 403 utterances is small relative to standard ASR corpora. Results should be interpreted as a feasibility demonstration, not a claim of state-of-the-art performance.\n- **Speaker diversity**: The dataset was collected from a limited pool of contributors and may not fully represent the phonetic variation across Nepali dialects.\n- **Single annotator**: Transcriptions were verified by a single annotator without independent double-annotation.\n- **Intent taxonomy**: The \"other\" category contains a recognizable \"funds received\" pattern not covered by the three primary intent classes. See the paper for detailed error analysis.",
+      "source": "https://huggingface.co/datasets/birajsubedi/NepFinSpeech/raw/326b1cdd1887319d4ca04ab9bb89ca0d097b3c17/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{nepfinspeech2025,\n  title   = {NepFinSpeech: A Domain-Specific Nepali Financial Speech Dataset},\n  author  = {Biraj Subedi},\n  year    = {2025},\n  url     = {https://huggingface.co/datasets/birajsubedi/NepFinSpeech},\n  license = {CC-BY-4.0}\n}",
+      "source": "https://huggingface.co/datasets/birajsubedi/NepFinSpeech/raw/326b1cdd1887319d4ca04ab9bb89ca0d097b3c17/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/birajsubedi/NepFinSpeech/raw/326b1cdd1887319d4ca04ab9bb89ca0d097b3c17/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:10.763Z",
+      "upstream_sha": "326b1cdd1887319d4ca04ab9bb89ca0d097b3c17"
+    },
+    "landing_page": null,
+    "score": 4,
+    "missing": [
+      "curators"
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "hf:d0rj/wordle",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "wordle",
+  "hf_id": "d0rj/wordle",
+  "url": "https://huggingface.co/datasets/d0rj/wordle",
+  "author": "d0rj",
+  "description": "wordle 211 languages · 6,616,809 distinct language–answer pairs · 5, 6 or 7 tiles Train Validation Test Minimum per language 5,295,108 661,569 660,132 8,000 / 1,000 / 1,000 across lengths # From a local checkout of the dataset, after pip install -e . from wordle import Env env = Env(\"ru\", length=6, split=\"validation\", attempts=6, max_steps=20) obs = env.reset(index=0) # or reset(seed=42) to sample obs = env.step(\"письмо\") print(obs[\"history\"], obs[\"remaining\"]…",
+  "languages": [
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 211,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 1050,
+  "likes": 0,
+  "created_at": "2026-12-15T07:27:45.000Z",
+  "last_modified": "2026-12-26T09:35:36.000Z",
+  "upstream_sha": "9163102e88c546d6ded1d72994e8e91a2e7af039",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/d0rj/wordle",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-12-15T23:10:07.609Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "9163102e88c546d6ded1d72994e8e91a2e7af039",
+    "upstream_last_modified": "2026-12-26T09:35:36.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-15T23:10:07.609Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 0908d6c)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49670749021"
+      },
+      {
+        "at": "2026-12-26T10:02:26.516Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 0908d6c → 9163102",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/d0rj/wordle",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "d0rj"
+      ],
+      "source": "https://huggingface.co/datasets/d0rj/wordle",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{d0rj2026wordle,\n  author       = {{d0rj}},\n  title        = {{wordle}},\n  year         = {2026},\n  howpublished = {Hugging Face Datasets},\n  url          = {https://huggingface.co/datasets/d0rj/wordle}\n}",
+      "source": "https://huggingface.co/datasets/d0rj/wordle/raw/9163102e88c546d6ded1d72994e8e91a2e7af039/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/d0rj/wordle/raw/9163102e88c546d6ded1d72994e8e91a2e7af039/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-26T10:02:54.118Z",
+      "upstream_sha": "9163102e88c546d6ded1d72994e8e91a2e7af039"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

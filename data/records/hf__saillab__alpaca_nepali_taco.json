@@ -1,0 +1,107 @@
+{
+  "id": "hf:saillab/alpaca_nepali_taco",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali alpaca-52k",
+  "hf_id": "saillab/alpaca_nepali_taco",
+  "url": "https://huggingface.co/datasets/saillab/alpaca_nepali_taco",
+  "author": "saillab",
+  "description": "This repository contains the dataset used for the TaCo paper. The dataset follows the style outlined in the TaCo paper, as follows: { \"instruction\": \"instruction in xx\", \"input\": \"input in xx\", \"output\": \"Instruction in English: instruction in en , Response in English: response in en , Response in xx: response in xx \" } Please refer to the paper for more details: OpenReview If you have used our dataset, please cite it as follows: Citation…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": null,
+  "gated": false,
+  "downloads": 40,
+  "likes": 1,
+  "created_at": "2024-06-04T00:41:30.000Z",
+  "last_modified": "2024-09-20T22:08:41.000Z",
+  "upstream_sha": "4a060c018cca0bc33e0ed804a326994278eef554",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/saillab/alpaca_nepali_taco",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "4a060c018cca0bc33e0ed804a326994278eef554",
+    "upstream_last_modified": "2024-09-20T22:08:41.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 4a060c0)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "saillab"
+      ],
+      "source": "https://huggingface.co/datasets/saillab/alpaca_nepali_taco",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{upadhayay2024taco,\ntitle={TaCo: Enhancing Cross-Lingual Transfer for Low-Resource Languages in {LLM}s through Translation-Assisted Chain-of-Thought Processes},\nauthor={Bibek Upadhayay and Vahid Behzadan},\nbooktitle={5th Workshop on practical ML for limited/low resource settings, ICLR},\nyear={2024},\nurl={https://openreview.net/forum?id=02MLWBj8HP}\n}",
+      "source": "https://huggingface.co/datasets/saillab/alpaca_nepali_taco/raw/4a060c018cca0bc33e0ed804a326994278eef554/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/saillab/alpaca_nepali_taco/raw/4a060c018cca0bc33e0ed804a326994278eef554/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:14.402Z",
+      "upstream_sha": "4a060c018cca0bc33e0ed804a326994278eef554"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

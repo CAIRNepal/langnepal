@@ -1,0 +1,137 @@
+{
+  "id": "hf:surrey-nlp/Low-resource-QE-DA-dataset",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Low-resource QE-DA",
+  "hf_id": "surrey-nlp/Low-resource-QE-DA-dataset",
+  "url": "https://huggingface.co/datasets/surrey-nlp/Low-resource-QE-DA-dataset",
+  "author": "surrey-nlp",
+  "description": "Low-resource QE-DA Dataset Direct Assessment (DA) quality estimation data for English→Indic (Gujarati, Hindi, Marathi, Tamil, Telugu) and related Estonian/Nepali/Sinhala pairs, released with the ALOPE work on LLM-based QE. Paper: Sindhujan, A., Qian, S., Matthew, C.C.C., Orasan, C., and Kanojia, D. (2024). ALOPE: Adaptive Layer Optimization for Translation Quality Estimation using Large Language Models. In Second Conference on Language Modeling. (arXiv) Task: Sentence-level…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 9,
+  "scope": "focused",
+  "tasks": [
+    "other",
+    "sentence-similarity"
+  ],
+  "task_ids": [
+    "semantic-similarity-scoring"
+  ],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "cc",
+  "gated": false,
+  "downloads": 708,
+  "likes": 0,
+  "created_at": "2025-08-27T08:57:37.000Z",
+  "last_modified": "2025-11-27T15:22:28.000Z",
+  "upstream_sha": "ccf5f7263afec7cecc25246de1bb2c481effe3c4",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/surrey-nlp/Low-resource-QE-DA-dataset",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "ccf5f7263afec7cecc25246de1bb2c481effe3c4",
+    "upstream_last_modified": "2025-11-27T15:22:28.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha ccf5f72)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc",
+      "source": "https://huggingface.co/datasets/surrey-nlp/Low-resource-QE-DA-dataset",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "surrey-nlp"
+      ],
+      "source": "https://huggingface.co/datasets/surrey-nlp/Low-resource-QE-DA-dataset",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "expert-generated"
+      ],
+      "source": "https://huggingface.co/datasets/surrey-nlp/Low-resource-QE-DA-dataset/raw/ccf5f7263afec7cecc25246de1bb2c481effe3c4/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "expert-generated"
+      ],
+      "source": "https://huggingface.co/datasets/surrey-nlp/Low-resource-QE-DA-dataset/raw/ccf5f7263afec7cecc25246de1bb2c481effe3c4/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/surrey-nlp/Low-resource-QE-DA-dataset/raw/ccf5f7263afec7cecc25246de1bb2c481effe3c4/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "other",
+        "sentence-similarity"
+      ],
+      "source": "https://huggingface.co/datasets/surrey-nlp/Low-resource-QE-DA-dataset",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/surrey-nlp/Low-resource-QE-DA-dataset/raw/ccf5f7263afec7cecc25246de1bb2c481effe3c4/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:26.565Z",
+      "upstream_sha": "ccf5f7263afec7cecc25246de1bb2c481effe3c4"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

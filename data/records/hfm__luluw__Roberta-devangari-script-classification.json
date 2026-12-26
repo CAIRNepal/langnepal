@@ -1,0 +1,105 @@
+{
+  "id": "hfm:luluw/Roberta-devangari-script-classification",
+  "type": "model",
+  "source": "huggingface",
+  "title": "Roberta-devangari-script-classification",
+  "hf_id": "luluw/Roberta-devangari-script-classification",
+  "url": "https://huggingface.co/luluw/Roberta-devangari-script-classification",
+  "author": "luluw",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 4,
+  "scope": "focused",
+  "tasks": [
+    "text-classification"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [
+    "RoBERTa"
+  ],
+  "datasets_used": [],
+  "license": null,
+  "gated": false,
+  "downloads": 12,
+  "likes": 0,
+  "created_at": "2024-10-23T11:10:03.000Z",
+  "last_modified": "2024-10-29T13:58:01.000Z",
+  "upstream_sha": "b402f07791b3266cae3a5ef2d70c6c52cb4c7d2c",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/luluw/Roberta-devangari-script-classification",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:nep"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "b402f07791b3266cae3a5ef2d70c6c52cb4c7d2c",
+    "upstream_last_modified": "2024-10-29T13:58:01.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha b402f07)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "luluw"
+      ],
+      "source": "https://huggingface.co/luluw/Roberta-devangari-script-classification",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/luluw/Roberta-devangari-script-classification",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 0,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

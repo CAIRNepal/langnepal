@@ -1,0 +1,105 @@
+{
+  "id": "hfm:Xenserv/NepaliSentimentAnalysis",
+  "type": "model",
+  "source": "huggingface",
+  "title": "NepaliSentimentAnalysis",
+  "hf_id": "Xenserv/NepaliSentimentAnalysis",
+  "url": "https://huggingface.co/Xenserv/NepaliSentimentAnalysis",
+  "author": "Xenserv",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-classification"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [
+    "Shushant/nepaliBERT"
+  ],
+  "datasets_used": [],
+  "license": null,
+  "gated": false,
+  "downloads": 5,
+  "likes": 0,
+  "created_at": "2025-02-07T13:45:28.000Z",
+  "last_modified": "2025-02-07T14:11:41.000Z",
+  "upstream_sha": "3848b9ff722d772dd9d5a652f1c6da6848b3c866",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/Xenserv/NepaliSentimentAnalysis",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "3848b9ff722d772dd9d5a652f1c6da6848b3c866",
+    "upstream_last_modified": "2025-02-07T14:11:41.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 3848b9f)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Xenserv"
+      ],
+      "source": "https://huggingface.co/Xenserv/NepaliSentimentAnalysis",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/Xenserv/NepaliSentimentAnalysis",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 0,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

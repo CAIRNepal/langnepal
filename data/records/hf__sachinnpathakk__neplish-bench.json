@@ -1,0 +1,156 @@
+{
+  "id": "hf:sachinnpathakk/neplish-bench",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "neplish-bench",
+  "hf_id": "sachinnpathakk/neplish-bench",
+  "url": "https://huggingface.co/datasets/sachinnpathakk/neplish-bench",
+  "author": "sachinnpathakk",
+  "description": "Neplish-Bench: A Diagnostic Pilot on Code-Mixed Romanized Nepali Sentiment Across Lightweight Language Models An independent, open-source diagnostic pilot evaluating zero-shot and 3-shot sentiment classification across 100 code-mixed Romanized Nepali (\"Neplish\") sentences using compact 2B–3B open-weight models (Gemma-2-2B, LLaMA-3.2-3B, and Qwen-2.5-3B). Files in This Repository Neplish_Bench_Pilot.pdf — v1 pilot paper (unreviewed preprint / diagnostic pilot)…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "document"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 84,
+  "likes": 1,
+  "created_at": "2026-12-22T15:40:28.000Z",
+  "last_modified": "2026-12-22T15:59:19.000Z",
+  "upstream_sha": "a323bf3e3ccce0834a6c2561331570d7e3c9cea4",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/sachinnpathakk/neplish-bench",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-23T10:04:09.311Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "a323bf3e3ccce0834a6c2561331570d7e3c9cea4",
+    "upstream_last_modified": "2026-12-22T15:59:19.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-23T10:04:09.311Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha a323bf3)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51304642896"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/sachinnpathakk/neplish-bench",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "sachinnpathakk"
+      ],
+      "source": "https://huggingface.co/datasets/sachinnpathakk/neplish-bench",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/sachinnpathakk/neplish-bench",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Pilot scale:** 100 sentences; not yet a peer-reviewed conference publication.\n- **Label reconciliation:** `neplish_bench_v1_consensus.json` and `neplish_bench_v1_final.json` differ on 17 entries after adjudication—preserved as-is to match the archived v1 DOI.\n- **Minor text/URL notes:** Two minor repeated-word typos (`CS_022`, `FORMAL_020`) and generic `/comments/` URL slugs remain for v2 cleanup.",
+      "source": "https://huggingface.co/datasets/sachinnpathakk/neplish-bench/raw/a323bf3e3ccce0834a6c2561331570d7e3c9cea4/README.md",
+      "via": "dataset card § Limitations (v1 Archive)"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "```bibtex\n@misc{pathak2026neplishbench,\n  author       = {Pathak, Sachin},\n  title        = {Neplish-Bench: A Diagnostic Pilot on Code-Mixed Romanized Nepali Sentiment Across Lightweight Language Models},\n  month        = dec,\n  year         = 2026,\n  publisher    = {Zenodo},\n  version      = {v1},\n  url          = {https://doi.org/10.5281/zenodo.25154310}\n}",
+      "source": "https://huggingface.co/datasets/sachinnpathakk/neplish-bench/raw/a323bf3e3ccce0834a6c2561331570d7e3c9cea4/README.md",
+      "via": "dataset card § Citation"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/sachinnpathakk/neplish-bench/raw/a323bf3e3ccce0834a6c2561331570d7e3c9cea4/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-23T10:04:36.852Z",
+      "upstream_sha": "a323bf3e3ccce0834a6c2561331570d7e3c9cea4"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.5281/zenodo.25154310",
+      "title": "Neplish-Bench: A Diagnostic Pilot on Code-Mixed Romanized Nepali Sentiment Across Lightweight Language Models",
+      "year": 2026,
+      "authors": [
+        "Sachin Pathak"
+      ],
+      "venue": "Zenodo",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25154310",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/sachinnpathakk/neplish-bench/raw/a323bf3e3ccce0834a6c2561331570d7e3c9cea4/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

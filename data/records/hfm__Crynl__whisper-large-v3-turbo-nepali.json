@@ -1,0 +1,110 @@
+{
+  "id": "hfm:Crynl/whisper-large-v3-turbo-nepali",
+  "type": "model",
+  "source": "huggingface",
+  "title": "whisper-large-v3-turbo-nepali",
+  "hf_id": "Crynl/whisper-large-v3-turbo-nepali",
+  "url": "https://huggingface.co/Crynl/whisper-large-v3-turbo-nepali",
+  "author": "Crynl",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "modalities": [],
+  "media": "audio",
+  "library": "transformers",
+  "base_model": [
+    "openai/whisper-large-v3-turbo"
+  ],
+  "datasets_used": [
+    "custom_data"
+  ],
+  "license": "mit",
+  "gated": true,
+  "downloads": 2,
+  "likes": 0,
+  "created_at": "2026-01-21T06:37:05.000Z",
+  "last_modified": "2026-02-15T15:46:19.000Z",
+  "upstream_sha": "adabaca4e9bfad3d44163a86d3e219556e019932",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/Crynl/whisper-large-v3-turbo-nepali",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "adabaca4e9bfad3d44163a86d3e219556e019932",
+    "upstream_last_modified": "2026-02-15T15:46:19.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha adabaca)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/Crynl/whisper-large-v3-turbo-nepali",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Crynl"
+      ],
+      "source": "https://huggingface.co/Crynl/whisper-large-v3-turbo-nepali",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/Crynl/whisper-large-v3-turbo-nepali",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

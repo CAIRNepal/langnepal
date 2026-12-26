@@ -1,0 +1,158 @@
+{
+  "id": "hf:allenai/tulu-3-sft-olmo-2-mixture",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "tulu-3-sft-olmo-2-mixture",
+  "hf_id": "allenai/tulu-3-sft-olmo-2-mixture",
+  "url": "https://huggingface.co/datasets/allenai/tulu-3-sft-olmo-2-mixture",
+  "author": "allenai",
+  "description": "Note that this collection is licensed under ODC-BY-1.0 license; different licenses apply to subsets of the data. Some portions of the dataset are non-commercial. We present the mixture as a research artifact. The OLMo v2 SFT mixture was used to train the OLMo models. It contains 939,344 samples from the following sets: CoCoNot (ODC-BY-1.0), 10,983 prompts (Brahman et al., 2024) FLAN v2 via ai2-adapt-dev/flan_v2_converted, 89,982 prompts (Longpre et al., 2023) No Robots (CC-BY-NC-4.0), 9,500…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 70,
+  "scope": "multilingual",
+  "tasks": [
+    "other"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 939344,
+      "bytes": 2918112425
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100K<n<1M",
+  "license": "odc-by",
+  "gated": false,
+  "downloads": 1715,
+  "likes": 65,
+  "created_at": "2024-11-25T20:34:50.000Z",
+  "last_modified": "2024-12-02T23:16:58.000Z",
+  "upstream_sha": "2d335ef93d9ad35e718e201c2aabefa08032a3d3",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/allenai/tulu-3-sft-olmo-2-mixture",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:nep"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "2d335ef93d9ad35e718e201c2aabefa08032a3d3",
+    "upstream_last_modified": "2024-12-02T23:16:58.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 2d335ef)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "odc-by",
+      "source": "https://huggingface.co/datasets/allenai/tulu-3-sft-olmo-2-mixture",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This dataset is licensed under ODC-BY-1.0. It is intended for research and educational use in accordance with Ai2's [Responsible Use Guidelines](https://allenai.org/responsible-use). This dataset includes output data generated from third party models that are subject to separate terms governing their use. For more information on license and terms, consult each subset linked above.",
+      "source": "https://huggingface.co/datasets/allenai/tulu-3-sft-olmo-2-mixture/raw/2d335ef93d9ad35e718e201c2aabefa08032a3d3/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "allenai"
+      ],
+      "source": "https://huggingface.co/datasets/allenai/tulu-3-sft-olmo-2-mixture",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "crowdsourced",
+        "expert-generated",
+        "machine-generated"
+      ],
+      "source": "https://huggingface.co/datasets/allenai/tulu-3-sft-olmo-2-mixture/raw/2d335ef93d9ad35e718e201c2aabefa08032a3d3/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "allenai/coconot",
+        "ai2-adapt-dev/flan_v2_converted",
+        "HuggingFaceH4/no_robots",
+        "OpenAssistant/oasst1",
+        "allenai/tulu-3-personas-math",
+        "allenai/tulu-3-sft-personas-math-grade",
+        "allenai/tulu-3-sft-personas-code",
+        "allenai/tulu-3-personas-algebra",
+        "allenai/tulu-3-sft-personas-instruction-following",
+        "AI-MO/NuminaMath-TIR",
+        "allenai/wildguardmix",
+        "allenai/wildjailbreak",
+        "allenai/tulu-3-hard-coded",
+        "CohereForAI/aya_dataset",
+        "allenai/WildChat-1M",
+        "LipengCS/Table-GPT",
+        "allenai/SciRIFF"
+      ],
+      "source": "https://huggingface.co/datasets/allenai/tulu-3-sft-olmo-2-mixture/raw/2d335ef93d9ad35e718e201c2aabefa08032a3d3/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "other"
+      ],
+      "source": "https://huggingface.co/datasets/allenai/tulu-3-sft-olmo-2-mixture",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "If OLMo or any of the related materials were helpful to your work, please cite:",
+      "source": "https://huggingface.co/datasets/allenai/tulu-3-sft-olmo-2-mixture/raw/2d335ef93d9ad35e718e201c2aabefa08032a3d3/README.md",
+      "via": "dataset card § Citation"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/allenai/tulu-3-sft-olmo-2-mixture/raw/2d335ef93d9ad35e718e201c2aabefa08032a3d3/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:54.934Z",
+      "upstream_sha": "2d335ef93d9ad35e718e201c2aabefa08032a3d3"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

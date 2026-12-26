@@ -1,0 +1,209 @@
+{
+  "id": "hf:jon-tow/okapi_hellaswag",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "okapi_hellaswag",
+  "hf_id": "jon-tow/okapi_hellaswag",
+  "url": "https://huggingface.co/datasets/jon-tow/okapi_hellaswag",
+  "author": "jon-tow",
+  "description": "okapi_hellaswag Multilingual translation of Hellaswag. Dataset Details Dataset Description Hellaswag is a commonsense inference challenge dataset. Though its questions are trivial for humans (>95% accuracy), state-of-the-art models struggle (<48%). This is achieved via Adversarial Filtering (AF), a data collection paradigm wherein a series of discriminators iteratively select an adversarial set of machine-generated wrong answers. AF proves to be…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 30,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 284650,
+      "bytes": 503482897
+    },
+    "per_language": {
+      "npi": {
+        "rows": 9318,
+        "bytes": 25078450,
+        "configs": [
+          "ne"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100K<n<1M",
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 1282,
+  "likes": 0,
+  "created_at": "2023-10-23T21:26:05.000Z",
+  "last_modified": "2025-10-23T05:11:38.000Z",
+  "upstream_sha": "fb6b5f2b48a6348ae2a9467a6714c3a054fa8d85",
+  "arxiv": [
+    "1905.07830",
+    "2307.16039"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/jon-tow/okapi_hellaswag",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "fb6b5f2b48a6348ae2a9467a6714c3a054fa8d85",
+    "upstream_last_modified": "2025-10-23T05:11:38.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha fb6b5f2)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/datasets/jon-tow/okapi_hellaswag",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "jon-tow"
+      ],
+      "source": "https://huggingface.co/datasets/jon-tow/okapi_hellaswag",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{dac2023okapi,\n  title={Okapi: Instruction-tuned Large Language Models in Multiple Languages with Reinforcement Learning from Human Feedback},\n  author={Dac Lai, Viet and Van Nguyen, Chien and Ngo, Nghia Trung and Nguyen, Thuat and Dernoncourt, Franck and Rossi, Ryan A and Nguyen, Thien Huu},\n  journal={arXiv e-prints},\n  pages={arXiv--2307},\n  year={2023}\n}",
+      "source": "https://huggingface.co/datasets/jon-tow/okapi_hellaswag/raw/fb6b5f2b48a6348ae2a9467a6714c3a054fa8d85/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/jon-tow/okapi_hellaswag/raw/fb6b5f2b48a6348ae2a9467a6714c3a054fa8d85/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:03.006Z",
+      "upstream_sha": "fb6b5f2b48a6348ae2a9467a6714c3a054fa8d85"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:1905.07830",
+      "title": "HellaSwag: Can a Machine Really Finish Your Sentence?",
+      "year": 2019,
+      "authors": [
+        "Rowan Zellers",
+        "Ari Holtzman",
+        "Yonatan Bisk",
+        "Ali Farhadi",
+        "Yejin Choi"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1905.07830",
+      "pdf": "https://arxiv.org/pdf/1905.07830",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/jon-tow/okapi_hellaswag",
+          "https://huggingface.co/datasets/jon-tow/okapi_hellaswag/raw/fb6b5f2b48a6348ae2a9467a6714c3a054fa8d85/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2307.16039",
+      "title": "Okapi: Instruction-tuned Large Language Models in Multiple Languages with Reinforcement Learning from Human Feedback",
+      "year": 2023,
+      "authors": [
+        "Viet Dac Lai",
+        "Chien Van Nguyen",
+        "Nghia Trung Ngo",
+        "Thuat Nguyen",
+        "Franck Dernoncourt",
+        "Ryan A. Rossi",
+        "Thien Huu Nguyen"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2307.16039",
+      "pdf": "https://arxiv.org/pdf/2307.16039",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/jon-tow/okapi_hellaswag",
+          "https://huggingface.co/datasets/jon-tow/okapi_hellaswag/raw/fb6b5f2b48a6348ae2a9467a6714c3a054fa8d85/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

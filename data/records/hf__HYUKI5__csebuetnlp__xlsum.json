@@ -1,0 +1,211 @@
+{
+  "id": "hf:HYUKI5/csebuetnlp__xlsum",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "csebuetnlp/xlsum (mirror)",
+  "hf_id": "HYUKI5/csebuetnlp__xlsum",
+  "url": "https://huggingface.co/datasets/HYUKI5/csebuetnlp__xlsum",
+  "author": "HYUKI5",
+  "description": "csebuetnlp/xlsum（複製） データの内容 BBC の記事と、その要約の組を集めた多言語の要約のデータ。1 行が 1 件の記事で、本文は text、要約は summary に入り、言語ごとにデータが分かれている。40 を超える言語を扱い、記事と要約の組はヒューリスティクスで抽出された。調査メモでは非商用とされている。 データの概要 項目 値 行数・列数 不明（データセットビューアで読めない形式。ファイルの内訳だけを示す） 容量 1.38 GB（ファイル 93 本） ファイルの形式 tar.bz2 45、zip 45、py 1 言語 am, ar, az, bn, my, zh, en, fr, gu, ha, hi, ig, id, ja, rn, ko, ky, mr, ne, om, ps, fa, pcm, pt, pa, ru, gd, sr, si, so, 公開 public 全データセットの一覧は…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 43,
+  "scope": "multilingual",
+  "tasks": [
+    "summarization",
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "cc-by-nc-sa-4.0",
+  "gated": false,
+  "downloads": 71,
+  "likes": 0,
+  "created_at": "2026-11-11T03:09:45.000Z",
+  "last_modified": "2026-11-12T07:15:14.000Z",
+  "upstream_sha": "51a5d016385a6db1fd0b4010671acec74a728779",
+  "arxiv": [
+    "1607.01759"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/HYUKI5/csebuetnlp__xlsum",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "51a5d016385a6db1fd0b4010671acec74a728779",
+    "upstream_last_modified": "2026-11-12T07:15:14.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 51a5d01)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-sa-4.0",
+      "source": "https://huggingface.co/datasets/HYUKI5/csebuetnlp__xlsum",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Contents of this repository are restricted to only non-commercial research purposes under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). Copyright of the dataset contents belongs to the original copyright holders.",
+      "source": "https://huggingface.co/datasets/HYUKI5/csebuetnlp__xlsum/raw/51a5d016385a6db1fd0b4010671acec74a728779/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "HYUKI5"
+      ],
+      "source": "https://huggingface.co/datasets/HYUKI5/csebuetnlp__xlsum",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "[BBC News](https://www.bbc.co.uk/ws/languages)",
+      "source": "https://huggingface.co/datasets/HYUKI5/csebuetnlp__xlsum/raw/51a5d016385a6db1fd0b4010671acec74a728779/README.md",
+      "via": "dataset card § Source Data"
+    },
+    "source_producers": {
+      "value": "[Detailed in the paper](https://aclanthology.org/2021.findings-acl.413/)",
+      "source": "https://huggingface.co/datasets/HYUKI5/csebuetnlp__xlsum/raw/51a5d016385a6db1fd0b4010671acec74a728779/README.md",
+      "via": "dataset card § Who are the source language producers?"
+    },
+    "annotation": {
+      "value": "[Detailed in the paper](https://aclanthology.org/2021.findings-acl.413/)",
+      "source": "https://huggingface.co/datasets/HYUKI5/csebuetnlp__xlsum/raw/51a5d016385a6db1fd0b4010671acec74a728779/README.md",
+      "via": "dataset card § Annotations"
+    },
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "csebuetnlp/xlsum"
+      ],
+      "source": "https://huggingface.co/datasets/HYUKI5/csebuetnlp__xlsum/raw/51a5d016385a6db1fd0b4010671acec74a728779/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "summarization",
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/HYUKI5/csebuetnlp__xlsum",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{hasan-etal-2021-xl,\n    title = \"{XL}-Sum: Large-Scale Multilingual Abstractive Summarization for 44 Languages\",\n    author = \"Hasan, Tahmid  and\n      Bhattacharjee, Abhik  and\n      Islam, Md. Saiful  and\n      Mubasshir, Kazi  and\n      Li, Yuan-Fang  and\n      Kang, Yong-Bin  and\n      Rahman, M. Sohel  and\n      Shahriyar, Rifat\",\n    booktitle = \"Findings of the Association for Computational Linguistics: ACL-IJCNLP 2021\",\n    month = aug,\n    year = \"2021\",\n    address = \"Online\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2021.findings-acl.413\",\n    pages = \"4693--4703\",\n}",
+      "source": "https://huggingface.co/datasets/HYUKI5/csebuetnlp__xlsum/raw/51a5d016385a6db1fd0b4010671acec74a728779/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/HYUKI5/csebuetnlp__xlsum/raw/51a5d016385a6db1fd0b4010671acec74a728779/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:04.520Z",
+      "upstream_sha": "51a5d016385a6db1fd0b4010671acec74a728779"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "acl:2021.findings-acl.413",
+      "title": "acl:2021.findings-acl.413",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/2021.findings-acl.413",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/HYUKI5/csebuetnlp__xlsum/raw/51a5d016385a6db1fd0b4010671acec74a728779/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:1607.01759",
+      "title": "Bag of Tricks for Efficient Text Classification",
+      "year": 2016,
+      "authors": [
+        "Armand Joulin",
+        "Edouard Grave",
+        "Piotr Bojanowski",
+        "Tomas Mikolov"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1607.01759",
+      "pdf": "https://arxiv.org/pdf/1607.01759",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/HYUKI5/csebuetnlp__xlsum",
+          "https://huggingface.co/datasets/HYUKI5/csebuetnlp__xlsum/raw/51a5d016385a6db1fd0b4010671acec74a728779/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

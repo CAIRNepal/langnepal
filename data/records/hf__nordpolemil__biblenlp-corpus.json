@@ -1,0 +1,149 @@
+{
+  "id": "hf:nordpolemil/biblenlp-corpus",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "biblenlp-corpus",
+  "hf_id": "nordpolemil/biblenlp-corpus",
+  "url": "https://huggingface.co/datasets/nordpolemil/biblenlp-corpus",
+  "author": "nordpolemil",
+  "description": "BibleNLP Corpus This is a conversion of BibleNLP corpus to the Parquet format, Dataset Summary The dataset contains partial and complete Bible translations in 835 languages, aligned by verse. Each language is stored as a separate Parquet file (eng.parquet, fra.parquet, …). This format is derived from the eBible corpus corpus.json and is intended for fast columnar loading with Hugging Face datasets, Polars, Pandas, or DuckDB. Languages 835 ISO 639-3…",
+  "languages": [
+    "lif",
+    "npi",
+    "suz",
+    "taj"
+  ],
+  "language_count": 861,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 11522271,
+      "bytes": 0
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10M<n<100M",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 589,
+  "likes": 0,
+  "created_at": "2026-06-29T07:50:56.000Z",
+  "last_modified": "2026-06-29T08:27:42.000Z",
+  "upstream_sha": "7b34af280b5a33adac1a562417cbc4bcbe6b9db4",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/nordpolemil/biblenlp-corpus",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:lif",
+      "tag:language:npi",
+      "tag:language:suz",
+      "tag:language:taj"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "7b34af280b5a33adac1a562417cbc4bcbe6b9db4",
+    "upstream_last_modified": "2026-06-29T08:27:42.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 7b34af2)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/nordpolemil/biblenlp-corpus",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "nordpolemil"
+      ],
+      "source": "https://huggingface.co/datasets/nordpolemil/biblenlp-corpus",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "no-annotation"
+      ],
+      "source": "https://huggingface.co/datasets/nordpolemil/biblenlp-corpus/raw/7b34af280b5a33adac1a562417cbc4bcbe6b9db4/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "expert-generated"
+      ],
+      "source": "https://huggingface.co/datasets/nordpolemil/biblenlp-corpus/raw/7b34af280b5a33adac1a562417cbc4bcbe6b9db4/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/nordpolemil/biblenlp-corpus/raw/7b34af280b5a33adac1a562417cbc4bcbe6b9db4/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/nordpolemil/biblenlp-corpus",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "If you use this dataset, please cite the original BibleNLP / eBible corpus and acknowledge the individual translation licensors listed in each record.",
+      "source": "https://huggingface.co/datasets/nordpolemil/biblenlp-corpus/raw/7b34af280b5a33adac1a562417cbc4bcbe6b9db4/README.md",
+      "via": "dataset card § Citation"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/nordpolemil/biblenlp-corpus/raw/7b34af280b5a33adac1a562417cbc4bcbe6b9db4/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:17.919Z",
+      "upstream_sha": "7b34af280b5a33adac1a562417cbc4bcbe6b9db4"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

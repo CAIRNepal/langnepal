@@ -1,0 +1,178 @@
+{
+  "id": "hf:openeurollm/Dolci-Instruct-SFT-decontaminated",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Dolci-Instruct-SFT-decontaminated",
+  "hf_id": "openeurollm/Dolci-Instruct-SFT-decontaminated",
+  "url": "https://huggingface.co/datasets/openeurollm/Dolci-Instruct-SFT-decontaminated",
+  "author": "openeurollm",
+  "description": "Decontamination This dataset is a decontaminated version of allenai/Dolci-Instruct-SFT. Benchmarks used MATH500: HuggingFaceH4/MATH-500 (subset=default, split=test) AIME24: HuggingFaceH4/aime_2024 (subset=default, split=train) AIME25: math-ai/aime25 (subset=default, split=test) AMC23: math-ai/amc23 (subset=default, split=test) JEEBench: daman1209arora/jeebench (subset=default, split=test) GPQADiamond: Idavidrein/gpqa (subset=gpqa_diamond, split=train)…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 70,
+  "scope": "multilingual",
+  "tasks": [
+    "other"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 2151287,
+      "bytes": 7006978531
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1M<n<10M",
+  "license": "odc-by",
+  "gated": false,
+  "downloads": 199,
+  "likes": 0,
+  "created_at": "2026-03-22T14:35:32.000Z",
+  "last_modified": "2026-03-22T14:38:37.000Z",
+  "upstream_sha": "2c274b8afae826a350283eb03539f62e7260f209",
+  "arxiv": [
+    "2512.13961"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/openeurollm/Dolci-Instruct-SFT-decontaminated",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:nep"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "2c274b8afae826a350283eb03539f62e7260f209",
+    "upstream_last_modified": "2026-03-22T14:38:37.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 2c274b8)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "odc-by",
+      "source": "https://huggingface.co/datasets/openeurollm/Dolci-Instruct-SFT-decontaminated",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "openeurollm"
+      ],
+      "source": "https://huggingface.co/datasets/openeurollm/Dolci-Instruct-SFT-decontaminated",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "crowdsourced",
+        "expert-generated",
+        "machine-generated"
+      ],
+      "source": "https://huggingface.co/datasets/openeurollm/Dolci-Instruct-SFT-decontaminated/raw/2c274b8afae826a350283eb03539f62e7260f209/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "other"
+      ],
+      "source": "https://huggingface.co/datasets/openeurollm/Dolci-Instruct-SFT-decontaminated",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{olmo2025olmo3,\ntitle={Olmo 3},\nauthor={Team Olmo and Allyson Ettinger and Amanda Bertsch and Bailey Kuehl and David Graham and David Heineman and Dirk Groeneveld and Faeze Brahman and Finbarr Timbers and Hamish Ivison and Jacob Morrison and Jake Poznanski and Kyle Lo and Luca Soldaini and Matt Jordan and Mayee Chen and Michael Noukhovitch and Nathan Lambert and Pete Walsh and Pradeep Dasigi and Robert Berry and Saumya Malik and Saurabh Shah and Scott Geng and Shane Arora and Shashank Gupta and Taira Anderson and Teng Xiao and Tyler Murray and Tyler Romero and Victoria Graf and Akari Asai and Akshita Bhagia and Alexander Wettig and Alisa Liu and Aman Rangapur and Chloe Anastasiades and Costa Huang and Dustin Schwenk and Harsh Trivedi and Ian Magnusson and Jaron Lochner and Jiacheng Liu and Lester James V. Miranda and Maarten Sap and Malia Morgan and Michael Schmitz and Michal Guerquin and Michael Wilson and Regan Huff and Ronan Le Bras and Rui Xin and Rulin Shao and Sam Skjonsberg and Shannon Zejiang Shen and Shuyue Stella Li and Tucker Wilde and Valentina Pyatkin and Will Merrill and Yapei Chang and Yuling Gu and Zhiyuan Zeng and Ashish Sabharwal and Luke Zettlemoyer and Pang Wei Koh and Ali Farhadi and Noah A. Smith and Hannaneh Hajishirzi},\nyear={2025},\neprint={2512.13961},\narchivePrefix={arXiv},\nprimaryClass={cs.CL},\nurl={https://arxiv.org/abs/2512.13961},\n}",
+      "source": "https://huggingface.co/datasets/openeurollm/Dolci-Instruct-SFT-decontaminated/raw/2c274b8afae826a350283eb03539f62e7260f209/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/openeurollm/Dolci-Instruct-SFT-decontaminated/raw/2c274b8afae826a350283eb03539f62e7260f209/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:58.369Z",
+      "upstream_sha": "2c274b8afae826a350283eb03539f62e7260f209"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2512.13961",
+      "title": "Olmo 3",
+      "year": 2025,
+      "authors": [
+        "Team Olmo",
+        ":",
+        "Allyson Ettinger",
+        "Amanda Bertsch",
+        "Bailey Kuehl",
+        "David Graham",
+        "David Heineman",
+        "Dirk Groeneveld"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2512.13961",
+      "pdf": "https://arxiv.org/pdf/2512.13961",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/openeurollm/Dolci-Instruct-SFT-decontaminated",
+          "https://huggingface.co/datasets/openeurollm/Dolci-Instruct-SFT-decontaminated/raw/2c274b8afae826a350283eb03539f62e7260f209/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

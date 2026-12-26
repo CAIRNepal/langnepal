@@ -1,0 +1,123 @@
+{
+  "id": "hf:sabin1234/Nepali_blood_donation_faq_dataset",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali_blood_donation_faq_dataset",
+  "hf_id": "sabin1234/Nepali_blood_donation_faq_dataset",
+  "url": "https://huggingface.co/datasets/sabin1234/Nepali_blood_donation_faq_dataset",
+  "author": "sabin1234",
+  "description": "Nepal Blood Donation FAQ (Nepali) — ShareGPT Dataset A small, clean, single-turn question-answering dataset of frequently asked questions about blood, blood groups, transfusion and blood donation, written entirely in Nepali (Devanagari script) and stored in ShareGPT-style JSON Lines. Every record is one human question and one assistant answer, together with provenance, licence and generation metadata. This README documents the dataset end to end: what is inside, how it is…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 0,
+  "scope": "focused",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 23,
+  "likes": 0,
+  "created_at": "2026-10-05T09:13:11.000Z",
+  "last_modified": "2026-10-05T09:23:26.000Z",
+  "upstream_sha": "7eaea32b0c821ade81924a39e3789f94b570eba9",
+  "arxiv": [],
+  "doi": null,
+  "inferred_languages": [
+    "npi"
+  ],
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/sabin1234/Nepali_blood_donation_faq_dataset",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "7eaea32b0c821ade81924a39e3789f94b570eba9",
+    "upstream_last_modified": "2026-10-05T09:23:26.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 7eaea32)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/sabin1234/Nepali_blood_donation_faq_dataset",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "sabin1234"
+      ],
+      "source": "https://huggingface.co/datasets/sabin1234/Nepali_blood_donation_faq_dataset",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "| Use case | Why it fits |\n|---|---|\n| Seed or reference set for Nepali health-FAQ chatbots | Short, factual, well-formed Q and A pairs in correct Devanagari |\n| Few-shot examples and prompt libraries | Varied question forms (what, why, how, how long, yes/no, which) in one domain |\n| Retrieval-augmented generation (RAG) knowledge snippets | Each answer is self-contained and 8 to 87 words long |\n| Evaluation or smoke-test set for Nepali LLMs | Verifiable numeric facts (see Section 7.1) and a known answer for each question |\n| Template for scaling up | The schema and metadata can be reused to extend the dataset with more records |\n| Teaching and demos | Tiny enough to read completely in a few minutes |",
+      "source": "https://huggingface.co/datasets/sabin1234/Nepali_blood_donation_faq_dataset/raw/7eaea32b0c821ade81924a39e3789f94b570eba9/README.md",
+      "via": "dataset card § 2.1 Intended uses"
+    },
+    "out_of_scope": {
+      "value": "| Use | Reason |\n|---|---|\n| Making real donor-eligibility or transfusion decisions | Not medical advice; rules vary and some answers are stated categorically (Section 8) |\n| Stand-alone fine-tuning of a language model | 26 records (about 1,225 whitespace-separated words) is far too small to teach a model anything robustly; use as a seed or add to a larger corpus |\n| Training a general medical assistant | Narrow scope: one topic area, single-turn only |\n| Claiming clinical accuracy | Facts are reproduced from the source as written and were not independently verified for this README |\n\n---",
+      "source": "https://huggingface.co/datasets/sabin1234/Nepali_blood_donation_faq_dataset/raw/7eaea32b0c821ade81924a39e3789f94b570eba9/README.md",
+      "via": "dataset card § 2.2 Out-of-scope or discouraged uses"
+    },
+    "tasks": null,
+    "limitations": {
+      "value": "| # | Area | Observation | Suggested action |\n|---:|---|---|---|\n| 1 | Size | Only 26 records and about 1,225 words in total | Treat as a seed or evaluation set; extend before training |\n| 2 | Metadata uniformity | All nine `metadata_json` values and all provenance fields are identical across records, so metadata cannot be used to filter, stratify or balance | Use the observed labels in Section 6.9 for stratification, or enrich the metadata in a later revision |\n| 3 | Single turn | Every record is one question and one answer; no follow-ups, no system prompt, no multi-turn dialogue | Add multi-turn examples if a chat model is the goal |\n| 4 | Provenance consistency | `source` names the National Blood Transfusion Service Centre, while `source_repo` names the National Public Health Laboratory; `url` is empty | Confirm the true origin and fill in `url` |\n| 5 | Provenance wording | `generation_type` and `condition` say `real`, but `behavior_definition` describes converting answers into pure Nepali while preserving the original facts, which suggests translation or rewriting | Document in the card whether text is original, translated or adapted |\n| 6 | Licence | Apache-2.0 is declared in the metadata; this README cannot confirm that the rights holder of the source text agrees | Confirm redistribution rights before publishing |\n| 7 | Question and answer alignment | Record 015 asks under which circumstances people donate, but the answer lists three kinds of donors (professional, repl…",
+      "source": "https://huggingface.co/datasets/sabin1234/Nepali_blood_donation_faq_dataset/raw/7eaea32b0c821ade81924a39e3789f94b570eba9/README.md",
+      "via": "dataset card § 8. Limitations and items to verify"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{nepal_blood_donation_faq_nepali,\n  title        = {Nepal Blood Donation FAQ (Nepali, ShareGPT)},\n  author       = {<maintainer name>},\n  year         = {<year>},\n  version      = {v1},\n  howpublished = {<repository or dataset URL>},\n  note         = {26 single-turn Nepali question-answer pairs on blood and blood donation}\n}",
+      "source": "https://huggingface.co/datasets/sabin1234/Nepali_blood_donation_faq_dataset/raw/7eaea32b0c821ade81924a39e3789f94b570eba9/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/sabin1234/Nepali_blood_donation_faq_dataset/raw/7eaea32b0c821ade81924a39e3789f94b570eba9/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:16:25.454Z",
+      "upstream_sha": "7eaea32b0c821ade81924a39e3789f94b570eba9"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  }
+}

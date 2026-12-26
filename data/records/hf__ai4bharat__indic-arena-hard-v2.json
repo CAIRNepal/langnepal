@@ -1,0 +1,117 @@
+{
+  "id": "hf:ai4bharat/indic-arena-hard-v2",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "indic-arena-hard-v2",
+  "hf_id": "ai4bharat/indic-arena-hard-v2",
+  "url": "https://huggingface.co/datasets/ai4bharat/indic-arena-hard-v2",
+  "author": "ai4bharat",
+  "description": "indic-arena-hard-v2 Arena-Hard-Auto is an automatic benchmark for instruction-tuned chat models built from hard, real-world user queries collected on Chatbot Arena (LMArena); v2.0 covers open-ended software engineering, math and creative writing. An LLM judge compares each answer pairwise against a baseline model, and its authors report the highest correlation and separability with Chatbot Arena rankings among open-ended benchmarks. This dataset translates the 504 English…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 14,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 71,
+  "likes": 0,
+  "created_at": "2026-10-06T19:58:32.000Z",
+  "last_modified": "2026-11-23T04:49:16.000Z",
+  "upstream_sha": "04038e193742696f99af31cbfacf2dce84658143",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/ai4bharat/indic-arena-hard-v2",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "04038e193742696f99af31cbfacf2dce84658143",
+    "upstream_last_modified": "2026-11-23T04:49:16.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 04038e1)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/ai4bharat/indic-arena-hard-v2",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ai4bharat"
+      ],
+      "source": "https://huggingface.co/datasets/ai4bharat/indic-arena-hard-v2",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/ai4bharat/indic-arena-hard-v2",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{indicllmevalsuite2026blog,\n  title        = {Introducing Indic-LLM-Eval-Suite: Better Indic Models Need Better Benchmarks},\n  author       = {Kunchukuttan, Anoop and Kamath, Anusha and Khapra, Mitesh M. and\n                  Khan, Mohammed Safi Ur Rahman and Agarwal, Niket and Thethy, Rajpreet and\n                  Akkati, Ramani and Joshi, Raviraj and Murthy, Rudra and\n                  Jayakumar, Thanmay and Vaidya, Utkarsh},\n  year         = {2026},\n  month        = oct,\n  howpublished = {\\url{https://ai4bharat.github.io/indic-llm-eval-suite-blog/}},\n  note         = {AI4Bharat, IIT Madras and NVIDIA}\n}",
+      "source": "https://huggingface.co/datasets/ai4bharat/indic-arena-hard-v2/raw/04038e193742696f99af31cbfacf2dce84658143/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/ai4bharat/indic-arena-hard-v2/raw/04038e193742696f99af31cbfacf2dce84658143/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:18.150Z",
+      "upstream_sha": "04038e193742696f99af31cbfacf2dce84658143"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

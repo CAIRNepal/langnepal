@@ -1,0 +1,127 @@
+{
+  "id": "hf:sil-ai/bloom-lm",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "BloomLM",
+  "hf_id": "sil-ai/bloom-lm",
+  "url": "https://huggingface.co/datasets/sil-ai/bloom-lm",
+  "author": "sil-ai",
+  "description": "This version of the Bloom Library data is developed specifically for the language modeling task. It includes data from 484 languages across 39 language families, with many of the languages represented being extremely low resourced languages.",
+  "languages": [
+    "awa",
+    "bho",
+    "dty",
+    "mai",
+    "npi",
+    "new",
+    "sat",
+    "taj",
+    "thl",
+    "ybh"
+  ],
+  "language_count": 422,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [
+    "language-modeling"
+  ],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc-by-4.0",
+  "gated": true,
+  "downloads": 231,
+  "likes": 33,
+  "created_at": "2022-03-02T23:29:22.000Z",
+  "last_modified": "2022-10-21T12:13:50.000Z",
+  "upstream_sha": "5f3da553d930a07de2685c0f541636eaec270318",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/sil-ai/bloom-lm",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bho",
+      "tag:language:dty",
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:nep",
+      "tag:language:new",
+      "tag:language:sat",
+      "tag:language:taj",
+      "tag:language:tdg",
+      "tag:language:the",
+      "tag:language:thl",
+      "tag:language:ybh"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "5f3da553d930a07de2685c0f541636eaec270318",
+    "upstream_last_modified": "2022-10-21T12:13:50.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 5f3da55)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/sil-ai/bloom-lm",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "sil-ai"
+      ],
+      "source": "https://huggingface.co/datasets/sil-ai/bloom-lm",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/sil-ai/bloom-lm/raw/5f3da553d930a07de2685c0f541636eaec270318/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:57.964Z",
+      "upstream_sha": "5f3da553d930a07de2685c0f541636eaec270318"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

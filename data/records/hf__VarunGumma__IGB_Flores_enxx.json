@@ -1,0 +1,165 @@
+{
+  "id": "hf:VarunGumma/IGB_Flores_enxx",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "IGB_Flores_enxx",
+  "hf_id": "VarunGumma/IGB_Flores_enxx",
+  "url": "https://huggingface.co/datasets/VarunGumma/IGB_Flores_enxx",
+  "author": "VarunGumma",
+  "description": "",
+  "languages": [
+    "bho",
+    "npi",
+    "awa",
+    "mai",
+    "sat"
+  ],
+  "language_count": 29,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 58261,
+      "bytes": 29197671
+    },
+    "per_language": {
+      "awa": {
+        "rows": 2009,
+        "bytes": 978223,
+        "configs": [
+          "awa"
+        ]
+      },
+      "bho": {
+        "rows": 2009,
+        "bytes": 974783,
+        "configs": [
+          "bho"
+        ]
+      },
+      "mai": {
+        "rows": 2009,
+        "bytes": 989296,
+        "configs": [
+          "mai"
+        ]
+      },
+      "npi": {
+        "rows": 2009,
+        "bytes": 994371,
+        "configs": [
+          "ne"
+        ]
+      },
+      "sat": {
+        "rows": 2009,
+        "bytes": 1054929,
+        "configs": [
+          "sat"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10K<n<100K",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 569,
+  "likes": 0,
+  "created_at": "2025-04-29T04:40:16.000Z",
+  "last_modified": "2025-04-30T05:37:45.000Z",
+  "upstream_sha": "863eede350793fd5fce449c7c1e70a154a021dbe",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/VarunGumma/IGB_Flores_enxx",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bho",
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "863eede350793fd5fce449c7c1e70a154a021dbe",
+    "upstream_last_modified": "2025-04-30T05:37:45.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 863eede)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/VarunGumma/IGB_Flores_enxx",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "VarunGumma"
+      ],
+      "source": "https://huggingface.co/datasets/VarunGumma/IGB_Flores_enxx",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/VarunGumma/IGB_Flores_enxx",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/VarunGumma/IGB_Flores_enxx/raw/863eede350793fd5fce449c7c1e70a154a021dbe/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:45.907Z",
+      "upstream_sha": "863eede350793fd5fce449c7c1e70a154a021dbe"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

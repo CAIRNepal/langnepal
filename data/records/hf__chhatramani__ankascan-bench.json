@@ -1,0 +1,141 @@
+{
+  "id": "hf:chhatramani/ankascan-bench",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "ankascan-bench",
+  "hf_id": "chhatramani/ankascan-bench",
+  "url": "https://huggingface.co/datasets/chhatramani/ankascan-bench",
+  "author": "chhatramani",
+  "description": "AnkaScan Bench · synthetic table references Chhatramani Yadav · Application · Reproduction code 100 fictional test tables, 500 rows, 2,500 reference cells. Each record includes the page ID, numeral script and ordered rows of roll number, three subject marks and total. Strings preserve leading zeros. English and Devanagari use the same normalized ground truth. The roster and marks are fictional. Recreate images The public dataset contains labels and rendering…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "mit",
+  "gated": false,
+  "downloads": 40,
+  "likes": 0,
+  "created_at": "2026-12-16T14:08:50.000Z",
+  "last_modified": "2026-12-16T14:14:03.000Z",
+  "upstream_sha": "e3107122f849177ec8b15a6a1a9b79c59961cd8a",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/ankascan-bench",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-16T14:26:22.782Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "e3107122f849177ec8b15a6a1a9b79c59961cd8a",
+    "upstream_last_modified": "2026-12-16T14:14:03.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-16T14:26:22.782Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha e310712)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49819322498"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/chhatramani/ankascan-bench",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/ankascan-bench",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/ankascan-bench/raw/e3107122f849177ec8b15a6a1a9b79c59961cd8a/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-16T14:26:55.914Z",
+      "upstream_sha": "e3107122f849177ec8b15a6a1a9b79c59961cd8a"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.24432/c5xs53",
+      "title": "Devanagari Handwritten Character Dataset",
+      "year": 2015,
+      "authors": [
+        "Prashnna Gyawali Shailesh Acharya"
+      ],
+      "venue": "UCI Machine Learning Repository",
+      "url": "https://archive.ics.uci.edu/dataset/389",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/chhatramani/ankascan-bench/raw/e3107122f849177ec8b15a6a1a9b79c59961cd8a/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

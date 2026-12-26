@@ -1,0 +1,124 @@
+{
+  "id": "hf:AkAiNp/nepal-oral-demo",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepal Oral Demo",
+  "hf_id": "AkAiNp/nepal-oral-demo",
+  "url": "https://huggingface.co/datasets/AkAiNp/nepal-oral-demo",
+  "author": "AkAiNp",
+  "description": "Nepal Oral Demo Public, always-safe fixtures for the Nepal oral-language backbone (AkAiNp). Fictional “Demo Himalayan” track only Schema examples for CI, export-script tests, and the Expo training app offline demo pack No real community speakers, ever Monorepo: nepal-multilingual-llm (local project). Source: data/packs/_demo/ + packages/schema/examples/. Intended uses OK Not OK Unit tests, pipeline dry-runs Training production ASR/TTS as if it were…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 3,
+  "scope": "focused",
+  "tasks": [
+    "audio-classification",
+    "automatic-speech-recognition"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text",
+    "audio"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "mit",
+  "gated": false,
+  "downloads": 31,
+  "likes": 0,
+  "created_at": "2026-07-23T06:14:09.000Z",
+  "last_modified": "2026-07-23T06:14:15.000Z",
+  "upstream_sha": "7b8754e2620475e527d656c155bd3934c4d1195a",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/AkAiNp/nepal-oral-demo",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "7b8754e2620475e527d656c155bd3934c4d1195a",
+    "upstream_last_modified": "2026-07-23T06:14:15.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 7b8754e)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/AkAiNp/nepal-oral-demo",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "MIT for this fixture content. Do not misrepresent as real Nepali languages.",
+      "source": "https://huggingface.co/datasets/AkAiNp/nepal-oral-demo/raw/7b8754e2620475e527d656c155bd3934c4d1195a/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "AkAiNp"
+      ],
+      "source": "https://huggingface.co/datasets/AkAiNp/nepal-oral-demo",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "| OK | Not OK |\n|----|--------|\n| Unit tests, pipeline dry-runs | Training production ASR/TTS as if it were real speech |\n| Onboarding developers / NGO tech staff | Claiming demographic or linguistic findings |\n| App UI without partner data | Substituting for a partner-gated language track |",
+      "source": "https://huggingface.co/datasets/AkAiNp/nepal-oral-demo/raw/7b8754e2620475e527d656c155bd3934c4d1195a/README.md",
+      "via": "dataset card § Intended uses"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "audio-classification",
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/datasets/AkAiNp/nepal-oral-demo",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/AkAiNp/nepal-oral-demo/raw/7b8754e2620475e527d656c155bd3934c4d1195a/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:18.534Z",
+      "upstream_sha": "7b8754e2620475e527d656c155bd3934c4d1195a"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "citation"
+    ]
+  }
+}

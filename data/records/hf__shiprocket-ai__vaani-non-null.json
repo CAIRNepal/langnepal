@@ -1,0 +1,117 @@
+{
+  "id": "hf:shiprocket-ai/vaani-non-null",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Vaani Non-Null by Language",
+  "hf_id": "shiprocket-ai/vaani-non-null",
+  "url": "https://huggingface.co/datasets/shiprocket-ai/vaani-non-null",
+  "author": "shiprocket-ai",
+  "description": "Vaani by Language — Non-Null Transcript Subset Processed output from ARTPARK-IISc/Vaani: transcript-not-null filtered, reorganized by language. Hours computed from WAV duration in each parquet (run compute_vaani_hours.py to regenerate). Non-null hours per language Language Hours Hindi 963.01 Bengali 154.39 Telugu 151.49 Kannada 151.42 Marathi 68.46 Odia 52.48 Chakma 49.81 Garo 47.33 Malayalam 41.90 Nepali 38.17 Assamese 30.35…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 15,
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition",
+    "text-to-speech"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text",
+    "audio"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "cc-by-4.0",
+  "gated": true,
+  "downloads": 84,
+  "likes": 0,
+  "created_at": "2026-03-09T08:24:20.000Z",
+  "last_modified": "2026-03-09T09:09:58.000Z",
+  "upstream_sha": "7ab14e5413038b9b084f071105d94b671ad7c2a5",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/shiprocket-ai/vaani-non-null",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "7ab14e5413038b9b084f071105d94b671ad7c2a5",
+    "upstream_last_modified": "2026-03-09T09:09:58.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 7ab14e5)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/shiprocket-ai/vaani-non-null",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "shiprocket-ai"
+      ],
+      "source": "https://huggingface.co/datasets/shiprocket-ai/vaani-non-null",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition",
+        "text-to-speech"
+      ],
+      "source": "https://huggingface.co/datasets/shiprocket-ai/vaani-non-null",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/shiprocket-ai/vaani-non-null/raw/7ab14e5413038b9b084f071105d94b671ad7c2a5/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:25:11.683Z",
+      "upstream_sha": "7ab14e5413038b9b084f071105d94b671ad7c2a5"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

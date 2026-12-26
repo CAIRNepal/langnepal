@@ -1,0 +1,176 @@
+{
+  "id": "hfm:ucrelnlp/PyMUSAS-Neural-Multilingual-Small-BEM",
+  "type": "model",
+  "source": "huggingface",
+  "title": "PyMUSAS-Neural-Multilingual-Small-BEM",
+  "hf_id": "ucrelnlp/PyMUSAS-Neural-Multilingual-Small-BEM",
+  "url": "https://huggingface.co/ucrelnlp/PyMUSAS-Neural-Multilingual-Small-BEM",
+  "author": "ucrelnlp",
+  "description": "",
+  "languages": [
+    "npi",
+    "mai",
+    "bho",
+    "thl",
+    "taj",
+    "awa",
+    "new",
+    "dty",
+    "lif",
+    "rjs",
+    "xsr",
+    "mag",
+    "sat",
+    "suz",
+    "kle",
+    "kru"
+  ],
+  "language_count": 1811,
+  "scope": "multilingual",
+  "tasks": [],
+  "modalities": [],
+  "media": "text",
+  "library": null,
+  "base_model": [
+    "jhu-clsp/mmBERT-small"
+  ],
+  "datasets_used": [
+    "ucrelnlp/English-USAS-Mosaico"
+  ],
+  "license": "cc-by-nc-sa-4.0",
+  "gated": false,
+  "downloads": 47,
+  "likes": 0,
+  "created_at": "2025-12-01T17:09:01.000Z",
+  "last_modified": "2026-01-19T09:58:37.000Z",
+  "upstream_sha": "2e42e0de8d5b00144a8eb1e61013457021b016c0",
+  "arxiv": [
+    "2601.09648"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/ucrelnlp/PyMUSAS-Neural-Multilingual-Small-BEM",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:awa",
+      "model-tag:bho",
+      "model-tag:dty",
+      "model-tag:kle",
+      "model-tag:kru",
+      "model-tag:lif",
+      "model-tag:mag",
+      "model-tag:mai",
+      "model-tag:new",
+      "model-tag:npi",
+      "model-tag:rjs",
+      "model-tag:sat",
+      "model-tag:suz",
+      "model-tag:taj",
+      "model-tag:thl",
+      "model-tag:xsr"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "2e42e0de8d5b00144a8eb1e61013457021b016c0",
+    "upstream_last_modified": "2026-01-19T09:58:37.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 2e42e0d)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-sa-4.0",
+      "source": "https://huggingface.co/ucrelnlp/PyMUSAS-Neural-Multilingual-Small-BEM",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ucrelnlp"
+      ],
+      "source": "https://huggingface.co/ucrelnlp/PyMUSAS-Neural-Multilingual-Small-BEM",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2601.09648",
+      "title": "Creating a Hybrid Rule and Neural Network Based Semantic Tagger using Silver Standard Data: the PyMUSAS framework for Multilingual Semantic Annotation",
+      "year": 2026,
+      "authors": [
+        "Andrew Moore",
+        "Paul Rayson",
+        "Dawn Archer",
+        "Tim Czerniak",
+        "Dawn Knight",
+        "Daisy Lal",
+        "Gearóid Ó Donnchadha",
+        "Mícheál Ó Meachair"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2601.09648",
+      "pdf": "https://arxiv.org/pdf/2601.09648",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.003Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/ucrelnlp/PyMUSAS-Neural-Multilingual-Small-BEM"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

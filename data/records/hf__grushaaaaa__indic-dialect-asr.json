@@ -1,0 +1,132 @@
+{
+  "id": "hf:grushaaaaa/indic-dialect-asr",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Indic Dialect ASR",
+  "hf_id": "grushaaaaa/indic-dialect-asr",
+  "url": "https://huggingface.co/datasets/grushaaaaa/indic-dialect-asr",
+  "author": "grushaaaaa",
+  "description": "Indic Dialect ASR Dataset A multilingual ASR dataset covering 30 Indic dialect/languages with 2.8M+ samples. Usage from datasets import load_dataset # Load a specific language ds = load_dataset(\"grushaaaaa/indic-dialect-asr\", \"assamese\", split=\"train\") Features audio: 16kHz WAV audio sentence: Transcription text language: Language name source: Source dataset",
+  "languages": [
+    "awa",
+    "bho",
+    "kru",
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 16,
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": {
+    "total": {
+      "rows": 288959,
+      "bytes": 73863301194.09201
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1M<n<10M",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 6443,
+  "likes": 5,
+  "created_at": "2026-02-11T06:32:24.000Z",
+  "last_modified": "2026-02-11T17:25:14.000Z",
+  "upstream_sha": "ca33c7c2e8ee72e9edc414cb37d1bf0903a3f9ae",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/grushaaaaa/indic-dialect-asr",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bho",
+      "tag:language:kru",
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "ca33c7c2e8ee72e9edc414cb37d1bf0903a3f9ae",
+    "upstream_last_modified": "2026-02-11T17:25:14.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha ca33c7c)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/grushaaaaa/indic-dialect-asr",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "grushaaaaa"
+      ],
+      "source": "https://huggingface.co/datasets/grushaaaaa/indic-dialect-asr",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/datasets/grushaaaaa/indic-dialect-asr",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/grushaaaaa/indic-dialect-asr/raw/ca33c7c2e8ee72e9edc414cb37d1bf0903a3f9ae/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:55.033Z",
+      "upstream_sha": "ca33c7c2e8ee72e9edc414cb37d1bf0903a3f9ae"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

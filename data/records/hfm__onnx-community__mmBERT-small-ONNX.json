@@ -1,0 +1,186 @@
+{
+  "id": "hfm:onnx-community/mmBERT-small-ONNX",
+  "type": "model",
+  "source": "huggingface",
+  "title": "mmBERT-small-ONNX",
+  "hf_id": "onnx-community/mmBERT-small-ONNX",
+  "url": "https://huggingface.co/onnx-community/mmBERT-small-ONNX",
+  "author": "onnx-community",
+  "description": "",
+  "languages": [
+    "npi",
+    "mai",
+    "bho",
+    "thl",
+    "taj",
+    "awa",
+    "new",
+    "dty",
+    "lif",
+    "rjs",
+    "xsr",
+    "mag",
+    "sat",
+    "suz",
+    "kle",
+    "kru"
+  ],
+  "language_count": 1811,
+  "scope": "multilingual",
+  "tasks": [
+    "fill-mask"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers.js",
+  "base_model": [
+    "jhu-clsp/mmBERT-small"
+  ],
+  "datasets_used": [
+    "jhu-clsp/mmbert-decay",
+    "jhu-clsp/mmbert-midtraining",
+    "jhu-clsp/mmbert-pretrain-p1-fineweb2-langs",
+    "jhu-clsp/mmbert-pretrain-p2-fineweb2-remaining",
+    "jhu-clsp/mmbert-pretrain-p3-others"
+  ],
+  "license": "mit",
+  "gated": false,
+  "downloads": 78,
+  "likes": 3,
+  "created_at": "2025-12-14T16:34:50.000Z",
+  "last_modified": "2025-12-14T16:35:01.000Z",
+  "upstream_sha": "80c30b260b8c60d411beb0255f11bf52d214e483",
+  "arxiv": [
+    "2509.06888"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/onnx-community/mmBERT-small-ONNX",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:awa",
+      "model-tag:bho",
+      "model-tag:dty",
+      "model-tag:kle",
+      "model-tag:kru",
+      "model-tag:lif",
+      "model-tag:mag",
+      "model-tag:mai",
+      "model-tag:new",
+      "model-tag:npi",
+      "model-tag:rjs",
+      "model-tag:sat",
+      "model-tag:suz",
+      "model-tag:taj",
+      "model-tag:thl",
+      "model-tag:xsr"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "80c30b260b8c60d411beb0255f11bf52d214e483",
+    "upstream_last_modified": "2025-12-14T16:35:01.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 80c30b2)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/onnx-community/mmBERT-small-ONNX",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "onnx-community"
+      ],
+      "source": "https://huggingface.co/onnx-community/mmBERT-small-ONNX",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "fill-mask"
+      ],
+      "source": "https://huggingface.co/onnx-community/mmBERT-small-ONNX",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2509.06888",
+      "title": "mmBERT: A Modern Multilingual Encoder with Annealed Language Learning",
+      "year": 2025,
+      "authors": [
+        "Marc Marone",
+        "Orion Weller",
+        "William Fleshman",
+        "Eugene Yang",
+        "Dawn Lawrie",
+        "Benjamin Van Durme"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2509.06888",
+      "pdf": "https://arxiv.org/pdf/2509.06888",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.001Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/onnx-community/mmBERT-small-ONNX"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

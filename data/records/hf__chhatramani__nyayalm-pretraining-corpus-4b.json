@@ -1,0 +1,126 @@
+{
+  "id": "hf:chhatramani/nyayalm-pretraining-corpus-4b",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nyayalm-pretraining-corpus-4b",
+  "hf_id": "chhatramani/nyayalm-pretraining-corpus-4b",
+  "url": "https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-4b",
+  "author": "chhatramani",
+  "description": "NyayaLM Pretraining Corpus 4B — General + Facts + Legal (Nepali & English) 4000.0M unique estimated tokens (4440.2M seen in train incl. disclosed epoch/anneal copies) for pretraining NyayaLM, a ~200M-parameter Nepali-first legal language model (4B unique ≈ 20 tokens/parameter, Chinchilla-optimal zone). Three configs: general (Nepali Devanagari + Romanized Nepali + English educational), facts (English facts/reference — segregated partly for CC BY-SA licence handling and…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "other",
+  "gated": true,
+  "downloads": 275,
+  "likes": 0,
+  "created_at": "2026-12-17T09:11:24.000Z",
+  "last_modified": "2026-12-17T10:10:58.000Z",
+  "upstream_sha": "2b1066cedb7a39082ac636fd474e309b5fdfbc3e",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-4b",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-18T09:39:42.074Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "2b1066cedb7a39082ac636fd474e309b5fdfbc3e",
+    "upstream_last_modified": "2026-12-17T10:10:58.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-18T09:39:42.074Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 2b1066c)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50268160170"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-4b",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Dataset licence is `other` (mixed). Per-row `license` and `source_dataset` columns carry provenance — filter on them if you need a single-licence subset.\n\n| Licence | Rows | Tokens seen |\n|---|---:|---:|\n| ODC-By-1.0 | 2,236,569 | 1975.0M |\n| CC-BY-4.0 | 1,413,392 | 1208.3M |\n| CC-BY-SA-3.0 | 203,400 | 230.5M |\n| other (Nepal Supreme Court judgments, public court text; no explicit license) | 166,347 | 164.0M |\n| CC-BY-4.0 (AWS open data) / public court judgments | 121,132 | 144.8M |\n| CC BY 4.0 (Dattam Labs / eCourts, AWS Open Data Registry Indian High Court Judgments) | 60,749 | 75.9M |\n| Public Domain | 46,898 | 59.9M |\n| Reproduction of Federal Law Order SI/97-5 (federal court decisions); A2AJ packaging MIT; unofficial reproduction | 45,591 | 55.8M |\n| cc-by-sa-4.0 | 40,993 | 48.7M |\n| CC0-1.0 | 38,851 | 47.0M |\n| Open Government Licence v3.0 (legislation.gov.uk); contains public sector information licensed under OGL v3.0 | 35,572 | 42.9M |\n| CC BY 4.0 (Commonwealth of Australia, Federal Register of Legislation); attribution: © Commonwealth of Australia | 32,891 | 39.2M |\n| CC-BY-3.0 | 31,066 | 38.9M |\n| cc-by-4.0 | 35,481 | 31.0M |\n| EU reuse policy Decision 2011/833/EU; editorial content CC BY 4.0 (EUR-Lex) | 26,410 | 30.3M |\n| CC-BY-SA-4.0 | 27,111 | 29.5M |\n| Official publication of a Government of Nepal / provincial / local government body; no explicit open licence stated on source site — public official legal text, reuse subject to Nepal Copyright Act provisions on …",
+      "source": "https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-4b/raw/2b1066cedb7a39082ac636fd474e309b5fdfbc3e/README.md",
+      "via": "dataset card § Licences (train, tokens seen)"
+    },
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-4b",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-4b",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- Token counts are estimates; Devanagari is overstated ~27% vs a real ~64k BPE (one comparable measurement).\n- Nepali general text is web/news-heavy (FineWeb-2/Sangraha); diversity saturates and some boilerplate/OCR noise survives automated cleaning. No human validation.\n- English share (~37% of unique) is higher than a Nepali-only corpus would be, because clean unique Nepali supply saturates; facts/educational English is the quality donor.\n- Legal unique is supply-limited (~9.6% of unique); the anneal epochs are disclosed repeats, not new text.\n- Mixed licences (see flags above); some sources have no explicit licence or permission-by-mail terms. Legal review before commercial redistribution.\n- Benchmark decontamination covers GNLB/NepalBench/legal benchmark Q/A fields with a 13-gram rule; it cannot guarantee zero overlap with other evaluations.",
+      "source": "https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-4b/raw/2b1066cedb7a39082ac636fd474e309b5fdfbc3e/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{yadav2026nyayalm4b,\n  author = {Chhatramani Yadav},\n  title = {NyayaLM Pretraining Corpus 4B: General + Facts + Legal (Nepali \\& English)},\n  year = {2026},\n  publisher = {Hugging Face},\n  url = {https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-4b}\n}",
+      "source": "https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-4b/raw/2b1066cedb7a39082ac636fd474e309b5fdfbc3e/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-4b/raw/2b1066cedb7a39082ac636fd474e309b5fdfbc3e/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-18T09:40:08.691Z",
+      "upstream_sha": "2b1066cedb7a39082ac636fd474e309b5fdfbc3e"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

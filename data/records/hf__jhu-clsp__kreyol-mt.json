@@ -1,0 +1,163 @@
+{
+  "id": "hf:jhu-clsp/kreyol-mt",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Kreyòl-MT",
+  "hf_id": "jhu-clsp/kreyol-mt",
+  "url": "https://huggingface.co/datasets/jhu-clsp/kreyol-mt",
+  "author": "jhu-clsp",
+  "description": "Kreyòl-MT Welcome to our public data repository! Please download data for any langauge pair via the command load_dataset(\"jhu-clsp/kreyol-mt\", \"<langauge-pair-name>\"). For example: from datasets import load_dataset data = load_dataset(\"jhu-clsp/kreyol-mt\", \"acf-eng\") Dataset info The full dataset we intend to release is not quite here yet, unfortunately. We are still waiting on the LDC release of a portion of it, and the rest we want to release together.…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 48,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "other",
+  "gated": false,
+  "downloads": 2438,
+  "likes": 14,
+  "created_at": "2024-05-30T15:30:53.000Z",
+  "last_modified": "2024-10-24T18:31:46.000Z",
+  "upstream_sha": "4be818dfd3ef6f166a9d5d3553e2b46539507ea3",
+  "arxiv": [
+    "2405.05376"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/jhu-clsp/kreyol-mt",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:nep"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "4be818dfd3ef6f166a9d5d3553e2b46539507ea3",
+    "upstream_last_modified": "2024-10-24T18:31:46.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 4be818d)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/jhu-clsp/kreyol-mt",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "jhu-clsp"
+      ],
+      "source": "https://huggingface.co/datasets/jhu-clsp/kreyol-mt",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/jhu-clsp/kreyol-mt",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{robinson2024krey,\n  title={Krey$\\backslash$ol-MT: Building MT for Latin American, Caribbean and Colonial African Creole Languages},\n  author={Robinson, Nathaniel R and Dabre, Raj and Shurtz, Ammon and Dent, Rasul and Onesi, Onenamiyi and Monroc, Claire Bizon and Grobol, Lo{\\\"\\i}c and Muhammad, Hasan and Garg, Ashi and Etori, Naome A and others},\n  journal={arXiv preprint arXiv:2405.05376},\n  year={2024}\n}",
+      "source": "https://huggingface.co/datasets/jhu-clsp/kreyol-mt/raw/4be818dfd3ef6f166a9d5d3553e2b46539507ea3/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/jhu-clsp/kreyol-mt/raw/4be818dfd3ef6f166a9d5d3553e2b46539507ea3/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:51.999Z",
+      "upstream_sha": "4be818dfd3ef6f166a9d5d3553e2b46539507ea3"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2405.05376",
+      "title": "Kreyòl-MT: Building MT for Latin American, Caribbean and Colonial African Creole Languages",
+      "year": 2024,
+      "authors": [
+        "Nathaniel R. Robinson",
+        "Raj Dabre",
+        "Ammon Shurtz",
+        "Rasul Dent",
+        "Onenamiyi Onesi",
+        "Claire Bizon Monroc",
+        "Loïc Grobol",
+        "Hasan Muhammad"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2405.05376",
+      "pdf": "https://arxiv.org/pdf/2405.05376",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/jhu-clsp/kreyol-mt",
+          "https://huggingface.co/datasets/jhu-clsp/kreyol-mt/raw/4be818dfd3ef6f166a9d5d3553e2b46539507ea3/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

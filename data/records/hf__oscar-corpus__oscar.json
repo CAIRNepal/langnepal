@@ -1,0 +1,193 @@
+{
+  "id": "hf:oscar-corpus/oscar",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "OSCAR",
+  "hf_id": "oscar-corpus/oscar",
+  "url": "https://huggingface.co/datasets/oscar-corpus/oscar",
+  "author": "oscar-corpus",
+  "description": "The Open Super-large Crawled ALMAnaCH coRpus is a huge multilingual corpus obtained by language classification and filtering of the Common Crawl corpus using the goclassy architecture.\\",
+  "languages": [
+    "mai",
+    "npi",
+    "new"
+  ],
+  "language_count": 166,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "fill-mask"
+  ],
+  "task_ids": [
+    "language-modeling",
+    "masked-language-modeling"
+  ],
+  "modalities": [],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 2360592250,
+      "bytes": 10344618566573
+    },
+    "per_language": {
+      "new": {
+        "rows": 6822,
+        "bytes": 9992610,
+        "configs": [
+          "unshuffled_deduplicated_new",
+          "unshuffled_original_new"
+        ]
+      },
+      "npi": {
+        "rows": 519272,
+        "bytes": 3106023245,
+        "configs": [
+          "unshuffled_deduplicated_ne",
+          "unshuffled_original_ne"
+        ]
+      },
+      "mai": {
+        "rows": 148,
+        "bytes": 336711,
+        "configs": [
+          "unshuffled_deduplicated_mai",
+          "unshuffled_original_mai"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100K<n<1M",
+  "license": "cc0-1.0",
+  "gated": true,
+  "downloads": 734,
+  "likes": 209,
+  "created_at": "2022-03-02T23:29:22.000Z",
+  "last_modified": "2025-09-04T22:34:39.000Z",
+  "upstream_sha": "65dd1dc9b23d5f2aa283e055e5edff5abbed995a",
+  "arxiv": [
+    "2010.14571"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/oscar-corpus/oscar",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:new"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "65dd1dc9b23d5f2aa283e055e5edff5abbed995a",
+    "upstream_last_modified": "2025-09-04T22:34:39.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 65dd1dc)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc0-1.0",
+      "source": "https://huggingface.co/datasets/oscar-corpus/oscar",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "oscar-corpus"
+      ],
+      "source": "https://huggingface.co/datasets/oscar-corpus/oscar",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "fill-mask"
+      ],
+      "source": "https://huggingface.co/datasets/oscar-corpus/oscar",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/oscar-corpus/oscar/raw/65dd1dc9b23d5f2aa283e055e5edff5abbed995a/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:16.544Z",
+      "upstream_sha": "65dd1dc9b23d5f2aa283e055e5edff5abbed995a"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2010.14571",
+      "title": "Language ID in the Wild: Unexpected Challenges on the Path to a Thousand-Language Web Text Corpus",
+      "year": 2020,
+      "authors": [
+        "Isaac Caswell",
+        "Theresa Breiner",
+        "Daan van Esch",
+        "Ankur Bapna"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2010.14571",
+      "pdf": "https://arxiv.org/pdf/2010.14571",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/oscar-corpus/oscar"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

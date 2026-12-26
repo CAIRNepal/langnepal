@@ -1,0 +1,137 @@
+{
+  "id": "hf:StarAtNyte1/Nepal_Hazard",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepal_Hazard",
+  "hf_id": "StarAtNyte1/Nepal_Hazard",
+  "url": "https://huggingface.co/datasets/StarAtNyte1/Nepal_Hazard",
+  "author": "StarAtNyte1",
+  "description": "NepalDisasterDB: Bilingual Disaster Instruction Dataset from Nepal's BIPAD What is this? The first bilingual (Nepali + English) disaster instruction dataset built from Nepal's official government disaster portal. Three files, three ML tasks, one underserved language. File Rows What it is nepal_disaster_chunk2.csv 20,000+ Adapted instruction-response pairs (report generation, alerts, translation) task_bilingual_parallel.csv 26,938 Clean Nepali ↔…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "text-classification",
+    "translation",
+    "text-generation",
+    "token-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text",
+    "geospatial"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 48,
+  "likes": 0,
+  "created_at": "2026-05-01T19:57:56.000Z",
+  "last_modified": "2026-05-02T19:13:51.000Z",
+  "upstream_sha": "8278f4a3c91e563fcac2ba5d0591d3a33597cce8",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/StarAtNyte1/Nepal_Hazard",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "8278f4a3c91e563fcac2ba5d0591d3a33597cce8",
+    "upstream_last_modified": "2026-05-02T19:13:51.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 8278f4a)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/StarAtNyte1/Nepal_Hazard",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "StarAtNyte1"
+      ],
+      "source": "https://huggingface.co/datasets/StarAtNyte1/Nepal_Hazard",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "**BIPAD Portal** — Nepal's National Disaster Information Management System\n- URL: https://bipadportal.gov.np\n- API: `/api/v1/incident/`, `/api/v1/loss/`, `/api/v1/hazard/`\n- Operator: NDRRMA (National Disaster Risk Reduction and Management Authority)\n- No API key needed — public government data\n- All records verified by Nepal Police or NDRRMA",
+      "source": "https://huggingface.co/datasets/StarAtNyte1/Nepal_Hazard/raw/8278f4a3c91e563fcac2ba5d0591d3a33597cce8/README.md",
+      "via": "dataset card § Data source"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/StarAtNyte1/Nepal_Hazard/raw/8278f4a3c91e563fcac2ba5d0591d3a33597cce8/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": {
+      "value": "- Fine-tune LLMs for Nepali disaster response\n- Train hazard classification models (20 classes, 58K samples)\n- Build bilingual machine translation for emergency comms\n- Predict disaster severity from location + hazard + season\n- Analyze gendered disaster impact\n- Geospatial disaster hotspot detection",
+      "source": "https://huggingface.co/datasets/StarAtNyte1/Nepal_Hazard/raw/8278f4a3c91e563fcac2ba5d0591d3a33597cce8/README.md",
+      "via": "dataset card § Use cases"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification",
+        "translation",
+        "text-generation",
+        "token-classification"
+      ],
+      "source": "https://huggingface.co/datasets/StarAtNyte1/Nepal_Hazard",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{nepal_disaster_db_2025,\n  title={NepalDisasterDB: Bilingual Disaster Instruction Dataset from Nepal's BIPAD},\n  year={2025},\n  publisher={Kaggle & HuggingFace},\n  note={Source: Nepal BIPAD Portal. Adapted using Adaptive Data by Adaption.},\n  license={CC-BY-4.0}\n}",
+      "source": "https://huggingface.co/datasets/StarAtNyte1/Nepal_Hazard/raw/8278f4a3c91e563fcac2ba5d0591d3a33597cce8/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/StarAtNyte1/Nepal_Hazard/raw/8278f4a3c91e563fcac2ba5d0591d3a33597cce8/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:16:26.078Z",
+      "upstream_sha": "8278f4a3c91e563fcac2ba5d0591d3a33597cce8"
+    },
+    "landing_page": null,
+    "score": 4,
+    "missing": [
+      "curators"
+    ]
+  }
+}

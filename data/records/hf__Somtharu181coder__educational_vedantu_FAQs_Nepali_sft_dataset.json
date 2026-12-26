@@ -1,0 +1,113 @@
+{
+  "id": "hf:Somtharu181coder/educational_vedantu_FAQs_Nepali_sft_dataset",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "educational_vedantu_FAQs_Nepali_sft_dataset",
+  "hf_id": "Somtharu181coder/educational_vedantu_FAQs_Nepali_sft_dataset",
+  "url": "https://huggingface.co/datasets/Somtharu181coder/educational_vedantu_FAQs_Nepali_sft_dataset",
+  "author": "Somtharu181coder",
+  "description": "Vedantu CUET FAQs — Nepali SFT Dataset A single-turn instruction-following (Q&A) dataset in Nepali, built from Vedantu's CUET (Common University Entrance Test) 2026 FAQ page. The dataset is formatted for supervised fine-tuning (SFT) in a conversations-style chat schema. Summary Records 49 Language Nepali (ne / npi) Script Devanagari (Deva) Format JSONL, conversations (human/human turns) Domain Education — CUET exam FAQs Task type…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 0,
+  "scope": "focused",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 28,
+  "likes": 0,
+  "created_at": "2026-09-07T11:20:27.000Z",
+  "last_modified": "2026-09-07T11:30:26.000Z",
+  "upstream_sha": "c9a59ab744eec8e81ca8e83746c90a14fecb0642",
+  "arxiv": [],
+  "doi": null,
+  "inferred_languages": [
+    "npi"
+  ],
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Somtharu181coder/educational_vedantu_FAQs_Nepali_sft_dataset",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "c9a59ab744eec8e81ca8e83746c90a14fecb0642",
+    "upstream_last_modified": "2026-09-07T11:30:26.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha c9a59ab)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/Somtharu181coder/educational_vedantu_FAQs_Nepali_sft_dataset",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Somtharu181coder"
+      ],
+      "source": "https://huggingface.co/datasets/Somtharu181coder/educational_vedantu_FAQs_Nepali_sft_dataset",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": {
+      "value": "- **Machine translation, not human-reviewed Nepali.** Spot-check before using for anything user-facing; exam terminology (fee amounts, dates, section names) should be verified against an authoritative CUET source before relying on it for real guidance.\n- **Time-sensitive content.** Several answers contain exam-cycle-specific details (fees, dates, correction windows) tied to the \"2026\" cycle referenced on the source page. These will go stale and should not be treated as current CUET information.\n- **Not de-duplicated against other datasets.** Only internal duplication (between the accepted/rejected scrape files) was removed.\n- **Single-turn only.** No multi-turn conversations, follow-ups, or clarification exchanges.\n- **Answer length varies widely** (~40–1,300 characters) — a few answers (e.g. the CUET 2026 exam-pattern breakdown) are long, table-derived explanations rather than short FAQ answers.",
+      "source": "https://huggingface.co/datasets/Somtharu181coder/educational_vedantu_FAQs_Nepali_sft_dataset/raw/c9a59ab744eec8e81ca8e83746c90a14fecb0642/README.md",
+      "via": "dataset card § Known limitations"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Somtharu181coder/educational_vedantu_FAQs_Nepali_sft_dataset/raw/c9a59ab744eec8e81ca8e83746c90a14fecb0642/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:41.795Z",
+      "upstream_sha": "c9a59ab744eec8e81ca8e83746c90a14fecb0642"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

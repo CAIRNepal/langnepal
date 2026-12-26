@@ -1,0 +1,65 @@
+{
+  "id": "paper:arxiv:2305.13303",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Towards Unsupervised Recognition of Token-level Semantic Differences in Related Documents",
+  "url": "https://arxiv.org/abs/2305.13303",
+  "author": "Jannis Vamvas, Rico Sennrich",
+  "description": "Automatically highlighting words that cause semantic differences between two documents could be useful for a wide range of applications. We formulate recognizing semantic differences (RSD) as a token-level regression task and study three unsupervised approaches that rely on a masked language model. To assess the approaches, we begin with basic English sentences and gradually move to more complex, cross-lingual document pairs. Our results show that an approach based on word alignment and sentence-level contrastive learning has a robust correlation to gold labels. However, all unsupervised approaches still leave a large margin of improvement. Code to reproduce our experiments is available at https://github.com/ZurichNLP/recognizing-semantic-differences",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "feature-extraction"
+  ],
+  "year": 2023,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2305.13303",
+    "arxiv": "2305.13303",
+    "title": "Towards Unsupervised Recognition of Token-level Semantic Differences in Related Documents",
+    "abstract": "Automatically highlighting words that cause semantic differences between two documents could be useful for a wide range of applications. We formulate recognizing semantic differences (RSD) as a token-level regression task and study three unsupervised approaches that rely on a masked language model. To assess the approaches, we begin with basic English sentences and gradually move to more complex, cross-lingual document pairs. Our results show that an approach based on word alignment and sentence-level contrastive learning has a robust correlation to gold labels. However, all unsupervised approaches still leave a large margin of improvement. Code to reproduce our experiments is available at https://github.com/ZurichNLP/recognizing-semantic-differences",
+    "authors": [
+      "Jannis Vamvas",
+      "Rico Sennrich"
+    ],
+    "published": "2023-05-22T17:58:04Z",
+    "year": 2023,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL"
+    ],
+    "url": "https://arxiv.org/abs/2305.13303",
+    "pdf": "https://arxiv.org/pdf/2305.13303",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1907.11692,2307.08720,2303.10512,2512.04844,2601.03496,2508.01691,2307.07331,2403.10691,2305.11938,2608.12327,2406.01835,2406.19892,2601.09648,2212.04089,2305.11806,2309.11925,2310.10482,2608.24053,2310.08754,2312.00752,2211.15613,2208.07339,2502.14429,2501.18251,2305.13303&max_results=25",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:27:54.542Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:ZurichNLP/unsup-simcse-xlm-roberta-base",
+      "f": "hfm__ZurichNLP__unsup-simcse-xlm-roberta-base",
+      "title": "unsup-simcse-xlm-roberta-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=1907.11692,2307.08720,2303.10512,2512.04844,2601.03496,2508.01691,2307.07331,2403.10691,2305.11938,2608.12327,2406.01835,2406.19892,2601.09648,2212.04089,2305.11806,2309.11925,2310.10482,2608.24053,2310.08754,2312.00752,2211.15613,2208.07339,2502.14429,2501.18251,2305.13303&max_results=25",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1907.11692,2307.08720,2303.10512,2512.04844,2601.03496,2508.01691,2307.07331,2403.10691,2305.11938,2608.12327,2406.01835,2406.19892,2601.09648,2212.04089,2305.11806,2309.11925,2310.10482,2608.24053,2310.08754,2312.00752,2211.15613,2208.07339,2502.14429,2501.18251,2305.13303&max_results=25",
+    "fetched_at": "2026-11-27T06:27:54.542Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:27:54.542Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=1907.11692,2307.08720,2303.10512,2512.04844,2601.03496,2508.01691,2307.07331,2403.10691,2305.11938,2608.12327,2406.01835,2406.19892,2601.09648,2212.04089,2305.11806,2309.11925,2310.10482,2608.24053,2310.08754,2312.00752,2211.15613,2208.07339,2502.14429,2501.18251,2305.13303&max_results=25"
+      }
+    ]
+  }
+}

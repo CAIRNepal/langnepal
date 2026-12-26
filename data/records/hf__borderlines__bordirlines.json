@@ -1,0 +1,184 @@
+{
+  "id": "hf:borderlines/bordirlines",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "BordIRlines",
+  "hf_id": "borderlines/bordirlines",
+  "url": "https://huggingface.co/datasets/borderlines/bordirlines",
+  "author": "borderlines",
+  "description": "BordIRLines Dataset This is the dataset associated with the paper \"BordIRlines: A Dataset for Evaluating Cross-lingual Retrieval-Augmented Generation\" (link). Code: https://github.com/manestay/bordIRlines Dataset Summary The BordIRLines Dataset is an information retrieval (IR) dataset constructed from various language corpora. It contains queries and corresponding ranked docs along with their relevance scores. The dataset includes multiple languages, including…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 48,
+  "scope": "multilingual",
+  "tasks": [
+    "question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": null,
+  "license": "mit",
+  "gated": false,
+  "downloads": 16002,
+  "likes": 9,
+  "created_at": "2024-09-26T00:47:35.000Z",
+  "last_modified": "2025-06-10T00:00:42.000Z",
+  "upstream_sha": "47c753cc9efb5806c16e187fafe823e454cb2a17",
+  "arxiv": [
+    "2410.01171"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/borderlines/bordirlines",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "47c753cc9efb5806c16e187fafe823e454cb2a17",
+    "upstream_last_modified": "2025-06-10T00:00:42.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 47c753c)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/borderlines/bordirlines",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "borderlines"
+      ],
+      "source": "https://huggingface.co/datasets/borderlines/bordirlines",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": {
+      "value": "The dataset contains two types of relevance annotations:\n\n1. **Human Annotations**: Provided by multiple annotators for a subset of query-document pairs and relevance is determined by majority vote across annotators.\n\n2. **LLM Annotations**:\n   - Includes two modes:\n     - **Zero-shot**: Predictions without any task-specific examples.\n     - **Few-shot**: Predictions with a small number of task-specific examples.\n   - Default mode is **few-shot**.",
+      "source": "https://huggingface.co/datasets/borderlines/bordirlines/raw/47c753cc9efb5806c16e187fafe823e454cb2a17/README.md",
+      "via": "dataset card § Annotations"
+    },
+    "annotations_creators": {
+      "value": [
+        "human",
+        "machine-generated"
+      ],
+      "source": "https://huggingface.co/datasets/borderlines/bordirlines/raw/47c753cc9efb5806c16e187fafe823e454cb2a17/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/borderlines/bordirlines/raw/47c753cc9efb5806c16e187fafe823e454cb2a17/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "manestay/borderlines"
+      ],
+      "source": "https://huggingface.co/datasets/borderlines/bordirlines/raw/47c753cc9efb5806c16e187fafe823e454cb2a17/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/borderlines/bordirlines",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{li2024bordirlines,\n      title={BordIRlines: A Dataset for Evaluating Cross-lingual Retrieval-Augmented Generation},\n      author={Bryan Li and Samar Haider and Fiona Luo and Adwait Agashe and Chris Callison-Burch},\n      year={2024},\n      eprint={2410.01171},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2410.01171},\n}",
+      "source": "https://huggingface.co/datasets/borderlines/bordirlines/raw/47c753cc9efb5806c16e187fafe823e454cb2a17/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/borderlines/bordirlines/raw/47c753cc9efb5806c16e187fafe823e454cb2a17/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:25.717Z",
+      "upstream_sha": "47c753cc9efb5806c16e187fafe823e454cb2a17"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2410.01171",
+      "title": "Multilingual Retrieval Augmented Generation for Culturally-Sensitive Tasks: A Benchmark for Cross-lingual Robustness",
+      "year": 2024,
+      "authors": [
+        "Bryan Li",
+        "Fiona Luo",
+        "Samar Haider",
+        "Adwait Agashe",
+        "Tammy Li",
+        "Runqi Liu",
+        "Muqing Miao",
+        "Shriya Ramakrishnan"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2410.01171",
+      "pdf": "https://arxiv.org/pdf/2410.01171",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/borderlines/bordirlines",
+          "https://huggingface.co/datasets/borderlines/bordirlines/raw/47c753cc9efb5806c16e187fafe823e454cb2a17/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

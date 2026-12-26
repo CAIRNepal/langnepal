@@ -1,0 +1,274 @@
+{
+  "id": "hf:facebook/flores",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "flores200",
+  "hf_id": "facebook/flores",
+  "url": "https://huggingface.co/datasets/facebook/flores",
+  "author": "facebook",
+  "description": "Dataset Card for Flores 200 Dataset Summary ⚠️ This repository is no longer being updated ⚠️ A newer version of the FLORES dataset managed by the Open Language Data Initiative is available at https://huggingface.co/datasets/openlanguagedata/flores_plus. FLORES is a benchmark dataset for machine translation between English and low-resource languages. The creation of FLORES-200 doubles the existing language coverage of FLORES-101. Given the nature of the new…",
+  "languages": [
+    "awa",
+    "bho",
+    "mag",
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 196,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 1227499,
+      "bytes": 574324933
+    },
+    "per_language": {
+      "awa": {
+        "rows": 6027,
+        "bytes": 3202641,
+        "configs": [
+          "awa_Deva",
+          "awa_Deva-eng_Latn",
+          "eng_Latn-awa_Deva"
+        ]
+      },
+      "bho": {
+        "rows": 6027,
+        "bytes": 3180123,
+        "configs": [
+          "bho_Deva",
+          "bho_Deva-eng_Latn",
+          "eng_Latn-bho_Deva"
+        ]
+      },
+      "mag": {
+        "rows": 6027,
+        "bytes": 3174195,
+        "configs": [
+          "eng_Latn-mag_Deva",
+          "mag_Deva",
+          "mag_Deva-eng_Latn"
+        ]
+      },
+      "mai": {
+        "rows": 6027,
+        "bytes": 3223788,
+        "configs": [
+          "eng_Latn-mai_Deva",
+          "mai_Deva",
+          "mai_Deva-eng_Latn"
+        ]
+      },
+      "npi": {
+        "rows": 6027,
+        "bytes": 3251085,
+        "configs": [
+          "eng_Latn-npi_Deva",
+          "npi_Deva",
+          "npi_Deva-eng_Latn"
+        ]
+      },
+      "sat": {
+        "rows": 6027,
+        "bytes": 3426732,
+        "configs": [
+          "eng_Latn-sat_Olck",
+          "sat_Olck",
+          "sat_Olck-eng_Latn"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1M<n<10M",
+  "license": "cc-by-sa-4.0",
+  "gated": true,
+  "downloads": 10787,
+  "likes": 142,
+  "created_at": "2022-07-13T21:11:38.000Z",
+  "last_modified": "2026-05-29T08:38:45.000Z",
+  "upstream_sha": "71abf77d8b7beb5cfef59898d6b24d92ab7654fc",
+  "arxiv": [
+    "2207.04672",
+    "1902.01382"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/facebook/flores",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bho",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:npi",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "71abf77d8b7beb5cfef59898d6b24d92ab7654fc",
+    "upstream_last_modified": "2026-05-29T08:38:45.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 71abf77)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/facebook/flores",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "facebook"
+      ],
+      "source": "https://huggingface.co/datasets/facebook/flores",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/facebook/flores",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/facebook/flores/raw/71abf77d8b7beb5cfef59898d6b24d92ab7654fc/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:29.888Z",
+      "upstream_sha": "71abf77d8b7beb5cfef59898d6b24d92ab7654fc"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:1902.01382",
+      "title": "The FLoRes Evaluation Datasets for Low-Resource Machine Translation: Nepali-English and Sinhala-English",
+      "year": 2019,
+      "authors": [
+        "Francisco Guzmán",
+        "Peng-Jen Chen",
+        "Myle Ott",
+        "Juan Pino",
+        "Guillaume Lample",
+        "Philipp Koehn",
+        "Vishrav Chaudhary",
+        "Marc'Aurelio Ranzato"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1902.01382",
+      "pdf": "https://arxiv.org/pdf/1902.01382",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/facebook/flores"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2207.04672",
+      "title": "No Language Left Behind: Scaling Human-Centered Machine Translation",
+      "year": 2022,
+      "authors": [
+        "NLLB Team",
+        "Marta R. Costa-jussà",
+        "James Cross",
+        "Onur Çelebi",
+        "Maha Elbayad",
+        "Kenneth Heafield",
+        "Kevin Heffernan",
+        "Elahe Kalbassi"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2207.04672",
+      "pdf": "https://arxiv.org/pdf/2207.04672",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/facebook/flores"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

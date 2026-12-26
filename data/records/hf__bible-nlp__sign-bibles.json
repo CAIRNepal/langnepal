@@ -1,0 +1,157 @@
+{
+  "id": "hf:bible-nlp/sign-bibles",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "sign-bibles",
+  "hf_id": "bible-nlp/sign-bibles",
+  "url": "https://huggingface.co/datasets/bible-nlp/sign-bibles",
+  "author": "bible-nlp",
+  "description": "bible-nlp/sign-bibles This dataset contains sign language videos from the Digital Bible Library (DBL), processed for machine learning applications. The dataset is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License (CC BY-SA 4.0). Dataset Structure Each sample contains: [\"mp4\"] the original video [\"json\"] Metadata, including bible reference, copyright information, language information. [\"transcripts.json\"]: Bible verses from the…",
+  "languages": [
+    "nsp"
+  ],
+  "language_count": 17,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "video"
+  ],
+  "media": "video",
+  "volume": null,
+  "size_category": null,
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 8970,
+  "likes": 5,
+  "created_at": "2025-03-26T12:32:50.000Z",
+  "last_modified": "2026-11-03T21:35:46.000Z",
+  "upstream_sha": "6d43585c1908b14d5137f8fb45fc5fbbce908339",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/bible-nlp/sign-bibles",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:nsp"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "6d43585c1908b14d5137f8fb45fc5fbbce908339",
+    "upstream_last_modified": "2026-11-03T21:35:46.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 6d43585)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/bible-nlp/sign-bibles",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This dataset is derived from the Digital Bible Library (DBL) sign language content.\r\nEach sample includes copyright and license information in its metadata.\r\n\r\nThe dataset is provided under a CC BY-SA 4.0 license, which allows for:\r\n- Sharing: Copy and redistribute the material in any medium or format\r\n- Adaptation: Remix, transform, and build upon the material\r\n\r\nUnder the following terms:\r\n- Attribution: You must give appropriate credit, provide a link to the license, and indicate if changes were made\r\n- ShareAlike: If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original\r\n\r\nPlease refer to the individual sample metadata for specific attribution requirements.",
+      "source": "https://huggingface.co/datasets/bible-nlp/sign-bibles/raw/6d43585c1908b14d5137f8fb45fc5fbbce908339/README.md",
+      "via": "dataset card § License and Attribution"
+    },
+    "curators": {
+      "value": [
+        "bible-nlp"
+      ],
+      "source": "https://huggingface.co/datasets/bible-nlp/sign-bibles",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": {
+      "value": "Timestamped gloss annotations by a Deaf annotator for 10 videos from the American Sign Language subset (679 annotations) are in the [`osb_glosses`](https://huggingface.co/datasets/bible-nlp/sign-bibles/blob/main/osb_glosses/README.md) folder of this repository (`osb_glosses_v1_4.parquet`, CC BY-SA 4.0).",
+      "source": "https://huggingface.co/datasets/bible-nlp/sign-bibles/raw/6d43585c1908b14d5137f8fb45fc5fbbce908339/README.md",
+      "via": "dataset card § Gloss Annotations"
+    },
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{leong2026osb,\r\n  title        = {Open Sign Bibles ({OSB}): An Open-Access Multilingual Sign Language Bibles Dataset},\r\n  author       = {Leong, Colin and Nemecek, Joshua and Raju, Kavitha and Mathew, Joel and Asari, Vijayan and Leong, Elisabeth},\r\n  year         = {2026},\r\n  howpublished = {Research Square preprint},\r\n  doi          = {10.21203/rs.3.rs-7918028/v1}\r\n}",
+      "source": "https://huggingface.co/datasets/bible-nlp/sign-bibles/raw/6d43585c1908b14d5137f8fb45fc5fbbce908339/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/bible-nlp/sign-bibles/raw/6d43585c1908b14d5137f8fb45fc5fbbce908339/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:31.986Z",
+      "upstream_sha": "6d43585c1908b14d5137f8fb45fc5fbbce908339"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.21203/rs.3.rs-7918028/v1",
+      "title": "Open Sign Bibles (OSB): An Open-Access Multilingual Sign Language Bibles Dataset",
+      "year": 2026,
+      "authors": [
+        "Colin Leong",
+        "Joshua Nemecek",
+        "Kavitha Raju",
+        "Joel Mathew",
+        "Vijayan Asari",
+        "Elisabeth Leong"
+      ],
+      "venue": [],
+      "url": "http://dx.doi.org/10.21203/rs.3.rs-7918028/v1",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/bible-nlp/sign-bibles/raw/6d43585c1908b14d5137f8fb45fc5fbbce908339/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

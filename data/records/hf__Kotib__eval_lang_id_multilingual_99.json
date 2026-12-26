@@ -1,0 +1,126 @@
+{
+  "id": "hf:Kotib/eval_lang_id_multilingual_99",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Multilingual Language Identification Dataset",
+  "hf_id": "Kotib/eval_lang_id_multilingual_99",
+  "url": "https://huggingface.co/datasets/Kotib/eval_lang_id_multilingual_99",
+  "author": "Kotib",
+  "description": "Multilingual Language Identification (LID) Evaluation Dataset Developed by Kotibai & Rubai Team (@islomov) A balanced multilingual speech dataset for training and evaluating language identification models. Dataset Description This dataset combines audio samples from three major multilingual speech corpora: Common Voice 17 (Mozilla) - Crowdsourced read speech with transcriptions FLEURS (Google) - Professional recordings in 102 languages VoxLingua107…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 99,
+  "scope": "multilingual",
+  "tasks": [
+    "audio-classification"
+  ],
+  "task_ids": [
+    "audio-language-identification"
+  ],
+  "modalities": [
+    "audio"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 399,
+  "likes": 1,
+  "created_at": "2026-01-16T13:04:39.000Z",
+  "last_modified": "2026-01-17T06:37:23.000Z",
+  "upstream_sha": "8684224e9a94e6ce9afcf5557226705e58b74958",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Kotib/eval_lang_id_multilingual_99",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:nep"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "8684224e9a94e6ce9afcf5557226705e58b74958",
+    "upstream_last_modified": "2026-01-17T06:37:23.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 8684224)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/Kotib/eval_lang_id_multilingual_99",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Kotib"
+      ],
+      "source": "https://huggingface.co/datasets/Kotib/eval_lang_id_multilingual_99",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "| Source | License | URL |\n|--------|---------|-----|\n| Common Voice 17 | CC-0 | https://commonvoice.mozilla.org |\n| FLEURS | CC-BY-4.0 | https://huggingface.co/datasets/google/fleurs |\n| VoxLingua107 | CC-BY-4.0 | http://bark.phon.ioc.ee/voxlingua107/ |",
+      "source": "https://huggingface.co/datasets/Kotib/eval_lang_id_multilingual_99/raw/8684224e9a94e6ce9afcf5557226705e58b74958/README.md",
+      "via": "dataset card § Data Sources & Licenses"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "audio-classification"
+      ],
+      "source": "https://huggingface.co/datasets/Kotib/eval_lang_id_multilingual_99",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{commonvoice:2020,\n  title={Common Voice: A Massively-Multilingual Speech Corpus},\n  author={Ardila, Rosana and others},\n  booktitle={LREC},\n  year={2020}\n}\n\n@inproceedings{fleurs2022,\n  title={FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech},\n  author={Conneau, Alexis and others},\n  booktitle={SLT},\n  year={2022}\n}\n\n@inproceedings{voxlingua107,\n  title={VoxLingua107: a Dataset for Spoken Language Recognition},\n  author={Valk, J\\\"ori and Alum\\\"ae, Tanel},\n  booktitle={SLT},\n  year={2021}\n}",
+      "source": "https://huggingface.co/datasets/Kotib/eval_lang_id_multilingual_99/raw/8684224e9a94e6ce9afcf5557226705e58b74958/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": {
+      "value": 5,
+      "source": "https://huggingface.co/datasets/Kotib/eval_lang_id_multilingual_99/raw/8684224e9a94e6ce9afcf5557226705e58b74958/README.md",
+      "via": "dataset card text: “Total Hours | 288.8 | | Audio Format | 16kHz mono WAV | | Target per Language | ~5 hours | ### Sampling Strategy The dataset uses **stratified reservoir sampling** to”"
+    },
+    "card": {
+      "url": "https://huggingface.co/datasets/Kotib/eval_lang_id_multilingual_99/raw/8684224e9a94e6ce9afcf5557226705e58b74958/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:25:11.222Z",
+      "upstream_sha": "8684224e9a94e6ce9afcf5557226705e58b74958"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "uses"
+    ]
+  }
+}

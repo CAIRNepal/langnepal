@@ -1,0 +1,76 @@
+{
+  "id": "paper:arxiv:2606.21408",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Vaani Benchmark V1.0: An Inclusive Multimodal Benchmark Dataset for Hindi",
+  "url": "https://arxiv.org/abs/2606.21408",
+  "author": "Sujith Pulikodan, Agneedh Basu, Saurabh Kumar et al.",
+  "description": "Benchmarking is critical for the systematic evaluation of machine learning systems. While several open-source datasets are available for Hindi, existing benchmarks remain limited in terms of modality, geographic diversity, demographic representation, and transcription robustness. We introduce an inclusive, multimodal Hindi benchmark dataset collected from 102 districts across India. The dataset consists of spontaneous speech elicited using image prompts and recorded under real-world acoustic conditions across diverse demographic groups. Each audio segment is associated with the image prompt that elicited it and is annotated with three independent transcriptions, enabling multi-reference evaluation that accounts for permissible orthographic and lexical variations. We show that single-reference evaluation overstates errors, while multi-reference evaluation provides a more robust, inclusive",
+  "languages": [
+    "npi",
+    "mai",
+    "vjk",
+    "bho",
+    "mag",
+    "lep",
+    "sat"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "year": 2026,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2606.21408",
+    "arxiv": "2606.21408",
+    "title": "Vaani Benchmark V1.0: An Inclusive Multimodal Benchmark Dataset for Hindi",
+    "abstract": "Benchmarking is critical for the systematic evaluation of machine learning systems. While several open-source datasets are available for Hindi, existing benchmarks remain limited in terms of modality, geographic diversity, demographic representation, and transcription robustness. We introduce an inclusive, multimodal Hindi benchmark dataset collected from 102 districts across India. The dataset consists of spontaneous speech elicited using image prompts and recorded under real-world acoustic conditions across diverse demographic groups. Each audio segment is associated with the image prompt that elicited it and is annotated with three independent transcriptions, enabling multi-reference evaluation that accounts for permissible orthographic and lexical variations. We show that single-reference evaluation overstates errors, while multi-reference evaluation provides a more robust, inclusive, and realistic assessment of automatic speech recognition (ASR) systems. The pairing of each utterance with its eliciting image further enables image retrieval evaluation using both speech and text queries. We evaluate multiple multimodal embedding models for image retrieval and report their performance on the combined speech--image and text--image retrieval tasks. The results reveal a performance gap between text-based and audio-based retrieval, with text-based retrieval consistently achieving higher performance.",
+    "authors": [
+      "Sujith Pulikodan",
+      "Agneedh Basu",
+      "Saurabh Kumar",
+      "Pranav Bhat",
+      "Pavan Kumar J",
+      "Nihar Desai",
+      "Prasanta Kumar Ghosh"
+    ],
+    "published": "2026-06-19T13:20:16Z",
+    "year": 2026,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "eess.AS"
+    ],
+    "url": "https://arxiv.org/abs/2606.21408",
+    "pdf": "https://arxiv.org/pdf/2606.21408",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2606.21408,2611.26157&max_results=2",
+    "status": "resolved",
+    "fetched_at": "2026-12-19T09:16:38.092Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:ARTPARK-IISc/Vaani-Benchmark-V1.0",
+      "f": "hf__ARTPARK-IISc__Vaani-Benchmark-V1.0",
+      "title": "Vaani-Benchmark-V1.0",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2606.21408,2611.26157&max_results=2",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2606.21408,2611.26157&max_results=2",
+    "fetched_at": "2026-12-19T09:16:38.092Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-12-19T09:16:38.092Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2606.21408,2611.26157&max_results=2"
+      }
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "hf:sarvamai/indivibe",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "indivibe",
+  "hf_id": "sarvamai/indivibe",
+  "url": "https://huggingface.co/datasets/sarvamai/indivibe",
+  "author": "sarvamai",
+  "description": "indivibe Overview To rigorously evaluate the Indic capabilities of Sarvam models across all 22 scheduled languages, we developed a new Indic benchmark and evaluated models using a pairwise comparison framework with an LLM-as-judge protocol. A key goal of this benchmark is to reflect how language is actually used in India today. In practice, this means evaluating each language in two script styles: native script (formal written usage) and romanized Latin script…",
+  "languages": [
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 22,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 2256,
+  "likes": 3,
+  "created_at": "2026-04-02T11:06:01.000Z",
+  "last_modified": "2026-05-11T07:50:09.000Z",
+  "upstream_sha": "b70bed40bac1869be2bd1336d60b83fd23f63dd6",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/sarvamai/indivibe",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "b70bed40bac1869be2bd1336d60b83fd23f63dd6",
+    "upstream_last_modified": "2026-05-11T07:50:09.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha b70bed4)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/sarvamai/indivibe",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "sarvamai"
+      ],
+      "source": "https://huggingface.co/datasets/sarvamai/indivibe",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/sarvamai/indivibe",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/sarvamai/indivibe/raw/b70bed40bac1869be2bd1336d60b83fd23f63dd6/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:13.174Z",
+      "upstream_sha": "b70bed40bac1869be2bd1336d60b83fd23f63dd6"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

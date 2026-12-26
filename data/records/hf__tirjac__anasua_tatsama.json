@@ -1,0 +1,153 @@
+{
+  "id": "hf:tirjac/anasua_tatsama",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "anasua_tatsama (Indic-Tatsama-MT-Bench)",
+  "hf_id": "tirjac/anasua_tatsama",
+  "url": "https://huggingface.co/datasets/tirjac/anasua_tatsama",
+  "author": "tirjac",
+  "description": "anasua_tatsama — Indic-Tatsama-MT-Bench (v1.0.0) A Multi-Language, Zero-Cherry-Picking Benchmark for Measuring English-Pivot Tatsama Erosion & Restoration in Indic-to-Indic Neural Machine Translation Version: 1.0.0 (aligned with anasua_tatsama library v1.0.0) Curated by: Tirja Consulting LLP (EmpowerPoint Anasua suite) 1. Dataset Summary Modern multilingual Indic NMT models (e.g., AI4Bharat IndicTrans2) achieve strong syntactic fluency, yet frequently replace…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 11,
+  "scope": "multilingual",
+  "tasks": [
+    "translation",
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-nc-sa-4.0",
+  "gated": false,
+  "downloads": 113,
+  "likes": 0,
+  "created_at": "2026-12-09T05:43:41.000Z",
+  "last_modified": "2026-12-09T08:33:04.000Z",
+  "upstream_sha": "22deb7c922ab9504c62b3f6612bfac5ef82aa44c",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/tirjac/anasua_tatsama",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-09T16:48:11.208Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "22deb7c922ab9504c62b3f6612bfac5ef82aa44c",
+    "upstream_last_modified": "2026-12-09T08:33:04.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-09T16:48:11.208Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 22deb7c)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48353458412"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-sa-4.0",
+      "source": "https://huggingface.co/datasets/tirjac/anasua_tatsama",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "tirjac"
+      ],
+      "source": "https://huggingface.co/datasets/tirjac/anasua_tatsama",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation",
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/tirjac/anasua_tatsama",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "- **IndoWordNet-En (CFILT, IIT Bombay)**:\n  ```bibtex\n  @inproceedings{kanojia-etal-2018-indian,\n      title = \"{I}ndian {L}anguage {W}ordnets and their {L}inkages with {P}rinceton {W}ord{N}et\",\n      author = \"Kanojia, Diptesh and Patel, Kevin and Bhattacharyya, Pushpak\",\n      booktitle = \"Proceedings of LREC 2018\",\n      year = \"2018\",\n      url = \"https://aclanthology.org/L18-1728\"\n  }\n  ```\n- **IndicTrans2 (AI4Bharat)**: Gala et al., *\"IndicTrans2: Towards High-Quality and Accessible Machine Translation Models for all 22 Scheduled Indian Languages\"*, TMLR 2023.\n- **Kaikki / Wiktionary**: Tatu Ylonen, *\"Wiktextract: Wiktionary as Machine-Readable Structured Data\"*, LREC 2022 (`CC-BY-SA-4.0`).\n- **FLORES-200** (companion Tier-C audit): NLLB Team et al., *\"No Language Left Behind\"*, 2022 (`CC-BY-SA-4.0`).",
+      "source": "https://huggingface.co/datasets/tirjac/anasua_tatsama/raw/22deb7c922ab9504c62b3f6612bfac5ef82aa44c/README.md",
+      "via": "dataset card § 5. Attribution & Citations"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/tirjac/anasua_tatsama/raw/22deb7c922ab9504c62b3f6612bfac5ef82aa44c/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-09T16:48:43.070Z",
+      "upstream_sha": "22deb7c922ab9504c62b3f6612bfac5ef82aa44c"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "acl:L18-1728",
+      "title": "acl:L18-1728",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/L18-1728",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/tirjac/anasua_tatsama/raw/22deb7c922ab9504c62b3f6612bfac5ef82aa44c/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

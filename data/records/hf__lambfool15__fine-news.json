@@ -1,0 +1,211 @@
+{
+  "id": "hf:lambfool15/fine-news",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Fine-News",
+  "hf_id": "lambfool15/fine-news",
+  "url": "https://huggingface.co/datasets/lambfool15/fine-news",
+  "author": "lambfool15",
+  "description": "Fine-News Fine-News is a multilingual corpus of 635,068,343 news documents from the INFINI-NEWS Corpus. INFINI-NEWS extracts article text from Common Crawl News web archives. Fine-News applies language checks, quality filters, and duplicate removal to that text, and stores each retained document with a sampling weight. The corpus covers August 2016 through April 2026, using the month of the web crawl. At a glance Measure Value News documents 635,068,343…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 61,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "text-classification",
+    "text-retrieval"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text",
+    "tabular"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100M<n<1B",
+  "license": null,
+  "gated": false,
+  "downloads": 1025,
+  "likes": 0,
+  "created_at": "2026-10-13T12:06:45.000Z",
+  "last_modified": "2026-10-13T12:06:47.000Z",
+  "upstream_sha": "2968c28e7fa7aea90f566d3a88657cad22a552f4",
+  "arxiv": [
+    "2605.18337"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/lambfool15/fine-news",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:npi"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "2968c28e7fa7aea90f566d3a88657cad22a552f4",
+    "upstream_last_modified": "2026-10-13T12:06:47.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 2968c28)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "lambfool15"
+      ],
+      "source": "https://huggingface.co/datasets/lambfool15/fine-news",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "machine-generated"
+      ],
+      "source": "https://huggingface.co/datasets/lambfool15/fine-news/raw/2968c28e7fa7aea90f566d3a88657cad22a552f4/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "ruggsea/infini-news-corpus"
+      ],
+      "source": "https://huggingface.co/datasets/lambfool15/fine-news/raw/2968c28e7fa7aea90f566d3a88657cad22a552f4/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "text-classification",
+        "text-retrieval"
+      ],
+      "source": "https://huggingface.co/datasets/lambfool15/fine-news",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "The 0.90 duplicate threshold is a heuristic based on lexical similarity.\nLexically similar texts can differ in meaning or contain meaningful edits.\nThe English language-score threshold is 0.80 and lacks corpus-level accuracy qualification.\nSome languages use fallback tokenizers.\n\nCoverage, language classification, and filter retention vary across publishers, languages, and time.\nRetention counts describe the effects of processing; corpus quality and representativeness require separate evidence.\nArticle text can contain personal information, errors, and harmful content.",
+      "source": "https://huggingface.co/datasets/lambfool15/fine-news/raw/2968c28e7fa7aea90f566d3a88657cad22a552f4/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{solovev2026finenews,\n  author = {Solovev, Kirill},\n  title = {{Fine-News}},\n  year = {2026},\n  version = {2},\n  publisher = {Hugging Face},\n  url = {https://huggingface.co/datasets/ksolovev/fine-news}\n}\n\n@misc{lazzaroni2026infininews,\n  author = {Lazzaroni, Ruggero Marino and Lasser, Jana and Solovev, Kirill},\n  title = {{Infini-News}: Efficiently Queryable Access to 1.3 Billion Processed Common Crawl News Articles},\n  year = {2026},\n  eprint = {2605.18337},\n  archivePrefix = {arXiv},\n  primaryClass = {cs.CL},\n  doi = {10.48550/arXiv.2605.18337},\n  url = {https://arxiv.org/abs/2605.18337}\n}",
+      "source": "https://huggingface.co/datasets/lambfool15/fine-news/raw/2968c28e7fa7aea90f566d3a88657cad22a552f4/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/lambfool15/fine-news/raw/2968c28e7fa7aea90f566d3a88657cad22a552f4/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:25.281Z",
+      "upstream_sha": "2968c28e7fa7aea90f566d3a88657cad22a552f4"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2605.18337",
+      "title": "Infini-News: Efficiently Queryable Access to 1.3 Billion Processed Common Crawl News Articles",
+      "year": 2026,
+      "authors": [
+        "Ruggero Marino Lazzaroni",
+        "Jana Lasser",
+        "Kirill Solovev"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2605.18337",
+      "pdf": "https://arxiv.org/pdf/2605.18337",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/lambfool15/fine-news",
+          "https://huggingface.co/datasets/lambfool15/fine-news/raw/2968c28e7fa7aea90f566d3a88657cad22a552f4/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.48550/arxiv.2605.18337",
+      "title": "Infini-News: Efficiently Queryable Access to 1.3 Billion Processed Common Crawl News Articles",
+      "year": 2026,
+      "authors": [
+        "Ruggero Marino Lazzaroni",
+        "Jana Lasser",
+        "Kirill Solovev"
+      ],
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2605.18337",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/lambfool15/fine-news/raw/2968c28e7fa7aea90f566d3a88657cad22a552f4/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

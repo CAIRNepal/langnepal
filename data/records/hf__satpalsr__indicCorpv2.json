@@ -1,0 +1,164 @@
+{
+  "id": "hf:satpalsr/indicCorpv2",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "indicCorpv2",
+  "hf_id": "satpalsr/indicCorpv2",
+  "url": "https://huggingface.co/datasets/satpalsr/indicCorpv2",
+  "author": "satpalsr",
+  "description": "IndicCORPV2 is the largest collection of texts for Indic langauges consisting of 20.9 Billion tokens of which 14.4B tokens correspond to 23 Indic languages and 6.B tokens of Indian English content curated from Indian websites.",
+  "languages": [
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 24,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": null,
+  "license": "cc0-1.0",
+  "gated": false,
+  "downloads": 121,
+  "likes": 3,
+  "created_at": "2023-07-31T06:50:51.000Z",
+  "last_modified": "2023-07-31T08:34:06.000Z",
+  "upstream_sha": "43d4c4586551c0ab21edc8e9c3a5813ca010aeb7",
+  "arxiv": [
+    "2212.05409"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/satpalsr/indicCorpv2",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "43d4c4586551c0ab21edc8e9c3a5813ca010aeb7",
+    "upstream_last_modified": "2023-07-31T08:34:06.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 43d4c45)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc0-1.0",
+      "source": "https://huggingface.co/datasets/satpalsr/indicCorpv2",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "satpalsr"
+      ],
+      "source": "https://huggingface.co/datasets/satpalsr/indicCorpv2",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/satpalsr/indicCorpv2",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{Doddapaneni2022towards,\n  title={Towards Leaving No Indic Language Behind: Building Monolingual Corpora, Benchmark and Models for Indic Languages},\n  author={Sumanth Doddapaneni and Rahul Aralikatte and Gowtham Ramesh and Shreyansh Goyal and Mitesh M. Khapra and Anoop Kunchukuttan and Pratyush Kumar},\n  journal={ArXiv},\n  year={2022},\n  volume={abs/2212.05409}\n}",
+      "source": "https://huggingface.co/datasets/satpalsr/indicCorpv2/raw/43d4c4586551c0ab21edc8e9c3a5813ca010aeb7/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/satpalsr/indicCorpv2/raw/43d4c4586551c0ab21edc8e9c3a5813ca010aeb7/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:52.814Z",
+      "upstream_sha": "43d4c4586551c0ab21edc8e9c3a5813ca010aeb7"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2212.05409",
+      "title": "Towards Leaving No Indic Language Behind: Building Monolingual Corpora, Benchmark and Models for Indic Languages",
+      "year": 2022,
+      "authors": [
+        "Sumanth Doddapaneni",
+        "Rahul Aralikatte",
+        "Gowtham Ramesh",
+        "Shreya Goyal",
+        "Mitesh M. Khapra",
+        "Anoop Kunchukuttan",
+        "Pratyush Kumar"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2212.05409",
+      "pdf": "https://arxiv.org/pdf/2212.05409",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/satpalsr/indicCorpv2",
+          "https://huggingface.co/datasets/satpalsr/indicCorpv2/raw/43d4c4586551c0ab21edc8e9c3a5813ca010aeb7/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "id": "hfm:onnx-community/mms-300m-ONNX",
+  "type": "model",
+  "source": "huggingface",
+  "title": "mms-300m-ONNX",
+  "hf_id": "onnx-community/mms-300m-ONNX",
+  "url": "https://huggingface.co/onnx-community/mms-300m-ONNX",
+  "author": "onnx-community",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 158,
+  "scope": "multilingual",
+  "tasks": [],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers.js",
+  "base_model": [
+    "facebook/mms-300m"
+  ],
+  "datasets_used": [
+    "google/fleurs"
+  ],
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 8,
+  "likes": 2,
+  "created_at": "2026-04-30T23:03:18.000Z",
+  "last_modified": "2026-04-30T23:03:34.000Z",
+  "upstream_sha": "bed3ddb3b7717c53f457c2b05ff27ab19a43ae7b",
+  "arxiv": [
+    "2305.13516"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/onnx-community/mms-300m-ONNX",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "bed3ddb3b7717c53f457c2b05ff27ab19a43ae7b",
+    "upstream_last_modified": "2026-04-30T23:03:34.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha bed3ddb)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/onnx-community/mms-300m-ONNX",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "onnx-community"
+      ],
+      "source": "https://huggingface.co/onnx-community/mms-300m-ONNX",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2305.13516",
+      "title": "Scaling Speech Technology to 1,000+ Languages",
+      "year": 2023,
+      "authors": [
+        "Vineel Pratap",
+        "Andros Tjandra",
+        "Bowen Shi",
+        "Paden Tomasello",
+        "Arun Babu",
+        "Sayani Kundu",
+        "Ali Elkahky",
+        "Zhaoheng Ni"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2305.13516",
+      "pdf": "https://arxiv.org/pdf/2305.13516",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.001Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/onnx-community/mms-300m-ONNX"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

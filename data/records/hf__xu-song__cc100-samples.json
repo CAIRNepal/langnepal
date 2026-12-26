@@ -1,0 +1,137 @@
+{
+  "id": "hf:xu-song/cc100-samples",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "CC100",
+  "hf_id": "xu-song/cc100-samples",
+  "url": "https://huggingface.co/datasets/xu-song/cc100-samples",
+  "author": "xu-song",
+  "description": "The cc100-samples is a subset which contains first 10,000 lines of cc100. Languages To load a language which isn't part of the config, all you need to do is specify the language code in the config. You can find the valid languages in Homepage section of Dataset Description: https://data.statmt.org/cc-100/ E.g. dataset = load_dataset(\"cc100-samples\", lang=\"en\") VALID_CODES = [ \"am\", \"ar\", \"as\", \"az\", \"be\", \"bg\", \"bn\", \"bn_rom\", \"br\", \"bs\", \"ca\", \"cs\", \"cy\", \"da\", \"de\"…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 109,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "fill-mask"
+  ],
+  "task_ids": [
+    "language-modeling",
+    "masked-language-modeling"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "unknown",
+  "gated": false,
+  "downloads": 809,
+  "likes": 6,
+  "created_at": "2024-03-05T08:19:01.000Z",
+  "last_modified": "2024-07-23T03:21:28.000Z",
+  "upstream_sha": "40da934ae231773e6ea04cbcd78271dde377d5ff",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/xu-song/cc100-samples",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "40da934ae231773e6ea04cbcd78271dde377d5ff",
+    "upstream_last_modified": "2024-07-23T03:21:28.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 40da934)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "unknown",
+      "source": "https://huggingface.co/datasets/xu-song/cc100-samples",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "xu-song"
+      ],
+      "source": "https://huggingface.co/datasets/xu-song/cc100-samples",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "no-annotation"
+      ],
+      "source": "https://huggingface.co/datasets/xu-song/cc100-samples/raw/40da934ae231773e6ea04cbcd78271dde377d5ff/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/xu-song/cc100-samples/raw/40da934ae231773e6ea04cbcd78271dde377d5ff/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/xu-song/cc100-samples/raw/40da934ae231773e6ea04cbcd78271dde377d5ff/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "fill-mask"
+      ],
+      "source": "https://huggingface.co/datasets/xu-song/cc100-samples",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/xu-song/cc100-samples/raw/40da934ae231773e6ea04cbcd78271dde377d5ff/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:02.596Z",
+      "upstream_sha": "40da934ae231773e6ea04cbcd78271dde377d5ff"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

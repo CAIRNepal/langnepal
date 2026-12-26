@@ -1,0 +1,133 @@
+{
+  "id": "hf:Scicom-intl/Synthetic-Stereo-Calls",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Synthetic Stereo Calls",
+  "hf_id": "Scicom-intl/Synthetic-Stereo-Calls",
+  "url": "https://huggingface.co/datasets/Scicom-intl/Synthetic-Stereo-Calls",
+  "author": "Scicom-intl",
+  "description": "Synthetic Stereo Calls Two-party calls made from clean studio speech. Each call has two channels at 48 kHz, one party per channel, the way a call centre records a call in stereo. The channels are clean, so you degrade them yourself. We built these calls to train CallEnhancer on recordings that hold both parties in one channel. A model trained to remove cross-talk also learns to remove the quieter party of such a recording. Mixing the two channels of these calls, degrading them…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 34,
+  "scope": "multilingual",
+  "tasks": [
+    "audio-to-audio"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": {
+    "total": {
+      "rows": 84593,
+      "bytes": 80856812121
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10K<n<100K",
+  "license": "other",
+  "gated": false,
+  "downloads": 490,
+  "likes": 0,
+  "created_at": "2026-10-10T02:06:42.000Z",
+  "last_modified": "2026-10-10T08:58:11.000Z",
+  "upstream_sha": "f23856efb9b728f771500ac102a6e903ed37095e",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Scicom-intl/Synthetic-Stereo-Calls",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "f23856efb9b728f771500ac102a6e903ed37095e",
+    "upstream_last_modified": "2026-10-10T08:58:11.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha f23856e)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/Scicom-intl/Synthetic-Stereo-Calls",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "A channel is one speaker's recordings, cut into phrases and re-timed. It keeps the license of its source corpus, given in\n`license_a` and `license_b`. A call holds two channels: use it only as both licenses allow. Non-commercial (NC) sources\nmake a call non-commercial, and share-alike (SA) sources ask that what you share from them carries the same license. JSUT\ncomes with its own terms of use, and the IndicTTS copies we used state no license: check them before you use those calls.\n`non_commercial` is true for every call with an NC, JSUT or IndicTTS channel. The arrangement, the timing and the\nmetadata are ours and are released under CC BY 4.0.",
+      "source": "https://huggingface.co/datasets/Scicom-intl/Synthetic-Stereo-Calls/raw/f23856efb9b728f771500ac102a6e903ed37095e/README.md",
+      "via": "dataset card § Licenses"
+    },
+    "curators": {
+      "value": [
+        "Scicom-intl"
+      ],
+      "source": "https://huggingface.co/datasets/Scicom-intl/Synthetic-Stereo-Calls",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "```python\nfrom datasets import load_dataset, Audio\nds = load_dataset(\"Scicom-intl/Synthetic-Stereo-Calls\", split=\"train\", streaming=True).cast_column(\"audio\", Audio(mono=False))\nrow = next(iter(ds))\na, b = row[\"audio\"][\"array\"]                  # party A, party B: 48 kHz, equal speech level\ngap_db = 9.0                                  # put party B 9 dB under party A\nmono = a + b * 10 ** (-gap_db / 20)           # one channel holding both parties: degrade this as your input\ntarget = mono                                 # and keep both parties in the target\n```\n\nThe `audio` feature is stored with `mono=False`; the cast only makes that explicit. To use only calls whose two channels\nare both cleared for commercial use, keep the rows where `non_commercial` is false.",
+      "source": "https://huggingface.co/datasets/Scicom-intl/Synthetic-Stereo-Calls/raw/f23856efb9b728f771500ac102a6e903ed37095e/README.md",
+      "via": "dataset card § Use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "audio-to-audio"
+      ],
+      "source": "https://huggingface.co/datasets/Scicom-intl/Synthetic-Stereo-Calls",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": {
+      "value": 229,
+      "source": "https://huggingface.co/datasets/Scicom-intl/Synthetic-Stereo-Calls/raw/f23856efb9b728f771500ac102a6e903ed37095e/README.md",
+      "via": "dataset card text: “red how the two parties take turns in 3,878 real two-channel call-centre calls (229 hours, not released, aggregates only). A talkspurt is one party's speech with gaps un”"
+    },
+    "card": {
+      "url": "https://huggingface.co/datasets/Scicom-intl/Synthetic-Stereo-Calls/raw/f23856efb9b728f771500ac102a6e903ed37095e/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:25:02.141Z",
+      "upstream_sha": "f23856efb9b728f771500ac102a6e903ed37095e"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "citation"
+    ]
+  }
+}

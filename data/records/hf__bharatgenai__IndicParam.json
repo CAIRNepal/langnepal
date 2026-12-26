@@ -1,0 +1,176 @@
+{
+  "id": "hf:bharatgenai/IndicParam",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "IndicParam",
+  "hf_id": "bharatgenai/IndicParam",
+  "url": "https://huggingface.co/datasets/bharatgenai/IndicParam",
+  "author": "bharatgenai",
+  "description": "Dataset Card for IndicParam Paper | Code Dataset Summary IndicParam is a graduate-level benchmark designed to evaluate Large Language Models (LLMs) on their understanding of low- and extremely low-resource Indic languages.The dataset contains 13,207 multiple-choice questions (MCQs) across 11 Indic languages, plus a separate Sanskrit–English code-mixed set, all sourced from official UGC-NET language question papers and answer keys. Supported Tasks…",
+  "languages": [
+    "npi",
+    "mai",
+    "sat"
+  ],
+  "language_count": 10,
+  "scope": "focused",
+  "tasks": [
+    "question-answering",
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 434,
+  "likes": 7,
+  "created_at": "2025-11-26T10:00:44.000Z",
+  "last_modified": "2025-12-10T10:21:40.000Z",
+  "upstream_sha": "11e7747f5341e68b93563560dec4c3696ffc5f42",
+  "arxiv": [
+    "2512.00333"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/bharatgenai/IndicParam",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:npi",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "11e7747f5341e68b93563560dec4c3696ffc5f42",
+    "upstream_last_modified": "2025-12-10T10:21:40.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 11e7747)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/datasets/bharatgenai/IndicParam",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "CCbyNC\nIndicParam is released for **non-commercial research and evaluation**",
+      "source": "https://huggingface.co/datasets/bharatgenai/IndicParam/raw/11e7747f5341e68b93563560dec4c3696ffc5f42/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "bharatgenai"
+      ],
+      "source": "https://huggingface.co/datasets/bharatgenai/IndicParam",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": {
+      "value": "In addition to the raw MCQs, each question is annotated by question type (described in detail in the paper):\n\n-   **Question type**:\n    -   Multiple-choice, Assertion–Reason, List Matching, Fill in the blanks, Identify incorrect statement, Ordering.\n\nThese annotations support fine-grained analysis of model behavior across **knowledge vs. language ability** and **question format**.\n\n---",
+      "source": "https://huggingface.co/datasets/bharatgenai/IndicParam/raw/11e7747f5341e68b93563560dec4c3696ffc5f42/README.md",
+      "via": "dataset card § Annotation"
+    },
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "- **`multiple-choice-qa`**: Evaluate LLMs on graduate-level multiple-choice question answering across low-resource Indic languages.  \n- **`language-understanding-evaluation`**: Assess language-specific competence (morphology, syntax, semantics, discourse) using explicitly labeled questions.  \n- **`general-knowledge-evaluation`**: Measure factual and domain knowledge in literature, culture, history, and related disciplines.  \n- **`question-type-evaluation`**: Analyze performance across MCQ formats (Normal MCQ, Assertion–Reason, List Matching, etc.).",
+      "source": "https://huggingface.co/datasets/bharatgenai/IndicParam/raw/11e7747f5341e68b93563560dec4c3696ffc5f42/README.md",
+      "via": "dataset card § Supported Tasks"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering",
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/bharatgenai/IndicParam",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{maheshwari2025indicparambenchmarkevaluatellms,\n      title={IndicParam: Benchmark to evaluate LLMs on low-resource Indic Languages}, \n      author={Ayush Maheshwari and Kaushal Sharma and Vivek Patel and Aditya Maheshwari},\n      year={2025},\n      eprint={2512.00333},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2512.00333}, \n}",
+      "source": "https://huggingface.co/datasets/bharatgenai/IndicParam/raw/11e7747f5341e68b93563560dec4c3696ffc5f42/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/bharatgenai/IndicParam/raw/11e7747f5341e68b93563560dec4c3696ffc5f42/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:30.958Z",
+      "upstream_sha": "11e7747f5341e68b93563560dec4c3696ffc5f42"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2512.00333",
+      "title": "IndicParam: Benchmark to evaluate LLMs on low-resource Indic Languages",
+      "year": 2025,
+      "authors": [
+        "Ayush Maheshwari",
+        "Kaushal Sharma",
+        "Vivek Patel",
+        "Aditya Maheshwari"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2512.00333",
+      "pdf": "https://arxiv.org/pdf/2512.00333",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/bharatgenai/IndicParam",
+          "https://huggingface.co/datasets/bharatgenai/IndicParam/raw/11e7747f5341e68b93563560dec4c3696ffc5f42/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

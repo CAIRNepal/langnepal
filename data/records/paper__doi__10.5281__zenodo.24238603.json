@@ -1,0 +1,62 @@
+{
+  "id": "paper:doi:10.5281/zenodo.24238603",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Token tax: LLM token premiums for 200 languages relative to English (FLORES-200)",
+  "url": "https://zenodo.org/doi/10.5281/zenodo.24238603",
+  "author": "Sara Moricz",
+  "description": "The same text costs more tokens in most languages compared to English, so speakers of those languages pay more per answer, use up quotas faster, fit less into chat memory and wait longer for answers. Petrov et al. (2023) measured this token premium on the tokenizers of 2023. Most of the models people use today have new tokenizers since then: GPT-4o and GPT-5 (o200k), Gemini 3 and 4, Claude since Opus 4.7, Llama 4, Qwen 3.5. This dataset measures the premium again on those tokenizers, with the same method and text, so the numbers are current, comparable with Petrov et al. and reproducible.\nVisualization. Interactive globe built on the data: sara.moricz.se/token-tax.\nLanguages. All 204 rows of the FLORES-200 devtest split: 196 languages in 29 scripts, 8 of them in two scripts. English is the reference (premium 1.0).\nTokenizers. 13 columns: ChatGPT / Copilot (o200k), GPT-4 2023 (cl100k), Ge",
+  "languages": [
+    "awa",
+    "bho",
+    "mag",
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "scope": "multilingual",
+  "tasks": [],
+  "year": 2026,
+  "license": null,
+  "paper": {
+    "id": "doi:10.5281/zenodo.24238603",
+    "status": "resolved",
+    "resolved_via": "https://doi.org/10.5281/zenodo.24238603",
+    "title": "Token tax: LLM token premiums for 200 languages relative to English (FLORES-200)",
+    "authors": [
+      "Sara Moricz"
+    ],
+    "year": 2026,
+    "venue": "Zenodo",
+    "abstract": "The same text costs more tokens in most languages compared to English, so speakers of those languages pay more per answer, use up quotas faster, fit less into chat memory and wait longer for answers. Petrov et al. (2023) measured this token premium on the tokenizers of 2023. Most of the models people use today have new tokenizers since then: GPT-4o and GPT-5 (o200k), Gemini 3 and 4, Claude since Opus 4.7, Llama 4, Qwen 3.5. This dataset measures the premium again on those tokenizers, with the same method and text, so the numbers are current, comparable with Petrov et al. and reproducible.\nVisualization. Interactive globe built on the data: sara.moricz.se/token-tax.\nLanguages. All 204 rows of the FLORES-200 devtest split: 196 languages in 29 scripts, 8 of them in two scripts. English is the reference (premium 1.0).\nTokenizers. 13 columns: ChatGPT / Copilot (o200k), GPT-4 2023 (cl100k), Gemini 3.x Flash and Gemini 4 Argon (counted through Google's API), Gemma 3 and Gemma 4, Claude (counted through Anthropic's API), Llama 3 and Llama 4, DeepSeek V3/V4, Qwen 3 and Qwen 3.5, Mistral Tekken. Counted 2026-10-22 to 2026-10-26.\nFiles. data/data.csv (tokens and premium per language and tokenizer), data/tokenizers.csv (which models use each tokenizer, versions, sources), raw counts in data/counts/, and the scripts that reproduce everything.\nCheck. The GPT-4 (cl100k) premiums match Petrov et al.'s own counts to a median 0.30 %.\nLicense. Data CC BY-SA 4.0 (as FLORES-200), code MIT.",
+    "url": "https://zenodo.org/doi/10.5281/zenodo.24238603",
+    "doi": "10.5281/zenodo.24238603",
+    "type": "dataset",
+    "fetched_at": "2026-11-27T06:21:30.905Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:sara-moricz/token-tax",
+      "f": "hf__sara-moricz__token-tax",
+      "title": "Token tax: LLM token premiums for 200 languages relative to English (FLORES-200)",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://doi.org/10.5281/zenodo.24238603",
+    "resolved_via": "https://doi.org/10.5281/zenodo.24238603",
+    "fetched_at": "2026-11-27T06:21:30.905Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:30.905Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from doi.org",
+        "ref": "https://doi.org/10.5281/zenodo.24238603"
+      }
+    ]
+  }
+}

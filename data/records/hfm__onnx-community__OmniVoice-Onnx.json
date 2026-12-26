@@ -1,0 +1,123 @@
+{
+  "id": "hfm:onnx-community/OmniVoice-Onnx",
+  "type": "model",
+  "source": "huggingface",
+  "title": "OmniVoice-Onnx",
+  "hf_id": "onnx-community/OmniVoice-Onnx",
+  "url": "https://huggingface.co/onnx-community/OmniVoice-Onnx",
+  "author": "onnx-community",
+  "description": "",
+  "languages": [
+    "npi",
+    "mai",
+    "bho",
+    "thl",
+    "dty",
+    "gvr",
+    "sat"
+  ],
+  "language_count": 646,
+  "scope": "multilingual",
+  "tasks": [
+    "text-to-speech"
+  ],
+  "modalities": [],
+  "media": "audio",
+  "library": "onnxruntime-genai",
+  "base_model": [
+    "k2-fsa/OmniVoice"
+  ],
+  "datasets_used": [],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 531,
+  "likes": 15,
+  "created_at": "2026-07-07T06:48:04.000Z",
+  "last_modified": "2026-08-01T05:58:56.000Z",
+  "upstream_sha": "a7be7c65cc118137683f49eff0f80fdf9d5b5dbf",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/onnx-community/OmniVoice-Onnx",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:bho",
+      "model-tag:dty",
+      "model-tag:ggg",
+      "model-tag:mai",
+      "model-tag:npi",
+      "model-tag:sat",
+      "model-tag:the",
+      "model-tag:thq",
+      "model-tag:thr",
+      "model-tag:tkt"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "a7be7c65cc118137683f49eff0f80fdf9d5b5dbf",
+    "upstream_last_modified": "2026-08-01T05:58:56.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha a7be7c6)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/onnx-community/OmniVoice-Onnx",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "onnx-community"
+      ],
+      "source": "https://huggingface.co/onnx-community/OmniVoice-Onnx",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-to-speech"
+      ],
+      "source": "https://huggingface.co/onnx-community/OmniVoice-Onnx",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

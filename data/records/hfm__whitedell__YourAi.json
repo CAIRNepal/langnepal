@@ -1,0 +1,150 @@
+{
+  "id": "hfm:whitedell/YourAi",
+  "type": "model",
+  "source": "huggingface",
+  "title": "YourAi",
+  "hf_id": "whitedell/YourAi",
+  "url": "https://huggingface.co/whitedell/YourAi",
+  "author": "whitedell",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 12,
+  "scope": "multilingual",
+  "tasks": [
+    "question-answering"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": null,
+  "base_model": [
+    "Qwen/QVQ-72B-Preview"
+  ],
+  "datasets_used": [
+    "HuggingFaceFW/fineweb-2"
+  ],
+  "license": "apache-2.0",
+  "gated": true,
+  "downloads": 0,
+  "likes": 0,
+  "created_at": "2025-01-07T10:21:16.000Z",
+  "last_modified": "2025-01-07T10:42:13.000Z",
+  "upstream_sha": "2986cdf74da031fa68fd659ad283af0503977cda",
+  "arxiv": [
+    "1910.09700"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/whitedell/YourAi",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "2986cdf74da031fa68fd659ad283af0503977cda",
+    "upstream_last_modified": "2025-01-07T10:42:13.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 2986cdf)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/whitedell/YourAi",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "whitedell"
+      ],
+      "source": "https://huggingface.co/whitedell/YourAi",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/whitedell/YourAi",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:1910.09700",
+      "title": "Quantifying the Carbon Emissions of Machine Learning",
+      "year": 2019,
+      "authors": [
+        "Alexandre Lacoste",
+        "Alexandra Luccioni",
+        "Victor Schmidt",
+        "Thomas Dandres"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1910.09700",
+      "pdf": "https://arxiv.org/pdf/1910.09700",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.003Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/whitedell/YourAi"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

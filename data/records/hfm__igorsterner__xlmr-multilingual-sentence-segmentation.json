@@ -1,0 +1,149 @@
+{
+  "id": "hfm:igorsterner/xlmr-multilingual-sentence-segmentation",
+  "type": "model",
+  "source": "huggingface",
+  "title": "xlmr-multilingual-sentence-segmentation",
+  "hf_id": "igorsterner/xlmr-multilingual-sentence-segmentation",
+  "url": "https://huggingface.co/igorsterner/xlmr-multilingual-sentence-segmentation",
+  "author": "igorsterner",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 94,
+  "scope": "multilingual",
+  "tasks": [
+    "token-classification"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [
+    "xlm-roberta-base"
+  ],
+  "datasets_used": [],
+  "license": "mit",
+  "gated": false,
+  "downloads": 318,
+  "likes": 5,
+  "created_at": "2024-03-24T15:40:08.000Z",
+  "last_modified": "2024-10-05T11:24:57.000Z",
+  "upstream_sha": "0baa6cf1320ca27c7df4a298805c31cd4c62b778",
+  "arxiv": [
+    "2406.16678"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/igorsterner/xlmr-multilingual-sentence-segmentation",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "0baa6cf1320ca27c7df4a298805c31cd4c62b778",
+    "upstream_last_modified": "2024-10-05T11:24:57.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 0baa6cf)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/igorsterner/xlmr-multilingual-sentence-segmentation",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "igorsterner"
+      ],
+      "source": "https://huggingface.co/igorsterner/xlmr-multilingual-sentence-segmentation",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "token-classification"
+      ],
+      "source": "https://huggingface.co/igorsterner/xlmr-multilingual-sentence-segmentation",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2406.16678",
+      "title": "Segment Any Text: A Universal Approach for Robust, Efficient and Adaptable Sentence Segmentation",
+      "year": 2024,
+      "authors": [
+        "Markus Frohmann",
+        "Igor Sterner",
+        "Ivan Vulić",
+        "Benjamin Minixhofer",
+        "Markus Schedl"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2406.16678",
+      "pdf": "https://arxiv.org/pdf/2406.16678",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.999Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/igorsterner/xlmr-multilingual-sentence-segmentation"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

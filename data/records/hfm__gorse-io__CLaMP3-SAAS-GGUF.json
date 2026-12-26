@@ -1,0 +1,234 @@
+{
+  "id": "hfm:gorse-io/CLaMP3-SAAS-GGUF",
+  "type": "model",
+  "source": "huggingface",
+  "title": "CLaMP3-SAAS-GGUF",
+  "hf_id": "gorse-io/CLaMP3-SAAS-GGUF",
+  "url": "https://huggingface.co/gorse-io/CLaMP3-SAAS-GGUF",
+  "author": "gorse-io",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 95,
+  "scope": "multilingual",
+  "tasks": [
+    "feature-extraction"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": null,
+  "base_model": [
+    "FacebookAI/xlm-roberta-base"
+  ],
+  "datasets_used": [],
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 770,
+  "likes": 0,
+  "created_at": "2026-10-20T16:32:20.000Z",
+  "last_modified": "2026-11-13T14:41:10.000Z",
+  "upstream_sha": "088d1e737ad3d8565ba3751aed904b51bc7d0dcf",
+  "arxiv": [
+    "2502.10362",
+    "2306.00107",
+    "1911.02116"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/gorse-io/CLaMP3-SAAS-GGUF",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "088d1e737ad3d8565ba3751aed904b51bc7d0dcf",
+    "upstream_last_modified": "2026-11-13T14:41:10.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 088d1e7)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/gorse-io/CLaMP3-SAAS-GGUF",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "gorse-io"
+      ],
+      "source": "https://huggingface.co/gorse-io/CLaMP3-SAAS-GGUF",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "feature-extraction"
+      ],
+      "source": "https://huggingface.co/gorse-io/CLaMP3-SAAS-GGUF",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:1911.02116",
+      "title": "Unsupervised Cross-lingual Representation Learning at Scale",
+      "year": 2019,
+      "authors": [
+        "Alexis Conneau",
+        "Kartikay Khandelwal",
+        "Naman Goyal",
+        "Vishrav Chaudhary",
+        "Guillaume Wenzek",
+        "Francisco Guzmán",
+        "Edouard Grave",
+        "Myle Ott"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1911.02116",
+      "pdf": "https://arxiv.org/pdf/1911.02116",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.998Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/gorse-io/CLaMP3-SAAS-GGUF"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2306.00107",
+      "title": "MERT: Acoustic Music Understanding Model with Large-Scale Self-supervised Training",
+      "year": 2023,
+      "authors": [
+        "Yizhi Li",
+        "Ruibin Yuan",
+        "Ge Zhang",
+        "Yinghao Ma",
+        "Xingran Chen",
+        "Hanzhi Yin",
+        "Chenghao Xiao",
+        "Chenghua Lin"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2306.00107",
+      "pdf": "https://arxiv.org/pdf/2306.00107",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.998Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/gorse-io/CLaMP3-SAAS-GGUF"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2502.10362",
+      "title": "CLaMP 3: Universal Music Information Retrieval Across Unaligned Modalities and Unseen Languages",
+      "year": 2025,
+      "authors": [
+        "Shangda Wu",
+        "Zhancheng Guo",
+        "Ruibin Yuan",
+        "Junyan Jiang",
+        "Seungheon Doh",
+        "Gus Xia",
+        "Juhan Nam",
+        "Xiaobing Li"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2502.10362",
+      "pdf": "https://arxiv.org/pdf/2502.10362",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.998Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/gorse-io/CLaMP3-SAAS-GGUF"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

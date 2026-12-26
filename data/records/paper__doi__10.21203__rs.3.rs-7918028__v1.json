@@ -1,0 +1,72 @@
+{
+  "id": "paper:doi:10.21203/rs.3.rs-7918028/v1",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Open Sign Bibles (OSB): An Open-Access Multilingual Sign Language Bibles Dataset",
+  "url": "http://dx.doi.org/10.21203/rs.3.rs-7918028/v1",
+  "author": "Colin Leong, Joshua Nemecek, Kavitha Raju et al.",
+  "description": "Abstract\n                We release the Open Sign Bibles (OSB) video and text dataset. It contains over 700 hours of professionally translated openly licensed (\\texttt{CC BY-SA}) Bible videos in 20 sign languages (SLs) easily accessible via HuggingFace at \\href{https://huggingface.co/datasets/bible-nlp/sign-bibles}{https://huggingface.co/datasets/bible-nlp/sign-bibles}. To our knowledge this is the largest legally unencumbered multilingual SL dataset that can be directly downloaded. Each SL Bible contains an average of 2100 unique verses out of 31100 in the Protestant Bible. By matching these verses with the (open-licensed) eBible corpus \\citep{akerman_ebible_2023}, we can associate each video with parallel text in over 800 spoken languages, making the dataset suitable for multimodal retrieval and contrastive learning tasks, for which we provide  code and predefined splits. Using the tex",
+  "languages": [
+    "nsp"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "translation",
+    "video-classification"
+  ],
+  "year": 2026,
+  "license": null,
+  "paper": {
+    "id": "doi:10.21203/rs.3.rs-7918028/v1",
+    "status": "resolved",
+    "resolved_via": "https://doi.org/10.21203/rs.3.rs-7918028/v1",
+    "title": "Open Sign Bibles (OSB): An Open-Access Multilingual Sign Language Bibles Dataset",
+    "authors": [
+      "Colin Leong",
+      "Joshua Nemecek",
+      "Kavitha Raju",
+      "Joel Mathew",
+      "Vijayan Asari",
+      "Elisabeth Leong"
+    ],
+    "year": 2026,
+    "venue": [],
+    "abstract": "Abstract\n                We release the Open Sign Bibles (OSB) video and text dataset. It contains over 700 hours of professionally translated openly licensed (\\texttt{CC BY-SA}) Bible videos in 20 sign languages (SLs) easily accessible via HuggingFace at \\href{https://huggingface.co/datasets/bible-nlp/sign-bibles}{https://huggingface.co/datasets/bible-nlp/sign-bibles}. To our knowledge this is the largest legally unencumbered multilingual SL dataset that can be directly downloaded. Each SL Bible contains an average of 2100 unique verses out of 31100 in the Protestant Bible. By matching these verses with the (open-licensed) eBible corpus \\citep{akerman_ebible_2023}, we can associate each video with parallel text in over 800 spoken languages, making the dataset suitable for multimodal retrieval and contrastive learning tasks, for which we provide  code and predefined splits. Using the text, we annotate a small portion (11 videos) and conduct preliminary sign-spotting experiments using \\texttt{SignCLIP}, a multimodal model.  Results vary widely by gloss, achieving a maximum F1 score of 0.88.",
+    "url": "http://dx.doi.org/10.21203/rs.3.rs-7918028/v1",
+    "doi": "10.21203/rs.3.rs-7918028/v1",
+    "type": "posted-content",
+    "fetched_at": "2026-11-27T06:21:37.977Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:Haloroute/SignBible-MediaPipe",
+      "f": "hf__Haloroute__SignBible-MediaPipe",
+      "title": "SignBible-MediaPipe",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:bible-nlp/sign-bibles",
+      "f": "hf__bible-nlp__sign-bibles",
+      "title": "sign-bibles",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://doi.org/10.21203/rs.3.rs-7918028/v1",
+    "resolved_via": "https://doi.org/10.21203/rs.3.rs-7918028/v1",
+    "fetched_at": "2026-11-27T06:21:37.977Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:37.977Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from doi.org",
+        "ref": "https://doi.org/10.21203/rs.3.rs-7918028/v1"
+      }
+    ]
+  }
+}

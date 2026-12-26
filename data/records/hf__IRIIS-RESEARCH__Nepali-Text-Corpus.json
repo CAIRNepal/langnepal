@@ -1,0 +1,169 @@
+{
+  "id": "hf:IRIIS-RESEARCH/Nepali-Text-Corpus",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepali-text-64",
+  "hf_id": "IRIIS-RESEARCH/Nepali-Text-Corpus",
+  "url": "https://huggingface.co/datasets/IRIIS-RESEARCH/Nepali-Text-Corpus",
+  "author": "IRIIS-RESEARCH",
+  "description": "Nepali Text Corpus Overview Nepali-Text-Corpus is a comprehensive collection of approximately 6.4 million articles in the Nepali language. This dataset is the largest text dataset on Nepali Language. It encompasses a diverse range of text types, including news articles, blogs, and more, making it an invaluable resource for researchers, developers, and enthusiasts in the fields of Natural Language Processing (NLP) and computational linguistics.…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation",
+    "fill-mask"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 6391117,
+      "bytes": 27756436146
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1M<n<10M",
+  "license": "mit",
+  "gated": false,
+  "downloads": 1085,
+  "likes": 10,
+  "created_at": "2024-09-11T18:53:17.000Z",
+  "last_modified": "2025-06-16T10:39:06.000Z",
+  "upstream_sha": "167b56b327996ca2c5fe7f9a6b638aecbb2ae13b",
+  "arxiv": [
+    "2411.15734"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/IRIIS-RESEARCH/Nepali-Text-Corpus",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "167b56b327996ca2c5fe7f9a6b638aecbb2ae13b",
+    "upstream_last_modified": "2025-06-16T10:39:06.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 167b56b)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/IRIIS-RESEARCH/Nepali-Text-Corpus",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "IRIIS-RESEARCH"
+      ],
+      "source": "https://huggingface.co/datasets/IRIIS-RESEARCH/Nepali-Text-Corpus",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "fill-mask"
+      ],
+      "source": "https://huggingface.co/datasets/IRIIS-RESEARCH/Nepali-Text-Corpus",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{thapa2024developmentpretrainedtransformerbasedmodels,\n      title={Development of Pre-Trained Transformer-based Models for the Nepali Language}, \n      author={Prajwal Thapa and Jinu Nyachhyon and Mridul Sharma and Bal Krishna Bal},\n      year={2024},\n      eprint={2411.15734},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2411.15734}, \n}",
+      "source": "https://huggingface.co/datasets/IRIIS-RESEARCH/Nepali-Text-Corpus/raw/167b56b327996ca2c5fe7f9a6b638aecbb2ae13b/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/IRIIS-RESEARCH/Nepali-Text-Corpus/raw/167b56b327996ca2c5fe7f9a6b638aecbb2ae13b/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:24.543Z",
+      "upstream_sha": "167b56b327996ca2c5fe7f9a6b638aecbb2ae13b"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2411.15734",
+      "title": "Development of Pre-Trained Transformer-based Models for the Nepali Language",
+      "year": 2024,
+      "authors": [
+        "Prajwal Thapa",
+        "Jinu Nyachhyon",
+        "Mridul Sharma",
+        "Bal Krishna Bal"
+      ],
+      "venue": "https://aclanthology.org/2025.chipsal-1.2.pdf",
+      "url": "https://arxiv.org/abs/2411.15734",
+      "pdf": "https://arxiv.org/pdf/2411.15734",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/IRIIS-RESEARCH/Nepali-Text-Corpus",
+          "https://huggingface.co/datasets/IRIIS-RESEARCH/Nepali-Text-Corpus/raw/167b56b327996ca2c5fe7f9a6b638aecbb2ae13b/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

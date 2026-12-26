@@ -1,0 +1,152 @@
+{
+  "id": "hfm:sander-wood/clamp2",
+  "type": "model",
+  "source": "huggingface",
+  "title": "clamp2",
+  "hf_id": "sander-wood/clamp2",
+  "url": "https://huggingface.co/sander-wood/clamp2",
+  "author": "sander-wood",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 95,
+  "scope": "multilingual",
+  "tasks": [
+    "feature-extraction"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": null,
+  "base_model": [
+    "FacebookAI/xlm-roberta-base"
+  ],
+  "datasets_used": [],
+  "license": "mit",
+  "gated": false,
+  "downloads": 0,
+  "likes": 3,
+  "created_at": "2024-10-17T17:14:58.000Z",
+  "last_modified": "2025-02-28T12:00:24.000Z",
+  "upstream_sha": "cd16bcd78fac6a9e9f02d3c4ed4e485208113e42",
+  "arxiv": [
+    "2410.13267"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/sander-wood/clamp2",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "cd16bcd78fac6a9e9f02d3c4ed4e485208113e42",
+    "upstream_last_modified": "2025-02-28T12:00:24.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha cd16bcd)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/sander-wood/clamp2",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "sander-wood"
+      ],
+      "source": "https://huggingface.co/sander-wood/clamp2",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "feature-extraction"
+      ],
+      "source": "https://huggingface.co/sander-wood/clamp2",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2410.13267",
+      "title": "CLaMP 2: Multimodal Music Information Retrieval Across 101 Languages Using Large Language Models",
+      "year": 2024,
+      "authors": [
+        "Shangda Wu",
+        "Yashan Wang",
+        "Ruibin Yuan",
+        "Zhancheng Guo",
+        "Xu Tan",
+        "Ge Zhang",
+        "Monan Zhou",
+        "Jing Chen"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2410.13267",
+      "pdf": "https://arxiv.org/pdf/2410.13267",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.002Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/sander-wood/clamp2"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

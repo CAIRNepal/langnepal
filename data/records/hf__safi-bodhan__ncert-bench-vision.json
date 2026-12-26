@@ -1,0 +1,124 @@
+{
+  "id": "hf:safi-bodhan/ncert-bench-vision",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "NCERT-Bench-Vision",
+  "hf_id": "safi-bodhan/ncert-bench-vision",
+  "url": "https://huggingface.co/datasets/safi-bodhan/ncert-bench-vision",
+  "author": "safi-bodhan",
+  "description": "NCERT-Bench-Vision NCERT-Bench-Vision is the multimodal companion to bodhan-ai/ncert-bench: school-level questions from the Indian NCERT / CBSE curriculum (Classes 6–12) that cannot be answered without looking at a figure: graphs, geometric diagrams, circuit and ray diagrams, biological illustrations, data tables rendered as images, and similar. Each question has a reference solution and is available in English and 14 Indian languages. 223 questions with 229 images, across…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 15,
+  "scope": "multilingual",
+  "tasks": [
+    "visual-question-answering",
+    "image-text-to-text"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "image",
+    "text"
+  ],
+  "media": "image",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "mit",
+  "gated": false,
+  "downloads": 87,
+  "likes": 1,
+  "created_at": "2026-04-17T13:11:22.000Z",
+  "last_modified": "2026-11-25T09:38:07.000Z",
+  "upstream_sha": "97cfb9144e38f8936501d0cf3b04c73cad20d609",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/safi-bodhan/ncert-bench-vision",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-05T11:59:46.756Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "97cfb9144e38f8936501d0cf3b04c73cad20d609",
+    "upstream_last_modified": "2026-11-25T09:38:07.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-05T11:59:46.756Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 97cfb91)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47517207492"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/safi-bodhan/ncert-bench-vision",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Released under the MIT License.",
+      "source": "https://huggingface.co/datasets/safi-bodhan/ncert-bench-vision/raw/97cfb9144e38f8936501d0cf3b04c73cad20d609/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "safi-bodhan"
+      ],
+      "source": "https://huggingface.co/datasets/safi-bodhan/ncert-bench-vision",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "NCERT-Bench-Vision is intended for **evaluating** vision-language models on figure-based, curriculum-aligned school\nquestions in English and Indian languages. It is not intended as training data for models that will later be\nevaluated on it.",
+      "source": "https://huggingface.co/datasets/safi-bodhan/ncert-bench-vision/raw/97cfb9144e38f8936501d0cf3b04c73cad20d609/README.md",
+      "via": "dataset card § Intended use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "visual-question-answering",
+        "image-text-to-text"
+      ],
+      "source": "https://huggingface.co/datasets/safi-bodhan/ncert-bench-vision",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/safi-bodhan/ncert-bench-vision/raw/97cfb9144e38f8936501d0cf3b04c73cad20d609/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-05T12:00:14.671Z",
+      "upstream_sha": "97cfb9144e38f8936501d0cf3b04c73cad20d609"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "citation"
+    ]
+  }
+}

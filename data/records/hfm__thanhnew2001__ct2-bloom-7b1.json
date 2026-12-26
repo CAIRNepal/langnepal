@@ -1,0 +1,221 @@
+{
+  "id": "hfm:thanhnew2001/ct2-bloom-7b1",
+  "type": "model",
+  "source": "huggingface",
+  "title": "ct2-bloom-7b1",
+  "hf_id": "thanhnew2001/ct2-bloom-7b1",
+  "url": "https://huggingface.co/thanhnew2001/ct2-bloom-7b1",
+  "author": "thanhnew2001",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 48,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [],
+  "datasets_used": [],
+  "license": "bigscience-bloom-rail-1.0",
+  "gated": false,
+  "downloads": 16,
+  "likes": 0,
+  "created_at": "2023-10-22T17:02:35.000Z",
+  "last_modified": "2023-10-23T06:23:00.000Z",
+  "upstream_sha": "087eb49f301817a90cd45dd8db46198804d66bc1",
+  "arxiv": [
+    "1909.08053",
+    "2110.02861",
+    "2108.12409"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/thanhnew2001/ct2-bloom-7b1",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "087eb49f301817a90cd45dd8db46198804d66bc1",
+    "upstream_last_modified": "2023-10-23T06:23:00.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 087eb49)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "bigscience-bloom-rail-1.0",
+      "source": "https://huggingface.co/thanhnew2001/ct2-bloom-7b1",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "thanhnew2001"
+      ],
+      "source": "https://huggingface.co/thanhnew2001/ct2-bloom-7b1",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/thanhnew2001/ct2-bloom-7b1",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:1909.08053",
+      "title": "Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism",
+      "year": 2019,
+      "authors": [
+        "Mohammad Shoeybi",
+        "Mostofa Patwary",
+        "Raul Puri",
+        "Patrick LeGresley",
+        "Jared Casper",
+        "Bryan Catanzaro"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1909.08053",
+      "pdf": "https://arxiv.org/pdf/1909.08053",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.003Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/thanhnew2001/ct2-bloom-7b1"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2108.12409",
+      "title": "Train Short, Test Long: Attention with Linear Biases Enables Input Length Extrapolation",
+      "year": 2021,
+      "authors": [
+        "Ofir Press",
+        "Noah A. Smith",
+        "Mike Lewis"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2108.12409",
+      "pdf": "https://arxiv.org/pdf/2108.12409",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.003Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/thanhnew2001/ct2-bloom-7b1"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2110.02861",
+      "title": "8-bit Optimizers via Block-wise Quantization",
+      "year": 2021,
+      "authors": [
+        "Tim Dettmers",
+        "Mike Lewis",
+        "Sam Shleifer",
+        "Luke Zettlemoyer"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2110.02861",
+      "pdf": "https://arxiv.org/pdf/2110.02861",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.003Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/thanhnew2001/ct2-bloom-7b1"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "id": "hf:mikaberidze/belebele-ftp",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Belebele-FTP",
+  "hf_id": "mikaberidze/belebele-ftp",
+  "url": "https://huggingface.co/datasets/mikaberidze/belebele-ftp",
+  "author": "mikaberidze",
+  "description": "Belebele-FTP A first-token-prediction (FTP) reframing of facebook/belebele. Each example is a single text sequence ending in Answer： (fullwidth U+FF1A, no trailing space) so a model can predict the answer as one token (A/B/C/D). Format matches lm-evaluation-harness's belebele template byte-for-byte. Format Example (eng_Latn): P: <passage> Q: <question> A: <choice 1> B: <choice 2> C: <choice 3> D: <choice 4> Answer： Schema: question_id: int, text: str…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 96,
+  "scope": "multilingual",
+  "tasks": [
+    "multiple-choice",
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 602,
+  "likes": 0,
+  "created_at": "2026-05-01T10:29:27.000Z",
+  "last_modified": "2026-05-18T12:20:01.000Z",
+  "upstream_sha": "de632575b49a4a2432b735d0c7a60c39db2198f1",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/mikaberidze/belebele-ftp",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "de632575b49a4a2432b735d0c7a60c39db2198f1",
+    "upstream_last_modified": "2026-05-18T12:20:01.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha de63257)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/mikaberidze/belebele-ftp",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "All credit to the original authors of Belebele (Bandarkar et al., Meta AI).\nThis release inherits the upstream license (**CC-BY-SA-4.0**) and adds **no new annotations** — only a reformatting of the existing data.",
+      "source": "https://huggingface.co/datasets/mikaberidze/belebele-ftp/raw/de632575b49a4a2432b735d0c7a60c39db2198f1/README.md",
+      "via": "dataset card § License & credits"
+    },
+    "curators": {
+      "value": [
+        "mikaberidze"
+      ],
+      "source": "https://huggingface.co/datasets/mikaberidze/belebele-ftp",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "multiple-choice",
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/mikaberidze/belebele-ftp",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{bandarkar-etal-2024-belebele,\n    title = \"The Belebele Benchmark: a Parallel Reading Comprehension Dataset in 122 Language Variants\",\n    author = \"Bandarkar, Lucas  and\n      Liang, Davis  and\n      Muller, Benjamin  and\n      Artetxe, Mikel  and\n      Shukla, Satya Narayan  and\n      Husa, Donald  and\n      Goyal, Naman  and\n      Krishnan, Abhinandan  and\n      Zettlemoyer, Luke  and\n      Khabsa, Madian\",\n    booktitle = \"Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)\",\n    month = aug,\n    year = \"2024\",\n    address = \"Bangkok, Thailand and virtual meeting\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2024.acl-long.44\",\n    pages = \"749--775\",\n}",
+      "source": "https://huggingface.co/datasets/mikaberidze/belebele-ftp/raw/de632575b49a4a2432b735d0c7a60c39db2198f1/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/mikaberidze/belebele-ftp/raw/de632575b49a4a2432b735d0c7a60c39db2198f1/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:38.884Z",
+      "upstream_sha": "de632575b49a4a2432b735d0c7a60c39db2198f1"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "acl:2024.acl-long.44",
+      "title": "acl:2024.acl-long.44",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/2024.acl-long.44",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/mikaberidze/belebele-ftp/raw/de632575b49a4a2432b735d0c7a60c39db2198f1/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

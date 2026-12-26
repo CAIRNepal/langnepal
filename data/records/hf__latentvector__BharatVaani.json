@@ -1,0 +1,155 @@
+{
+  "id": "hf:latentvector/BharatVaani",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "BharatVaani",
+  "hf_id": "latentvector/BharatVaani",
+  "url": "https://huggingface.co/datasets/latentvector/BharatVaani",
+  "author": "latentvector",
+  "description": "BharatVaani: A Multilingual Indic Parallel Speech Corpus BharatVaani is a multilingual corpus of aligned speech derived from Mann Ki Baat broadcasts. It supports research on direct speech-to-speech translation (DS2ST), particularly for underrepresented languages of India. Dataset Data preparation pipeline Dataset overview The statistics reported below cover 35 languages (34 Indic languages and English), 341,088 utterance entries, and 732 hours of audio summed…",
+  "languages": [
+    "mai",
+    "npi",
+    "sat",
+    "lep"
+  ],
+  "language_count": 35,
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition",
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": null,
+  "gated": true,
+  "downloads": 241,
+  "likes": 0,
+  "created_at": "2026-10-01T08:03:12.000Z",
+  "last_modified": "2026-11-26T08:14:21.000Z",
+  "upstream_sha": "b7b59070bf56a5b560fc5cc42b805f37f3950a30",
+  "arxiv": [],
+  "doi": "10.57967/hf/10711",
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/latentvector/BharatVaani",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:lep",
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "b7b59070bf56a5b560fc5cc42b805f37f3950a30",
+    "upstream_last_modified": "2026-11-26T08:14:21.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha b7b5907)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "latentvector"
+      ],
+      "source": "https://huggingface.co/datasets/latentvector/BharatVaani",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition",
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/latentvector/BharatVaani",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/latentvector/BharatVaani/raw/b7b59070bf56a5b560fc5cc42b805f37f3950a30/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:25:13.455Z",
+      "upstream_sha": "b7b59070bf56a5b560fc5cc42b805f37f3950a30"
+    },
+    "landing_page": null,
+    "score": 0,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.57967/hf/10711",
+      "title": "BharatVaani",
+      "year": 2026,
+      "authors": [
+        "Latentvector"
+      ],
+      "venue": "Hugging Face",
+      "url": "https://huggingface.co/datasets/latentvector/BharatVaani",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/latentvector/BharatVaani"
+        ],
+        "method": [
+          "hf-tag:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

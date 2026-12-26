@@ -1,0 +1,169 @@
+{
+  "id": "hfm:LumieraLM/Lumiera_v2",
+  "type": "model",
+  "source": "huggingface",
+  "title": "Lumiera_v2",
+  "hf_id": "LumieraLM/Lumiera_v2",
+  "url": "https://huggingface.co/LumieraLM/Lumiera_v2",
+  "author": "LumieraLM",
+  "description": "",
+  "languages": [
+    "npi",
+    "mai",
+    "bho",
+    "mag"
+  ],
+  "language_count": 247,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "jax",
+  "base_model": [
+    "openai/gpt-5-omni",
+    "openai/gpt-o2-thinking",
+    "google/gemini-3.5-ultra",
+    "google/gemini-3.1-pro",
+    "anthropic/claude-5.0-opus",
+    "anthropic/claude-4.5-sonnet",
+    "meta/llama-4-405b-moe",
+    "mistral/large-v5-thinking",
+    "deepseek/v4-fullstack",
+    "xai/grok-4-reasoning",
+    "moonshotai/kimi-k5-infinite",
+    "zai-org/glm-8-all-multimodal",
+    "liquid-ai/liquid-lfm-120b",
+    "nvidia/nemotron-5-v8",
+    "apple/ferret-v3-vision"
+  ],
+  "datasets_used": [
+    "google/ultradata-math-v10",
+    "google/waxal-nlp-v5",
+    "google/waymo-v5-sensor",
+    "google/deepmind-math-gold",
+    "google/multimodal-instruction-10m",
+    "google/youtube-semantic-v5",
+    "google/patent-global-2026",
+    "google/commonloop-v3",
+    "google/med-gemini-bench",
+    "google/alpha-code-verified",
+    "google/lumiere-motion-dataset",
+    "google/phenaki-longform-video",
+    "google/musiclm-high-fi",
+    "google/books-corpus-v10",
+    "google/maps-spatial-v5",
+    "openai/webstream-2026-v5",
+    "openai/synthetic-logic-v3",
+    "openai/human-feedback-v10",
+    "openai/sora-training-v2",
+    "anthropic/rubrichub-v5",
+    "anthropic/constitutional-v10",
+    "anthropic/long-form-logic-v5",
+    "anthropic/hh-rlhf-extended",
+    "anthropic/tool-expert-2026",
+    "openbmb/ultradata-math-v8",
+    "qwen/deepplanning-v5",
+    "tencent/cl-bench-v3",
+    "opendatalab/chartverse-v5",
+    "nohurry/opus-6.0-reasoning",
+    "red-pajama-v5-25t",
+    "stack-v5-source-master",
+    "arxiv-full-text-2026",
+    "wikimedia-enterprise-v10",
+    "pile-v5-cleaned-expert",
+    "common-crawl-2026-q1",
+    "laion-5b-aesthetic-v5",
+    "code-search-net-v10",
+    "math-qa-v5-verified",
+    "philosophy-logic-v5",
+    "global-news-live-2026"
+  ],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 0,
+  "likes": 2,
+  "created_at": "2026-02-24T11:46:37.000Z",
+  "last_modified": "2026-02-24T13:49:40.000Z",
+  "upstream_sha": "9b06997ae1ac9e3ceebdf5f7b5d77ae3d0530a31",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/LumieraLM/Lumiera_v2",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:bho",
+      "model-tag:mag",
+      "model-tag:mai",
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "9b06997ae1ac9e3ceebdf5f7b5d77ae3d0530a31",
+    "upstream_last_modified": "2026-02-24T13:49:40.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 9b06997)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/LumieraLM/Lumiera_v2",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "LumieraLM"
+      ],
+      "source": "https://huggingface.co/LumieraLM/Lumiera_v2",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/LumieraLM/Lumiera_v2",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

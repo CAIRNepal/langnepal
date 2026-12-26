@@ -1,0 +1,111 @@
+{
+  "id": "hf:VardanSharma13/spectrum-pretrain",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Spectrum pretraining data (v3)",
+  "hf_id": "VardanSharma13/spectrum-pretrain",
+  "url": "https://huggingface.co/datasets/VardanSharma13/spectrum-pretrain",
+  "author": "VardanSharma13",
+  "description": "Spectrum pretraining data (v3) Built by Vardan Sharma (MSc AI, University of Edinburgh) for the Spectrum project with Vivek Iyer and Prof. Alexandra Birch. Cleaned documents for pretraining Spectrum, an encoder-decoder LM over OmniSONAR sentence embeddings (OmniSONAR paper, Section 9). One document per row. Sentence splitting is done downstream, so there is no sentences column; n_sentences_rule is only a rough rule-based count. Quick start from datasets import…",
+  "languages": [
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 59,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10M<n<100M",
+  "license": "other",
+  "gated": true,
+  "downloads": 249,
+  "likes": 1,
+  "created_at": "2026-10-28T15:58:13.000Z",
+  "last_modified": "2026-10-30T05:12:17.000Z",
+  "upstream_sha": "6581d3008ab9510ffcb62f1502980c4890fb82ed",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/VardanSharma13/spectrum-pretrain",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:nep",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "6581d3008ab9510ffcb62f1502980c4890fb82ed",
+    "upstream_last_modified": "2026-10-30T05:12:17.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 6581d30)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/VardanSharma13/spectrum-pretrain",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "VardanSharma13"
+      ],
+      "source": "https://huggingface.co/datasets/VardanSharma13/spectrum-pretrain",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/VardanSharma13/spectrum-pretrain/raw/6581d3008ab9510ffcb62f1502980c4890fb82ed/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:30.086Z",
+      "upstream_sha": "6581d3008ab9510ffcb62f1502980c4890fb82ed"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

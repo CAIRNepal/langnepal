@@ -1,0 +1,168 @@
+{
+  "id": "hf:hltcoe/megawika-report-generation",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "MegaWika-Report-Generation",
+  "hf_id": "hltcoe/megawika-report-generation",
+  "url": "https://huggingface.co/datasets/hltcoe/megawika-report-generation",
+  "author": "hltcoe",
+  "description": "Dataset Card for MegaWika for Report Generation Dataset Summary MegaWika is a multi- and crosslingual text dataset containing 30 million Wikipedia passages with their scraped and cleaned web citations. The passages span 50 Wikipedias in 50 languages, and the articles in which the passages were originally embedded are included for convenience. Where a Wikipedia passage is in a non-English language, an automated English translation is provided. This dataset…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 50,
+  "scope": "multilingual",
+  "tasks": [
+    "summarization",
+    "text-retrieval",
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 812,
+  "likes": 6,
+  "created_at": "2023-11-10T13:17:09.000Z",
+  "last_modified": "2024-01-19T13:01:58.000Z",
+  "upstream_sha": "bc25fe13ccf7722db3b8e6f79dc4e8b2f47f62d6",
+  "arxiv": [
+    "2307.07049"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/hltcoe/megawika-report-generation",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "bc25fe13ccf7722db3b8e6f79dc4e8b2f47f62d6",
+    "upstream_last_modified": "2024-01-19T13:01:58.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha bc25fe1)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/hltcoe/megawika-report-generation",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Released under the [Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/) license.",
+      "source": "https://huggingface.co/datasets/hltcoe/megawika-report-generation/raw/bc25fe13ccf7722db3b8e6f79dc4e8b2f47f62d6/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": "Released and maintained by the Johns Hopkins University Human Language Technology Center of Excellence (JHU/HLTCOE). \nYou can contact one the MegaWika authors, including [Samuel Barham](mailto:samuel.barham@jhuapl.edu), [Orion Weller](mailto:oweller2@jhu.edu),\nand [Ben van Durme](mailto:vandurme@jhu.edu) with questions.",
+      "source": "https://huggingface.co/datasets/hltcoe/megawika-report-generation/raw/bc25fe13ccf7722db3b8e6f79dc4e8b2f47f62d6/README.md",
+      "via": "dataset card § Dataset Curators"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "summarization",
+        "text-retrieval",
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/hltcoe/megawika-report-generation",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{barham2023megawika,\n      title={MegaWika: Millions of reports and their sources across 50 diverse languages}, \n      author={Samuel Barham and and  Weller and Michelle Yuan and Kenton Murray and Mahsa Yarmohammadi and Zhengping Jiang and Siddharth Vashishtha and Alexander Martin and Anqi Liu and Aaron Steven White and Jordan Boyd-Graber and Benjamin Van Durme},\n      year={2023},\n      eprint={2307.07049},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL}\n}",
+      "source": "https://huggingface.co/datasets/hltcoe/megawika-report-generation/raw/bc25fe13ccf7722db3b8e6f79dc4e8b2f47f62d6/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/hltcoe/megawika-report-generation/raw/bc25fe13ccf7722db3b8e6f79dc4e8b2f47f62d6/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:17.702Z",
+      "upstream_sha": "bc25fe13ccf7722db3b8e6f79dc4e8b2f47f62d6"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2307.07049",
+      "title": "MegaWika: Millions of reports and their sources across 50 diverse languages",
+      "year": 2023,
+      "authors": [
+        "Samuel Barham",
+        "Orion Weller",
+        "Michelle Yuan",
+        "Kenton Murray",
+        "Mahsa Yarmohammadi",
+        "Zhengping Jiang",
+        "Siddharth Vashishtha",
+        "Alexander Martin"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2307.07049",
+      "pdf": "https://arxiv.org/pdf/2307.07049",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/hltcoe/megawika-report-generation",
+          "https://huggingface.co/datasets/hltcoe/megawika-report-generation/raw/bc25fe13ccf7722db3b8e6f79dc4e8b2f47f62d6/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

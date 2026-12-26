@@ -1,0 +1,115 @@
+{
+  "id": "hf:Firoj112/nep_reps_",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nep_reps_",
+  "hf_id": "Firoj112/nep_reps_",
+  "url": "https://huggingface.co/datasets/Firoj112/nep_reps_",
+  "author": "Firoj112",
+  "description": "Nepali Repetitions & Formatted Numbers Dataset (nep_reps_) This dataset is specifically designed for fine-tuning Nepali Text-to-Speech (TTS) models, such as Chatterbox, to prevent attention alignment drift, loop repetitions, and tail hallucinations when processing phonetically similar words, tongue twisters, and consecutive digits. Dataset Structure The dataset contains a single .parquet split with the following columns: audio: A dictionary containing: bytes: Raw…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-to-speech"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "mit",
+  "gated": false,
+  "downloads": 27,
+  "likes": 0,
+  "created_at": "2026-06-22T04:38:35.000Z",
+  "last_modified": "2026-06-22T04:38:49.000Z",
+  "upstream_sha": "1375bfa332e894895922294db617ba9fa6595f90",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Firoj112/nep_reps_",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "1375bfa332e894895922294db617ba9fa6595f90",
+    "upstream_last_modified": "2026-06-22T04:38:49.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 1375bfa)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/Firoj112/nep_reps_",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Firoj112"
+      ],
+      "source": "https://huggingface.co/datasets/Firoj112/nep_reps_",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-to-speech"
+      ],
+      "source": "https://huggingface.co/datasets/Firoj112/nep_reps_",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Firoj112/nep_reps_/raw/1375bfa332e894895922294db617ba9fa6595f90/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:35.512Z",
+      "upstream_sha": "1375bfa332e894895922294db617ba9fa6595f90"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

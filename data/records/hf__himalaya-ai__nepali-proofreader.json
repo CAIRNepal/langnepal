@@ -1,0 +1,143 @@
+{
+  "id": "hf:himalaya-ai/nepali-proofreader",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali OCR Proofreading Dataset",
+  "hf_id": "himalaya-ai/nepali-proofreader",
+  "url": "https://huggingface.co/datasets/himalaya-ai/nepali-proofreader",
+  "author": "himalaya-ai",
+  "description": "Nepali OCR Proofreading Dataset (Devanagari) Dataset Summary A Nepali-only (Devanagari script) text-correction dataset built for fine-tuning a small language model (target: HimalayaGPT 0.5B) as an OCR proofreader. Each example is a (corrupted, clean) pair: corrupted is Nepali text with OCR/handwriting-style errors (character confusions, missing matras, merged/split words, transposed or dropped characters), and clean is the correct text it should map to. The set is…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 984340,
+      "bytes": 294865981
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100K<n<1M",
+  "license": "mit",
+  "gated": false,
+  "downloads": 33,
+  "likes": 0,
+  "created_at": "2026-08-02T19:13:19.000Z",
+  "last_modified": "2026-08-02T19:38:37.000Z",
+  "upstream_sha": "17c8209dc1568f612331af224a6efccff2606a07",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/himalaya-ai/nepali-proofreader",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "17c8209dc1568f612331af224a6efccff2606a07",
+    "upstream_last_modified": "2026-08-02T19:38:37.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 17c8209)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/himalaya-ai/nepali-proofreader",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This compiled dataset draws on multiple upstream sources with their own,\nindependently-set licenses:\n\n- `cfilt/RoundTripOCR-nepali` (Hugging Face)\n- `w4ashabii/Nepali_dictionary` (Hugging Face)\n- `ashokpant/nepali-news-dataset-large` (Kaggle)\n- `nischallal/nepali-name-dataset-in-devanagari-with-gender` (Kaggle)\n- `himalaya-ai/nepali-corpus-compile` (Hugging Face)\n\nCheck each source's own license/terms before redistributing this compiled\ndataset or using it commercially — license was not asserted here because\nit was not independently re-verified per source at compile time.",
+      "source": "https://huggingface.co/datasets/himalaya-ai/nepali-proofreader/raw/17c8209dc1568f612331af224a6efccff2606a07/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": "Compiled via a Jupyter notebook pipeline (`01_dataset_curation_*.ipynb`)\nthat loads, filters, balances, and merges the sources described above.\nSee the notebook for the exact, reproducible curation steps and all\ntunable constants (`FINAL_DATASET_SIZE`, `NAME_TARGET_FRACTION`, per-source\nfilters and caps).",
+      "source": "https://huggingface.co/datasets/himalaya-ai/nepali-proofreader/raw/17c8209dc1568f612331af224a6efccff2606a07/README.md",
+      "via": "dataset card § Dataset Curators"
+    },
+    "curation_rationale": {
+      "value": "The dataset was built to avoid three failure modes common in synthetic\nOCR-correction data: (1) source-specific artifacts (e.g. font-driven\nerror patterns from one rendering pipeline) dominating the mix, (2) a\nsingle supplement (a names list) so large it would have swamped every\nother signal, and (3) an unrealistically huge final size for a 0.5B-model\nfine-tune. All three are addressed explicitly in the pipeline below.",
+      "source": "https://huggingface.co/datasets/himalaya-ai/nepali-proofreader/raw/17c8209dc1568f612331af224a6efccff2606a07/README.md",
+      "via": "dataset card § Curation Rationale"
+    },
+    "collection": {
+      "value": "**1. `cfilt/RoundTripOCR-nepali`** (Hugging Face) — the base corpus.\nPrinted-text OCR round-trip pairs across 49 distinct fonts.\n- Raw: 2,970,148 train rows\n- Deduplicated + min-length filtered: 2,197,411\n- Font-balanced (capped at the per-font median, 44,931): 1,965,156\n- Numeral-only/punctuation-only diffs downsampled: 1,965,156 substantive +\n  kept-as-is minority classes\n- Length-bucket balanced (short/medium/long): **78,675** rows\n- Plus **11,801** controlled identity examples (clean == clean, for\n  anti-over-correction / copy-bias balance) and **184,631** word-level\n  pairs extracted from the sentence-level diffs (higher signal-to-noise)\n- Plus the official 10,001-row validation split, folded in\n- Combined \"RoundTripOCR core\": **284,528** rows in the final set\n\n**2. `w4ashabii/Nepali_dictionary`** (Hugging Face) — dictionary\ndefinition sentences, used only to widen the vocabulary pool that the\nsynthetic handwriting-confusion model draws from (not a standalone\nsupplement).\n\n**3. `ashokpant/nepali-news-dataset-large`** (Kaggle) — real news\narticles across 20 categories (Sports, Politics, Economy, Entertainment,\netc.). 6,973 articles retrieved; category sizes were highly uneven\n(Opinion: 34,308 sentences vs. Migration: 1,239) so each category was\ncapped at the per-category median (4,931 sentences) before use, yielding\nan 80,077-sentence pool. Combined with the dictionary sentences above to\nform the clean-text pool for handwriting-style corruption.\n\n**4. Synthetic handwriti…",
+      "source": "https://huggingface.co/datasets/himalaya-ai/nepali-proofreader/raw/17c8209dc1568f612331af224a6efccff2606a07/README.md",
+      "via": "dataset card § Source Data"
+    },
+    "source_producers": null,
+    "annotation": {
+      "value": "No human annotation was performed. All `clean` text is either (a) the\noriginal clean side of an existing OCR-pair dataset (RoundTripOCR), (b)\nreal prose from a dictionary/news/web corpus, or (c) a real person name\nfrom a public voter-roll dataset. All `corrupted` text is synthetically\ngenerated by a character-level confusion model (for sources b and c) or\ncomes from the source dataset's own OCR pipeline (for source a).",
+      "source": "https://huggingface.co/datasets/himalaya-ai/nepali-proofreader/raw/17c8209dc1568f612331af224a6efccff2606a07/README.md",
+      "via": "dataset card § Annotations"
+    },
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "- **Text editing / grammatical-and-OCR error correction**: given noisy\n  OCR/handwriting-style Devanagari text, produce the corrected text.\n  Intended for sequence-to-sequence or causal LM fine-tuning\n  (`corrupted → clean`).",
+      "source": "https://huggingface.co/datasets/himalaya-ai/nepali-proofreader/raw/17c8209dc1568f612331af224a6efccff2606a07/README.md",
+      "via": "dataset card § Supported Tasks"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/himalaya-ai/nepali-proofreader",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Names are still 20% of the dataset by design**, and all derive from\n  a voters-list source — this means the name-spelling distribution\n  reflects Nepal's electoral roll demographics, not a general population\n  or naming-convention sample. A model trained on this may proofread\n  common electoral-roll name spellings better than rarer or newer name\n  forms.\n- **The `nepali-corpus-compile` filler (37% of the set) determines a\n  large share of the model's general vocabulary exposure**, since it was\n  sized specifically to fill the volume gap after other sources were\n  pooled — its own topical/stylistic composition (a general web corpus)\n  is inherited by the final set.\n- **Corruption is synthetic**, not real scanned-document OCR output\n  (except for the RoundTripOCR-core portion, which does derive from an\n  actual OCR pipeline across 49 fonts). The handwriting/names/corpus-\n  compile portions use a hand-built character-confusion model, which may\n  not fully reflect the error distribution of any specific real-world OCR\n  engine or handwriting style.\n- **Domain diversity supplement is empty (0 rows)** in this build — no\n  gazette/legal/form-style text was included, so domain-specific\n  vocabulary in those registers is not represented.",
+      "source": "https://huggingface.co/datasets/himalaya-ai/nepali-proofreader/raw/17c8209dc1568f612331af224a6efccff2606a07/README.md",
+      "via": "dataset card § Discussion of Biases"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "If you use this dataset, please cite the upstream sources listed above in\naddition to this compilation.",
+      "source": "https://huggingface.co/datasets/himalaya-ai/nepali-proofreader/raw/17c8209dc1568f612331af224a6efccff2606a07/README.md",
+      "via": "dataset card § Citation"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/himalaya-ai/nepali-proofreader/raw/17c8209dc1568f612331af224a6efccff2606a07/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:10.911Z",
+      "upstream_sha": "17c8209dc1568f612331af224a6efccff2606a07"
+    },
+    "landing_page": null,
+    "score": 5,
+    "missing": []
+  }
+}

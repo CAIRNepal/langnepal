@@ -1,0 +1,120 @@
+{
+  "id": "hf:jangedoo/sano-beir",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "sano-beir",
+  "hf_id": "jangedoo/sano-beir",
+  "url": "https://huggingface.co/datasets/jangedoo/sano-beir",
+  "author": "jangedoo",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "sentence-similarity",
+    "feature-extraction"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 14619,
+      "bytes": 8017093
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10K<n<100K",
+  "license": null,
+  "gated": false,
+  "downloads": 40,
+  "likes": 0,
+  "created_at": "2026-07-20T20:31:07.000Z",
+  "last_modified": "2026-07-20T20:36:28.000Z",
+  "upstream_sha": "ad7e050b3dbacaeaecbe4a6f3b7b2f6c1bf3bd09",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/jangedoo/sano-beir",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "ad7e050b3dbacaeaecbe4a6f3b7b2f6c1bf3bd09",
+    "upstream_last_modified": "2026-07-20T20:36:28.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha ad7e050)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "jangedoo"
+      ],
+      "source": "https://huggingface.co/datasets/jangedoo/sano-beir",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "sentence-similarity",
+        "feature-extraction"
+      ],
+      "source": "https://huggingface.co/datasets/jangedoo/sano-beir",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/jangedoo/sano-beir/raw/ad7e050b3dbacaeaecbe4a6f3b7b2f6c1bf3bd09/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:18.184Z",
+      "upstream_sha": "ad7e050b3dbacaeaecbe4a6f3b7b2f6c1bf3bd09"
+    },
+    "landing_page": null,
+    "score": 0,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

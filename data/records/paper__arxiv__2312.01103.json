@@ -1,0 +1,65 @@
+{
+  "id": "paper:arxiv:2312.01103",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Code-Mixed Text to Speech Synthesis under Low-Resource Constraints",
+  "url": "https://arxiv.org/abs/2312.01103",
+  "author": "Raviraj Joshi, Nikesh Garera",
+  "description": "Text-to-speech (TTS) systems are an important component in voice-based e-commerce applications. These applications include end-to-end voice assistant and customer experience (CX) voice bot. Code-mixed TTS is also relevant in these applications since the product names are commonly described in English while the surrounding text is in a regional language. In this work, we describe our approaches for production quality code-mixed Hindi-English TTS systems built for e-commerce applications. We propose a data-oriented approach by utilizing monolingual data sets in individual languages. We leverage a transliteration model to convert the Roman text into a common Devanagari script and then combine both datasets for training. We show that such single script bi-lingual training without any code-mixing works well for pure code-mixed test sets. We further present an exhaustive evaluation of single-s",
+  "languages": [
+    "npi"
+  ],
+  "scope": "focused",
+  "tasks": [
+    "text-to-speech"
+  ],
+  "year": 2023,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2312.01103",
+    "arxiv": "2312.01103",
+    "title": "Code-Mixed Text to Speech Synthesis under Low-Resource Constraints",
+    "abstract": "Text-to-speech (TTS) systems are an important component in voice-based e-commerce applications. These applications include end-to-end voice assistant and customer experience (CX) voice bot. Code-mixed TTS is also relevant in these applications since the product names are commonly described in English while the surrounding text is in a regional language. In this work, we describe our approaches for production quality code-mixed Hindi-English TTS systems built for e-commerce applications. We propose a data-oriented approach by utilizing monolingual data sets in individual languages. We leverage a transliteration model to convert the Roman text into a common Devanagari script and then combine both datasets for training. We show that such single script bi-lingual training without any code-mixing works well for pure code-mixed test sets. We further present an exhaustive evaluation of single-speaker adaptation and multi-speaker training with Tacotron2 + Waveglow setup to show that the former approach works better. These approaches are also coupled with transfer learning and decoder-only fine-tuning to improve performance. We compare these approaches with the Google TTS and report a positive CMOS score of 0.02 with the proposed transfer learning approach. We also perform low-resource voice adaptation experiments to show that a new voice can be onboarded with just 3 hrs of data. This highlights the importance of our pre-trained models in resource-constrained settings. This subjective evaluation is performed on a large number of out-of-domain pure code-mixed sentences to demonstrate the high quality of the systems.",
+    "authors": [
+      "Raviraj Joshi",
+      "Nikesh Garera"
+    ],
+    "published": "2023-12-02T10:40:38Z",
+    "year": 2023,
+    "doi": "10.1007/978-3-031-48312-7_12",
+    "venue": null,
+    "categories": [
+      "cs.LG"
+    ],
+    "url": "https://arxiv.org/abs/2312.01103",
+    "pdf": "https://arxiv.org/pdf/2312.01103",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2312.01103&max_results=1",
+    "status": "resolved",
+    "fetched_at": "2026-12-01T21:09:14.313Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:diwass/nepali-english-codemixed-vits",
+      "f": "hfm__diwass__nepali-english-codemixed-vits",
+      "title": "nepali-english-codemixed-vits",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2312.01103&max_results=1",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2312.01103&max_results=1",
+    "fetched_at": "2026-12-01T21:09:14.313Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-12-01T21:09:14.313Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2312.01103&max_results=1"
+      }
+    ]
+  }
+}

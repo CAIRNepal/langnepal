@@ -1,0 +1,147 @@
+{
+  "id": "hfm:setu4993/LEALLA-large",
+  "type": "model",
+  "source": "huggingface",
+  "title": "LEALLA-large",
+  "hf_id": "setu4993/LEALLA-large",
+  "url": "https://huggingface.co/setu4993/LEALLA-large",
+  "author": "setu4993",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 109,
+  "scope": "multilingual",
+  "tasks": [
+    "sentence-similarity"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [],
+  "datasets_used": [
+    "CommonCrawl",
+    "Wikipedia"
+  ],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 131,
+  "likes": 8,
+  "created_at": "2023-05-21T08:18:48.000Z",
+  "last_modified": "2023-10-19T06:14:33.000Z",
+  "upstream_sha": "84f26abc31038fe88ef1927f798019e68a80feb0",
+  "arxiv": [
+    "2302.08387"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/setu4993/LEALLA-large",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "84f26abc31038fe88ef1927f798019e68a80feb0",
+    "upstream_last_modified": "2023-10-19T06:14:33.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 84f26ab)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/setu4993/LEALLA-large",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "setu4993"
+      ],
+      "source": "https://huggingface.co/setu4993/LEALLA-large",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "sentence-similarity"
+      ],
+      "source": "https://huggingface.co/setu4993/LEALLA-large",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2302.08387",
+      "title": "LEALLA: Learning Lightweight Language-agnostic Sentence Embeddings with Knowledge Distillation",
+      "year": 2023,
+      "authors": [
+        "Zhuoyuan Mao",
+        "Tetsuji Nakagawa"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2302.08387",
+      "pdf": "https://arxiv.org/pdf/2302.08387",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.002Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/setu4993/LEALLA-large"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

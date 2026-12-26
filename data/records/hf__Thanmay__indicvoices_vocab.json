@@ -1,0 +1,112 @@
+{
+  "id": "hf:Thanmay/indicvoices_vocab",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "IndicVoices keyboard vocabulary",
+  "hf_id": "Thanmay/indicvoices_vocab",
+  "url": "https://huggingface.co/datasets/Thanmay/indicvoices_vocab",
+  "author": "Thanmay",
+  "description": "IndicVoices keyboard vocabulary Filtered word-frequency lists for the 22 languages of ai4bharat/IndicVoices (train + valid splits, normalized text transcripts), intended as starting vocabularies for keyboard next-word prediction / word completion on conversational Indic speech transcripts. Files One JSON per language in data/: a single object {\"word\": count, ...} ordered by descending count. import json from huggingface_hub import hf_hub_download p =…",
+  "languages": [
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 22,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 104,
+  "likes": 0,
+  "created_at": "2026-12-02T11:07:07.000Z",
+  "last_modified": "2026-12-02T11:07:09.000Z",
+  "upstream_sha": "958681491968246adb645ca64a64a7ed2879d4c7",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Thanmay/indicvoices_vocab",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-12-03T02:21:14.076Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "958681491968246adb645ca64a64a7ed2879d4c7",
+    "upstream_last_modified": "2026-12-02T11:07:09.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-03T02:21:14.076Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 9586814)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47018902133"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/Thanmay/indicvoices_vocab",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Derived from [ai4bharat/IndicVoices](https://huggingface.co/datasets/ai4bharat/IndicVoices), licensed CC-BY-4.0.\nThis derived dataset is released under the same license; please cite the IndicVoices paper when using it.",
+      "source": "https://huggingface.co/datasets/Thanmay/indicvoices_vocab/raw/958681491968246adb645ca64a64a7ed2879d4c7/README.md",
+      "via": "dataset card § License and attribution"
+    },
+    "curators": {
+      "value": [
+        "Thanmay"
+      ],
+      "source": "https://huggingface.co/datasets/Thanmay/indicvoices_vocab",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Thanmay/indicvoices_vocab/raw/958681491968246adb645ca64a64a7ed2879d4c7/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-03T02:21:41.332Z",
+      "upstream_sha": "958681491968246adb645ca64a64a7ed2879d4c7"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "id": "hf:prachuryyaIITG/APTFiNER",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "APTFiNER",
+  "hf_id": "prachuryyaIITG/APTFiNER",
+  "url": "https://huggingface.co/datasets/prachuryyaIITG/APTFiNER",
+  "author": "prachuryyaIITG",
+  "description": "APTFiNER: Annotation Preserving Translation for Fine-grained Named Entity Recognition APTFiNER is a framework to create high-quality fine-grained named entity recognition datasets through annotation preserving translation using LLMs. Utilizing APTFiNER, fine-grained named entity recognition dataset is created in six languages: Assamese (as), Bodo (brx), Marathi (mr), Nepali (ne), Tamil (ta) and Telugu (te). Please read the paper in LREC'26 proceedings APTFiNER…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 6,
+  "scope": "focused",
+  "tasks": [
+    "token-classification",
+    "other"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "mit",
+  "gated": false,
+  "downloads": 133,
+  "likes": 0,
+  "created_at": "2026-02-13T05:31:04.000Z",
+  "last_modified": "2026-08-18T11:53:08.000Z",
+  "upstream_sha": "1e86364c1ec41dcc83f4f09c4cd4534f660bb1a4",
+  "arxiv": [
+    "2601.10161"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/prachuryyaIITG/APTFiNER",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "1e86364c1ec41dcc83f4f09c4cd4534f660bb1a4",
+    "upstream_last_modified": "2026-08-18T11:53:08.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 1e86364)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/prachuryyaIITG/APTFiNER",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "prachuryyaIITG"
+      ],
+      "source": "https://huggingface.co/datasets/prachuryyaIITG/APTFiNER",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": {
+      "value": "**APTFiNER** is a framework to create high-quality fine-grained named entity recognition datasets through annotation preserving translation using LLMs. \n\nUtilizing APTFiNER, fine-grained named entity recognition dataset is created in six languages: Assamese (as), Bodo (brx), Marathi (mr), Nepali (ne), Tamil (ta) and Telugu (te).\n\n[**Please read the paper in LREC'26 proceedings**](https://lrec.elra.info/lrec2026-main-608)",
+      "source": "https://huggingface.co/datasets/prachuryyaIITG/APTFiNER/raw/1e86364c1ec41dcc83f4f09c4cd4534f660bb1a4/README.md",
+      "via": "dataset card § APTFiNER: Annotation Preserving Translation for Fine-grained Named Entity Recognition"
+    },
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "token-classification",
+        "other"
+      ],
+      "source": "https://huggingface.co/datasets/prachuryyaIITG/APTFiNER",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{kaushik-etal-2026-aptfiner,\n  title = {APTFiNER: Annotation Preserving Translation for Fine-grained Named Entity Recognition},\n  author = {Kaushik, Prachuryya and Gupta, Adittya and Maurya, Ajanta and Sharma, Gautam and Saradhi, V. V. and Anand, Ashish},\n  booktitle = {Proceedings of the Fifteenth Language Resources and Evaluation Conference (LREC 2026)},\n  month = {May},\n  year = {2026},\n  pages = {7668--7680},\n  address = {Palma, Mallorca, Spain},\n  publisher = {European Language Resources Association (ELRA)},\n  doi = {10.63317/3w7rv4rg7nty}\n}\n\n@inproceedings{kaushik2026sampurner,\n      title={SampurNER: Fine-Grained Named Entity Recognition Dataset for 22 Indian Languages},\n      volume={40},\n      url={https://ojs.aaai.org/index.php/AAAI/article/view/40405},\n      DOI={10.1609/aaai.v40i37.40405},\n      number={37},\n      journal={Proceedings of the AAAI Conference on Artificial Intelligence},\n      author={Kaushik, Prachuryya and Anand, Ashish},\n      year={2026},\n      month={Mar.},\n      pages={31410-31418}\n}\n\n@misc{kaushik2026awedpiperagentswebapplications,\n      title={AWED-PIPER: Agents, Web Applications & Expert Detectors for Personally Identifiable Information Protection & Fine-grained Named Entity Recognition across 36 languages for 6.6 Billion Speakers}, \n      author={Prachuryya Kaushik and Ashish Anand},\n      year={2026},\n      eprint={2601.10161},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2601.10161}, \n}\n\n@inproceedings{kaushik2025classer,\n  title     = {{CLASSER}: Cross-lingual Annotation Projection enhancement through Script Similarity for Fine-grained Named Entity Recognition},\n  author    = {Kaushik, Prachuryya and Anand, Ashish},\n  booktitle = {Proceedings of the 14th International Joint Conference on Natural Language Processing and the 4th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics},\n  year      = {2025},\n  publisher = {Association for Computational Linguistics},\n  note      = {Main conference paper}\n}",
+      "source": "https://huggingface.co/datasets/prachuryyaIITG/APTFiNER/raw/1e86364c1ec41dcc83f4f09c4cd4534f660bb1a4/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/prachuryyaIITG/APTFiNER/raw/1e86364c1ec41dcc83f4f09c4cd4534f660bb1a4/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:40.203Z",
+      "upstream_sha": "1e86364c1ec41dcc83f4f09c4cd4534f660bb1a4"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2601.10161",
+      "title": "AWED-PIPER: Agents, Web Applications &amp; Expert Detectors for Personally Identifiable Information Protection &amp; Fine-grained Named Entity Recognition across 36 languages for 6.6 Billion Speakers",
+      "year": 2026,
+      "authors": [
+        "Prachuryya Kaushik",
+        "Ashish Anand"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2601.10161",
+      "pdf": "https://arxiv.org/pdf/2601.10161",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/prachuryyaIITG/APTFiNER",
+          "https://huggingface.co/datasets/prachuryyaIITG/APTFiNER/raw/1e86364c1ec41dcc83f4f09c4cd4534f660bb1a4/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.1609/aaai.v40i37.40405",
+      "title": "SampurNER: Fine-Grained Named Entity Recognition Dataset for 22 Indian Languages",
+      "year": 2026,
+      "authors": [
+        "Prachuryya Kaushik",
+        "Ashish Anand"
+      ],
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "url": "http://dx.doi.org/10.1609/aaai.v40i37.40405",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/prachuryyaIITG/APTFiNER/raw/1e86364c1ec41dcc83f4f09c4cd4534f660bb1a4/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.63317/3w7rv4rg7nty",
+      "title": "APTFiNER: Annotation Preserving Translation for Fine-grained Named Entity Recognition",
+      "year": 2026,
+      "authors": [
+        "Prachuryya Kaushik",
+        "Adittya Gupta",
+        "Ajanta Maurya",
+        "Gautam Sharma",
+        "V. V. Saradhi",
+        "Ashish Anand"
+      ],
+      "venue": "Proceedings of the Language Resources and Evaluation Conference",
+      "url": "http://dx.doi.org/10.63317/3w7rv4rg7nty",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/prachuryyaIITG/APTFiNER/raw/1e86364c1ec41dcc83f4f09c4cd4534f660bb1a4/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "hfm:nepalgetonline/ngo-nepali-tts-v1",
+  "type": "model",
+  "source": "huggingface",
+  "title": "ngo-nepali-tts-v1",
+  "hf_id": "nepalgetonline/ngo-nepali-tts-v1",
+  "url": "https://huggingface.co/nepalgetonline/ngo-nepali-tts-v1",
+  "author": "nepalgetonline",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "text-to-speech"
+  ],
+  "modalities": [],
+  "media": "audio",
+  "library": null,
+  "base_model": [
+    "Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+  ],
+  "datasets_used": [
+    "ai4bharat/Rasa",
+    "fsicoli/common_voice_22_0"
+  ],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 576,
+  "likes": 1,
+  "created_at": "2026-12-11T17:21:06.000Z",
+  "last_modified": "2026-12-11T17:25:23.000Z",
+  "upstream_sha": "132298821d48a5b49bcd762da1db0fa219311442",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/nepalgetonline/ngo-nepali-tts-v1",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-12-11T19:38:03.761Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "132298821d48a5b49bcd762da1db0fa219311442",
+    "upstream_last_modified": "2026-12-11T17:25:23.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-12-11T19:38:03.761Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 1322988)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48860087093"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/nepalgetonline/ngo-nepali-tts-v1",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "nepalgetonline"
+      ],
+      "source": "https://huggingface.co/nepalgetonline/ngo-nepali-tts-v1",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-to-speech"
+      ],
+      "source": "https://huggingface.co/nepalgetonline/ngo-nepali-tts-v1",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

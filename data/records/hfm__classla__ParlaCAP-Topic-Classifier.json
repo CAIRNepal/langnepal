@@ -1,0 +1,179 @@
+{
+  "id": "hfm:classla/ParlaCAP-Topic-Classifier",
+  "type": "model",
+  "source": "huggingface",
+  "title": "ParlaCAP-Topic-Classifier",
+  "hf_id": "classla/ParlaCAP-Topic-Classifier",
+  "url": "https://huggingface.co/classla/ParlaCAP-Topic-Classifier",
+  "author": "classla",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 94,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": null,
+  "base_model": [
+    "classla/xlm-r-parla"
+  ],
+  "datasets_used": [],
+  "license": null,
+  "gated": false,
+  "downloads": 248,
+  "likes": 8,
+  "created_at": "2025-05-13T08:54:31.000Z",
+  "last_modified": "2026-02-20T08:25:30.000Z",
+  "upstream_sha": "82a13c61ff63b3450638e35f7b1b2cb9e6694ad6",
+  "arxiv": [
+    "2602.16516"
+  ],
+  "doi": "10.57967/hf/6684",
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/classla/ParlaCAP-Topic-Classifier",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "82a13c61ff63b3450638e35f7b1b2cb9e6694ad6",
+    "upstream_last_modified": "2026-02-20T08:25:30.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 82a13c6)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "classla"
+      ],
+      "source": "https://huggingface.co/classla/ParlaCAP-Topic-Classifier",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/classla/ParlaCAP-Topic-Classifier",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 0,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2602.16516",
+      "title": "Supercharging Agenda Setting Research: The ParlaCAP Dataset of 28 European Parliaments and a Scalable Multilingual LLM-Based Classification",
+      "year": 2026,
+      "authors": [
+        "Taja Kuzman Pungeršek",
+        "Peter Rupnik",
+        "Daniela Širinić",
+        "Nikola Ljubešić"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2602.16516",
+      "pdf": "https://arxiv.org/pdf/2602.16516",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.997Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/classla/ParlaCAP-Topic-Classifier"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.57967/hf/6684",
+      "title": "ParlaCAP-Topic-Classifier",
+      "year": 2025,
+      "authors": [
+        "Taja Kuzman Pungeršek",
+        "Nikola Ljubešić"
+      ],
+      "venue": "Hugging Face",
+      "url": "https://huggingface.co/classla/ParlaCAP-Topic-Classifier",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.997Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/classla/ParlaCAP-Topic-Classifier"
+        ],
+        "method": [
+          "hf-tag:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

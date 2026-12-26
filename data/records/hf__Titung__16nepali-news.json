@@ -1,0 +1,114 @@
+{
+  "id": "hf:Titung/16nepali-news",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "16nepali-news",
+  "hf_id": "Titung/16nepali-news",
+  "url": "https://huggingface.co/datasets/Titung/16nepali-news",
+  "author": "Titung",
+  "description": "16NepaliNews Corpus ~14,364 Nepali news documents across 16 categories. Cleaned, deduplicated, stratified 80/10/10 split. Source: https://github.com/sndsabin/Nepali-News-Classifier Usage from datasets import load_dataset ds = load_dataset(\"Titung/16nepali-news\")",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "gpl-3.0",
+  "gated": false,
+  "downloads": 24,
+  "likes": 0,
+  "created_at": "2026-04-07T05:12:08.000Z",
+  "last_modified": "2026-04-07T05:49:04.000Z",
+  "upstream_sha": "027420cccae3d1d563408e9a4a0fa7fe7f6ba580",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Titung/16nepali-news",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "027420cccae3d1d563408e9a4a0fa7fe7f6ba580",
+    "upstream_last_modified": "2026-04-07T05:49:04.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 027420c)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "gpl-3.0",
+      "source": "https://huggingface.co/datasets/Titung/16nepali-news",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Titung"
+      ],
+      "source": "https://huggingface.co/datasets/Titung/16nepali-news",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/Titung/16nepali-news",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Titung/16nepali-news/raw/027420cccae3d1d563408e9a4a0fa7fe7f6ba580/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:45.273Z",
+      "upstream_sha": "027420cccae3d1d563408e9a4a0fa7fe7f6ba580"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

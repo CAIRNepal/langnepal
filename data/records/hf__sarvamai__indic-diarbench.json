@@ -1,0 +1,179 @@
+{
+  "id": "hf:sarvamai/indic-diarbench",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Indic DiarBench",
+  "hf_id": "sarvamai/indic-diarbench",
+  "url": "https://huggingface.co/datasets/sarvamai/indic-diarbench",
+  "author": "sarvamai",
+  "description": "Indic DiarBench A multilingual joint diarization and ASR benchmark for Indian languages, spanning all 22 scheduled languages of India with approximately 108 hours of natural multi-speaker audio. Paper: Indic DiarBench: A Multilingual Joint Diarization and ASR Benchmark for Indian Languages (Interspeech 2026) Dataset Summary Indic DiarBench is a conversational speech benchmark designed to evaluate speaker-attributed ASR in realistic multi-speaker settings for…",
+  "languages": [
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 22,
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition",
+    "audio-to-audio"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 2018,
+  "likes": 20,
+  "created_at": "2026-07-25T10:30:15.000Z",
+  "last_modified": "2026-08-11T12:17:51.000Z",
+  "upstream_sha": "92877bad8aab6e598167d91c6ee02aa8ca6ede09",
+  "arxiv": [
+    "2607.23808"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/sarvamai/indic-diarbench",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "92877bad8aab6e598167d91c6ee02aa8ca6ede09",
+    "upstream_last_modified": "2026-08-11T12:17:51.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 92877ba)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/sarvamai/indic-diarbench",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This dataset is released under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license.",
+      "source": "https://huggingface.co/datasets/sarvamai/indic-diarbench/raw/92877bad8aab6e598167d91c6ee02aa8ca6ede09/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "sarvamai"
+      ],
+      "source": "https://huggingface.co/datasets/sarvamai/indic-diarbench",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": {
+      "value": "All recordings are annotated using a unified human-in-the-loop pipeline:\n\n1. **Bootstrap Transcription** — Initial transcripts generated using multiple independent ASR systems, presented to annotators as editable drafts.\n2. **Human Transcription & Speaker Attribution** — Professional annotators produce time-aligned, speaker-attributed transcriptions. No machine-generated annotation is retained without human validation.\n3. **Code-Mixed Transcription** — Annotators produce two transcription formats: native-script (all text in Indic script) and normalized (English words in Roman script, numerals in Arabic digits).\n4. **Quality Control** — Dedicated quality checkers (2–3 per language) verify transcription consistency, code-mixing conventions, speaker timestamps, and labels. Overlapping speech segments require multiple review rounds.\n5. **Expert Review** — In-house language-specific experts perform final quality checks.",
+      "source": "https://huggingface.co/datasets/sarvamai/indic-diarbench/raw/92877bad8aab6e598167d91c6ee02aa8ca6ede09/README.md",
+      "via": "dataset card § Annotation Pipeline"
+    },
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition",
+        "audio-to-audio"
+      ],
+      "source": "https://huggingface.co/datasets/sarvamai/indic-diarbench",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{mehendale2026indicdiarbenchmultilingualjoint,\n  title={Indic DiarBench: A Multilingual Joint Diarization and ASR Benchmark for Indian Languages},\n  author={Deovrat Mehendale and Aditya Mehndiratta and Dhruv Rathi and Kaushal Bhogale and Mitesh M. Khapra},\n  year={2026},\n  eprint={2607.23808},\n  archivePrefix={arXiv},\n  primaryClass={cs.CL},\n  url={https://arxiv.org/abs/2607.23808},\n}",
+      "source": "https://huggingface.co/datasets/sarvamai/indic-diarbench/raw/92877bad8aab6e598167d91c6ee02aa8ca6ede09/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": {
+      "value": 108,
+      "source": "https://huggingface.co/datasets/sarvamai/indic-diarbench/raw/92877bad8aab6e598167d91c6ee02aa8ca6ede09/README.md",
+      "via": "dataset card text: “anguages, spanning all **22 scheduled languages** of India with approximately **108 hours** of natural multi-speaker audio. **Paper:** [Indic DiarBench: A Multilingual”"
+    },
+    "card": {
+      "url": "https://huggingface.co/datasets/sarvamai/indic-diarbench/raw/92877bad8aab6e598167d91c6ee02aa8ca6ede09/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:58.963Z",
+      "upstream_sha": "92877bad8aab6e598167d91c6ee02aa8ca6ede09"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2607.23808",
+      "title": "Indic DiarBench: A Multilingual Joint Diarization and ASR Benchmark for Indian Languages",
+      "year": 2026,
+      "authors": [
+        "Deovrat Mehendale",
+        "Aditya Mehndiratta",
+        "Dhruv Rathi",
+        "Kaushal Bhogale",
+        "Mitesh M. Khapra"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2607.23808",
+      "pdf": "https://arxiv.org/pdf/2607.23808",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/sarvamai/indic-diarbench",
+          "https://huggingface.co/datasets/sarvamai/indic-diarbench/raw/92877bad8aab6e598167d91c6ee02aa8ca6ede09/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

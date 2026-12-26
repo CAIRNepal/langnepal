@@ -1,0 +1,153 @@
+{
+  "id": "hf:ampixa/text-lake",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "text-lake",
+  "hf_id": "ampixa/text-lake",
+  "url": "https://huggingface.co/datasets/ampixa/text-lake",
+  "author": "ampixa",
+  "description": "ampixa/text-lake The Ampixa Nepal Text Lakehouse — a unified, continuously growing, terabyte-scale Parquet (zstd) corpus of Nepal-pertinent text designed for pretraining and evaluating Nepali & Himalayan LLMs. Gated (manual). Access is restricted to the Ampixa team and approved research collaborators. Design Principles Text + Metadata Only — Zero Raw Binaries: PDFs, DOCX, HTML, WARCs, and subtitle files are stripped immediately during ingestion into clean…",
+  "languages": [
+    "npi",
+    "new",
+    "mai",
+    "bho",
+    "dty",
+    "gvr",
+    "dhi",
+    "mag"
+  ],
+  "language_count": 10,
+  "scope": "focused",
+  "tasks": [
+    "text-generation",
+    "text-retrieval"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": null,
+  "license": null,
+  "gated": true,
+  "downloads": 9488,
+  "likes": 0,
+  "created_at": "2026-12-21T19:12:19.000Z",
+  "last_modified": "2026-12-26T06:34:32.000Z",
+  "upstream_sha": "5ceb2505ffbd1f0d0f590d94ea00f332c20a8ec0",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/ampixa/text-lake",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:bho",
+      "tag:language:dhi",
+      "tag:language:dty",
+      "tag:language:gvr",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:new"
+    ],
+    "first_seen_at": "2026-12-22T10:17:11.225Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "5ceb2505ffbd1f0d0f590d94ea00f332c20a8ec0",
+    "upstream_last_modified": "2026-12-26T06:34:32.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-22T10:17:11.225Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha b88b4a2)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51031764282"
+      },
+      {
+        "at": "2026-12-23T10:04:09.311Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha b88b4a2 → ef93559",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51304642896"
+      },
+      {
+        "at": "2026-12-24T10:26:07.011Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha ef93559 → 66ac7d7",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51565167111"
+      },
+      {
+        "at": "2026-12-25T10:36:41.804Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 66ac7d7 → b1cfdb8",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51771461777"
+      },
+      {
+        "at": "2026-12-26T10:02:26.516Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha b1cfdb8 → 5ceb250",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690"
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ampixa"
+      ],
+      "source": "https://huggingface.co/datasets/ampixa/text-lake",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "text-retrieval"
+      ],
+      "source": "https://huggingface.co/datasets/ampixa/text-lake",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/ampixa/text-lake/raw/5ceb2505ffbd1f0d0f590d94ea00f332c20a8ec0/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-12-26T10:02:53.101Z",
+      "upstream_sha": "5ceb2505ffbd1f0d0f590d94ea00f332c20a8ec0"
+    },
+    "landing_page": null,
+    "score": 0,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

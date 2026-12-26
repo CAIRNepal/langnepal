@@ -1,0 +1,117 @@
+{
+  "id": "hf:suban244/squad_v1.1_np",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "squad_v1.1_np",
+  "hf_id": "suban244/squad_v1.1_np",
+  "url": "https://huggingface.co/datasets/suban244/squad_v1.1_np",
+  "author": "suban244",
+  "description": "SQuAD-NP: Nepali Translation of SQuAD Overview SQuAD-NP is a Nepali translation of the SQuAD dataset, the standard dataset for question answering task. The dataset consists of Nepali translations of the original English passages, questions, and answers from the SQuAD dataset. This resource is useful for training machine learning models on extractive question-answering tasks in Nepali. Dataset Details Language: Nepali (ne) Source: Translated from…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 24,
+  "likes": 0,
+  "created_at": "2025-03-02T17:04:52.000Z",
+  "last_modified": "2025-03-03T16:15:59.000Z",
+  "upstream_sha": "a0e6527b0e3d8d1a153da14c0e53468300353604",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/suban244/squad_v1.1_np",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "a0e6527b0e3d8d1a153da14c0e53468300353604",
+    "upstream_last_modified": "2025-03-03T16:15:59.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha a0e6527)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/suban244/squad_v1.1_np",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "suban244"
+      ],
+      "source": "https://huggingface.co/datasets/suban244/squad_v1.1_np",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "The dataset was created by translating the SQuAD English dataset into Nepali using a combination of automated translation and human verification. The key steps were:\n1. **Automated Translation:** Initial translations were generated using Google Translate.\n2. **Human Review:** Native Nepali speakers reviewed the translations for accuracy.\n3. **Answer Alignment:** Answer spans were carefully adjusted to ensure correctness in the translated context.\n4. **Quality Assurance:** Sample-based evaluations were conducted to verify consistency and coherence.",
+      "source": "https://huggingface.co/datasets/suban244/squad_v1.1_np/raw/a0e6527b0e3d8d1a153da14c0e53468300353604/README.md",
+      "via": "dataset card § Data Collection Process"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/suban244/squad_v1.1_np",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/suban244/squad_v1.1_np/raw/a0e6527b0e3d8d1a153da14c0e53468300353604/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:53.492Z",
+      "upstream_sha": "a0e6527b0e3d8d1a153da14c0e53468300353604"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "uses",
+      "citation"
+    ]
+  }
+}

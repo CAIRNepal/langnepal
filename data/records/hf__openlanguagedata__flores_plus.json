@@ -1,0 +1,185 @@
+{
+  "id": "hf:openlanguagedata/flores_plus",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "flores+",
+  "hf_id": "openlanguagedata/flores_plus",
+  "url": "https://huggingface.co/datasets/openlanguagedata/flores_plus",
+  "author": "openlanguagedata",
+  "description": "Dataset Card for FLORES+ FLORES+ is an evaluation benchmark dataset for multilingual machine translation. Curated by: The Open Language Data Initiative Languages: Currently 242 language varieties, see the full list in the table below. License: CC BY-SA 4.0 Dataset Details Dataset Description FLORES+ is a multilingual machine translation benchmark released under CC BY-SA 4.0. This dataset was originally released by FAIR researchers at Meta under…",
+  "languages": [
+    "awa",
+    "bho",
+    "mag",
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 216,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "cc-by-sa-4.0",
+  "gated": true,
+  "downloads": 36350,
+  "likes": 358,
+  "created_at": "2024-10-10T12:29:28.000Z",
+  "last_modified": "2026-12-17T12:07:14.000Z",
+  "upstream_sha": "678db6d442be1fba659c835c24dffb50e079ce38",
+  "arxiv": [
+    "2207.04672"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/openlanguagedata/flores_plus",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bho",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:npi",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "678db6d442be1fba659c835c24dffb50e079ce38",
+    "upstream_last_modified": "2026-12-17T12:07:14.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 286d1e9)",
+        "run_url": null
+      },
+      {
+        "at": "2026-12-14T19:19:59.718Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 286d1e9 → cc95975",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49371011821"
+      },
+      {
+        "at": "2026-12-18T09:39:42.074Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha cc95975 → 678db6d",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50268160170"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/openlanguagedata/flores_plus",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "openlanguagedata"
+      ],
+      "source": "https://huggingface.co/datasets/openlanguagedata/flores_plus",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/openlanguagedata/flores_plus",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/openlanguagedata/flores_plus/raw/678db6d442be1fba659c835c24dffb50e079ce38/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-12-18T09:40:08.862Z",
+      "upstream_sha": "678db6d442be1fba659c835c24dffb50e079ce38"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2207.04672",
+      "title": "No Language Left Behind: Scaling Human-Centered Machine Translation",
+      "year": 2022,
+      "authors": [
+        "NLLB Team",
+        "Marta R. Costa-jussà",
+        "James Cross",
+        "Onur Çelebi",
+        "Maha Elbayad",
+        "Kenneth Heafield",
+        "Kevin Heffernan",
+        "Elahe Kalbassi"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2207.04672",
+      "pdf": "https://arxiv.org/pdf/2207.04672",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/openlanguagedata/flores_plus"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

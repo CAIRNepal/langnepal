@@ -1,0 +1,184 @@
+{
+  "id": "hf:bharatgenai/BhashaBench-Multi",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "BhashaBench-Multi",
+  "hf_id": "bharatgenai/BhashaBench-Multi",
+  "url": "https://huggingface.co/datasets/bharatgenai/BhashaBench-Multi",
+  "author": "bharatgenai",
+  "description": "BhashaBench-Multi Dataset Description BhashaBench-Multi is a large-scale multilingual multiple-choice question answering (MCQ) benchmark covering four specialised Indian knowledge domains across 22 Indian languages plus English. No existing open-source benchmark provides purpose-built Indian domain knowledge coverage across such a broad set of languages and specialised domains. BhashaBench-Multi is designed to evaluate language understanding, domain knowledge, and…",
+  "languages": [
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 23,
+  "scope": "multilingual",
+  "tasks": [
+    "multiple-choice",
+    "question-answering",
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 1617,
+  "likes": 7,
+  "created_at": "2026-06-05T10:37:00.000Z",
+  "last_modified": "2026-07-07T07:32:49.000Z",
+  "upstream_sha": "b40267fcfff8656281b78b8eaf995757a66de256",
+  "arxiv": [
+    "2510.25409"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/bharatgenai/BhashaBench-Multi",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "b40267fcfff8656281b78b8eaf995757a66de256",
+    "upstream_last_modified": "2026-07-07T07:32:49.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha b40267f)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/bharatgenai/BhashaBench-Multi",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "bharatgenai"
+      ],
+      "source": "https://huggingface.co/datasets/bharatgenai/BhashaBench-Multi",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/bharatgenai/BhashaBench-Multi/raw/b40267fcfff8656281b78b8eaf995757a66de256/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": {
+      "value": "- **Benchmarking** multilingual LLMs on Indian-language domain knowledge across agriculture, finance, law, and Ayurveda\n- **Evaluating** cross-lingual knowledge transfer and robustness across 22 Indian languages and English\n- **Research** on multilingual reasoning, domain adaptation, and low-resource language understanding\n- **Assessing** knowledge preservation and performance disparities across diverse Indian languages and scripts",
+      "source": "https://huggingface.co/datasets/bharatgenai/BhashaBench-Multi/raw/b40267fcfff8656281b78b8eaf995757a66de256/README.md",
+      "via": "dataset card § Intended Uses"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "multiple-choice",
+        "question-answering",
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/bharatgenai/BhashaBench-Multi",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Machine-translated content:** The multilingual variants are generated through automated translation pipelines and may not perfectly capture all linguistic nuances, cultural context, or domain-specific terminology.\n- **Limited domain scope:** The benchmark focuses on four specialised domains—Agriculture, Finance, Law, and Ayurveda—and does not represent general knowledge across all subject areas.\n- **Multiple-choice format:** As an MCQ benchmark, it primarily evaluates answer selection and domain understanding rather than open-ended generation or complex reasoning capabilities.\n- **Automatic evaluation:** Translation quality metrics and LLM-as-a-judge scores provide useful quality signals but may not fully align with expert human assessment.\n- **Evolving knowledge:** Some content, particularly in finance, law, agriculture, and government schemes, may become outdated as regulations, policies, and domain knowledge change over time.\n\n---",
+      "source": "https://huggingface.co/datasets/bharatgenai/BhashaBench-Multi/raw/b40267fcfff8656281b78b8eaf995757a66de256/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{devane2025bhashabenchv1comprehensivebenchmark,\n      title={BhashaBench V1: A Comprehensive Benchmark for the Quadrant of Indic Domains},\n      author={Vijay Devane and Mohd Nauman and Bhargav Patel and Aniket Mahendra Wakchoure and Yogeshkumar Sant and Shyam Pawar and Viraj Thakur and Ananya Godse and Sunil Patra and Neha Maurya and Suraj Racha and Nitish Kamal Singh and Ajay Nagpal and Piyush Sawarkar and Kundeshwar Vijayrao Pundalik and Rohit Saluja and Ganesh Ramakrishnan},\n      year={2025},\n      eprint={2510.25409},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2510.25409}\n}",
+      "source": "https://huggingface.co/datasets/bharatgenai/BhashaBench-Multi/raw/b40267fcfff8656281b78b8eaf995757a66de256/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/bharatgenai/BhashaBench-Multi/raw/b40267fcfff8656281b78b8eaf995757a66de256/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:58.242Z",
+      "upstream_sha": "b40267fcfff8656281b78b8eaf995757a66de256"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2510.25409",
+      "title": "BhashaBench V1: A Comprehensive Benchmark for the Quadrant of Indic Domains",
+      "year": 2025,
+      "authors": [
+        "Vijay Devane",
+        "Mohd Nauman",
+        "Bhargav Patel",
+        "Aniket Mahendra Wakchoure",
+        "Yogeshkumar Sant",
+        "Shyam Pawar",
+        "Viraj Thakur",
+        "Ananya Godse"
+      ],
+      "venue": "Findings of the Association for Computational Linguistics: EMNLP 2026, pages 49394-49456, October 2026",
+      "url": "https://arxiv.org/abs/2510.25409",
+      "pdf": "https://arxiv.org/pdf/2510.25409",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/bharatgenai/BhashaBench-Multi",
+          "https://huggingface.co/datasets/bharatgenai/BhashaBench-Multi/raw/b40267fcfff8656281b78b8eaf995757a66de256/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

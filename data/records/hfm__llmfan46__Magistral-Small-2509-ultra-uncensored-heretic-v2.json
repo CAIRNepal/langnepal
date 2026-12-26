@@ -1,0 +1,144 @@
+{
+  "id": "hfm:llmfan46/Magistral-Small-2509-ultra-uncensored-heretic-v2",
+  "type": "model",
+  "source": "huggingface",
+  "title": "Magistral-Small-2509-ultra-uncensored-heretic-v2",
+  "hf_id": "llmfan46/Magistral-Small-2509-ultra-uncensored-heretic-v2",
+  "url": "https://huggingface.co/llmfan46/Magistral-Small-2509-ultra-uncensored-heretic-v2",
+  "author": "llmfan46",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 24,
+  "scope": "multilingual",
+  "tasks": [],
+  "modalities": [],
+  "media": "text",
+  "library": "vllm",
+  "base_model": [
+    "mistralai/Magistral-Small-2509"
+  ],
+  "datasets_used": [],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 96,
+  "likes": 2,
+  "created_at": "2026-03-17T22:11:12.000Z",
+  "last_modified": "2026-11-22T11:09:12.000Z",
+  "upstream_sha": "baafec3ee6fad61fc099516a8b6a4839c694654e",
+  "arxiv": [
+    "2506.10910"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/llmfan46/Magistral-Small-2509-ultra-uncensored-heretic-v2",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "baafec3ee6fad61fc099516a8b6a4839c694654e",
+    "upstream_last_modified": "2026-11-22T11:09:12.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha baafec3)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/llmfan46/Magistral-Small-2509-ultra-uncensored-heretic-v2",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "llmfan46"
+      ],
+      "source": "https://huggingface.co/llmfan46/Magistral-Small-2509-ultra-uncensored-heretic-v2",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2506.10910",
+      "title": "Magistral",
+      "year": 2025,
+      "authors": [
+        "Mistral-AI",
+        ":",
+        "Abhinav Rastogi",
+        "Albert Q. Jiang",
+        "Andy Lo",
+        "Gabrielle Berrada",
+        "Guillaume Lample",
+        "Jason Rute"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2506.10910",
+      "pdf": "https://arxiv.org/pdf/2506.10910",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.000Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/llmfan46/Magistral-Small-2509-ultra-uncensored-heretic-v2"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

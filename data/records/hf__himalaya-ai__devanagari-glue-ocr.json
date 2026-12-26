@@ -1,0 +1,129 @@
+{
+  "id": "hf:himalaya-ai/devanagari-glue-ocr",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Devanagari GLUE OCR",
+  "hf_id": "himalaya-ai/devanagari-glue-ocr",
+  "url": "https://huggingface.co/datasets/himalaya-ai/devanagari-glue-ocr",
+  "author": "himalaya-ai",
+  "description": "Devanagari GLUE OCR A synthetic OCR dataset of 130,000 single-line Devanagari text images paired with their transcriptions. The text comes from a Nepali web corpus and is rendered with 108 Noto Devanagari font files. Before rendering, each sentence was deliberately modified by a rule-based linguistic augmentation step that injects extra conjuncts, vowel signs (matras) and domain terms. The goal is more coverage of complex Devanagari glyph combinations than natural text provides.…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "image-to-text"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "image",
+    "text"
+  ],
+  "media": "image",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": null,
+  "gated": false,
+  "downloads": 138,
+  "likes": 0,
+  "created_at": "2026-06-15T12:39:25.000Z",
+  "last_modified": "2026-10-01T20:51:07.000Z",
+  "upstream_sha": "08d0746f7f0c92bd452d577a00b3b4d78b58abca",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/himalaya-ai/devanagari-glue-ocr",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "08d0746f7f0c92bd452d577a00b3b4d78b58abca",
+    "upstream_last_modified": "2026-10-01T20:51:07.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 08d0746)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "himalaya-ai"
+      ],
+      "source": "https://huggingface.co/datasets/himalaya-ai/devanagari-glue-ocr",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "All text comes from `kaggle:hsebarp/oscar-corpus-nepali` (https://www.kaggle.com/datasets/hsebarp/oscar-corpus-nepali), a Nepali web-text corpus. Each row references its source document through `doc_id` in `metadata`.",
+      "source": "https://huggingface.co/datasets/himalaya-ai/devanagari-glue-ocr/raw/08d0746f7f0c92bd452d577a00b3b4d78b58abca/README.md",
+      "via": "dataset card § Source data"
+    },
+    "source_producers": null,
+    "annotation": {
+      "value": "There are no human annotations. Labels are produced by construction: the transcription is the text that was rendered.",
+      "source": "https://huggingface.co/datasets/himalaya-ai/devanagari-glue-ocr/raw/08d0746f7f0c92bd452d577a00b3b4d78b58abca/README.md",
+      "via": "dataset card § Annotations"
+    },
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "- Training and fine-tuning text-recognition (line-level OCR) models for Devanagari, particularly for robustness to conjuncts and matras.\n- Studying how recognition models handle rare glyph combinations.\n- Per-font analysis, using the `font` field.",
+      "source": "https://huggingface.co/datasets/himalaya-ai/devanagari-glue-ocr/raw/08d0746f7f0c92bd452d577a00b3b4d78b58abca/README.md",
+      "via": "dataset card § Intended uses"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "image-to-text"
+      ],
+      "source": "https://huggingface.co/datasets/himalaya-ai/devanagari-glue-ocr",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Synthetic only.** The images are rendered text; no scan noise, blur or perspective settings appear in the recorded generation parameters. Performance on real scans, photos or handwriting is not established by this data.\n- **Augmented text.** `ground_truth` contains injected characters and appended terms, so it does not reflect natural Nepali spelling. Do not use it as a clean text corpus or for language modelling.\n- **Single text source.** All rows derive from one web corpus and inherit its topics, register and any noise or biases.\n- **Limited visual variety.** Three font families and uniform rendering settings (in the inspected rows).\n- **Possible width cap.** Most images are exactly 4,096 px wide, which suggests a width limit. For the longest lines (up to 512 characters) the text may be scaled or cropped. Check this on your own sample before training on long lines.\n- `ocr` is a duplicate of `ground_truth` and contains no independent OCR output.",
+      "source": "https://huggingface.co/datasets/himalaya-ai/devanagari-glue-ocr/raw/08d0746f7f0c92bd452d577a00b3b4d78b58abca/README.md",
+      "via": "dataset card § Limitations and biases"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{himalayaai_devanagari_glue_ocr_2026,\n  title        = {Devanagari GLUE OCR},\n  author       = {{Himalaya AI Labs}},\n  year         = {2026},\n  publisher    = {Hugging Face},\n  howpublished = {\\url{https://huggingface.co/datasets/himalaya-ai/devanagari-glue-ocr}}\n}",
+      "source": "https://huggingface.co/datasets/himalaya-ai/devanagari-glue-ocr/raw/08d0746f7f0c92bd452d577a00b3b4d78b58abca/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/himalaya-ai/devanagari-glue-ocr/raw/08d0746f7f0c92bd452d577a00b3b4d78b58abca/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:37.117Z",
+      "upstream_sha": "08d0746f7f0c92bd452d577a00b3b4d78b58abca"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "license",
+      "curators"
+    ]
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "id": "hf:Helsinki-NLP/qed_amara",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "QedAmara",
+  "hf_id": "Helsinki-NLP/qed_amara",
+  "url": "https://huggingface.co/datasets/Helsinki-NLP/qed_amara",
+  "author": "Helsinki-NLP",
+  "description": "The QCRI Educational Domain Corpus (formerly QCRI AMARA Corpus) is an open multilingual collection of subtitles for educational videos and lectures collaboratively transcribed and translated over the AMARA web-based platform. Developed by: Qatar Computing Research Institute, Arabic Language Technologies Group The QED Corpus is made public for RESEARCH purpose only. The corpus is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. Copyright Qatar Computing Research Institute. All rights reserved. 225 languages, 9,291 bitexts total number of files: 271,558 total number of tokens: 37…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 220,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 2217878,
+      "bytes": 374296964
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100K<n<1M",
+  "license": "unknown",
+  "gated": false,
+  "downloads": 304,
+  "likes": 6,
+  "created_at": "2022-03-02T23:29:22.000Z",
+  "last_modified": "2024-01-18T11:14:04.000Z",
+  "upstream_sha": "a5c74deca15a93dd2ebc34d5f1b75601a700ca2e",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Helsinki-NLP/qed_amara",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "a5c74deca15a93dd2ebc34d5f1b75601a700ca2e",
+    "upstream_last_modified": "2024-01-18T11:14:04.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha a5c74de)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "unknown",
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/qed_amara",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Helsinki-NLP"
+      ],
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/qed_amara",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/qed_amara/raw/a5c74deca15a93dd2ebc34d5f1b75601a700ca2e/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/qed_amara/raw/a5c74deca15a93dd2ebc34d5f1b75601a700ca2e/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/qed_amara/raw/a5c74deca15a93dd2ebc34d5f1b75601a700ca2e/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/qed_amara",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Helsinki-NLP/qed_amara/raw/a5c74deca15a93dd2ebc34d5f1b75601a700ca2e/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:41.187Z",
+      "upstream_sha": "a5c74deca15a93dd2ebc34d5f1b75601a700ca2e"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

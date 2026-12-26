@@ -1,0 +1,148 @@
+{
+  "id": "hfm:durth6/aya-101",
+  "type": "model",
+  "source": "huggingface",
+  "title": "aya-101",
+  "hf_id": "durth6/aya-101",
+  "url": "https://huggingface.co/durth6/aya-101",
+  "author": "durth6",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 101,
+  "scope": "multilingual",
+  "tasks": [],
+  "modalities": [],
+  "media": "text",
+  "library": null,
+  "base_model": [],
+  "datasets_used": [
+    "CohereLabs/xP3x",
+    "CohereLabs/aya_dataset",
+    "CohereLabs/aya_collection",
+    "DataProvenanceInitiative/Commercially-Verified-Licenses",
+    "CohereLabs/aya_evaluation_suite"
+  ],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 7,
+  "likes": 0,
+  "created_at": "2026-02-27T14:46:58.000Z",
+  "last_modified": "2026-02-27T14:46:59.000Z",
+  "upstream_sha": "64f82680232ffeebe5d88e79b585ca9c8995c419",
+  "arxiv": [
+    "2402.07827"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/durth6/aya-101",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:nep"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "64f82680232ffeebe5d88e79b585ca9c8995c419",
+    "upstream_last_modified": "2026-02-27T14:46:59.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 64f8268)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/durth6/aya-101",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "durth6"
+      ],
+      "source": "https://huggingface.co/durth6/aya-101",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2402.07827",
+      "title": "Aya Model: An Instruction Finetuned Open-Access Multilingual Language Model",
+      "year": 2024,
+      "authors": [
+        "Ahmet Üstün",
+        "Viraat Aryabumi",
+        "Zheng-Xin Yong",
+        "Wei-Yin Ko",
+        "Daniel D'souza",
+        "Gbemileke Onilude",
+        "Neel Bhandari",
+        "Shivalika Singh"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2402.07827",
+      "pdf": "https://arxiv.org/pdf/2402.07827",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.997Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/durth6/aya-101"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

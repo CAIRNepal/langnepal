@@ -1,0 +1,132 @@
+{
+  "id": "hf:Sidharth1743/indicphi",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "IndicPHI",
+  "hf_id": "Sidharth1743/indicphi",
+  "url": "https://huggingface.co/datasets/Sidharth1743/indicphi",
+  "author": "Sidharth1743",
+  "description": "IndicPHI Note: This is a personal research project by Sidharth and Sachiv to build covering official Indian languages dataset to train NER models by anyone. Synthetic Indian clinical documents with PHI/PII span labels for 23 languages (22 scheduled Indian languages + English). All identifiers are synthetic surrogates, not real patients. Two Hub configs at the repo root: Config Files Rows What it is default train.jsonl, eval.jsonl 22,554 / 3,982 Full documents: text…",
+  "languages": [
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 23,
+  "scope": "multilingual",
+  "tasks": [
+    "token-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "mit",
+  "gated": false,
+  "downloads": 150,
+  "likes": 1,
+  "created_at": "2026-09-04T06:54:15.000Z",
+  "last_modified": "2026-10-09T16:40:27.000Z",
+  "upstream_sha": "4bcfb44c1202d75fce14b546efd2dda6b4e8cc38",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Sidharth1743/indicphi",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "4bcfb44c1202d75fce14b546efd2dda6b4e8cc38",
+    "upstream_last_modified": "2026-10-09T16:40:27.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 4bcfb44)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/Sidharth1743/indicphi",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "MIT. Personas are sampled from NVIDIA Nemotron-Personas-India; respect that dataset’s license as well.",
+      "source": "https://huggingface.co/datasets/Sidharth1743/indicphi/raw/4bcfb44c1202d75fce14b546efd2dda6b4e8cc38/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "Sidharth1743"
+      ],
+      "source": "https://huggingface.co/datasets/Sidharth1743/indicphi",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "- `default`: inspect documents, character spans, language / doc-type metadata.\n- `gliner`: fine-tune GLiNER (or similar token NER) on the re-tokenized windows.\n\nDo not use as real medical records, for clinical decisions, or as if the identifiers belong to real people.",
+      "source": "https://huggingface.co/datasets/Sidharth1743/indicphi/raw/4bcfb44c1202d75fce14b546efd2dda6b4e8cc38/README.md",
+      "via": "dataset card § Intended use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "token-classification"
+      ],
+      "source": "https://huggingface.co/datasets/Sidharth1743/indicphi",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- Fully synthetic. Clinical facts are generated, not extracted from hospitals.\n- Some Indic documents still contain English names, hospital names, or Latin IDs (allowed for several entity types).\n- Yield is lower for Santali, Manipuri, Sanskrit, Tamil, Kashmiri, and Bodo.\n- No paediatric domain rows in this drop.\n- DICS requires repeated identity tags (phone, name, MRN, …) to share one value; inconsistent translations were dropped.\n- Do not train GLiNER on JSONL `tokenized_text`; that tokenizer splits Indic scripts. Use the `gliner` config.\n- GLiNER also spends part of its 384-token budget on label prompts, so `max_len` at train/inference still matters.",
+      "source": "https://huggingface.co/datasets/Sidharth1743/indicphi/raw/4bcfb44c1202d75fce14b546efd2dda6b4e8cc38/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{indicphi2026,\n  title        = {IndicPHI: Synthetic Indic Clinical PHI/PII NER Dataset},\n  author       = {Sidharthan.S, and Sachiv.C},\n  year         = {2026},\n  howpublished = {https://huggingface.co/datasets/Sidharth1743/indicphi},\n  note         = {26536 curated documents, 23 indian languages}\n}",
+      "source": "https://huggingface.co/datasets/Sidharth1743/indicphi/raw/4bcfb44c1202d75fce14b546efd2dda6b4e8cc38/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Sidharth1743/indicphi/raw/4bcfb44c1202d75fce14b546efd2dda6b4e8cc38/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:50.148Z",
+      "upstream_sha": "4bcfb44c1202d75fce14b546efd2dda6b4e8cc38"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  }
+}

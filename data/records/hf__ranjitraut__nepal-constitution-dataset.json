@@ -1,0 +1,171 @@
+{
+  "id": "hf:ranjitraut/nepal-constitution-dataset",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepal Constitution Dataset",
+  "hf_id": "ranjitraut/nepal-constitution-dataset",
+  "url": "https://huggingface.co/datasets/ranjitraut/nepal-constitution-dataset",
+  "author": "ranjitraut",
+  "description": "Nepal Constitution Dataset Dataset Description This dataset contains the Constitution of Nepal (२०७२), organized section-wise for easy access, analysis, and use in NLP and legal tech applications. It is designed to support legal research, educational purposes, and the development of AI-driven tools for the Nepali legal system. Note: This dataset is released for research purposes only. Any other unwanted use can lead to the violation of the intended terms of use…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "question-answering",
+    "text-generation",
+    "text-to-speech"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text",
+    "audio"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 21,
+  "likes": 0,
+  "created_at": "2026-03-15T05:11:10.000Z",
+  "last_modified": "2026-08-11T10:02:36.000Z",
+  "upstream_sha": "3d3ce765fcd6080bd56bcf1ac29efc9dd36a2732",
+  "arxiv": [],
+  "doi": "10.57967/hf/8031",
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/ranjitraut/nepal-constitution-dataset",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "3d3ce765fcd6080bd56bcf1ac29efc9dd36a2732",
+    "upstream_last_modified": "2026-08-11T10:02:36.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 3d3ce76)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/datasets/ranjitraut/nepal-constitution-dataset",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This dataset is licensed under the [Fair Non-Commercial Research License](https://huggingface.co/spaces/CompVis/license).",
+      "source": "https://huggingface.co/datasets/ranjitraut/nepal-constitution-dataset/raw/3d3ce765fcd6080bd56bcf1ac29efc9dd36a2732/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "ranjitraut"
+      ],
+      "source": "https://huggingface.co/datasets/ranjitraut/nepal-constitution-dataset",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "- **Source Data**: Sourced from the official [Constitution of Nepal, 2072](https://www.lawcommission.gov.np) and other authoritative legal repositories.\n- **Processing**: Text extraction, section-wise splitting, cleaning, and validation by legal experts.\n- **Language**: Primarily in Nepali (Devanagari script).",
+      "source": "https://huggingface.co/datasets/ranjitraut/nepal-constitution-dataset/raw/3d3ce765fcd6080bd56bcf1ac29efc9dd36a2732/README.md",
+      "via": "dataset card § Creation Methodology"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "- Legal research and analysis\n- NLP model training (e.g., legal chatbots, document classification, question-answering)\n- Text-to-speech applications for accessibility\n- Educational resources for law students and practitioners",
+      "source": "https://huggingface.co/datasets/ranjitraut/nepal-constitution-dataset/raw/3d3ce765fcd6080bd56bcf1ac29efc9dd36a2732/README.md",
+      "via": "dataset card § Use Cases"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering",
+        "text-generation",
+        "text-to-speech"
+      ],
+      "source": "https://huggingface.co/datasets/ranjitraut/nepal-constitution-dataset",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- Covers only the Constitution of Nepal, 2072; does not include amendments after the dataset’s publication date.\n- Potential OCR errors in scanned documents.\n- Always verify with official sources for critical legal applications.",
+      "source": "https://huggingface.co/datasets/ranjitraut/nepal-constitution-dataset/raw/3d3ce765fcd6080bd56bcf1ac29efc9dd36a2732/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{ranjitraut_nepal_constitution_dataset,\n  author={Ranjit Raut},\n  title={Nepal Constitution Dataset},\n  year={2026},\n  url={https://huggingface.co/datasets/ranjitraut/nepal-constitution-dataset}\n}",
+      "source": "https://huggingface.co/datasets/ranjitraut/nepal-constitution-dataset/raw/3d3ce765fcd6080bd56bcf1ac29efc9dd36a2732/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/ranjitraut/nepal-constitution-dataset/raw/3d3ce765fcd6080bd56bcf1ac29efc9dd36a2732/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:26.452Z",
+      "upstream_sha": "3d3ce765fcd6080bd56bcf1ac29efc9dd36a2732"
+    },
+    "landing_page": null,
+    "score": 4,
+    "missing": [
+      "curators"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.57967/hf/8031",
+      "title": "nepal-constitution-dataset",
+      "year": 2026,
+      "authors": [
+        "Ranjit Raut"
+      ],
+      "venue": "Hugging Face",
+      "url": "https://huggingface.co/datasets/ranjitraut/nepal-constitution-dataset",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/ranjitraut/nepal-constitution-dataset"
+        ],
+        "method": [
+          "hf-tag:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

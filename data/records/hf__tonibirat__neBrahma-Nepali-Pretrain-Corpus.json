@@ -1,0 +1,123 @@
+{
+  "id": "hf:tonibirat/neBrahma-Nepali-Pretrain-Corpus",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "neBrahma-Nepali-Pretrain-Corpus",
+  "hf_id": "tonibirat/neBrahma-Nepali-Pretrain-Corpus",
+  "url": "https://huggingface.co/datasets/tonibirat/neBrahma-Nepali-Pretrain-Corpus",
+  "author": "tonibirat",
+  "description": "neBrahma Nepali Pretrain Corpus P2b Dataset Summary The neBrahma Nepali Pretrain Corpus P2b is a large-scale, production-grade Nepali text corpus assembled and certified for language model pretraining. It contains 20,321,968 documents and 1.845 billion tokens of clean, verified Devanagari Nepali text, drawn from four diverse sources and processed through an eight-stage cleaning and quality pipeline. This corpus serves as the training data for neBrahma-llm - a…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "image",
+    "text"
+  ],
+  "media": "image",
+  "volume": null,
+  "size_category": "10M<n<100M",
+  "license": "other",
+  "gated": false,
+  "downloads": 340,
+  "likes": 0,
+  "created_at": "2026-06-24T14:50:38.000Z",
+  "last_modified": "2026-06-29T16:19:30.000Z",
+  "upstream_sha": "39f44129359e335e786a781fe9d3d3fa4555c68a",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/tonibirat/neBrahma-Nepali-Pretrain-Corpus",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "39f44129359e335e786a781fe9d3d3fa4555c68a",
+    "upstream_last_modified": "2026-06-29T16:19:30.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 39f4412)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/tonibirat/neBrahma-Nepali-Pretrain-Corpus",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "tonibirat"
+      ],
+      "source": "https://huggingface.co/datasets/tonibirat/neBrahma-Nepali-Pretrain-Corpus",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/tonibirat/neBrahma-Nepali-Pretrain-Corpus",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **IRIIS crowd-source noise**: The IRIIS subset relies on crowd-sourced transcriptions which\n  may contain latent inaccuracies despite passing the quality filter.\n- **No demographic metadata**: No speaker, regional dialect, or domain metadata is included.\n  Source provenance is available via the `source` field.\n- **Sagarmatha ASR fraction is small**: The Sagarmatha ASR text subset (27,733 docs, 0.1%)\n  consists of short utterance-level transcriptions and has a lower keep rate (54.6%) due to\n  the minimal-sentence nature of ASR transcripts.\n- **EDA sample**: Document-level EDA visualizations (length distribution, character breakdown,\n  word frequency) were computed on a 200K-document sample, not the full 20.3M.\n  Shard-level token statistics are exact (computed from all 21 shards).\n- **Per-source license**: IndicCorp v2 is CC0; FineWeb-2 is ODC-By (attribution required);\n  IRIIS is distributed for research use. Verify compliance with your use case.\n\n---",
+      "source": "https://huggingface.co/datasets/tonibirat/neBrahma-Nepali-Pretrain-Corpus/raw/39f44129359e335e786a781fe9d3d3fa4555c68a/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{neBrahma2026,\n  title        = {neBrahma-llm: A Nepali Multimodal Language Model Trained from Scratch},\n  author       = {Gautam, Toni Birat},\n  year         = {2026},\n  institution  = {Final Year Project},\n  howpublished = {\\url{https://github.com/ToniBirat7/neBrahma-llm}},\n  note         = {Corpus: neBrahma Nepali Pretrain Corpus P2b --\n                  20.3M docs / 1.845B tokens / 4 sources / FIT TO TRAIN}\n}",
+      "source": "https://huggingface.co/datasets/tonibirat/neBrahma-Nepali-Pretrain-Corpus/raw/39f44129359e335e786a781fe9d3d3fa4555c68a/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/tonibirat/neBrahma-Nepali-Pretrain-Corpus/raw/39f44129359e335e786a781fe9d3d3fa4555c68a/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:27.567Z",
+      "upstream_sha": "39f44129359e335e786a781fe9d3d3fa4555c68a"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

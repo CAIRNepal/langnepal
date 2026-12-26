@@ -1,0 +1,167 @@
+{
+  "id": "hf:whoisjones/fiNERweb",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "fiNERweb",
+  "hf_id": "whoisjones/fiNERweb",
+  "url": "https://huggingface.co/datasets/whoisjones/fiNERweb",
+  "author": "whoisjones",
+  "description": "fiNERweb Dataset Description fiNERweb is a multilingual named entity recognition dataset containing annotated text in multiple languages. Each example contains: Original text Character spans for entities Dataset Structure Each example contains: { \"text\": str, # Original text \"char_spans\": List[Dict], # Character-level entity spans } Usage from datasets import load_dataset dataset = load_dataset(\"whoisjones/fiNERweb\"…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 91,
+  "scope": "multilingual",
+  "tasks": [
+    "token-classification"
+  ],
+  "task_ids": [
+    "named-entity-recognition"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 1990764,
+      "bytes": 677042018
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1M<n<10M",
+  "license": "mit",
+  "gated": false,
+  "downloads": 875,
+  "likes": 10,
+  "created_at": "2025-04-23T13:24:31.000Z",
+  "last_modified": "2026-01-09T11:05:03.000Z",
+  "upstream_sha": "8454782ddcbe121767b8a5a7ec71111445f9749f",
+  "arxiv": [
+    "2512.13884"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/whoisjones/fiNERweb",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "8454782ddcbe121767b8a5a7ec71111445f9749f",
+    "upstream_last_modified": "2026-01-09T11:05:03.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 8454782)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/whoisjones/fiNERweb",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "whoisjones"
+      ],
+      "source": "https://huggingface.co/datasets/whoisjones/fiNERweb",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "token-classification"
+      ],
+      "source": "https://huggingface.co/datasets/whoisjones/fiNERweb",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{golde2025finerwebdatasetsartifactsscalable,\n      title={FiNERweb: Datasets and Artifacts for Scalable Multilingual Named Entity Recognition}, \n      author={Jonas Golde and Patrick Haller and Alan Akbik},\n      year={2025},\n      eprint={2512.13884},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2512.13884}, \n}",
+      "source": "https://huggingface.co/datasets/whoisjones/fiNERweb/raw/8454782ddcbe121767b8a5a7ec71111445f9749f/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/whoisjones/fiNERweb/raw/8454782ddcbe121767b8a5a7ec71111445f9749f/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:19.749Z",
+      "upstream_sha": "8454782ddcbe121767b8a5a7ec71111445f9749f"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2512.13884",
+      "title": "FiNERweb: Datasets and Artifacts for Scalable Multilingual Named Entity Recognition",
+      "year": 2025,
+      "authors": [
+        "Jonas Golde",
+        "Patrick Haller",
+        "Alan Akbik"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2512.13884",
+      "pdf": "https://arxiv.org/pdf/2512.13884",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.991Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/whoisjones/fiNERweb",
+          "https://huggingface.co/datasets/whoisjones/fiNERweb/raw/8454782ddcbe121767b8a5a7ec71111445f9749f/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

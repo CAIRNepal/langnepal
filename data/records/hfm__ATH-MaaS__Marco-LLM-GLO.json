@@ -1,0 +1,144 @@
+{
+  "id": "hfm:ATH-MaaS/Marco-LLM-GLO",
+  "type": "model",
+  "source": "huggingface",
+  "title": "Marco-LLM-GLO",
+  "hf_id": "ATH-MaaS/Marco-LLM-GLO",
+  "url": "https://huggingface.co/ATH-MaaS/Marco-LLM-GLO",
+  "author": "ATH-MaaS",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 29,
+  "scope": "multilingual",
+  "tasks": [],
+  "modalities": [],
+  "media": "text",
+  "library": null,
+  "base_model": [
+    "Qwen/Qwen2-7B"
+  ],
+  "datasets_used": [],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 38,
+  "likes": 6,
+  "created_at": "2025-02-27T11:40:05.000Z",
+  "last_modified": "2025-02-28T10:07:33.000Z",
+  "upstream_sha": "c529b5a424eacd78dfe54a51986c629b9d3a7da0",
+  "arxiv": [
+    "2412.04003"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/ATH-MaaS/Marco-LLM-GLO",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "c529b5a424eacd78dfe54a51986c629b9d3a7da0",
+    "upstream_last_modified": "2025-02-28T10:07:33.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha c529b5a)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/ATH-MaaS/Marco-LLM-GLO",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ATH-MaaS"
+      ],
+      "source": "https://huggingface.co/ATH-MaaS/Marco-LLM-GLO",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2412.04003",
+      "title": "Marco-LLM: Bridging Languages via Massive Multilingual Training for Cross-Lingual Enhancement",
+      "year": 2024,
+      "authors": [
+        "Lingfeng Ming",
+        "Bo Zeng",
+        "Chenyang Lyu",
+        "Tianqi Shi",
+        "Yu Zhao",
+        "Xue Yang",
+        "Yefeng Liu",
+        "Yiyu Wang"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2412.04003",
+      "pdf": "https://arxiv.org/pdf/2412.04003",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.991Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/ATH-MaaS/Marco-LLM-GLO"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

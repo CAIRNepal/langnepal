@@ -1,0 +1,124 @@
+{
+  "id": "hf:micahchoo/pib-parallel",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "PIB Parallel",
+  "hf_id": "micahchoo/pib-parallel",
+  "url": "https://huggingface.co/datasets/micahchoo/pib-parallel",
+  "author": "micahchoo",
+  "description": "PIB Parallel English sentences beside their official translations into 16 Indian languages, from the press releases India's Press Information Bureau (PIB) published, one month to a split: 451,815 sentence pairs and 24,618 document pairs from 4 months so far, each pair traceable to the two releases it came from. PIB is the Government of India's press office. It publishes each release in English and links the same release translated by its offices. Earlier PIB corpora (CVIT-PIB…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 17,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "other",
+  "gated": false,
+  "downloads": 131,
+  "likes": 0,
+  "created_at": "2026-10-04T23:00:10.000Z",
+  "last_modified": "2026-10-08T00:33:34.000Z",
+  "upstream_sha": "b78648882fe057f90fe6611afbca76fcd84d8540",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/micahchoo/pib-parallel",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "b78648882fe057f90fe6611afbca76fcd84d8540",
+    "upstream_last_modified": "2026-10-08T00:33:34.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha b786488)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/micahchoo/pib-parallel",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "micahchoo"
+      ],
+      "source": "https://huggingface.co/datasets/micahchoo/pib-parallel",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/micahchoo/pib-parallel/raw/b78648882fe057f90fe6611afbca76fcd84d8540/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/micahchoo/pib-parallel",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{pib_parallel_2026,\n  title        = {{PIB Parallel}: English and Indian languages from the Press Information Bureau},\n  author       = {Micah},\n  year         = {2026},\n  howpublished = {\\url{https://huggingface.co/datasets/micahchoo/pib-parallel}},\n  note         = {Text: Press Information Bureau, Government of India. Pipeline: \\url{https://github.com/micahchoo/pib-parallel}}\n}",
+      "source": "https://huggingface.co/datasets/micahchoo/pib-parallel/raw/b78648882fe057f90fe6611afbca76fcd84d8540/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/micahchoo/pib-parallel/raw/b78648882fe057f90fe6611afbca76fcd84d8540/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:37.566Z",
+      "upstream_sha": "b78648882fe057f90fe6611afbca76fcd84d8540"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

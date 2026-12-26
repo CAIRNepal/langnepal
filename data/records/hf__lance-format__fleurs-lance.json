@@ -1,0 +1,191 @@
+{
+  "id": "hf:lance-format/fleurs-lance",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "FLEURS (Lance)",
+  "hf_id": "lance-format/fleurs-lance",
+  "url": "https://huggingface.co/datasets/lance-format/fleurs-lance",
+  "author": "lance-format",
+  "description": "FLEURS in Lance FLEURS is Google's Few-shot Learning Evaluation of Universal Representations of Speech benchmark. This release preserves 384,060 original recordings and transcripts across 102 language configurations. The original train, validation, and test counts are 271,798, 34,452, and 77,810. The all configuration is the union of the language configurations for each split. Pinned original dataset · FLEURS paper Path Contents lance/utterances.lance One row per…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 102,
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": {
+    "total": {
+      "rows": 768120,
+      "bytes": 639495539441.0142
+    },
+    "per_language": {
+      "npi": {
+        "rows": 4363,
+        "bytes": 3347033526.86,
+        "configs": [
+          "ne_np"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100K<n<1M",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 660,
+  "likes": 0,
+  "created_at": "2026-11-20T16:57:07.000Z",
+  "last_modified": "2026-11-20T17:08:52.000Z",
+  "upstream_sha": "923bea7b865cea5ca5fca012da8bacaa71e40322",
+  "arxiv": [
+    "2205.12446"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/lance-format/fleurs-lance",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:npi"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "923bea7b865cea5ca5fca012da8bacaa71e40322",
+    "upstream_last_modified": "2026-11-20T17:08:52.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 923bea7)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/lance-format/fleurs-lance",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "lance-format"
+      ],
+      "source": "https://huggingface.co/datasets/lance-format/fleurs-lance",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "expert-generated",
+        "crowdsourced",
+        "machine-generated"
+      ],
+      "source": "https://huggingface.co/datasets/lance-format/fleurs-lance/raw/923bea7b865cea5ca5fca012da8bacaa71e40322/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "crowdsourced",
+        "expert-generated"
+      ],
+      "source": "https://huggingface.co/datasets/lance-format/fleurs-lance/raw/923bea7b865cea5ca5fca012da8bacaa71e40322/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/datasets/lance-format/fleurs-lance",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/lance-format/fleurs-lance/raw/923bea7b865cea5ca5fca012da8bacaa71e40322/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:25:05.793Z",
+      "upstream_sha": "923bea7b865cea5ca5fca012da8bacaa71e40322"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2205.12446",
+      "title": "FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech",
+      "year": 2022,
+      "authors": [
+        "Alexis Conneau",
+        "Min Ma",
+        "Simran Khanuja",
+        "Yu Zhang",
+        "Vera Axelrod",
+        "Siddharth Dalmia",
+        "Jason Riesa",
+        "Clara Rivera"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2205.12446",
+      "pdf": "https://arxiv.org/pdf/2205.12446",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/lance-format/fleurs-lance",
+          "https://huggingface.co/datasets/lance-format/fleurs-lance/raw/923bea7b865cea5ca5fca012da8bacaa71e40322/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "hf:Somtharu181coder/science_behavioral_and_domain_diversity_dataset",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali Science SFT Dataset",
+  "hf_id": "Somtharu181coder/science_behavioral_and_domain_diversity_dataset",
+  "url": "https://huggingface.co/datasets/Somtharu181coder/science_behavioral_and_domain_diversity_dataset",
+  "author": "Somtharu181coder",
+  "description": "Nepali Science SFT Dataset — Clean Candidate A high-quality Nepali Science Supervised Fine-Tuning (SFT) dataset containing short question–answer instruction-following examples written primarily in Nepali Devanagari script. This release is the clean candidate produced after structural validation, language checks, duplicate analysis, and Unicode-contamination filtering. Dataset Overview Property Value Dataset file clean_candidate.jsonl Records 29,320…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation",
+    "question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 25,
+  "likes": 0,
+  "created_at": "2026-08-13T14:19:00.000Z",
+  "last_modified": "2026-08-13T14:30:41.000Z",
+  "upstream_sha": "84037c379c68ed02e41cdb16eb9e0405275146ed",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Somtharu181coder/science_behavioral_and_domain_diversity_dataset",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "84037c379c68ed02e41cdb16eb9e0405275146ed",
+    "upstream_last_modified": "2026-08-13T14:30:41.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 84037c3)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/Somtharu181coder/science_behavioral_and_domain_diversity_dataset",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "The individual records retain their source and license metadata. The source metadata identifies the underlying source as **CohereLabs/aya_dataset** with an **Apache-2.0** license designation.\n\nBefore redistribution or commercial use, verify the applicable licensing and attribution requirements for the source dataset and any transformations applied to it.\n\n---",
+      "source": "https://huggingface.co/datasets/Somtharu181coder/science_behavioral_and_domain_diversity_dataset/raw/84037c379c68ed02e41cdb16eb9e0405275146ed/README.md",
+      "via": "dataset card § License and Attribution"
+    },
+    "curators": {
+      "value": [
+        "Somtharu181coder"
+      ],
+      "source": "https://huggingface.co/datasets/Somtharu181coder/science_behavioral_and_domain_diversity_dataset",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "This dataset is suitable as a candidate training resource for:\n\n- Nepali language model fine-tuning\n- Nepali SFT experiments\n- Short-answer question answering\n- Science-domain instruction tuning\n- Nepali educational AI systems\n- Evaluation of concise Nepali responses\n- Research on low-resource Nepali instruction-following datasets\n\nThe dataset is particularly appropriate for experiments where **response conciseness, scientific terminology, and Devanagari-script consistency** are important.\n\n---",
+      "source": "https://huggingface.co/datasets/Somtharu181coder/science_behavioral_and_domain_diversity_dataset/raw/84037c379c68ed02e41cdb16eb9e0405275146ed/README.md",
+      "via": "dataset card § Intended Use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/Somtharu181coder/science_behavioral_and_domain_diversity_dataset",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Somtharu181coder/science_behavioral_and_domain_diversity_dataset/raw/84037c379c68ed02e41cdb16eb9e0405275146ed/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:59.406Z",
+      "upstream_sha": "84037c379c68ed02e41cdb16eb9e0405275146ed"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "citation"
+    ]
+  }
+}

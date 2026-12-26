@@ -1,0 +1,146 @@
+{
+  "id": "hfm:RomainDarous/preTrained_meanPooling_mistranslationModel",
+  "type": "model",
+  "source": "huggingface",
+  "title": "preTrained_meanPooling_mistranslationModel",
+  "hf_id": "RomainDarous/preTrained_meanPooling_mistranslationModel",
+  "url": "https://huggingface.co/RomainDarous/preTrained_meanPooling_mistranslationModel",
+  "author": "RomainDarous",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 28,
+  "scope": "multilingual",
+  "tasks": [
+    "sentence-similarity"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "sentence-transformers",
+  "base_model": [
+    "sentence-transformers/distiluse-base-multilingual-cased-v2"
+  ],
+  "datasets_used": [
+    "RicardoRei/wmt-da-human-evaluation",
+    "wmt/wmt20_mlqe_task1"
+  ],
+  "license": null,
+  "gated": false,
+  "downloads": 83,
+  "likes": 0,
+  "created_at": "2025-01-09T22:33:43.000Z",
+  "last_modified": "2025-01-09T22:37:49.000Z",
+  "upstream_sha": "880d5ef9d016fb1257687b6b61da19f4978b0f0c",
+  "arxiv": [
+    "1908.10084"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/RomainDarous/preTrained_meanPooling_mistranslationModel",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "880d5ef9d016fb1257687b6b61da19f4978b0f0c",
+    "upstream_last_modified": "2025-01-09T22:37:49.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 880d5ef)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "RomainDarous"
+      ],
+      "source": "https://huggingface.co/RomainDarous/preTrained_meanPooling_mistranslationModel",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "sentence-similarity"
+      ],
+      "source": "https://huggingface.co/RomainDarous/preTrained_meanPooling_mistranslationModel",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 0,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:1908.10084",
+      "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+      "year": 2019,
+      "authors": [
+        "Nils Reimers",
+        "Iryna Gurevych"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1908.10084",
+      "pdf": "https://arxiv.org/pdf/1908.10084",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.994Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/RomainDarous/preTrained_meanPooling_mistranslationModel"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

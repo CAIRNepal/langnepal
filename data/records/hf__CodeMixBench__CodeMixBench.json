@@ -1,0 +1,163 @@
+{
+  "id": "hf:CodeMixBench/CodeMixBench",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "CodeMixBench",
+  "hf_id": "CodeMixBench/CodeMixBench",
+  "url": "https://huggingface.co/datasets/CodeMixBench/CodeMixBench",
+  "author": "CodeMixBench",
+  "description": "ℹ️Dataset Card for CodeMixBench [EMNLP'25] CodeMixBench: Evaluating Code-Mixing Capabilities of LLMs Across 18 Languages Code-mixing is a linguistic phenomenon where multilingual speakers switch or mix two or more languages within a single utterance or conversation. To evaluate LLMs’ comprehension of multilingual code-mixed texts, we introduce CodeMixBench, a benchmark comprising eight tasks across 18…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 15,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "question-answering",
+    "translation",
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 954,
+  "likes": 3,
+  "created_at": "2025-09-01T12:26:40.000Z",
+  "last_modified": "2025-10-11T07:29:33.000Z",
+  "upstream_sha": "b1b6974fd8a5c614d28944021449f5bfad43b70c",
+  "arxiv": [
+    "2507.18791"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/CodeMixBench/CodeMixBench",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "b1b6974fd8a5c614d28944021449f5bfad43b70c",
+    "upstream_last_modified": "2025-10-11T07:29:33.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha b1b6974)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/CodeMixBench/CodeMixBench",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "CodeMixBench"
+      ],
+      "source": "https://huggingface.co/datasets/CodeMixBench/CodeMixBench",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "question-answering",
+        "translation",
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/CodeMixBench/CodeMixBench",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "**BibTeX:**\n\n```\n @misc{yang2025codemixbenchevaluatingcodemixingcapabilities,\n    title={CodeMixBench: Evaluating Code-Mixing Capabilities of LLMs Across 18 Languages}, \n    author={Yilun Yang and Yekun Chai},\n    year={2025},\n    eprint={2507.18791},\n    archivePrefix={arXiv},\n    primaryClass={cs.CL},\n    url={https://arxiv.org/abs/2507.18791}, \n}\n```",
+      "source": "https://huggingface.co/datasets/CodeMixBench/CodeMixBench/raw/b1b6974fd8a5c614d28944021449f5bfad43b70c/README.md",
+      "via": "dataset card § 🔗Citation"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/CodeMixBench/CodeMixBench/raw/b1b6974fd8a5c614d28944021449f5bfad43b70c/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:08.774Z",
+      "upstream_sha": "b1b6974fd8a5c614d28944021449f5bfad43b70c"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2507.18791",
+      "title": "CodeMixBench: Evaluating Code-Mixing Capabilities of LLMs Across 18 Languages",
+      "year": 2025,
+      "authors": [
+        "Yilun Yang",
+        "Yekun Chai"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2507.18791",
+      "pdf": "https://arxiv.org/pdf/2507.18791",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/CodeMixBench/CodeMixBench",
+          "https://huggingface.co/datasets/CodeMixBench/CodeMixBench/raw/b1b6974fd8a5c614d28944021449f5bfad43b70c/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

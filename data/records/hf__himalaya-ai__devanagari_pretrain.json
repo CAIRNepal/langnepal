@@ -1,0 +1,126 @@
+{
+  "id": "hf:himalaya-ai/devanagari_pretrain",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Devanagari Pretrain",
+  "hf_id": "himalaya-ai/devanagari_pretrain",
+  "url": "https://huggingface.co/datasets/himalaya-ai/devanagari_pretrain",
+  "author": "himalaya-ai",
+  "description": "Devanagari Pretrain A large Devanagari-script web-text corpus for language-model pretraining: 58,953,908 documents (about 178 GB of Parquet) in Hindi, Marathi and Nepali, compiled from two public web-crawl datasets, allenai/c4 and HPLT/HPLT2.0_cleaned. Each row is one web document with its text, the upstream source it came from, a language label and the document's URL or identifier. Read before use: this is raw web text with inconsistent language labels and uneven quality. The…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 3,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [
+    "language-modeling"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10M<n<100M",
+  "license": null,
+  "gated": false,
+  "downloads": 1246,
+  "likes": 0,
+  "created_at": "2026-03-22T16:10:44.000Z",
+  "last_modified": "2026-10-01T21:31:34.000Z",
+  "upstream_sha": "e0fb867a5056368668c03a0cc84c152bc2c72a97",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/himalaya-ai/devanagari_pretrain",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "e0fb867a5056368668c03a0cc84c152bc2c72a97",
+    "upstream_last_modified": "2026-10-01T21:31:34.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha e0fb867)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "himalaya-ai"
+      ],
+      "source": "https://huggingface.co/datasets/himalaya-ai/devanagari_pretrain",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "Documents come from six subsets of two public web-crawl datasets:\n\n- [`allenai/c4`](https://huggingface.co/datasets/allenai/c4): the `hi`, `mr` and `ne` language subsets (`train` split).\n- [`HPLT/HPLT2.0_cleaned`](https://huggingface.co/datasets/HPLT/HPLT2.0_cleaned): the `hin_Deva`, `mar_Deva` and `npi_Deva` subsets (`train` split).\n\nAll credit for the underlying data belongs to their respective creators.",
+      "source": "https://huggingface.co/datasets/himalaya-ai/devanagari_pretrain/raw/e0fb867a5056368668c03a0cc84c152bc2c72a97/README.md",
+      "via": "dataset card § Source data"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "- Pretraining or continued pretraining of language models on Hindi, Marathi and Nepali text.\n- Tokenizer training and language-identification or data-quality research on Devanagari web text.",
+      "source": "https://huggingface.co/datasets/himalaya-ai/devanagari_pretrain/raw/e0fb867a5056368668c03a0cc84c152bc2c72a97/README.md",
+      "via": "dataset card § Intended uses"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/himalaya-ai/devanagari_pretrain",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Unreliable language labels in places.** A 300-row sample from the first file containing `allenai/c4:mr:train` was only about 12% Devanagari by character count, and one inspected document was Chinese-language text labeled `mr`. This is a sample from one file, not a measured rate for the whole subset, but it indicates that labels from the upstream language identification are noisy. The `allenai/c4:hi` and `allenai/c4:ne` samples were about 49% and 53% Devanagari. Filter by script ratio and/or language identification before training.\n- **Inconsistent `language` format** between C4 and HPLT rows (see above).\n- **Web-text quality.** Documents include boilerplate, menus, site names, spam and low-quality pages. The inspected samples included adult-content link text. No content-safety filtering is documented.\n- **Language imbalance.** Roughly three quarters of the rows are Hindi; Nepali is about 9%.\n- **Possible overlap.** Both upstream datasets derive from web crawls, so near-duplicate documents may exist within and across sources. Cross-source deduplication has not been verified.\n- **Personal data.** Documents are public web pages and may contain names, contact details or other personal information. No scrubbing is documented.\n- **Order.** Rows are grouped by source, not shuffled.",
+      "source": "https://huggingface.co/datasets/himalaya-ai/devanagari_pretrain/raw/e0fb867a5056368668c03a0cc84c152bc2c72a97/README.md",
+      "via": "dataset card § Limitations and biases"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{himalayaai_devanagari_pretrain_2026,\n  title        = {Devanagari Pretrain},\n  author       = {{Himalaya AI Labs}},\n  year         = {2026},\n  publisher    = {Hugging Face},\n  howpublished = {\\url{https://huggingface.co/datasets/himalaya-ai/devanagari_pretrain}}\n}",
+      "source": "https://huggingface.co/datasets/himalaya-ai/devanagari_pretrain/raw/e0fb867a5056368668c03a0cc84c152bc2c72a97/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/himalaya-ai/devanagari_pretrain/raw/e0fb867a5056368668c03a0cc84c152bc2c72a97/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:22.099Z",
+      "upstream_sha": "e0fb867a5056368668c03a0cc84c152bc2c72a97"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "license",
+      "curators"
+    ]
+  }
+}

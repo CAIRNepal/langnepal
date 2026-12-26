@@ -1,0 +1,118 @@
+{
+  "id": "hf:coild-aikosh/Judiciary_v2",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Judiciary_v2",
+  "hf_id": "coild-aikosh/Judiciary_v2",
+  "url": "https://huggingface.co/datasets/coild-aikosh/Judiciary_v2",
+  "author": "coild-aikosh",
+  "description": "Judiciary_v2: Hindi → Indian Languages Translation Judiciary_v2 is a specialized parallel corpus for the Judiciary and Legal-Services domain. It encompasses court notices, case-status messages, legal aid information, and procedural guidelines across 18+ Indian languages. 📂 Folder Structure Following the HIN-<LANG> convention, this dataset contains manually verified translations: Path: Judiciary_v2 / HIN-XXX / source_reviewed / JUD / *.txt Quality: All data is…",
+  "languages": [
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 19,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc-by-4.0",
+  "gated": true,
+  "downloads": 19,
+  "likes": 0,
+  "created_at": "2026-03-07T04:08:11.000Z",
+  "last_modified": "2026-03-11T15:46:47.000Z",
+  "upstream_sha": "e65b887dec38eaade74e4c056863764dc6001542",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/coild-aikosh/Judiciary_v2",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "e65b887dec38eaade74e4c056863764dc6001542",
+    "upstream_last_modified": "2026-03-11T15:46:47.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha e65b887)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/coild-aikosh/Judiciary_v2",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "coild-aikosh"
+      ],
+      "source": "https://huggingface.co/datasets/coild-aikosh/Judiciary_v2",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/coild-aikosh/Judiciary_v2",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/coild-aikosh/Judiciary_v2/raw/e65b887dec38eaade74e4c056863764dc6001542/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:42.526Z",
+      "upstream_sha": "e65b887dec38eaade74e4c056863764dc6001542"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

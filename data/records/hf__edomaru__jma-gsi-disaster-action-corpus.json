@@ -1,0 +1,133 @@
+{
+  "id": "hf:edomaru/jma-gsi-disaster-action-corpus",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "JMA-GSI Disaster Action Corpus",
+  "hf_id": "edomaru/jma-gsi-disaster-action-corpus",
+  "url": "https://huggingface.co/datasets/edomaru/jma-gsi-disaster-action-corpus",
+  "author": "edomaru",
+  "description": "JMA-GSI Disaster Action Corpus A grounded, multilingual disaster-response dataset built from official Japanese government open data (JMA alert XML + JMA multilingual glossary + JMA forecast-area GIS + GSI designated evacuation shelters). Structured hazard alerts are transformed into easy-Japanese and multilingual (ja / easy-ja / en / vi / id / ne / my) action guidance, linked to hazard-compatible evacuation shelters, with full source traceability. License (derived dataset): CC…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 6,
+  "scope": "focused",
+  "tasks": [
+    "question-answering",
+    "text-generation",
+    "translation",
+    "summarization",
+    "text-retrieval"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 250,
+  "likes": 1,
+  "created_at": "2026-04-22T10:39:53.000Z",
+  "last_modified": "2026-05-01T10:27:48.000Z",
+  "upstream_sha": "d862c7b7a2b9d1b8c61ee9cba74001d9c49cc78f",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/edomaru/jma-gsi-disaster-action-corpus",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "d862c7b7a2b9d1b8c61ee9cba74001d9c49cc78f",
+    "upstream_last_modified": "2026-05-01T10:27:48.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha d862c7b)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/edomaru/jma-gsi-disaster-action-corpus",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "edomaru"
+      ],
+      "source": "https://huggingface.co/datasets/edomaru/jma-gsi-disaster-action-corpus",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "- Grounded multilingual QA / RAG for public-safety information\n- Easy-Japanese rewriting benchmarks\n- Instruction-tuning for disaster-response generation (with the Adaption-enhanced versions in `adaption_enhanced/` as a higher-quality SFT target)\n- Preference fine-tuning via `safety_preference_pairs.jsonl` (or the Adaption-enhanced `chosen`/`rejected` triples in `adaption_enhanced/safety_preference_adaption_enhaced.csv`)\n- Temporal-change summarization via `alert_deltas.jsonl`\n- Shelter-recommendation ranking via `ranked_shelter_candidates.jsonl`",
+      "source": "https://huggingface.co/datasets/edomaru/jma-gsi-disaster-action-corpus/raw/d862c7b7a2b9d1b8c61ee9cba74001d9c49cc78f/README.md",
+      "via": "dataset card § Intended use cases"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering",
+        "text-generation",
+        "translation",
+        "summarization",
+        "text-retrieval"
+      ],
+      "source": "https://huggingface.co/datasets/edomaru/jma-gsi-disaster-action-corpus",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Not an operational evacuation instruction system.** Always verify live information via official channels.\n- **Snapshot data.** Shelter attributes and alert bulletins were collected 2026-04-21/22; facility hazard-compat flags may change.\n- **Synthetic multilingual content.** Outputs are LLM-generated (Qwen3.5-122B-A10B) and independently cross-checked; residual translation errors may remain.\n- **No route computation.** `google_maps_directions_url` is a convenience link; the dataset does **not** compute or guarantee walkable routes. See `route_disclaimer` field.",
+      "source": "https://huggingface.co/datasets/edomaru/jma-gsi-disaster-action-corpus/raw/d862c7b7a2b9d1b8c61ee9cba74001d9c49cc78f/README.md",
+      "via": "dataset card § Limitations and disclaimers"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{jma_gsi_disaster_action_corpus_2026,\n  title  = {JMA-GSI Disaster Action Corpus},\n  author = {konbu17},\n  year   = {2026},\n  howpublished = {Kaggle Uncharted Data Challenge},\n  note   = {Derived from Japan Meteorological Agency and Geospatial Information Authority of Japan open data}\n}",
+      "source": "https://huggingface.co/datasets/edomaru/jma-gsi-disaster-action-corpus/raw/d862c7b7a2b9d1b8c61ee9cba74001d9c49cc78f/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/edomaru/jma-gsi-disaster-action-corpus/raw/d862c7b7a2b9d1b8c61ee9cba74001d9c49cc78f/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:33.311Z",
+      "upstream_sha": "d862c7b7a2b9d1b8c61ee9cba74001d9c49cc78f"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  }
+}

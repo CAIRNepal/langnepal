@@ -1,0 +1,122 @@
+{
+  "id": "hf:biraj-bhusal/rakshak-nepali-toxicity-final",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "rakshak-nepali-toxicity-final",
+  "hf_id": "biraj-bhusal/rakshak-nepali-toxicity-final",
+  "url": "https://huggingface.co/datasets/biraj-bhusal/rakshak-nepali-toxicity-final",
+  "author": "biraj-bhusal",
+  "description": "🛡️ RakshakAI — Augmented Nepali Toxicity Dataset The full augmented training dataset used to train the RakshakAI toxicity detection models. Contains 4,716 samples expanded from the curated 1,574 sample dataset through back-translation augmentation via English and Hindi as intermediate languages. For the clean curated dataset only, see rakshak-all-data-combined. 📄 Paper: RakshakAI: Multi-Label Toxicity Detection for Low-Resource Nepali Social Media Content Why this…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 4716,
+      "bytes": 997014
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1K<n<10K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 61,
+  "likes": 1,
+  "created_at": "2026-06-08T12:49:26.000Z",
+  "last_modified": "2026-06-26T01:31:05.000Z",
+  "upstream_sha": "40e0a20920e1cf2b8046b025534fdfcc77eae83c",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/biraj-bhusal/rakshak-nepali-toxicity-final",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "40e0a20920e1cf2b8046b025534fdfcc77eae83c",
+    "upstream_last_modified": "2026-06-26T01:31:05.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 40e0a20)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/biraj-bhusal/rakshak-nepali-toxicity-final",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "biraj-bhusal"
+      ],
+      "source": "https://huggingface.co/datasets/biraj-bhusal/rakshak-nepali-toxicity-final",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": {
+      "value": "- Only 184 samples are manually collected gold-standard\n- Augmented samples are paraphrases and may not capture full real-world variety\n- All annotations performed by a single annotator\n- Moderate severity class is underrepresented (9.3% of samples)",
+      "source": "https://huggingface.co/datasets/biraj-bhusal/rakshak-nepali-toxicity-final/raw/40e0a20920e1cf2b8046b025534fdfcc77eae83c/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{bhusal2025rakshak,\n  author = {Bhusal, Biraj},\n  title = {RakshakAI: Multi-Label Toxicity Detection for Low-Resource Nepali Social Media Content},\n  year = {2025},\n  publisher = {Zenodo},\n  url = {https://zenodo.org/records/20850923}\n}",
+      "source": "https://huggingface.co/datasets/biraj-bhusal/rakshak-nepali-toxicity-final/raw/40e0a20920e1cf2b8046b025534fdfcc77eae83c/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/biraj-bhusal/rakshak-nepali-toxicity-final/raw/40e0a20920e1cf2b8046b025534fdfcc77eae83c/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:04.888Z",
+      "upstream_sha": "40e0a20920e1cf2b8046b025534fdfcc77eae83c"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

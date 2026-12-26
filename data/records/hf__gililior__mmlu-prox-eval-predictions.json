@@ -1,0 +1,124 @@
+{
+  "id": "hf:gililior/mmlu-prox-eval-predictions",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "MMLU-ProX Multilingual Model Predictions",
+  "hf_id": "gililior/mmlu-prox-eval-predictions",
+  "url": "https://huggingface.co/datasets/gililior/mmlu-prox-eval-predictions",
+  "author": "gililior",
+  "description": "MMLU-ProX Multilingual Model Predictions Raw per-sample model predictions on MMLU-ProX across 29 languages and 25 open-weight LLMs, produced with lm-evaluation-harness. This dataset releases the full prediction logs (not just aggregate scores) so that item-level responses can be re-analysed — e.g. for Item Response Theory (IRT) modelling of multilingual benchmarks, error analysis, or per-item difficulty estimation. Repository structure mmlu_prox_<lang>/ └──…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 29,
+  "scope": "multilingual",
+  "tasks": [
+    "question-answering",
+    "multiple-choice"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 62778,
+  "likes": 0,
+  "created_at": "2026-06-16T11:04:08.000Z",
+  "last_modified": "2026-06-17T11:42:59.000Z",
+  "upstream_sha": "7ed529332cc75dfa3700ee35cbfb802d54f779a3",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/gililior/mmlu-prox-eval-predictions",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "7ed529332cc75dfa3700ee35cbfb802d54f779a3",
+    "upstream_last_modified": "2026-06-17T11:42:59.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 7ed5293)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/gililior/mmlu-prox-eval-predictions",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Released under **CC-BY-4.0**. The underlying MMLU-ProX questions retain their original\nlicense — see the [MMLU-ProX dataset](https://huggingface.co/datasets/li-lab/MMLU-ProX).",
+      "source": "https://huggingface.co/datasets/gililior/mmlu-prox-eval-predictions/raw/7ed529332cc75dfa3700ee35cbfb802d54f779a3/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "gililior"
+      ],
+      "source": "https://huggingface.co/datasets/gililior/mmlu-prox-eval-predictions",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering",
+        "multiple-choice"
+      ],
+      "source": "https://huggingface.co/datasets/gililior/mmlu-prox-eval-predictions",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "If you use these predictions, please cite this repository and the MMLU-ProX benchmark.\n(Citation for the accompanying IRT-for-multilingual-benchmarks work to be added.)",
+      "source": "https://huggingface.co/datasets/gililior/mmlu-prox-eval-predictions/raw/7ed529332cc75dfa3700ee35cbfb802d54f779a3/README.md",
+      "via": "dataset card § Citation"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/gililior/mmlu-prox-eval-predictions/raw/7ed529332cc75dfa3700ee35cbfb802d54f779a3/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:25.976Z",
+      "upstream_sha": "7ed529332cc75dfa3700ee35cbfb802d54f779a3"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "id": "hfm:FrontiersMind/EmbeddingNandi-450M",
+  "type": "model",
+  "source": "huggingface",
+  "title": "EmbeddingNandi-450M",
+  "hf_id": "FrontiersMind/EmbeddingNandi-450M",
+  "url": "https://huggingface.co/FrontiersMind/EmbeddingNandi-450M",
+  "author": "FrontiersMind",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 17,
+  "scope": "multilingual",
+  "tasks": [
+    "sentence-similarity"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "sentence-transformers",
+  "base_model": [
+    "FrontiersMind/NandiBERT-450M"
+  ],
+  "datasets_used": [],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 766,
+  "likes": 17,
+  "created_at": "2026-11-19T20:30:29.000Z",
+  "last_modified": "2026-12-01T09:06:11.000Z",
+  "upstream_sha": "5fffb79e2adaa0e8942e2bc10a5360d9af66ab3f",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/FrontiersMind/EmbeddingNandi-450M",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "5fffb79e2adaa0e8942e2bc10a5360d9af66ab3f",
+    "upstream_last_modified": "2026-12-01T09:06:11.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha dbb8c8b)",
+        "run_url": null
+      },
+      {
+        "at": "2026-11-28T11:48:31.006Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha dbb8c8b → 93a4a23",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/46141522818"
+      },
+      {
+        "at": "2026-11-29T11:58:58.710Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 93a4a23 → e10b3f7",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/46259810090"
+      },
+      {
+        "at": "2026-12-01T21:08:41.990Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha e10b3f7 → 5fffb79",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/46745413978"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/FrontiersMind/EmbeddingNandi-450M",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "FrontiersMind"
+      ],
+      "source": "https://huggingface.co/FrontiersMind/EmbeddingNandi-450M",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "sentence-similarity"
+      ],
+      "source": "https://huggingface.co/FrontiersMind/EmbeddingNandi-450M",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

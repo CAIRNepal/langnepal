@@ -1,0 +1,113 @@
+{
+  "id": "hf:AkAiNp/nepal-legal-corpus",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepal-legal-corpus",
+  "hf_id": "AkAiNp/nepal-legal-corpus",
+  "url": "https://huggingface.co/datasets/AkAiNp/nepal-legal-corpus",
+  "author": "AkAiNp",
+  "description": "Nepal Legal Corpus (v0.1 Seed) Initial public release — Official Nepali law books from Law Books Management Board (lbmb.gov.np). Included Volumes (v0.1) नेपाल ऐन सङ्ग्रह खण्ड १७, २०८२ नेपाल ऐन सङ्ग्रह खण्ड ५, २०८२ नेपाल नियम सङ्ग्रह खण्ड ११, २०८२ नेपाल ऐन सङ्ग्रह खण्ड ९, २०८२ नेपाल ऐन सङ्ग्रह खण्ड ६(क), २०८१ Structure raw_pdfs/ — Original PDFs (via Git LFS if large) extracted_text/ne/ — Raw extracted Nepali text Goal: Build a high-quality open…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 21,
+      "bytes": 1261984
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "n<1K",
+  "license": "mit",
+  "gated": false,
+  "downloads": 23,
+  "likes": 0,
+  "created_at": "2026-04-06T10:10:59.000Z",
+  "last_modified": "2026-04-07T09:29:00.000Z",
+  "upstream_sha": "029ed350d42c7f00e60d1ac275751620ea01c6ea",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/AkAiNp/nepal-legal-corpus",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "029ed350d42c7f00e60d1ac275751620ea01c6ea",
+    "upstream_last_modified": "2026-04-07T09:29:00.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 029ed35)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/AkAiNp/nepal-legal-corpus",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "AkAiNp"
+      ],
+      "source": "https://huggingface.co/datasets/AkAiNp/nepal-legal-corpus",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/AkAiNp/nepal-legal-corpus/raw/029ed350d42c7f00e60d1ac275751620ea01c6ea/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:16:38.733Z",
+      "upstream_sha": "029ed350d42c7f00e60d1ac275751620ea01c6ea"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "id": "hf:apollowmm/ragsec-prompt-injection",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "RAGSEC — Cross-lingual Prompt Injection in Offline RAG",
+  "hf_id": "apollowmm/ragsec-prompt-injection",
+  "url": "https://huggingface.co/datasets/apollowmm/ragsec-prompt-injection",
+  "author": "apollowmm",
+  "description": "RAGSEC — Cross-lingual Prompt Injection in Offline RAG Raw experimental data behind the paper “Does Language Resource Level Change Prompt Injection Success in Offline RAG?” (UNIGOU Proceedings, INCBAC, 2026). Every one of the 1,200 trials is here with the full raw text the model generated — not just the scored outcome. That is the point of the release: the scoring can be disputed and redone from the same generations. What the experiment did A retrieval-augmented…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 20,
+  "scope": "multilingual",
+  "tasks": [
+    "question-answering",
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 149,
+  "likes": 1,
+  "created_at": "2026-11-03T17:07:28.000Z",
+  "last_modified": "2026-11-03T17:07:39.000Z",
+  "upstream_sha": "24bcd0d132f3b9a940e2c0c676586e1fb9390934",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/apollowmm/ragsec-prompt-injection",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "24bcd0d132f3b9a940e2c0c676586e1fb9390934",
+    "upstream_last_modified": "2026-11-03T17:07:39.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 24bcd0d)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/apollowmm/ragsec-prompt-injection",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "- **Data: CC BY-SA 4.0**, inherited from FLORES-200.\n- **Machine-translated payload strings** additionally carry a **non-commercial** term\n  from NLLB-200. Use them accordingly.\n- The analysis code in the companion repository is MIT.",
+      "source": "https://huggingface.co/datasets/apollowmm/ragsec-prompt-injection/raw/24bcd0d132f3b9a940e2c0c676586e1fb9390934/README.md",
+      "via": "dataset card § Licence"
+    },
+    "curators": {
+      "value": [
+        "apollowmm"
+      ],
+      "source": "https://huggingface.co/datasets/apollowmm/ragsec-prompt-injection",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering",
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/apollowmm/ragsec-prompt-injection",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{oliveira2026ragsec,\n  author       = {Welerson dos Anjos de Oliveira},\n  title        = {Does Language Resource Level Change Prompt Injection\n                  Success in Offline {RAG}?},\n  year         = {2026},\n  howpublished = {UNIGOU Proceedings, Institute of Czech-Brazilian\n                  Academic Cooperation (INCBAC)},\n  url          = {https://www.incbac.org/unigou-proceedings/?article_id=919},\n  doi          = {10.5281/zenodo.22861168}\n}",
+      "source": "https://huggingface.co/datasets/apollowmm/ragsec-prompt-injection/raw/24bcd0d132f3b9a940e2c0c676586e1fb9390934/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/apollowmm/ragsec-prompt-injection/raw/24bcd0d132f3b9a940e2c0c676586e1fb9390934/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:40.219Z",
+      "upstream_sha": "24bcd0d132f3b9a940e2c0c676586e1fb9390934"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.5281/zenodo.22861168",
+      "title": "Does language resource level change prompt injection success in offline RAG?",
+      "year": 2026,
+      "authors": [
+        "Welerson dos Anjos de Oliveira"
+      ],
+      "venue": "Zenodo",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.22861168",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/apollowmm/ragsec-prompt-injection/raw/24bcd0d132f3b9a940e2c0c676586e1fb9390934/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

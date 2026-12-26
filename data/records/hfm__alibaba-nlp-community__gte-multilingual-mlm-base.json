@@ -1,0 +1,155 @@
+{
+  "id": "hfm:alibaba-nlp-community/gte-multilingual-mlm-base",
+  "type": "model",
+  "source": "huggingface",
+  "title": "gte-multilingual-mlm-base",
+  "hf_id": "alibaba-nlp-community/gte-multilingual-mlm-base",
+  "url": "https://huggingface.co/alibaba-nlp-community/gte-multilingual-mlm-base",
+  "author": "alibaba-nlp-community",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 75,
+  "scope": "multilingual",
+  "tasks": [
+    "fill-mask"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": null,
+  "base_model": [],
+  "datasets_used": [
+    "allenai/c4",
+    "wikimedia/wikipedia",
+    "Skywork/SkyPile-150B",
+    "uonlp/CulturaX"
+  ],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 319,
+  "likes": 0,
+  "created_at": "2026-09-28T21:11:09.000Z",
+  "last_modified": "2026-09-28T21:11:15.000Z",
+  "upstream_sha": "481b1c7bebe4ee7d593762e84aaaef9af68c30db",
+  "arxiv": [
+    "2407.19669"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/alibaba-nlp-community/gte-multilingual-mlm-base",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "481b1c7bebe4ee7d593762e84aaaef9af68c30db",
+    "upstream_last_modified": "2026-09-28T21:11:15.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 481b1c7)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/alibaba-nlp-community/gte-multilingual-mlm-base",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "alibaba-nlp-community"
+      ],
+      "source": "https://huggingface.co/alibaba-nlp-community/gte-multilingual-mlm-base",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "fill-mask"
+      ],
+      "source": "https://huggingface.co/alibaba-nlp-community/gte-multilingual-mlm-base",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2407.19669",
+      "title": "mGTE: Generalized Long-Context Text Representation and Reranking Models for Multilingual Text Retrieval",
+      "year": 2024,
+      "authors": [
+        "Xin Zhang",
+        "Yanzhao Zhang",
+        "Dingkun Long",
+        "Wen Xie",
+        "Ziqi Dai",
+        "Jialong Tang",
+        "Huan Lin",
+        "Baosong Yang"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2407.19669",
+      "pdf": "https://arxiv.org/pdf/2407.19669",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.995Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/alibaba-nlp-community/gte-multilingual-mlm-base"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

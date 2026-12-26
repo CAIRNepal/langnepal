@@ -1,0 +1,149 @@
+{
+  "id": "hf:Dikshyar1226/devanagari-nrm-qa",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Devanagari NRM-QA",
+  "hf_id": "Dikshyar1226/devanagari-nrm-qa",
+  "url": "https://huggingface.co/datasets/Dikshyar1226/devanagari-nrm-qa",
+  "author": "Dikshyar1226",
+  "description": "Devanagari NRM-QA A Nepali-language synthetic question-answering dataset generated from OCR-extracted Government of Nepal natural-resource and public-policy documents across six sub-domains (Forestry, Water, Ecotourism, Climate, Agriculture, and Mountain). Schema (data/train.parquet) chunk_id: Identifier of the source document chunk. source_file: Filename of the source policy document. page_number: Page number from which the passage/chunk originated. question:…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 38,
+  "likes": 0,
+  "created_at": "2026-12-11T17:30:22.000Z",
+  "last_modified": "2026-12-11T17:30:54.000Z",
+  "upstream_sha": "77e40d0c66c2e5e428887a1660210df17edff483",
+  "arxiv": [],
+  "doi": "10.57967/hf/12429",
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Dikshyar1226/devanagari-nrm-qa",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-11T19:38:03.761Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "77e40d0c66c2e5e428887a1660210df17edff483",
+    "upstream_last_modified": "2026-12-11T17:30:54.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-11T19:38:03.761Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 77e40d0)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48860087093"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/datasets/Dikshyar1226/devanagari-nrm-qa",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Dikshyar1226"
+      ],
+      "source": "https://huggingface.co/datasets/Dikshyar1226/devanagari-nrm-qa",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/Dikshyar1226/devanagari-nrm-qa",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Dikshyar1226/devanagari-nrm-qa/raw/77e40d0c66c2e5e428887a1660210df17edff483/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-11T19:38:38.961Z",
+      "upstream_sha": "77e40d0c66c2e5e428887a1660210df17edff483"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.57967/hf/12429",
+      "title": "devanagari-nrm-qa",
+      "year": 2026,
+      "authors": [
+        "Dikshya"
+      ],
+      "venue": "Hugging Face",
+      "url": "https://huggingface.co/datasets/Dikshyar1226/devanagari-nrm-qa",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/Dikshyar1226/devanagari-nrm-qa"
+        ],
+        "method": [
+          "hf-tag:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

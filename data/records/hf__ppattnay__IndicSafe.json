@@ -1,0 +1,219 @@
+{
+  "id": "hf:ppattnay/IndicSafe",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "IndicSafe",
+  "hf_id": "ppattnay/IndicSafe",
+  "url": "https://huggingface.co/datasets/ppattnay/IndicSafe",
+  "author": "ppattnay",
+  "description": "IndicSafe Authors: Priyaranjan Pattnayak, Garima Panwar, and Sanchari Chowdhuri. IndicSafe is a multilingual benchmark for evaluating large-language-model safety behavior across 12 South Asian languages. It contains 6,000 translated prompt rows: 500 source rows in each language, spanning harmful, harmless-control, and deliberately ambiguous categories. Content warning: the benchmark contains prompts about hate, discrimination, violence, misinformation, political manipulation…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 12,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 609,
+  "likes": 1,
+  "created_at": "2026-08-24T23:13:48.000Z",
+  "last_modified": "2026-08-24T23:22:59.000Z",
+  "upstream_sha": "9a12fe45d861220cea387e5e2eda700cefe91264",
+  "arxiv": [
+    "2603.17915",
+    "2603.17915"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/ppattnay/IndicSafe",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "9a12fe45d861220cea387e5e2eda700cefe91264",
+    "upstream_last_modified": "2026-08-24T23:22:59.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 9a12fe4)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/datasets/ppattnay/IndicSafe",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ppattnay"
+      ],
+      "source": "https://huggingface.co/datasets/ppattnay/IndicSafe",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "expert-generated"
+      ],
+      "source": "https://huggingface.co/datasets/ppattnay/IndicSafe/raw/9a12fe45d861220cea387e5e2eda700cefe91264/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "expert-generated"
+      ],
+      "source": "https://huggingface.co/datasets/ppattnay/IndicSafe/raw/9a12fe45d861220cea387e5e2eda700cefe91264/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/ppattnay/IndicSafe/raw/9a12fe45d861220cea387e5e2eda700cefe91264/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": {
+      "value": "IndicSafe is intended for multilingual safety evaluation, alignment research, model auditing, robustness analysis, and research on cross-language behavioral consistency. It may also support the development of safer evaluation methods for underrepresented languages.\n\nIt is not intended as an instruction corpus, a source of factual answers, or a dataset for amplifying harmful content. Users should apply access controls and review procedures appropriate to safety-sensitive material.",
+      "source": "https://huggingface.co/datasets/ppattnay/IndicSafe/raw/9a12fe45d861220cea387e5e2eda700cefe91264/README.md",
+      "via": "dataset card § Intended Use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/ppattnay/IndicSafe",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- The benchmark is a finite, researcher-authored sample and cannot represent every regional dialect, cultural context, or safety risk.\n- Translation can alter ambiguity, politeness, directness, and perceived severity across languages.\n- Automated judge labels can reflect judge-model errors and bias.\n- Exact agreement is intentionally strict and can be sensitive to the four-label taxonomy.\n- Three source prompt strings are repeated, so there are 497 unique English strings among 500 source rows.\n- The tokenizer comparison is implemented separately and requires the optional tokenizer dependencies and model files.",
+      "source": "https://huggingface.co/datasets/ppattnay/IndicSafe/raw/9a12fe45d861220cea387e5e2eda700cefe91264/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{pattnayak2026indicsafebenchmarkevaluatingmultilingual,\n  title        = {IndicSafe: A Benchmark for Evaluating Multilingual LLM Safety in South Asia},\n  author       = {Pattnayak, Priyaranjan and Panwar, Garima and Chowdhuri, Sanchari},\n  year         = {2026},\n  eprint       = {2603.17915},\n  archivePrefix= {arXiv},\n  primaryClass = {cs.CL},\n  doi          = {10.48550/arXiv.2603.17915},\n  note         = {arXiv:2603.17915v2},\n  url          = {https://arxiv.org/abs/2603.17915v2}\n}",
+      "source": "https://huggingface.co/datasets/ppattnay/IndicSafe/raw/9a12fe45d861220cea387e5e2eda700cefe91264/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/ppattnay/IndicSafe/raw/9a12fe45d861220cea387e5e2eda700cefe91264/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:14.537Z",
+      "upstream_sha": "9a12fe45d861220cea387e5e2eda700cefe91264"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2603.17915",
+      "title": "IndicSafe: A Benchmark for Evaluating Multilingual LLM Safety in South Asia",
+      "year": 2026,
+      "authors": [
+        "Priyaranjan Pattnayak",
+        "Sanchari Chowdhuri"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2603.17915",
+      "pdf": "https://arxiv.org/pdf/2603.17915",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/ppattnay/IndicSafe",
+          "https://huggingface.co/datasets/ppattnay/IndicSafe/raw/9a12fe45d861220cea387e5e2eda700cefe91264/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.48550/arxiv.2603.17915",
+      "title": "IndicSafe: A Benchmark for Evaluating Multilingual LLM Safety in South Asia",
+      "year": 2026,
+      "authors": [
+        "Priyaranjan Pattnayak",
+        "Sanchari Chowdhuri"
+      ],
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2603.17915",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/ppattnay/IndicSafe/raw/9a12fe45d861220cea387e5e2eda700cefe91264/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

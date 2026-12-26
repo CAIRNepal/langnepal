@@ -1,0 +1,201 @@
+{
+  "id": "hfm:RetentionLabs/PolyPlex-16B-Duplex-KE",
+  "type": "model",
+  "source": "huggingface",
+  "title": "PolyPlex-16B-Duplex-KE",
+  "hf_id": "RetentionLabs/PolyPlex-16B-Duplex-KE",
+  "url": "https://huggingface.co/RetentionLabs/PolyPlex-16B-Duplex-KE",
+  "author": "RetentionLabs",
+  "description": "",
+  "languages": [
+    "npi",
+    "mai",
+    "bho",
+    "awa",
+    "mag"
+  ],
+  "language_count": 118,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [
+    "RetentionLabs/PolyPlex-16B-Dense"
+  ],
+  "datasets_used": [],
+  "license": "other",
+  "gated": false,
+  "downloads": 269,
+  "likes": 0,
+  "created_at": "2026-11-16T20:24:01.000Z",
+  "last_modified": "2026-12-16T02:23:20.000Z",
+  "upstream_sha": "751f05ecfcc29eb616703760ae94718ed22b5b69",
+  "arxiv": [
+    "2602.06053",
+    "2505.09388"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/RetentionLabs/PolyPlex-16B-Duplex-KE",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:awa",
+      "model-tag:bho",
+      "model-tag:mag",
+      "model-tag:mai",
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-12-16T14:26:22.782Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "751f05ecfcc29eb616703760ae94718ed22b5b69",
+    "upstream_last_modified": "2026-12-16T02:23:20.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-12-16T14:26:22.782Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 751f05e)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49819322498"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/RetentionLabs/PolyPlex-16B-Duplex-KE",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "RetentionLabs"
+      ],
+      "source": "https://huggingface.co/RetentionLabs/PolyPlex-16B-Duplex-KE",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/RetentionLabs/PolyPlex-16B-Duplex-KE",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2505.09388",
+      "title": "Qwen3 Technical Report",
+      "year": 2025,
+      "authors": [
+        "An Yang",
+        "Anfeng Li",
+        "Baosong Yang",
+        "Beichen Zhang",
+        "Binyuan Hui",
+        "Bo Zheng",
+        "Bowen Yu",
+        "Chang Gao"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2505.09388",
+      "pdf": "https://arxiv.org/pdf/2505.09388",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.994Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/RetentionLabs/PolyPlex-16B-Duplex-KE"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2602.06053",
+      "title": "PersonaPlex: Voice and Role Control for Full Duplex Conversational Speech Models",
+      "year": 2026,
+      "authors": [
+        "Rajarshi Roy",
+        "Jonathan Raiman",
+        "Sang-gil Lee",
+        "Teodor-Dumitru Ene",
+        "Robert Kirby",
+        "Sungwon Kim",
+        "Jaehyeon Kim",
+        "Bryan Catanzaro"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2602.06053",
+      "pdf": "https://arxiv.org/pdf/2602.06053",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.994Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/RetentionLabs/PolyPlex-16B-Duplex-KE"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

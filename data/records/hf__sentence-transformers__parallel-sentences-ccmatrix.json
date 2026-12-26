@@ -1,0 +1,128 @@
+{
+  "id": "hf:sentence-transformers/parallel-sentences-ccmatrix",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "CCMatrix",
+  "hf_id": "sentence-transformers/parallel-sentences-ccmatrix",
+  "url": "https://huggingface.co/datasets/sentence-transformers/parallel-sentences-ccmatrix",
+  "author": "sentence-transformers",
+  "description": "Dataset Card for Parallel Sentences - CCMatrix This dataset contains parallel sentences (i.e. English sentence + the same sentences in another language) for numerous other languages. The texts originate from the CCMatrix dataset. Related Datasets The following datasets are also a part of the Parallel Sentences collection: parallel-sentences-europarl parallel-sentences-global-voices parallel-sentences-muse parallel-sentences-jw300…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 75,
+  "scope": "multilingual",
+  "tasks": [
+    "feature-extraction",
+    "sentence-similarity"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 2912823771,
+      "bytes": 641836822750
+    },
+    "per_language": {
+      "npi": {
+        "rows": 708316,
+        "bytes": 124241733,
+        "configs": [
+          "en-ne"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1B<n<10B",
+  "license": null,
+  "gated": false,
+  "downloads": 5750,
+  "likes": 15,
+  "created_at": "2024-05-25T08:10:49.000Z",
+  "last_modified": "2024-06-18T19:49:55.000Z",
+  "upstream_sha": "0c2ecfe22787e119991dbc482b776dc9aa25aa9f",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/sentence-transformers/parallel-sentences-ccmatrix",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "0c2ecfe22787e119991dbc482b776dc9aa25aa9f",
+    "upstream_last_modified": "2024-06-18T19:49:55.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 0c2ecfe)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "sentence-transformers"
+      ],
+      "source": "https://huggingface.co/datasets/sentence-transformers/parallel-sentences-ccmatrix",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "feature-extraction",
+        "sentence-similarity"
+      ],
+      "source": "https://huggingface.co/datasets/sentence-transformers/parallel-sentences-ccmatrix",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/sentence-transformers/parallel-sentences-ccmatrix/raw/0c2ecfe22787e119991dbc482b776dc9aa25aa9f/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:38.003Z",
+      "upstream_sha": "0c2ecfe22787e119991dbc482b776dc9aa25aa9f"
+    },
+    "landing_page": null,
+    "score": 0,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

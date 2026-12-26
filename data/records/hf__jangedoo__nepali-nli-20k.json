@@ -1,0 +1,123 @@
+{
+  "id": "hf:jangedoo/nepali-nli-20k",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepali-nli-20k",
+  "hf_id": "jangedoo/nepali-nli-20k",
+  "url": "https://huggingface.co/datasets/jangedoo/nepali-nli-20k",
+  "author": "jangedoo",
+  "description": "Nepali-Nli-20k Nepali Natural Language Inference Dataset This dataset contains synthetic Natural Language Inference (NLI) examples in the Nepali language. Each example consists of a premise, a hypothesis, and a label indicating the logical relationship between them. The dataset is designed for training and evaluating Nepali language understanding models, especially sentence embedding models, retrieval models, cross-encoders, and other models that need to understand semantic…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 0,
+  "scope": "focused",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 20000,
+      "bytes": 9161815
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10K<n<100K",
+  "license": null,
+  "gated": false,
+  "downloads": 105,
+  "likes": 0,
+  "created_at": "2026-06-09T05:32:31.000Z",
+  "last_modified": "2026-06-11T15:44:08.000Z",
+  "upstream_sha": "0a8e666b852d80310275e8738ba3c9db84933686",
+  "arxiv": [],
+  "doi": null,
+  "inferred_languages": [
+    "npi"
+  ],
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/jangedoo/nepali-nli-20k",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "0a8e666b852d80310275e8738ba3c9db84933686",
+    "upstream_last_modified": "2026-06-11T15:44:08.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 0a8e666)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "jangedoo"
+      ],
+      "source": "https://huggingface.co/datasets/jangedoo/nepali-nli-20k",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "This dataset can be used for:\n\n* Training Nepali sentence embedding models\n* Fine-tuning NLI or classification models\n* Training cross-encoders for semantic matching\n* Building retrieval and reranking systems\n* Evaluating Nepali semantic understanding\n* Creating triplet datasets for contrastive learning\n* Improving Nepali question-answering and search systems",
+      "source": "https://huggingface.co/datasets/jangedoo/nepali-nli-20k/raw/0a8e666b852d80310275e8738ba3c9db84933686/README.md",
+      "via": "dataset card § Intended Uses"
+    },
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": {
+      "value": "Because this is a synthetic dataset, some examples may contain:\n\n* Imperfect logical relationships\n* Repetitive sentence patterns\n* Minor language or grammar issues\n* Culturally plausible but not fact-verified statements\n* Simplified real-world scenarios\n\nUsers are encouraged to inspect, filter, and validate the dataset before using it for high-stakes applications.",
+      "source": "https://huggingface.co/datasets/jangedoo/nepali-nli-20k/raw/0a8e666b852d80310275e8738ba3c9db84933686/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{subedi_nepali_nli_dataset,\n  author = {Subedi, Sanjaya},\n  title = {Nepali Natural Language Inference Dataset},\n  year = {2026},\n  publisher = {Hugging Face},\n  url = {https://huggingface.co/datasets/jangedoo/nepali-nli-20k}\n}",
+      "source": "https://huggingface.co/datasets/jangedoo/nepali-nli-20k/raw/0a8e666b852d80310275e8738ba3c9db84933686/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/jangedoo/nepali-nli-20k/raw/0a8e666b852d80310275e8738ba3c9db84933686/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:16:50.827Z",
+      "upstream_sha": "0a8e666b852d80310275e8738ba3c9db84933686"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "license",
+      "curators",
+      "collection"
+    ]
+  }
+}

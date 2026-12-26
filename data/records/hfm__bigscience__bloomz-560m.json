@@ -1,0 +1,152 @@
+{
+  "id": "hfm:bigscience/bloomz-560m",
+  "type": "model",
+  "source": "huggingface",
+  "title": "bloomz-560m",
+  "hf_id": "bigscience/bloomz-560m",
+  "url": "https://huggingface.co/bigscience/bloomz-560m",
+  "author": "bigscience",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 46,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [],
+  "datasets_used": [
+    "bigscience/xP3"
+  ],
+  "license": "bigscience-bloom-rail-1.0",
+  "gated": false,
+  "downloads": 980895,
+  "likes": 138,
+  "created_at": "2022-10-08T16:14:42.000Z",
+  "last_modified": "2023-05-27T17:27:11.000Z",
+  "upstream_sha": "a2845d7e13dd12efae154a9f1c63fcc2e0cc4b05",
+  "arxiv": [
+    "2211.01786"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/bigscience/bloomz-560m",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "a2845d7e13dd12efae154a9f1c63fcc2e0cc4b05",
+    "upstream_last_modified": "2023-05-27T17:27:11.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha a2845d7)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "bigscience-bloom-rail-1.0",
+      "source": "https://huggingface.co/bigscience/bloomz-560m",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "bigscience"
+      ],
+      "source": "https://huggingface.co/bigscience/bloomz-560m",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/bigscience/bloomz-560m",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2211.01786",
+      "title": "Crosslingual Generalization through Multitask Finetuning",
+      "year": 2022,
+      "authors": [
+        "Niklas Muennighoff",
+        "Thomas Wang",
+        "Lintang Sutawika",
+        "Adam Roberts",
+        "Stella Biderman",
+        "Teven Le Scao",
+        "M Saiful Bari",
+        "Sheng Shen"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2211.01786",
+      "pdf": "https://arxiv.org/pdf/2211.01786",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.996Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/bigscience/bloomz-560m"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

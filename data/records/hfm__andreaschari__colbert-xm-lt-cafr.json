@@ -1,0 +1,112 @@
+{
+  "id": "hfm:andreaschari/colbert-xm-lt-cafr",
+  "type": "model",
+  "source": "huggingface",
+  "title": "colbert-xm-lt-cafr",
+  "hf_id": "andreaschari/colbert-xm-lt-cafr",
+  "url": "https://huggingface.co/andreaschari/colbert-xm-lt-cafr",
+  "author": "andreaschari",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 81,
+  "scope": "multilingual",
+  "tasks": [
+    "sentence-similarity"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "colbert-ai",
+  "base_model": [
+    "antoinelouis/colbert-xm",
+    "facebook/xmod-base"
+  ],
+  "datasets_used": [
+    "sentence-transformers/msmarco-hard-negatives",
+    "unicamp-dl/mmarco"
+  ],
+  "license": "mit",
+  "gated": false,
+  "downloads": 14,
+  "likes": 0,
+  "created_at": "2025-01-08T07:14:25.000Z",
+  "last_modified": "2025-01-10T11:18:07.000Z",
+  "upstream_sha": "0534e28c07a3e284cf71caf0b07925c3c13e68af",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/andreaschari/colbert-xm-lt-cafr",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "0534e28c07a3e284cf71caf0b07925c3c13e68af",
+    "upstream_last_modified": "2025-01-10T11:18:07.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 0534e28)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/andreaschari/colbert-xm-lt-cafr",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "andreaschari"
+      ],
+      "source": "https://huggingface.co/andreaschari/colbert-xm-lt-cafr",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "sentence-similarity"
+      ],
+      "source": "https://huggingface.co/andreaschari/colbert-xm-lt-cafr",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

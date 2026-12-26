@@ -1,0 +1,139 @@
+{
+  "id": "hf:damo-da/ciaa-annual-reports",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "CIAA Annual Reports (Nepal) — transcripts, tables and chart data",
+  "hf_id": "damo-da/ciaa-annual-reports",
+  "url": "https://huggingface.co/datasets/damo-da/ciaa-annual-reports",
+  "author": "damo-da",
+  "description": "CIAA Annual Reports — Nepali transcripts, ruled tables and chart data Machine-readable transcripts of the annual reports of Nepal's Commission for the Investigation of Abuse of Authority (अख्तियार दुरुपयोग अनुसन्धान आयोग, CIAA) — all 35 it has published to date. The 1st to 35th reports, fiscal years BS 2047/48 – 2081/82 (AD 1990–2025). The CIAA publishes these as PDFs whose text layer is, for several years, legacy pre-Unicode Devanagari that ordinary extractors turn into…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-retrieval",
+    "table-question-answering",
+    "document-question-answering",
+    "feature-extraction"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "image",
+    "tabular",
+    "text"
+  ],
+  "media": "image",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 317,
+  "likes": 0,
+  "created_at": "2026-08-16T05:10:09.000Z",
+  "last_modified": "2026-08-17T16:11:22.000Z",
+  "upstream_sha": "eafef6d7e6da2788ea436f2ed13b7508c4106633",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/damo-da/ciaa-annual-reports",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "eafef6d7e6da2788ea436f2ed13b7508c4106633",
+    "upstream_last_modified": "2026-08-17T16:11:22.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha eafef6d)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/datasets/damo-da/ciaa-annual-reports",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "The transcripts, table extractions, chart data and tooling are released under\n**CC BY-NC 4.0**.\n\nThe **source PDFs are government documents** — publications of the CIAA, a\nconstitutional body of the Government of Nepal, issued for free public download\nby the Commission itself. They are republished here unmodified, as public record,\nso that any extracted value can be checked against its original; `documents`\ncarries a SHA-256 for each one. Note that **8 of the 35** reports\nprint a rights colophon — the word `सर्वाधिकार` (*all rights*) — and\n**4** of those spell it out in full as\n`सर्वाधिकारः प्रकाशकमा निहित`, *all rights vested in the publisher*. Both counts are\ngiven because they are different measurements and an earlier version of this card\nquoted the full phrase alongside the count for the shorter one. Recorded for\ncompleteness; if you have a rights concern, open a discussion on this dataset.\n\nReport content names individuals — officials prosecuted, convicted or acquitted.\nIt is reproduced as published by the CIAA, with no additions. Treat it as the\nprimary legal record it is: an entry does not by itself establish guilt, and\noutcomes recorded in one year's report may have been overturned on appeal later.",
+      "source": "https://huggingface.co/datasets/damo-da/ciaa-annual-reports/raw/eafef6d7e6da2788ea436f2ed13b7508c4106633/README.md",
+      "via": "dataset card § Licence and rights"
+    },
+    "curators": {
+      "value": [
+        "damo-da"
+      ],
+      "source": "https://huggingface.co/datasets/damo-da/ciaa-annual-reports",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/damo-da/ciaa-annual-reports/raw/eafef6d7e6da2788ea436f2ed13b7508c4106633/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-retrieval",
+        "table-question-answering",
+        "document-question-answering",
+        "feature-extraction"
+      ],
+      "source": "https://huggingface.co/datasets/damo-da/ciaa-annual-reports",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "0. **The text was produced two different ways, and coverage is not uniform across\n   the series.** 21 reports have a usable PDF text layer and were\n   converted by `likhit`; **14 reports — the earliest ones — have no\n   text layer at all** (zero extractable characters), so every page of them was\n   rendered at 300 DPI and transcribed by a **per-page vision read**. Filter on\n   `documents.text_source` (`likhit` / `vision_ocr`) whenever provenance matters.\n   Three consequences, all measurable in the data:\n   - **2 pages (0.2% of the 1,303 vision-read pages) were\n     NOT transcribed**, down from 16: a re-read pass on 2026-08-16 recovered 14 of\n     them, and **10 of those had never been unreadable at all** — the page's whole\n     printed content is the annex heading `अनुसूचीहरू`, the reader returned exactly\n     that, and a length heuristic discarded it as commentary. Two more were reported\n     illegible only because a recorded rotation rendered them upside down. What\n     remains is one blank leaf carrying nothing but a rubber stamp, and one sheet\n     whose 1-bit scan threshold destroyed the Devanagari headstroke (4.3% of its ink\n     in horizontal runs ≥8px, against 20–23% on pages of the same report that\n     transcribed cleanly). They carry `anchor_fidelity = 'ocr_unread'` with an\n     `` naming the failure, and are distinguished from genuinely\n     blank pages by measuring inked pixels on the render rather than by trusting the\n     model. This is the dataset's real cov…",
+      "source": "https://huggingface.co/datasets/damo-da/ciaa-annual-reports/raw/eafef6d7e6da2788ea436f2ed13b7508c4106633/README.md",
+      "via": "dataset card § Known limitations — read these before quoting a number"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{ciaa_annual_reports,\n  title        = {CIAA Annual Reports: Nepali transcripts, ruled tables and chart data},\n  year         = {2026},\n  howpublished = {Hugging Face dataset},\n  url          = {https://huggingface.co/datasets/damo-da/ciaa-annual-reports},\n  note         = {Reports 1--35, BS 2047/48--2081/82; source PDFs published by the\n                  Commission for the Investigation of Abuse of Authority, Nepal.\n                  Text extracted with likhit e40093a.}\n}",
+      "source": "https://huggingface.co/datasets/damo-da/ciaa-annual-reports/raw/eafef6d7e6da2788ea436f2ed13b7508c4106633/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/damo-da/ciaa-annual-reports/raw/eafef6d7e6da2788ea436f2ed13b7508c4106633/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:19.991Z",
+      "upstream_sha": "eafef6d7e6da2788ea436f2ed13b7508c4106633"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

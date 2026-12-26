@@ -1,0 +1,129 @@
+{
+  "id": "hf:Schtumpfnagel/tenegram-multilingual-ui",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Tenegram Multilingual UI Corpus",
+  "hf_id": "Schtumpfnagel/tenegram-multilingual-ui",
+  "url": "https://huggingface.co/datasets/Schtumpfnagel/tenegram-multilingual-ui",
+  "author": "Schtumpfnagel",
+  "description": "Tenegram Multilingual UI Corpus (192 Languages) A parallel user-interface localization corpus from Tenegram — the minimalist, text-only 10-word microblog. Every string in this dataset comes directly from Tenegram's production interface catalog (316 UI keys across 192 languages, 59,630 validated string pairs in total, including 13 right-to-left scripts and dozens of low-resource languages such as Santali, Standard Moroccan Tamazight, Shan, Manipuri, Kabyle, Papiamento, Tok Pisin…",
+  "languages": [
+    "npi",
+    "bho",
+    "mai",
+    "sat"
+  ],
+  "language_count": 190,
+  "scope": "multilingual",
+  "tasks": [
+    "translation",
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 91,
+  "likes": 0,
+  "created_at": "2026-12-17T10:34:35.000Z",
+  "last_modified": "2026-12-17T10:57:30.000Z",
+  "upstream_sha": "33db160f725e40086ec6cc50c47094b50ceb9404",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Schtumpfnagel/tenegram-multilingual-ui",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:bho",
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-12-18T09:39:42.074Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "33db160f725e40086ec6cc50c47094b50ceb9404",
+    "upstream_last_modified": "2026-12-17T10:57:30.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-18T09:39:42.074Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 33db160)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50268160170"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/Schtumpfnagel/tenegram-multilingual-ui",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Schtumpfnagel"
+      ],
+      "source": "https://huggingface.co/datasets/Schtumpfnagel/tenegram-multilingual-ui",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "1. **Minimalist Source Design:** Tenegram's interface is written in concise, low-clutter English designed for single-column mobile and desktop cards without avatars, photos, or videos.\n2. **Context-Aware Localization:** Each key is paired with structural UI role hints (button action verbs vs. state labels vs. pluralized counters) and translated idiomatically rather than word-for-word, preserving locked product constants (`Tenegram`, `Reten`, `Pro`, `Free`, `RSS`, `IDEA`, `TRIM`).\n3. **Mechanical Placeholder & Entity Verification:** Every exported translation passes deterministic post-validation confirming that all `{placeholder}` variables, `@tenegram` / `#tenegram` entities, and support addresses survive intact, and that Serbian (`sr-Latn`) contains zero residual Cyrillic characters.",
+      "source": "https://huggingface.co/datasets/Schtumpfnagel/tenegram-multilingual-ui/raw/33db160f725e40086ec6cc50c47094b50ceb9404/README.md",
+      "via": "dataset card § Methodology & Quality Assurance"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation",
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/Schtumpfnagel/tenegram-multilingual-ui",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{tenegram_multilingual_ui_2026,\n  author       = {Tenegram},\n  title        = {Tenegram Multilingual UI Corpus: Parallel Microblog Interface Strings Across 192 Languages},\n  year         = {2026},\n  version      = {1.0.0},\n  publisher    = {Tenegram},\n  url          = {https://www.tenegram.com}\n}",
+      "source": "https://huggingface.co/datasets/Schtumpfnagel/tenegram-multilingual-ui/raw/33db160f725e40086ec6cc50c47094b50ceb9404/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Schtumpfnagel/tenegram-multilingual-ui/raw/33db160f725e40086ec6cc50c47094b50ceb9404/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-18T09:40:09.574Z",
+      "upstream_sha": "33db160f725e40086ec6cc50c47094b50ceb9404"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "uses"
+    ]
+  }
+}

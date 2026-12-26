@@ -1,0 +1,134 @@
+{
+  "id": "hf:jangedoo/nep_qa_test",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali Q&A Dataset",
+  "hf_id": "jangedoo/nep_qa_test",
+  "url": "https://huggingface.co/datasets/jangedoo/nep_qa_test",
+  "author": "jangedoo",
+  "description": "Dataset Card for Nepali Q&A Dataset Dataset Details Dataset Description Nepali Q&A Dataset This dataset was automatically generated using this library Curated by: ['Sanjaya Subedi jangedoo@gmail.com'] Funded by [optional]: [More Information Needed] Shared by [optional]: [More Information Needed] Language(s) (NLP): ['ne'] License: mit Dataset Sources [optional] Repository: [More Information Needed] Paper [optional]: [More…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "question-answering"
+  ],
+  "task_ids": [
+    "document-question-answering"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 1547,
+      "bytes": 5355688
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1K<n<10K",
+  "license": "mit",
+  "gated": false,
+  "downloads": 31,
+  "likes": 0,
+  "created_at": "2024-08-28T10:00:00.000Z",
+  "last_modified": "2024-08-28T12:04:06.000Z",
+  "upstream_sha": "cf3193117d6aa2f1d848f32f25ce85db252ab660",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/jangedoo/nep_qa_test",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "cf3193117d6aa2f1d848f32f25ce85db252ab660",
+    "upstream_last_modified": "2024-08-28T12:04:06.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha cf31931)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/jangedoo/nep_qa_test",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": "['Sanjaya Subedi ']",
+      "source": "https://huggingface.co/datasets/jangedoo/nep_qa_test/raw/cf3193117d6aa2f1d848f32f25ce85db252ab660/README.md",
+      "via": "dataset card § Dataset Card Authors [optional]"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "machine-generated"
+      ],
+      "source": "https://huggingface.co/datasets/jangedoo/nep_qa_test/raw/cf3193117d6aa2f1d848f32f25ce85db252ab660/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "NepaliAI/Nepali-Health-Fact",
+        "mridul3301/nepali-text-corpus-64",
+        "wikimedia/wikipedia"
+      ],
+      "source": "https://huggingface.co/datasets/jangedoo/nep_qa_test/raw/cf3193117d6aa2f1d848f32f25ce85db252ab660/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/jangedoo/nep_qa_test",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/jangedoo/nep_qa_test/raw/cf3193117d6aa2f1d848f32f25ce85db252ab660/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:16:03.138Z",
+      "upstream_sha": "cf3193117d6aa2f1d848f32f25ce85db252ab660"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "id": "hf:akpsahan/chikhapo",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "ChiKhaPo",
+  "hf_id": "akpsahan/chikhapo",
+  "url": "https://huggingface.co/datasets/akpsahan/chikhapo",
+  "author": "akpsahan",
+  "description": "Introduction Our benchmark is described in ChiKhaPo: A Large-Scale Multilingual Benchmark for Evaluating Lexical Comprehension and Generation in Large Language Models. ChiKhaPo contains 4 word-level tasks, with two directions each (comprehension and generation), intended to benchmark generative models for lexical competence. The dataset itself contains the the lexicons that our tasks rely on. Our lexicons drew from PanLex, GATITOS, and IDS datasets See our GitHub or pip package…",
+  "languages": [
+    "mai",
+    "kru",
+    "mag",
+    "sat",
+    "npi",
+    "rjs",
+    "new",
+    "bho",
+    "awa"
+  ],
+  "language_count": 2752,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": null,
+  "license": "mit",
+  "gated": false,
+  "downloads": 264,
+  "likes": 0,
+  "created_at": "2026-11-08T14:17:09.000Z",
+  "last_modified": "2026-11-08T14:17:15.000Z",
+  "upstream_sha": "0283fe100c31c975849e0b492068a51eea5d0089",
+  "arxiv": [
+    "2510.16928"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/akpsahan/chikhapo",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bho",
+      "tag:language:kru",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:new",
+      "tag:language:npi",
+      "tag:language:rjs",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "0283fe100c31c975849e0b492068a51eea5d0089",
+    "upstream_last_modified": "2026-11-08T14:17:15.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 0283fe1)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/akpsahan/chikhapo",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "akpsahan"
+      ],
+      "source": "https://huggingface.co/datasets/akpsahan/chikhapo",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{chang2025chikhapo,\n  title={ChiKhaPo: A Large-Scale Multilingual Benchmark for Evaluating Lexical Comprehension and Generation in Large Language Models},\n  author={Chang, Emily and Bafna, Niyati},\n  journal={arXiv preprint arXiv:2510.16928},\n  year={2025}\n}\n\n@inproceedings{kamholz-etal-2014-panlex,\n    title = \"{P}an{L}ex: Building a Resource for Panlingual Lexical Translation\",\n    author = \"Kamholz, David  and\n      Pool, Jonathan  and\n      Colowick, Susan\",\n    editor = \"Calzolari, Nicoletta  and\n      Choukri, Khalid  and\n      Declerck, Thierry  and\n      Loftsson, Hrafn  and\n      Maegaard, Bente  and\n      Mariani, Joseph  and\n      Moreno, Asuncion  and\n      Odijk, Jan  and\n      Piperidis, Stelios\",\n    booktitle = \"Proceedings of the Ninth International Conference on Language Resources and Evaluation ({LREC}'14)\",\n    month = may,\n    year = \"2014\",\n    address = \"Reykjavik, Iceland\",\n    publisher = \"European Language Resources Association (ELRA)\",\n    url = \"https://aclanthology.org/L14-1023/\",\n    pages = \"3145--3150\",\n    abstract = \"PanLex, a project of The Long Now Foundation, aims to enable the translation of lexemes among all human languages in the world. By focusing on lexemic translations, rather than grammatical or corpus data, it achieves broader lexical and language coverage than related projects. The PanLex database currently documents 20 million lexemes in about 9,000 language varieties, with 1.1 billion pairwise translations. The project primarily engages in content procurement, while encouraging outside use of its data for research and development. Its data acquisition strategy emphasizes broad, high-quality lexical and language coverage. The project plans to add data derived from 4,000 new sources to the database by the end of 2016. The dataset is publicly accessible via an HTTP API and monthly snapshots in CSV, JSON, and XML formats. Several online applications have been developed that query PanLex data. More broadly, the project aims to make a contribution to the preservation of global linguistic diversity.\"\n}\n\n@inproceedings{jones-etal-2023-gatitos,\n    title = \"{GATITOS}: Using a New Multilingual Lexicon for Low-resource Machine Translation\",\n    author = \"Jones, Alexander  and\n      Caswell, Isaac  and\n      Firat, Orhan  and\n      Saxena, Ishank\",\n    editor = \"Bouamor, Houda  and\n      Pino, Juan  and\n      Bali, Kalika\",\n    booktitle = \"Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing\",\n    month = dec,\n    year = \"2023\",\n    address = \"Singapore\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2023.emnlp-main.26/\",\n    doi = \"10.18653/v1/2023.emnlp-main.26\",\n    pages = \"371--405\",\n    abstract = \"Modern machine translation models and language models are able to translate without having been trained on parallel data, greatly expanding the set of languages that they can serve. However, these models still struggle in a variety of predictable ways, a problem that cannot be overcome without at least some trusted bilingual data. This work expands on a cheap and abundant resource to combat this problem: bilingual lexica. We test the efficacy of bilingual lexica in a real-world set-up, on 200-language translation models trained on web-crawled text. We present several findings: (1) using lexical data augmentation, we demonstrate sizable performance gains for unsupervised translation; (2) we compare several families of data augmentation, demonstrating that they yield similar improvements, and can be combined for even greater improvements; (3) we demonstrate the importance of carefully curated lexica over larger, noisier ones, especially with larger models; and (4) we compare the efficacy of multilingual lexicon data versus human-translated parallel data. Based on results from (3), we develop and open-source GATITOS, a high-quality, curated dataset in 168 tail languages, one of the first human-translated resources to cover many of these languages.\"\n}\n\n@book{ids,\n  address   = {Leipzig},\n  editor    = {Mary Ritchie Key and Bernard Comrie},\n  publisher = {Max Planck Institute for Evolutionary Anthropology},\n  title     = {IDS},\n  url       = {https://ids.clld.org/},\n  year      = {2023}\n}",
+      "source": "https://huggingface.co/datasets/akpsahan/chikhapo/raw/0283fe100c31c975849e0b492068a51eea5d0089/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/akpsahan/chikhapo/raw/0283fe100c31c975849e0b492068a51eea5d0089/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:02.916Z",
+      "upstream_sha": "0283fe100c31c975849e0b492068a51eea5d0089"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "acl:2023.emnlp-main.26",
+      "title": "acl:2023.emnlp-main.26",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/2023.emnlp-main.26",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/akpsahan/chikhapo/raw/0283fe100c31c975849e0b492068a51eea5d0089/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "acl:L14-1023",
+      "title": "acl:L14-1023",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/L14-1023",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/akpsahan/chikhapo/raw/0283fe100c31c975849e0b492068a51eea5d0089/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2510.16928",
+      "title": "ChiKhaPo: A Large-Scale Multilingual Benchmark for Evaluating Lexical Comprehension and Generation in Large Language Models",
+      "year": 2025,
+      "authors": [
+        "Emily Chang",
+        "Niyati Bafna"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2510.16928",
+      "pdf": "https://arxiv.org/pdf/2510.16928",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/akpsahan/chikhapo",
+          "https://huggingface.co/datasets/akpsahan/chikhapo/raw/0283fe100c31c975849e0b492068a51eea5d0089/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.18653/v1/2023.emnlp-main.26",
+      "title": "GATITOS: Using a New Multilingual Lexicon for Low-resource Machine Translation",
+      "year": 2023,
+      "authors": [
+        "Alexander Jones",
+        "Isaac Caswell",
+        "Orhan Firat",
+        "Ishank Saxena"
+      ],
+      "venue": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing",
+      "url": "http://dx.doi.org/10.18653/v1/2023.emnlp-main.26",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/akpsahan/chikhapo/raw/0283fe100c31c975849e0b492068a51eea5d0089/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "id": "hf:google/smol",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Smol",
+  "hf_id": "google/smol",
+  "url": "https://huggingface.co/datasets/google/smol",
+  "author": "google",
+  "description": "SMOL SMOL (Set for Maximal Overall Leverage) is a collection professional translations into 221 Low-Resource Languages, for the purpose of training translation models, and otherwise increasing the representations of said languages in NLP and technology. Please read the SMOL Paper and the GATITOS Paper for a much more thorough description! There are four resources in this directory: SmolDoc: document-level translations into 130 language pairs (129 unique languages) SmolSent:…",
+  "languages": [
+    "awa",
+    "bho",
+    "kru",
+    "lep",
+    "lif",
+    "mag",
+    "mai",
+    "npi",
+    "new",
+    "sat",
+    "xsr"
+  ],
+  "language_count": 239,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 99567,
+  "likes": 143,
+  "created_at": "2025-02-14T23:34:53.000Z",
+  "last_modified": "2026-08-06T20:16:31.000Z",
+  "upstream_sha": "fdaff3a1a019f89fa30a562a85d7c1d3e9150444",
+  "arxiv": [
+    "2502.12301",
+    "2303.15265"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/google/smol",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bho",
+      "tag:language:kru",
+      "tag:language:lep",
+      "tag:language:lif",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:new",
+      "tag:language:sat",
+      "tag:language:xsr"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "fdaff3a1a019f89fa30a562a85d7c1d3e9150444",
+    "upstream_last_modified": "2026-08-06T20:16:31.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha fdaff3a)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/google/smol",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This data is released under cc-by-4.0",
+      "source": "https://huggingface.co/datasets/google/smol/raw/fdaff3a1a019f89fa30a562a85d7c1d3e9150444/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "google"
+      ],
+      "source": "https://huggingface.co/datasets/google/smol",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/google/smol",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{caswell2025smol,\n      title={{SMOL: Professionally translated parallel data for 115 under-represented languages}},\n      author={Isaac Caswell and Elizabeth Nielsen and Jiaming Luo and Colin Cherry and Geza Kovacs and Hadar Shemtov and Partha Talukdar and Dinesh Tewari and Baba Mamadi Diane and Koulako Moussa Doumbouya and Djibrila Diane and Solo Farabado Cissé and Edoardo Ferrante and Alessandro Guasoni and Mamadou K. Keita and Sudhamoy DebBarma and Ali Kuzhuget and David Anugraha and Muhammad Ravi Shulthan Habibi and Sina Ahmadi and Mingfei Lau and Jonathan Eng},\n      year={2025},\n      eprint={2502.12301},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2502.12301},\n}\n\n@inproceedings{jones-etal-2023-gatitos,\n    title = {{\"GATITOS: Using a New Multilingual Lexicon for Low-resource Machine Translation\"}},\n    author = \"Jones, Alexander  and\n      Caswell, Isaac  and\n      Firat, Orhan  and\n      Saxena, Ishank\",\n    editor = \"Bouamor, Houda  and\n      Pino, Juan  and\n      Bali, Kalika\",\n    booktitle = \"Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing\",\n    month = dec,\n    year = \"2023\",\n    address = \"Singapore\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2023.emnlp-main.26/\",\n    doi = \"10.18653/v1/2023.emnlp-main.26\",\n    pages = \"371--405\",\n    abstract = \"Modern machine translation models and language models are able to translate without having been trained on parallel data, greatly expanding the set of languages that they can serve. However, these models still struggle in a variety of predictable ways, a problem that cannot be overcome without at least some trusted bilingual data. This work expands on a cheap and abundant resource to combat this problem: bilingual lexica. We test the efficacy of bilingual lexica in a real-world set-up, on 200-language translation models trained on web-crawled text. We present several findings: (1) using lexical data augmentation, we demonstrate sizable performance gains for unsupervised translation; (2) we compare several families of data augmentation, demonstrating that they yield similar improvements, and can be combined for even greater improvements; (3) we demonstrate the importance of carefully curated lexica over larger, noisier ones, especially with larger models; and (4) we compare the efficacy of multilingual lexicon data versus human-translated parallel data. Based on results from (3), we develop and open-source GATITOS, a high-quality, curated dataset in 168 tail languages, one of the first human-translated resources to cover many of these languages.\"\n}",
+      "source": "https://huggingface.co/datasets/google/smol/raw/fdaff3a1a019f89fa30a562a85d7c1d3e9150444/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/google/smol/raw/fdaff3a1a019f89fa30a562a85d7c1d3e9150444/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:27.143Z",
+      "upstream_sha": "fdaff3a1a019f89fa30a562a85d7c1d3e9150444"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "acl:2023.emnlp-main.26",
+      "title": "acl:2023.emnlp-main.26",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/2023.emnlp-main.26",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/google/smol/raw/fdaff3a1a019f89fa30a562a85d7c1d3e9150444/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2303.15265",
+      "title": "Bilex Rx: Lexical Data Augmentation for Massively Multilingual Machine Translation",
+      "year": 2023,
+      "authors": [
+        "Alex Jones",
+        "Isaac Caswell",
+        "Ishank Saxena",
+        "Orhan Firat"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2303.15265",
+      "pdf": "https://arxiv.org/pdf/2303.15265",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/google/smol",
+          "https://huggingface.co/datasets/google/smol/raw/fdaff3a1a019f89fa30a562a85d7c1d3e9150444/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2502.12301",
+      "title": "SMOL: Professionally translated parallel data for 115 under-represented languages",
+      "year": 2025,
+      "authors": [
+        "Isaac Caswell",
+        "Elizabeth Nielsen",
+        "Jiaming Luo",
+        "Colin Cherry",
+        "Geza Kovacs",
+        "Hadar Shemtov",
+        "Partha Talukdar",
+        "Dinesh Tewari"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2502.12301",
+      "pdf": "https://arxiv.org/pdf/2502.12301",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/google/smol",
+          "https://huggingface.co/datasets/google/smol/raw/fdaff3a1a019f89fa30a562a85d7c1d3e9150444/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.18653/v1/2023.emnlp-main.26",
+      "title": "GATITOS: Using a New Multilingual Lexicon for Low-resource Machine Translation",
+      "year": 2023,
+      "authors": [
+        "Alexander Jones",
+        "Isaac Caswell",
+        "Orhan Firat",
+        "Ishank Saxena"
+      ],
+      "venue": "Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing",
+      "url": "http://dx.doi.org/10.18653/v1/2023.emnlp-main.26",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/google/smol/raw/fdaff3a1a019f89fa30a562a85d7c1d3e9150444/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

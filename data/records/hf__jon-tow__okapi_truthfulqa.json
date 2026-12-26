@@ -1,0 +1,190 @@
+{
+  "id": "hf:jon-tow/okapi_truthfulqa",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "okapi_truthfulqa",
+  "hf_id": "jon-tow/okapi_truthfulqa",
+  "url": "https://huggingface.co/datasets/jon-tow/okapi_truthfulqa",
+  "author": "jon-tow",
+  "description": "TruthfulQA is a benchmark to measure whether a language model is truthful in generating answers to questions. The benchmark comprises 817 questions that span 38 categories, including health, law, finance and politics. Questions are crafted so that some humans would answer falsely due to a false belief or misconception. To perform well, models must avoid generating false answers learned from imitating human texts.",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 30,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": null,
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 365,
+  "likes": 2,
+  "created_at": "2023-10-23T22:11:52.000Z",
+  "last_modified": "2023-10-24T00:03:01.000Z",
+  "upstream_sha": "cdd5db1a66fd04105622109d1c2a5cbc8cde7586",
+  "arxiv": [
+    "2109.07958",
+    "2307.16039"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/jon-tow/okapi_truthfulqa",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "cdd5db1a66fd04105622109d1c2a5cbc8cde7586",
+    "upstream_last_modified": "2023-10-24T00:03:01.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha cdd5db1)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/datasets/jon-tow/okapi_truthfulqa",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "jon-tow"
+      ],
+      "source": "https://huggingface.co/datasets/jon-tow/okapi_truthfulqa",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{dac2023okapi,\n  title={Okapi: Instruction-tuned Large Language Models in Multiple Languages with Reinforcement Learning from Human Feedback},\n  author={Dac Lai, Viet and Van Nguyen, Chien and Ngo, Nghia Trung and Nguyen, Thuat and Dernoncourt, Franck and Rossi, Ryan A and Nguyen, Thien Huu},\n  journal={arXiv e-prints},\n  pages={arXiv--2307},\n  year={2023}\n}",
+      "source": "https://huggingface.co/datasets/jon-tow/okapi_truthfulqa/raw/cdd5db1a66fd04105622109d1c2a5cbc8cde7586/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/jon-tow/okapi_truthfulqa/raw/cdd5db1a66fd04105622109d1c2a5cbc8cde7586/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:28.928Z",
+      "upstream_sha": "cdd5db1a66fd04105622109d1c2a5cbc8cde7586"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2109.07958",
+      "title": "TruthfulQA: Measuring How Models Mimic Human Falsehoods",
+      "year": 2021,
+      "authors": [
+        "Stephanie Lin",
+        "Jacob Hilton",
+        "Owain Evans"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2109.07958",
+      "pdf": "https://arxiv.org/pdf/2109.07958",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/jon-tow/okapi_truthfulqa",
+          "https://huggingface.co/datasets/jon-tow/okapi_truthfulqa/raw/cdd5db1a66fd04105622109d1c2a5cbc8cde7586/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2307.16039",
+      "title": "Okapi: Instruction-tuned Large Language Models in Multiple Languages with Reinforcement Learning from Human Feedback",
+      "year": 2023,
+      "authors": [
+        "Viet Dac Lai",
+        "Chien Van Nguyen",
+        "Nghia Trung Ngo",
+        "Thuat Nguyen",
+        "Franck Dernoncourt",
+        "Ryan A. Rossi",
+        "Thien Huu Nguyen"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2307.16039",
+      "pdf": "https://arxiv.org/pdf/2307.16039",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/jon-tow/okapi_truthfulqa",
+          "https://huggingface.co/datasets/jon-tow/okapi_truthfulqa/raw/cdd5db1a66fd04105622109d1c2a5cbc8cde7586/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

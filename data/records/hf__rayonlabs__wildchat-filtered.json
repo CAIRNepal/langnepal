@@ -1,0 +1,123 @@
+{
+  "id": "hf:rayonlabs/wildchat-filtered",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "wildchat-filtered",
+  "hf_id": "rayonlabs/wildchat-filtered",
+  "url": "https://huggingface.co/datasets/rayonlabs/wildchat-filtered",
+  "author": "rayonlabs",
+  "description": "WildChat Filtered Dataset This is a filtered version of the WildChat-4.8M dataset. Dataset Description This dataset contains 3,199,860 conversations between human users and ChatGPT, filtered to keep only the essential conversation structure. Data Structure Each conversation contains only: conversations: A list of message objects with: role: Either \"user\" or \"assistant\" content: The text content of the message All other metadata (timestamps…",
+  "languages": [
+    "npi",
+    "new",
+    "sat"
+  ],
+  "language_count": 108,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "odc-by",
+  "gated": false,
+  "downloads": 165,
+  "likes": 1,
+  "created_at": "2025-09-30T16:16:01.000Z",
+  "last_modified": "2025-09-30T16:23:23.000Z",
+  "upstream_sha": "1014a0cfdcb49d2b9d47f8ba9f9de5ee55200755",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/rayonlabs/wildchat-filtered",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne",
+      "tag:language:new",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "1014a0cfdcb49d2b9d47f8ba9f9de5ee55200755",
+    "upstream_last_modified": "2025-09-30T16:23:23.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 1014a0c)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "odc-by",
+      "source": "https://huggingface.co/datasets/rayonlabs/wildchat-filtered",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "rayonlabs"
+      ],
+      "source": "https://huggingface.co/datasets/rayonlabs/wildchat-filtered",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/rayonlabs/wildchat-filtered",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{\n  zhao2024wildchat,\n  title={WildChat: 1M Chat{GPT} Interaction Logs in the Wild},\n  author={Wenting Zhao and Xiang Ren and Jack Hessel and Claire Cardie and Yejin Choi and Yuntian Deng},\n  booktitle={The Twelfth International Conference on Learning Representations},\n  year={2024},\n  url={https://openreview.net/forum?id=Bl8u7ZRlbM}\n}",
+      "source": "https://huggingface.co/datasets/rayonlabs/wildchat-filtered/raw/1014a0cfdcb49d2b9d47f8ba9f9de5ee55200755/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/rayonlabs/wildchat-filtered/raw/1014a0cfdcb49d2b9d47f8ba9f9de5ee55200755/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:19.561Z",
+      "upstream_sha": "1014a0cfdcb49d2b9d47f8ba9f9de5ee55200755"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

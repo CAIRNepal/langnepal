@@ -1,0 +1,150 @@
+{
+  "id": "hfm:zouhar/COMET-instant-self-confidence",
+  "type": "model",
+  "source": "huggingface",
+  "title": "COMET-instant-self-confidence",
+  "hf_id": "zouhar/COMET-instant-self-confidence",
+  "url": "https://huggingface.co/zouhar/COMET-instant-self-confidence",
+  "author": "zouhar",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 94,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "comet",
+  "base_model": [
+    "FacebookAI/xlm-roberta-large"
+  ],
+  "datasets_used": [],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 15,
+  "likes": 2,
+  "created_at": "2025-02-19T14:23:52.000Z",
+  "last_modified": "2025-02-26T13:58:28.000Z",
+  "upstream_sha": "adfd71f04292352f894e8a5fe6140e03e149f50c",
+  "arxiv": [
+    "2502.14429"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/zouhar/COMET-instant-self-confidence",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "adfd71f04292352f894e8a5fe6140e03e149f50c",
+    "upstream_last_modified": "2025-02-26T13:58:28.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha adfd71f)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/zouhar/COMET-instant-self-confidence",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "zouhar"
+      ],
+      "source": "https://huggingface.co/zouhar/COMET-instant-self-confidence",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/zouhar/COMET-instant-self-confidence",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2502.14429",
+      "title": "Early-Exit and Instant Confidence Translation Quality Estimation",
+      "year": 2025,
+      "authors": [
+        "Vilém Zouhar",
+        "Maike Züfle",
+        "Beni Egressy",
+        "Julius Cheng",
+        "Mrinmaya Sachan",
+        "Jan Niehues"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2502.14429",
+      "pdf": "https://arxiv.org/pdf/2502.14429",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/zouhar/COMET-instant-self-confidence"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

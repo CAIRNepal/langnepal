@@ -1,0 +1,108 @@
+{
+  "id": "hfm:Bibidh/civicLens-llama3.2-3b-nepali-legal",
+  "type": "model",
+  "source": "huggingface",
+  "title": "civicLens-llama3.2-3b-nepali-legal",
+  "hf_id": "Bibidh/civicLens-llama3.2-3b-nepali-legal",
+  "url": "https://huggingface.co/Bibidh/civicLens-llama3.2-3b-nepali-legal",
+  "author": "Bibidh",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "peft",
+  "base_model": [
+    "meta-llama/Llama-3.2-3B-Instruct"
+  ],
+  "datasets_used": [],
+  "license": "llama3.2",
+  "gated": false,
+  "downloads": 9,
+  "likes": 0,
+  "created_at": "2026-03-17T17:43:14.000Z",
+  "last_modified": "2026-03-17T17:46:48.000Z",
+  "upstream_sha": "cf48a5336d9dfcb88a4e91f859a94e36b518428d",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/Bibidh/civicLens-llama3.2-3b-nepali-legal",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "cf48a5336d9dfcb88a4e91f859a94e36b518428d",
+    "upstream_last_modified": "2026-03-17T17:46:48.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha cf48a53)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "llama3.2",
+      "source": "https://huggingface.co/Bibidh/civicLens-llama3.2-3b-nepali-legal",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Bibidh"
+      ],
+      "source": "https://huggingface.co/Bibidh/civicLens-llama3.2-3b-nepali-legal",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/Bibidh/civicLens-llama3.2-3b-nepali-legal",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

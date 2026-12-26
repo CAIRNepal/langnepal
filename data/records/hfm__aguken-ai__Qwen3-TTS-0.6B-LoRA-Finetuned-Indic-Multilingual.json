@@ -1,0 +1,158 @@
+{
+  "id": "hfm:aguken-ai/Qwen3-TTS-0.6B-LoRA-Finetuned-Indic-Multilingual",
+  "type": "model",
+  "source": "huggingface",
+  "title": "Qwen3-TTS-0.6B-LoRA-Finetuned-Indic-Multilingual",
+  "hf_id": "aguken-ai/Qwen3-TTS-0.6B-LoRA-Finetuned-Indic-Multilingual",
+  "url": "https://huggingface.co/aguken-ai/Qwen3-TTS-0.6B-LoRA-Finetuned-Indic-Multilingual",
+  "author": "aguken-ai",
+  "description": "",
+  "languages": [
+    "npi",
+    "mai",
+    "sat"
+  ],
+  "language_count": 20,
+  "scope": "multilingual",
+  "tasks": [
+    "text-to-speech"
+  ],
+  "modalities": [],
+  "media": "audio",
+  "library": "peft",
+  "base_model": [
+    "Qwen/Qwen3-TTS-12Hz-0.6B-Base"
+  ],
+  "datasets_used": [
+    "ai4bharat/Rasa"
+  ],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 0,
+  "likes": 5,
+  "created_at": "2026-06-28T07:42:06.000Z",
+  "last_modified": "2026-07-02T08:04:44.000Z",
+  "upstream_sha": "5450c7fc7b497d19209e202bf55b825c98b2b312",
+  "arxiv": [
+    "2601.15621"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/aguken-ai/Qwen3-TTS-0.6B-LoRA-Finetuned-Indic-Multilingual",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:mai",
+      "model-tag:ne",
+      "model-tag:sat"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "5450c7fc7b497d19209e202bf55b825c98b2b312",
+    "upstream_last_modified": "2026-07-02T08:04:44.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 5450c7f)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/aguken-ai/Qwen3-TTS-0.6B-LoRA-Finetuned-Indic-Multilingual",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "aguken-ai"
+      ],
+      "source": "https://huggingface.co/aguken-ai/Qwen3-TTS-0.6B-LoRA-Finetuned-Indic-Multilingual",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-to-speech"
+      ],
+      "source": "https://huggingface.co/aguken-ai/Qwen3-TTS-0.6B-LoRA-Finetuned-Indic-Multilingual",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2601.15621",
+      "title": "Qwen3-TTS Technical Report",
+      "year": 2026,
+      "authors": [
+        "Hangrui Hu",
+        "Xinfa Zhu",
+        "Ting He",
+        "Dake Guo",
+        "Bin Zhang",
+        "Xiong Wang",
+        "Zhifang Guo",
+        "Ziyue Jiang"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2601.15621",
+      "pdf": "https://arxiv.org/pdf/2601.15621",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.995Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/aguken-ai/Qwen3-TTS-0.6B-LoRA-Finetuned-Indic-Multilingual"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

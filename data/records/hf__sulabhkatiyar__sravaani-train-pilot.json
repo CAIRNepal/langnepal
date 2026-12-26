@@ -1,0 +1,118 @@
+{
+  "id": "hf:sulabhkatiyar/sravaani-train-pilot",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "SraVaani training corpus",
+  "hf_id": "sulabhkatiyar/sravaani-train-pilot",
+  "url": "https://huggingface.co/datasets/sulabhkatiyar/sravaani-train-pilot",
+  "author": "sulabhkatiyar",
+  "description": "SraVaani training corpus (NeMo tarred shards) Indic replay + English extension for SraVaani continued training. 4.8 h, 2,402 utterances, 16 sources. Partial build (pilot / in progress). Build commit: e69c587. Generated 2026-11-04. Layout <source>/audio_<k>.tar (members <utt_id>.flac: 16 kHz mono int16 FLAC) + <source>/manifest_<k>.jsonl (NeMo manifest: audio_filepath, duration, text, text_native, text_raw, lang, source, bucket, utt_id, speaker, shard_id, n_latin…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 13,
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": null,
+  "license": "other",
+  "gated": true,
+  "downloads": 260,
+  "likes": 0,
+  "created_at": "2026-11-04T13:08:38.000Z",
+  "last_modified": "2026-11-04T14:01:15.000Z",
+  "upstream_sha": "7c7f3ec6da6881bb2e23a665f4e37e2ff7770af2",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/sulabhkatiyar/sravaani-train-pilot",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "7c7f3ec6da6881bb2e23a665f4e37e2ff7770af2",
+    "upstream_last_modified": "2026-11-04T14:01:15.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 7c7f3ec)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/sulabhkatiyar/sravaani-train-pilot",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Each source keeps its upstream licence (see tables). Sources include CC-BY-4.0, CC0, Apache-2.0, CC-BY-SA-4.0 (MUCS), CC-BY-NC-ND (TED-LIUM 3) and sources with no stated licence (SPRING-INX, IndicTTS-English); check each source before redistribution or commercial use.",
+      "source": "https://huggingface.co/datasets/sulabhkatiyar/sravaani-train-pilot/raw/7c7f3ec6da6881bb2e23a665f4e37e2ff7770af2/README.md",
+      "via": "dataset card § Licences"
+    },
+    "curators": {
+      "value": [
+        "sulabhkatiyar"
+      ],
+      "source": "https://huggingface.co/datasets/sulabhkatiyar/sravaani-train-pilot",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/datasets/sulabhkatiyar/sravaani-train-pilot",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/sulabhkatiyar/sravaani-train-pilot/raw/7c7f3ec6da6881bb2e23a665f4e37e2ff7770af2/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:25:06.977Z",
+      "upstream_sha": "7c7f3ec6da6881bb2e23a665f4e37e2ff7770af2"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "id": "hf:tulipfarmai/huntsman-scrape-dataset-v1",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Huntsman Scrape Dataset v1",
+  "hf_id": "tulipfarmai/huntsman-scrape-dataset-v1",
+  "url": "https://huggingface.co/datasets/tulipfarmai/huntsman-scrape-dataset-v1",
+  "author": "tulipfarmai",
+  "description": "Huntsman Scrape Dataset v1 A benchmark for evaluating web scraping engines on content quality, balanced across language, script direction, rendering technology, page type, media format, difficulty, region and topic. It extends Firecrawl's scrape-content-dataset-v1 and keeps its first five columns, so tooling for that dataset works unchanged. Built by Huntsman (source). The pipeline, quotas and design spec are in dataset/huntsman-v1/. Overview 10,000 rows, 63…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 63,
+  "scope": "multilingual",
+  "tasks": [
+    "text-retrieval"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 61,
+  "likes": 0,
+  "created_at": "2026-10-27T04:40:23.000Z",
+  "last_modified": "2026-10-29T08:31:29.000Z",
+  "upstream_sha": "a907bfcfa7e5f36da74a5b4940b4a226bdac1a73",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/tulipfarmai/huntsman-scrape-dataset-v1",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "a907bfcfa7e5f36da74a5b4940b4a226bdac1a73",
+    "upstream_last_modified": "2026-10-29T08:31:29.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha a907bfc)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/tulipfarmai/huntsman-scrape-dataset-v1",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "The dataset (labels, metadata and selection) is released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The `truth_text` and `lie_text` snippets are short excerpts of third-party web pages and remain the property of their owners; they are included for research and benchmarking. Please respect website terms of service and use appropriate rate limiting.",
+      "source": "https://huggingface.co/datasets/tulipfarmai/huntsman-scrape-dataset-v1/raw/a907bfcfa7e5f36da74a5b4940b4a226bdac1a73/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "tulipfarmai"
+      ],
+      "source": "https://huggingface.co/datasets/tulipfarmai/huntsman-scrape-dataset-v1",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-retrieval"
+      ],
+      "source": "https://huggingface.co/datasets/tulipfarmai/huntsman-scrape-dataset-v1",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "**Created**: 2026-10-27\n\n- URLs may become unavailable, and content may be updated or removed\n- Snippets are short excerpts of third-party pages; full page content is not included\n- Scanned PDFs are excluded (no OCR)\n- Rare languages may have fewer rows than their quota",
+      "source": "https://huggingface.co/datasets/tulipfarmai/huntsman-scrape-dataset-v1/raw/a907bfcfa7e5f36da74a5b4940b4a226bdac1a73/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/tulipfarmai/huntsman-scrape-dataset-v1/raw/a907bfcfa7e5f36da74a5b4940b4a226bdac1a73/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:14.743Z",
+      "upstream_sha": "a907bfcfa7e5f36da74a5b4940b4a226bdac1a73"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

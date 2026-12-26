@@ -1,0 +1,156 @@
+{
+  "id": "hfm:GarvinBhati/gemma-4-31b-indic-rys",
+  "type": "model",
+  "source": "huggingface",
+  "title": "gemma-4-31b-indic-rys",
+  "hf_id": "GarvinBhati/gemma-4-31b-indic-rys",
+  "url": "https://huggingface.co/GarvinBhati/gemma-4-31b-indic-rys",
+  "author": "GarvinBhati",
+  "description": "",
+  "languages": [
+    "npi",
+    "mai"
+  ],
+  "language_count": 16,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "peft",
+  "base_model": [
+    "google/gemma-4-31B-it"
+  ],
+  "datasets_used": [
+    "willhx/if_oracle_sft",
+    "nvidia/Nemotron-RL-knowledge-mcqa",
+    "akoksal/muri-it-language-split"
+  ],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 25,
+  "likes": 0,
+  "created_at": "2026-07-29T20:54:22.000Z",
+  "last_modified": "2026-07-29T20:54:29.000Z",
+  "upstream_sha": "146bae669e9bcf189a4c9c1ed38c894ef3cc73d8",
+  "arxiv": [
+    "2409.12958"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/GarvinBhati/gemma-4-31b-indic-rys",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:mai",
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "146bae669e9bcf189a4c9c1ed38c894ef3cc73d8",
+    "upstream_last_modified": "2026-07-29T20:54:29.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 146bae6)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/GarvinBhati/gemma-4-31b-indic-rys",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "GarvinBhati"
+      ],
+      "source": "https://huggingface.co/GarvinBhati/gemma-4-31b-indic-rys",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/GarvinBhati/gemma-4-31b-indic-rys",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2409.12958",
+      "title": "MURI: High-Quality Instruction Tuning Datasets for Low-Resource Languages via Reverse Instructions",
+      "year": 2024,
+      "authors": [
+        "Abdullatif Köksal",
+        "Marion Thaler",
+        "Ayyoob Imani",
+        "Ahmet Üstün",
+        "Anna Korhonen",
+        "Hinrich Schütze"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2409.12958",
+      "pdf": "https://arxiv.org/pdf/2409.12958",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.992Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/GarvinBhati/gemma-4-31b-indic-rys"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

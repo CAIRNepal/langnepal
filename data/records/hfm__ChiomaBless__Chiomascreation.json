@@ -1,0 +1,148 @@
+{
+  "id": "hfm:ChiomaBless/Chiomascreation",
+  "type": "model",
+  "source": "huggingface",
+  "title": "Chiomascreation",
+  "hf_id": "ChiomaBless/Chiomascreation",
+  "url": "https://huggingface.co/ChiomaBless/Chiomascreation",
+  "author": "ChiomaBless",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 59,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "adapter-transformers",
+  "base_model": [],
+  "datasets_used": [
+    "fka/awesome-chatgpt-prompts"
+  ],
+  "license": "cc",
+  "gated": false,
+  "downloads": 0,
+  "likes": 3,
+  "created_at": "2023-08-21T07:44:37.000Z",
+  "last_modified": "2023-11-23T17:42:38.000Z",
+  "upstream_sha": "3f4340ab0ff1e60e82abb8df51e4de3925f45daf",
+  "arxiv": [
+    "1910.09700"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/ChiomaBless/Chiomascreation",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "3f4340ab0ff1e60e82abb8df51e4de3925f45daf",
+    "upstream_last_modified": "2023-11-23T17:42:38.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 3f4340a)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc",
+      "source": "https://huggingface.co/ChiomaBless/Chiomascreation",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ChiomaBless"
+      ],
+      "source": "https://huggingface.co/ChiomaBless/Chiomascreation",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/ChiomaBless/Chiomascreation",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:1910.09700",
+      "title": "Quantifying the Carbon Emissions of Machine Learning",
+      "year": 2019,
+      "authors": [
+        "Alexandre Lacoste",
+        "Alexandra Luccioni",
+        "Victor Schmidt",
+        "Thomas Dandres"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1910.09700",
+      "pdf": "https://arxiv.org/pdf/1910.09700",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.992Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/ChiomaBless/Chiomascreation"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

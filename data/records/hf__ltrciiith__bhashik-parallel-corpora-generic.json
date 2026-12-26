@@ -1,0 +1,167 @@
+{
+  "id": "hf:ltrciiith/bhashik-parallel-corpora-generic",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "bhashik-parallel-corpora-generic",
+  "hf_id": "ltrciiith/bhashik-parallel-corpora-generic",
+  "url": "https://huggingface.co/datasets/ltrciiith/bhashik-parallel-corpora-generic",
+  "author": "ltrciiith",
+  "description": "Dataset Card for Dataset Name General Domain Parallel Corpora Dataset Size and Domains Dataset Structure File name contains source language and target language based on train and test splits {'domain', 'source_language', 'target_language', 'source_text', 'target_text'} Source Data General Domain (Web) Details Shared by: MT-NLP, LTRC, IIIT Hyderabad, India Language(s) (NLP): asm_Beng,awa_Deva,ben_Beng,bho_Deva…",
+  "languages": [
+    "awa",
+    "bho",
+    "mag",
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 35,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 100000,
+      "bytes": 22083520
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10B<n<100B",
+  "license": "cc-by-nc-4.0",
+  "gated": true,
+  "downloads": 144,
+  "likes": 3,
+  "created_at": "2024-12-05T07:56:27.000Z",
+  "last_modified": "2025-10-01T02:30:27.000Z",
+  "upstream_sha": "3502fbb61788485f9e4bc2a8d71c2126fd83ac7f",
+  "arxiv": [
+    "2412.04351"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/ltrciiith/bhashik-parallel-corpora-generic",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bho",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:npi",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "3502fbb61788485f9e4bc2a8d71c2126fd83ac7f",
+    "upstream_last_modified": "2025-10-01T02:30:27.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 3502fbb)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/datasets/ltrciiith/bhashik-parallel-corpora-generic",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ltrciiith"
+      ],
+      "source": "https://huggingface.co/datasets/ltrciiith/bhashik-parallel-corpora-generic",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/ltrciiith/bhashik-parallel-corpora-generic",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/ltrciiith/bhashik-parallel-corpora-generic/raw/3502fbb61788485f9e4bc2a8d71c2126fd83ac7f/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:09.902Z",
+      "upstream_sha": "3502fbb61788485f9e4bc2a8d71c2126fd83ac7f"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2412.04351",
+      "title": "BhashaVerse : Translation Ecosystem for Indian Subcontinent Languages",
+      "year": 2024,
+      "authors": [
+        "Vandan Mujadia",
+        "Dipti Misra Sharma"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2412.04351",
+      "pdf": "https://arxiv.org/pdf/2412.04351",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/ltrciiith/bhashik-parallel-corpora-generic"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

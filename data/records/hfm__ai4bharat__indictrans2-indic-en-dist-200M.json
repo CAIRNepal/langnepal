@@ -1,0 +1,114 @@
+{
+  "id": "hfm:ai4bharat/indictrans2-indic-en-dist-200M",
+  "type": "model",
+  "source": "huggingface",
+  "title": "indictrans2-indic-en-dist-200M",
+  "hf_id": "ai4bharat/indictrans2-indic-en-dist-200M",
+  "url": "https://huggingface.co/ai4bharat/indictrans2-indic-en-dist-200M",
+  "author": "ai4bharat",
+  "description": "",
+  "languages": [
+    "npi",
+    "mai",
+    "sat"
+  ],
+  "language_count": 26,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [],
+  "datasets_used": [
+    "flores-200",
+    "IN22-Gen",
+    "IN22-Conv"
+  ],
+  "license": "mit",
+  "gated": true,
+  "downloads": 14986,
+  "likes": 79,
+  "created_at": "2023-09-12T12:00:35.000Z",
+  "last_modified": "2026-10-08T08:40:23.000Z",
+  "upstream_sha": "d66a2122ad6d28184f3dc3797b652bd80ae3f65f",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/ai4bharat/indictrans2-indic-en-dist-200M",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:mai",
+      "model-tag:ne",
+      "model-tag:sat"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "d66a2122ad6d28184f3dc3797b652bd80ae3f65f",
+    "upstream_last_modified": "2026-10-08T08:40:23.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha d66a212)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/ai4bharat/indictrans2-indic-en-dist-200M",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ai4bharat"
+      ],
+      "source": "https://huggingface.co/ai4bharat/indictrans2-indic-en-dist-200M",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/ai4bharat/indictrans2-indic-en-dist-200M",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

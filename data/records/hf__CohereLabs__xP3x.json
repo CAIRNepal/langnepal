@@ -1,0 +1,234 @@
+{
+  "id": "hf:CohereLabs/xP3x",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "xP3x",
+  "hf_id": "CohereLabs/xP3x",
+  "url": "https://huggingface.co/datasets/CohereLabs/xP3x",
+  "author": "CohereLabs",
+  "description": "Dataset Card for xP3x Dataset Summary xP3x (Crosslingual Public Pool of Prompts eXtended) is a collection of prompts & datasets across 277 languages & 16 NLP tasks. It contains all of xP3 + much more! It is used for training future contenders of mT0 & BLOOMZ at project Aya @Cohere Labs 🧡 Creation: The dataset can be recreated using instructions available here together with the file in this repository named xp3x_create.py. We provide this version to save…",
+  "languages": [
+    "awa",
+    "bho",
+    "mag",
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 220,
+  "scope": "multilingual",
+  "tasks": [
+    "other"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 524180818,
+      "bytes": 637023340419
+    },
+    "per_language": {
+      "awa": {
+        "rows": 1224037,
+        "bytes": 795956966,
+        "configs": [
+          "awa_Deva"
+        ]
+      },
+      "bho": {
+        "rows": 1223481,
+        "bytes": 793732046,
+        "configs": [
+          "bho_Deva"
+        ]
+      },
+      "mag": {
+        "rows": 1223481,
+        "bytes": 790095664,
+        "configs": [
+          "mag_Deva"
+        ]
+      },
+      "mai": {
+        "rows": 1223481,
+        "bytes": 802552376,
+        "configs": [
+          "mai_Deva"
+        ]
+      },
+      "npi": {
+        "rows": 1281430,
+        "bytes": 1084877589,
+        "configs": [
+          "npi_Deva"
+        ]
+      },
+      "sat": {
+        "rows": 1223481,
+        "bytes": 842327601,
+        "configs": [
+          "sat_Olck"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100M<n<1B",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 356524,
+  "likes": 96,
+  "created_at": "2023-05-21T06:38:52.000Z",
+  "last_modified": "2025-05-23T15:23:41.000Z",
+  "upstream_sha": "7df3179967e3cfea74d74180e196984f0ef2a3ab",
+  "arxiv": [
+    "2211.01786"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/CohereLabs/xP3x",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bho",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:npi",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "7df3179967e3cfea74d74180e196984f0ef2a3ab",
+    "upstream_last_modified": "2025-05-23T15:23:41.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 7df3179)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/CohereLabs/xP3x",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "The dataset collection is released under Apache 2.0. Note that individual datasets may have different licenses.",
+      "source": "https://huggingface.co/datasets/CohereLabs/xP3x/raw/7df3179967e3cfea74d74180e196984f0ef2a3ab/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "CohereLabs"
+      ],
+      "source": "https://huggingface.co/datasets/CohereLabs/xP3x",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "expert-generated",
+        "crowdsourced"
+      ],
+      "source": "https://huggingface.co/datasets/CohereLabs/xP3x/raw/7df3179967e3cfea74d74180e196984f0ef2a3ab/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "other"
+      ],
+      "source": "https://huggingface.co/datasets/CohereLabs/xP3x",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{muennighoff2022crosslingual,\n  title={Crosslingual generalization through multitask finetuning},\n  author={Muennighoff, Niklas and Wang, Thomas and Sutawika, Lintang and Roberts, Adam and Biderman, Stella and Scao, Teven Le and Bari, M Saiful and Shen, Sheng and Yong, Zheng-Xin and Schoelkopf, Hailey and others},\n  journal={arXiv preprint arXiv:2211.01786},\n  year={2022}\n}",
+      "source": "https://huggingface.co/datasets/CohereLabs/xP3x/raw/7df3179967e3cfea74d74180e196984f0ef2a3ab/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/CohereLabs/xP3x/raw/7df3179967e3cfea74d74180e196984f0ef2a3ab/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:16.790Z",
+      "upstream_sha": "7df3179967e3cfea74d74180e196984f0ef2a3ab"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2211.01786",
+      "title": "Crosslingual Generalization through Multitask Finetuning",
+      "year": 2022,
+      "authors": [
+        "Niklas Muennighoff",
+        "Thomas Wang",
+        "Lintang Sutawika",
+        "Adam Roberts",
+        "Stella Biderman",
+        "Teven Le Scao",
+        "M Saiful Bari",
+        "Sheng Shen"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2211.01786",
+      "pdf": "https://arxiv.org/pdf/2211.01786",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/CohereLabs/xP3x",
+          "https://huggingface.co/datasets/CohereLabs/xP3x/raw/7df3179967e3cfea74d74180e196984f0ef2a3ab/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

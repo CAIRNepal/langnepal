@@ -1,0 +1,144 @@
+{
+  "id": "hfm:Kosasih/CyberCog_Revolution",
+  "type": "model",
+  "source": "huggingface",
+  "title": "CyberCog_Revolution",
+  "hf_id": "Kosasih/CyberCog_Revolution",
+  "url": "https://huggingface.co/Kosasih/CyberCog_Revolution",
+  "author": "Kosasih",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 184,
+  "scope": "multilingual",
+  "tasks": [],
+  "modalities": [],
+  "media": "text",
+  "library": "adapter-transformers",
+  "base_model": [],
+  "datasets_used": [
+    "teknium/OpenHermes-2.5",
+    "fka/awesome-chatgpt-prompts",
+    "allenai/dolma",
+    "HuggingFaceTB/cosmopedia",
+    "Locutusque/UltraTextbooks",
+    "CohereForAI/aya_dataset",
+    "litagin/moe-speech",
+    "CohereForAI/aya_collection",
+    "math-ai/AutoMathText",
+    "nvidia/OpenMathInstruct-1"
+  ],
+  "license": "mit",
+  "gated": true,
+  "downloads": 0,
+  "likes": 0,
+  "created_at": "2024-02-23T10:49:29.000Z",
+  "last_modified": "2024-02-23T11:20:32.000Z",
+  "upstream_sha": "a08c5497e4b258ae41b693dc7ab2a51d1bbcc926",
+  "arxiv": [],
+  "doi": "10.57967/hf/1807",
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/Kosasih/CyberCog_Revolution",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "a08c5497e4b258ae41b693dc7ab2a51d1bbcc926",
+    "upstream_last_modified": "2024-02-23T11:20:32.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha a08c549)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/Kosasih/CyberCog_Revolution",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Kosasih"
+      ],
+      "source": "https://huggingface.co/Kosasih/CyberCog_Revolution",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.57967/hf/1807",
+      "title": "CyberCog_Revolution",
+      "year": 2024,
+      "authors": [
+        "KOSASIH KOSASIH"
+      ],
+      "venue": "Hugging Face",
+      "url": "https://huggingface.co/Kosasih/CyberCog_Revolution",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.993Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/Kosasih/CyberCog_Revolution"
+        ],
+        "method": [
+          "hf-tag:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

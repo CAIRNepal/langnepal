@@ -1,0 +1,165 @@
+{
+  "id": "hf:haoranxu/X-ALMA-Parallel-Data",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "X-ALMA-Parallel-Data",
+  "hf_id": "haoranxu/X-ALMA-Parallel-Data",
+  "url": "https://huggingface.co/datasets/haoranxu/X-ALMA-Parallel-Data",
+  "author": "haoranxu",
+  "description": "This is the translation parallel dataset used by X-ALMA. @misc{xu2024xalmaplugplay, title={X-ALMA: Plug & Play Modules and Adaptive Rejection for Quality Translation at Scale}, author={Haoran Xu and Kenton Murray and Philipp Koehn and Hieu Hoang and Akiko Eriguchi and Huda Khayrallah}, year={2024}, eprint={2410.03115}, archivePrefix={arXiv}, primaryClass={cs.CL}, url={https://arxiv.org/abs/2410.03115}, }",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 50,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 194781,
+      "bytes": 59439744
+    },
+    "per_language": {
+      "npi": {
+        "rows": 2994,
+        "bytes": 1375637,
+        "configs": [
+          "ne-en"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100K<n<1M",
+  "license": null,
+  "gated": false,
+  "downloads": 1670,
+  "likes": 8,
+  "created_at": "2024-10-03T02:07:08.000Z",
+  "last_modified": "2024-10-07T06:11:17.000Z",
+  "upstream_sha": "87ec2cb8891b9a1fb53b844caef42bf7e1e487dc",
+  "arxiv": [
+    "2410.03115"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/haoranxu/X-ALMA-Parallel-Data",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "87ec2cb8891b9a1fb53b844caef42bf7e1e487dc",
+    "upstream_last_modified": "2024-10-07T06:11:17.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 87ec2cb)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "haoranxu"
+      ],
+      "source": "https://huggingface.co/datasets/haoranxu/X-ALMA-Parallel-Data",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{xu2024xalmaplugplay,\n      title={X-ALMA: Plug & Play Modules and Adaptive Rejection for Quality Translation at Scale}, \n      author={Haoran Xu and Kenton Murray and Philipp Koehn and Hieu Hoang and Akiko Eriguchi and Huda Khayrallah},\n      year={2024},\n      eprint={2410.03115},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2410.03115}, \n}",
+      "source": "https://huggingface.co/datasets/haoranxu/X-ALMA-Parallel-Data/raw/87ec2cb8891b9a1fb53b844caef42bf7e1e487dc/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/haoranxu/X-ALMA-Parallel-Data/raw/87ec2cb8891b9a1fb53b844caef42bf7e1e487dc/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:36.704Z",
+      "upstream_sha": "87ec2cb8891b9a1fb53b844caef42bf7e1e487dc"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2410.03115",
+      "title": "X-ALMA: Plug &amp; Play Modules and Adaptive Rejection for Quality Translation at Scale",
+      "year": 2024,
+      "authors": [
+        "Haoran Xu",
+        "Kenton Murray",
+        "Philipp Koehn",
+        "Hieu Hoang",
+        "Akiko Eriguchi",
+        "Huda Khayrallah"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2410.03115",
+      "pdf": "https://arxiv.org/pdf/2410.03115",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/haoranxu/X-ALMA-Parallel-Data",
+          "https://huggingface.co/datasets/haoranxu/X-ALMA-Parallel-Data/raw/87ec2cb8891b9a1fb53b844caef42bf7e1e487dc/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

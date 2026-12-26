@@ -1,0 +1,122 @@
+{
+  "id": "hf:MWirelabs/ne-voices-lid",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "NE-Voices-LID",
+  "hf_id": "MWirelabs/ne-voices-lid",
+  "url": "https://huggingface.co/datasets/MWirelabs/ne-voices-lid",
+  "author": "MWirelabs",
+  "description": "NE-Voices-LID Speech data for spoken language identification (LID) across 19 languages of Northeast India. Built for the NE-SpeechLID paper by MWire Labs. Audio is 16 kHz mono. No transcripts are included. Configs Config Train Test core 145 h, up to 8 h per language, balanced 27 h, about 1.5 h per language full 595 h, Core plus extra clips, up to about 50 h per language same test set Core is nested inside Full. The tier column marks each clip as…",
+  "languages": [
+    "lep"
+  ],
+  "language_count": 19,
+  "scope": "multilingual",
+  "tasks": [
+    "audio-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": {
+    "total": {
+      "rows": 584892,
+      "bytes": 81568035464
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100K<n<1M",
+  "license": "cc-by-4.0",
+  "gated": true,
+  "downloads": 23,
+  "likes": 0,
+  "created_at": "2026-12-21T17:38:51.000Z",
+  "last_modified": "2026-12-21T18:26:19.000Z",
+  "upstream_sha": "eb649a2cd0904bb56ceae33f1966f934a7efecef",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/MWirelabs/ne-voices-lid",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:lep"
+    ],
+    "first_seen_at": "2026-12-22T10:17:11.225Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "eb649a2cd0904bb56ceae33f1966f934a7efecef",
+    "upstream_last_modified": "2026-12-21T18:26:19.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-22T10:17:11.225Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha eb649a2)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51031764282"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/MWirelabs/ne-voices-lid",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "MWirelabs"
+      ],
+      "source": "https://huggingface.co/datasets/MWirelabs/ne-voices-lid",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "audio-classification"
+      ],
+      "source": "https://huggingface.co/datasets/MWirelabs/ne-voices-lid",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/MWirelabs/ne-voices-lid/raw/eb649a2cd0904bb56ceae33f1966f934a7efecef/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-12-22T10:17:40.199Z",
+      "upstream_sha": "eb649a2cd0904bb56ceae33f1966f934a7efecef"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

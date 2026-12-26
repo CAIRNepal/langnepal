@@ -1,0 +1,99 @@
+{
+  "id": "paper:arxiv:2502.20936",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "WebFAQ: A Multilingual Collection of Natural Q&amp;A Datasets for Dense Retrieval",
+  "url": "https://arxiv.org/abs/2502.20936",
+  "author": "Michael Dinzinger, Laura Caspari, Kanishka Ghosh Dastidar et al.",
+  "description": "We present WebFAQ, a large-scale collection of open-domain question answering datasets derived from FAQ-style schema.org annotations. In total, the data collection consists of 96 million natural question-answer (QA) pairs across 75 languages, including 47 million (49%) non-English samples. WebFAQ further serves as the foundation for 20 monolingual retrieval benchmarks with a total size of 11.2 million QA pairs (5.9 million non-English). These datasets are carefully curated through refined filtering and near-duplicate detection, yielding high-quality resources for training and evaluating multilingual dense retrieval models. To empirically confirm WebFAQ's efficacy, we use the collected QAs to fine-tune an in-domain pretrained XLM-RoBERTa model. Through this process of dataset-specific fine-tuning, the model achieves significant retrieval performance gains, which generalize - beyond WebFAQ",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "text-retrieval",
+    "question-answering"
+  ],
+  "year": 2025,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2502.20936",
+    "arxiv": "2502.20936",
+    "title": "WebFAQ: A Multilingual Collection of Natural Q&amp;A Datasets for Dense Retrieval",
+    "abstract": "We present WebFAQ, a large-scale collection of open-domain question answering datasets derived from FAQ-style schema.org annotations. In total, the data collection consists of 96 million natural question-answer (QA) pairs across 75 languages, including 47 million (49%) non-English samples. WebFAQ further serves as the foundation for 20 monolingual retrieval benchmarks with a total size of 11.2 million QA pairs (5.9 million non-English). These datasets are carefully curated through refined filtering and near-duplicate detection, yielding high-quality resources for training and evaluating multilingual dense retrieval models. To empirically confirm WebFAQ's efficacy, we use the collected QAs to fine-tune an in-domain pretrained XLM-RoBERTa model. Through this process of dataset-specific fine-tuning, the model achieves significant retrieval performance gains, which generalize - beyond WebFAQ - to other multilingual retrieval benchmarks evaluated in zero-shot setting. Last but not least, we utilize WebFAQ to construct a set of QA-aligned bilingual corpora spanning over 1000 language pairs using state-of-the-art bitext mining and automated LLM-assessed translation evaluation. Due to our advanced, automated method of bitext dataset generation, the resulting bilingual corpora demonstrate higher translation quality compared to similar datasets. WebFAQ and all associated resources are publicly available on GitHub and HuggingFace.",
+    "authors": [
+      "Michael Dinzinger",
+      "Laura Caspari",
+      "Kanishka Ghosh Dastidar",
+      "Jelena Mitrović",
+      "Michael Granitzer"
+    ],
+    "published": "2025-02-28T10:46:52Z",
+    "year": 2025,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.IR"
+    ],
+    "url": "https://arxiv.org/abs/2502.20936",
+    "pdf": "https://arxiv.org/pdf/2502.20936",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2306.12907,2405.05376,2508.03828,1905.07830,2109.07958,2603.00634,2504.02768,2511.21322,2605.18337,2409.08706,2608.15535,2603.02364,2607.23808,2512.09701,2505.14256,2112.11446,2412.04351,2608.28508,2610.39302,2605.19075,2410.15037,2107.03374,2004.09095,2509.21294,2605.25263,2609.00319,2512.04765,1911.11641,2304.09919,2301.06527,2606.09553,2311.05800,2610.15705,2502.11546,2103.12028,2201.06642,2502.20936,1803.05457,2603.17915,2601.10161,2510.06371,2504.05995,2305.05858,2610.06778,2504.13615,2311.10797,2610.08778,2305.15425,2509.17052,2212.05409&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:21:09.038Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:PaDaS-Lab/webfaq-v2-bitexts",
+      "f": "hf__PaDaS-Lab__webfaq-v2-bitexts",
+      "title": "webfaq-v2-bitexts",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:PaDaS-Lab/webfaq-v2",
+      "f": "hf__PaDaS-Lab__webfaq-v2",
+      "title": "webfaq-v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:PaDaS-Lab/webfaq",
+      "f": "hf__PaDaS-Lab__webfaq",
+      "title": "webfaq",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:surresh877687/webfaq-v2",
+      "f": "hf__surresh877687__webfaq-v2",
+      "title": "webfaq-v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:zachelramadhanadhitya/webfaq-v2",
+      "f": "hf__zachelramadhanadhitya__webfaq-v2",
+      "title": "webfaq-v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2306.12907,2405.05376,2508.03828,1905.07830,2109.07958,2603.00634,2504.02768,2511.21322,2605.18337,2409.08706,2608.15535,2603.02364,2607.23808,2512.09701,2505.14256,2112.11446,2412.04351,2608.28508,2610.39302,2605.19075,2410.15037,2107.03374,2004.09095,2509.21294,2605.25263,2609.00319,2512.04765,1911.11641,2304.09919,2301.06527,2606.09553,2311.05800,2610.15705,2502.11546,2103.12028,2201.06642,2502.20936,1803.05457,2603.17915,2601.10161,2510.06371,2504.05995,2305.05858,2610.06778,2504.13615,2311.10797,2610.08778,2305.15425,2509.17052,2212.05409&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2306.12907,2405.05376,2508.03828,1905.07830,2109.07958,2603.00634,2504.02768,2511.21322,2605.18337,2409.08706,2608.15535,2603.02364,2607.23808,2512.09701,2505.14256,2112.11446,2412.04351,2608.28508,2610.39302,2605.19075,2410.15037,2107.03374,2004.09095,2509.21294,2605.25263,2609.00319,2512.04765,1911.11641,2304.09919,2301.06527,2606.09553,2311.05800,2610.15705,2502.11546,2103.12028,2201.06642,2502.20936,1803.05457,2603.17915,2601.10161,2510.06371,2504.05995,2305.05858,2610.06778,2504.13615,2311.10797,2610.08778,2305.15425,2509.17052,2212.05409&max_results=50",
+    "fetched_at": "2026-11-27T06:21:09.038Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:09.038Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2306.12907,2405.05376,2508.03828,1905.07830,2109.07958,2603.00634,2504.02768,2511.21322,2605.18337,2409.08706,2608.15535,2603.02364,2607.23808,2512.09701,2505.14256,2112.11446,2412.04351,2608.28508,2610.39302,2605.19075,2410.15037,2107.03374,2004.09095,2509.21294,2605.25263,2609.00319,2512.04765,1911.11641,2304.09919,2301.06527,2606.09553,2311.05800,2610.15705,2502.11546,2103.12028,2201.06642,2502.20936,1803.05457,2603.17915,2601.10161,2510.06371,2504.05995,2305.05858,2610.06778,2504.13615,2311.10797,2610.08778,2305.15425,2509.17052,2212.05409&max_results=50"
+      }
+    ]
+  }
+}

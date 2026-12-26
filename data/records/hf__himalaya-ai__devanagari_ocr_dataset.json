@@ -1,0 +1,128 @@
+{
+  "id": "hf:himalaya-ai/devanagari_ocr_dataset",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Devanagari Compiled Dataset (ShareGPT)",
+  "hf_id": "himalaya-ai/devanagari_ocr_dataset",
+  "url": "https://huggingface.co/datasets/himalaya-ai/devanagari_ocr_dataset",
+  "author": "himalaya-ai",
+  "description": "Dataset Card: Devanagari Compiled Dataset (ShareGPT) Dataset Description This is a curated compilation of 7 public Devanagari OCR datasets, filtered for script purity and repackaged into the ShareGPT conversation format for fine-tuning vision-language models like GLM-OCR. The dataset is distributed as 42 compressed image batches (to enable manageable downloads) alongside a single consolidated JSON annotation file — devanagari_ocr.json. No fixed…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 5,
+  "scope": "focused",
+  "tasks": [
+    "image-to-text",
+    "question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 372,
+  "likes": 1,
+  "created_at": "2026-06-09T13:23:35.000Z",
+  "last_modified": "2026-07-17T08:12:48.000Z",
+  "upstream_sha": "779508ffd359cfe9b61b2ff7aa6620cfdd3243ee",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/himalaya-ai/devanagari_ocr_dataset",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "779508ffd359cfe9b61b2ff7aa6620cfdd3243ee",
+    "upstream_last_modified": "2026-07-17T08:12:48.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 779508f)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/himalaya-ai/devanagari_ocr_dataset",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "himalaya-ai"
+      ],
+      "source": "https://huggingface.co/datasets/himalaya-ai/devanagari_ocr_dataset",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": {
+      "value": "`devanagari_ocr.json` may be a **JSON array** or **JSONL** format. The following loader handles both:\n\n```python\nimport json\nfrom PIL import Image\nimport os\n\ndef load_sharegpt_annotations(json_path):\n    with open(json_path, \"r\", encoding=\"utf-8\") as f:\n        # Try parsing as a JSON array first\n        try:\n            data = json.load(f)\n            if isinstance(data, list):\n                return data\n        except json.JSONDecodeError:\n            pass\n        \n        # Fallback: treat as JSONL (one JSON object per line)\n        f.seek(0)\n        data = []\n        for line in f:\n            line = line.strip()\n            if line:\n                data.append(json.loads(line))\n        return data\n\ndef load_sharegpt_samples(json_path, image_root=\"./images\"):\n    annotations = load_sharegpt_annotations(json_path)\n    samples = []\n    for item in annotations:\n        # The \"image\" field is relative to the root, e.g., \"images/000001.jpg\"\n        img_rel_path = item[\"image\"]\n        # Extract just the filename in case the path includes \"images/\" already\n        img_filename = os.path.basename(img_rel_path)\n        img_abs_path = os.path.join(image_root, img_filename)\n        \n        # Fallback: if the path in JSON includes a directory, try that too\n        if not os.path.exists(img_abs_path):\n            img_abs_path = os.path.join(image_root, img_rel_path.replace(\"images/\", \"\"))\n        \n        image = Image.open(img_abs_path).convert(\"RGB\")\n        \n        # Extract p…",
+      "source": "https://huggingface.co/datasets/himalaya-ai/devanagari_ocr_dataset/raw/779508ffd359cfe9b61b2ff7aa6620cfdd3243ee/README.md",
+      "via": "dataset card § Step 2: Load Annotations"
+    },
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "1. **Fine-tuning GLM-OCR / other VLMs** on Devanagari script recognition.\n2. **Nepali / Hindi / Marathi document digitization** pipelines.\n\n---",
+      "source": "https://huggingface.co/datasets/himalaya-ai/devanagari_ocr_dataset/raw/779508ffd359cfe9b61b2ff7aa6620cfdd3243ee/README.md",
+      "via": "dataset card § Intended Uses"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "image-to-text",
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/himalaya-ai/devanagari_ocr_dataset",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Geographic bias**: Primarily drawn from academic datasets; may not represent mobile-captured, low-quality, or highly cursive regional scripts.\n- **Mixed numerals**: Digit datasets contain both Devanagari and Latin numerals. If you require pure Devanagari output, apply a regex filter during post-processing.\n- **Pali/Sanskrit content**: The page-OCR subset includes Pali/Sanskrit, which has different lexical patterns than modern Nepali/Hindi — useful for script learning but not for language-specific semantic tasks.\n- **Storage requirements**: ~58 GB extracted. Ensure sufficient disk space.\n- **No fixed splits**: Users must create their own splits. We recommend a reproducible random seed (e.g., 42) for consistency across experiments.\n\n---",
+      "source": "https://huggingface.co/datasets/himalaya-ai/devanagari_ocr_dataset/raw/779508ffd359cfe9b61b2ff7aa6620cfdd3243ee/README.md",
+      "via": "dataset card § Limitations and Biases"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{devanagari_ocr_dataset,\n  author = {himalaya-ai},\n  title = {Devanagari Compiled Dataset (ShareGPT)},\n  year = {2026},\n  publisher = {Hugging Face},\n  url = {https://huggingface.co/datasets/himalaya-ai/devanagari_ocr_dataset}\n}",
+      "source": "https://huggingface.co/datasets/himalaya-ai/devanagari_ocr_dataset/raw/779508ffd359cfe9b61b2ff7aa6620cfdd3243ee/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/himalaya-ai/devanagari_ocr_dataset/raw/779508ffd359cfe9b61b2ff7aa6620cfdd3243ee/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:32.223Z",
+      "upstream_sha": "779508ffd359cfe9b61b2ff7aa6620cfdd3243ee"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  }
+}

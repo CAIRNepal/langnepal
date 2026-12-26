@@ -1,0 +1,660 @@
+{
+  "id": "paper:arxiv:2402.05672",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Multilingual E5 Text Embeddings: A Technical Report",
+  "url": "https://arxiv.org/abs/2402.05672",
+  "author": "Liang Wang, Nan Yang, Xiaolong Huang et al.",
+  "description": "This technical report presents the training methodology and evaluation results of the open-source multilingual E5 text embedding models, released in mid-2023. Three embedding models of different sizes (small / base / large) are provided, offering a balance between the inference efficiency and embedding quality. The training procedure adheres to the English E5 model recipe, involving contrastive pre-training on 1 billion multilingual text pairs, followed by fine-tuning on a combination of labeled datasets. Additionally, we introduce a new instruction-tuned embedding model, whose performance is on par with state-of-the-art, English-only models of similar sizes. Information regarding the model release can be found at https://github.com/microsoft/unilm/tree/master/e5 .",
+  "languages": [
+    "npi"
+  ],
+  "scope": "focused",
+  "tasks": [
+    "sentence-similarity",
+    "feature-extraction",
+    "text-classification"
+  ],
+  "year": 2024,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2402.05672",
+    "arxiv": "2402.05672",
+    "title": "Multilingual E5 Text Embeddings: A Technical Report",
+    "abstract": "This technical report presents the training methodology and evaluation results of the open-source multilingual E5 text embedding models, released in mid-2023. Three embedding models of different sizes (small / base / large) are provided, offering a balance between the inference efficiency and embedding quality. The training procedure adheres to the English E5 model recipe, involving contrastive pre-training on 1 billion multilingual text pairs, followed by fine-tuning on a combination of labeled datasets. Additionally, we introduce a new instruction-tuned embedding model, whose performance is on par with state-of-the-art, English-only models of similar sizes. Information regarding the model release can be found at https://github.com/microsoft/unilm/tree/master/e5 .",
+    "authors": [
+      "Liang Wang",
+      "Nan Yang",
+      "Xiaolong Huang",
+      "Linjun Yang",
+      "Rangan Majumder",
+      "Furu Wei"
+    ],
+    "published": "2024-02-08T13:47:50Z",
+    "year": 2024,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL",
+      "cs.IR"
+    ],
+    "url": "https://arxiv.org/abs/2402.05672",
+    "pdf": "https://arxiv.org/pdf/2402.05672",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:27:54.542Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:AbdullahMoQH/multilingual-e5-base",
+      "f": "hfm__AbdullahMoQH__multilingual-e5-base",
+      "title": "multilingual-e5-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Auparima/thaifood-embed",
+      "f": "hfm__Auparima__thaifood-embed",
+      "title": "thaifood-embed",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Avditvs/multilingual-e5-small-distill-base-0.1",
+      "f": "hfm__Avditvs__multilingual-e5-small-distill-base-0.1",
+      "title": "multilingual-e5-small-distill-base-0.1",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:BookingCare/multilingual-e5-base-similarity-v1-onnx-quantized",
+      "f": "hfm__BookingCare__multilingual-e5-base-similarity-v1-onnx-quantized",
+      "title": "multilingual-e5-base-similarity-v1-onnx-quantized",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:BookingCare/multilingual-e5-base-v3-onnx-quantized",
+      "f": "hfm__BookingCare__multilingual-e5-base-v3-onnx-quantized",
+      "title": "multilingual-e5-base-v3-onnx-quantized",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:DLCorso/multilingual-e5-small",
+      "f": "hfm__DLCorso__multilingual-e5-small",
+      "title": "multilingual-e5-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Funghang/e5-nepali-qa-ir",
+      "f": "hfm__Funghang__e5-nepali-qa-ir",
+      "title": "e5-nepali-qa-ir",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Hisham480/multilingual-e5-small",
+      "f": "hfm__Hisham480__multilingual-e5-small",
+      "title": "multilingual-e5-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Hiveurban/multilingual-e5-base",
+      "f": "hfm__Hiveurban__multilingual-e5-base",
+      "title": "multilingual-e5-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Hiveurban/multilingual-e5-large-pooled",
+      "f": "hfm__Hiveurban__multilingual-e5-large-pooled",
+      "title": "multilingual-e5-large-pooled",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Hostage928/multilingual-e5-small",
+      "f": "hfm__Hostage928__multilingual-e5-small",
+      "title": "multilingual-e5-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Karmukilan/multilingual-e5-base",
+      "f": "hfm__Karmukilan__multilingual-e5-base",
+      "title": "multilingual-e5-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Karmukilan/multilingual-e5-small",
+      "f": "hfm__Karmukilan__multilingual-e5-small",
+      "title": "multilingual-e5-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Malcolmdenis/multilingual-e5-small",
+      "f": "hfm__Malcolmdenis__multilingual-e5-small",
+      "title": "multilingual-e5-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Marqo/multilingual-e5-small",
+      "f": "hfm__Marqo__multilingual-e5-small",
+      "title": "multilingual-e5-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:MesTruck/multilingual-e5-large-instruct-GGUF",
+      "f": "hfm__MesTruck__multilingual-e5-large-instruct-GGUF",
+      "title": "multilingual-e5-large-instruct-GGUF",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:MintplexLabs/multilingual-e5-small",
+      "f": "hfm__MintplexLabs__multilingual-e5-small",
+      "title": "multilingual-e5-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:NaganoJRC/multilingual-e5-base",
+      "f": "hfm__NaganoJRC__multilingual-e5-base",
+      "title": "multilingual-e5-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Nextcloud-AI/multilingual-e5-large-instruct",
+      "f": "hfm__Nextcloud-AI__multilingual-e5-large-instruct",
+      "title": "multilingual-e5-large-instruct",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:OrcaDB/e5-large",
+      "f": "hfm__OrcaDB__e5-large",
+      "title": "e5-large",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:RedHatAI/multilingual-e5-large",
+      "f": "hfm__RedHatAI__multilingual-e5-large",
+      "title": "multilingual-e5-large",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Sangyup/multilingual-e5-local-copy",
+      "f": "hfm__Sangyup__multilingual-e5-local-copy",
+      "title": "multilingual-e5-local-copy",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ZombitX64/MultiSent-E5-Pro",
+      "f": "hfm__ZombitX64__MultiSent-E5-Pro",
+      "title": "MultiSent-E5-Pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:aiacademyvn/multilingual-e5-large-instruct",
+      "f": "hfm__aiacademyvn__multilingual-e5-large-instruct",
+      "title": "multilingual-e5-large-instruct",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/multilingual-e5-base-nep-16384",
+      "f": "hfm__alphaedge-ai__multilingual-e5-base-nep-16384",
+      "title": "multilingual-e5-base-nep-16384",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/multilingual-e5-base-nep-32768",
+      "f": "hfm__alphaedge-ai__multilingual-e5-base-nep-32768",
+      "title": "multilingual-e5-base-nep-32768",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/multilingual-e5-large-instruct-nep-16384",
+      "f": "hfm__alphaedge-ai__multilingual-e5-large-instruct-nep-16384",
+      "title": "multilingual-e5-large-instruct-nep-16384",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/multilingual-e5-large-instruct-nep-32768",
+      "f": "hfm__alphaedge-ai__multilingual-e5-large-instruct-nep-32768",
+      "title": "multilingual-e5-large-instruct-nep-32768",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/multilingual-e5-large-nep-16384",
+      "f": "hfm__alphaedge-ai__multilingual-e5-large-nep-16384",
+      "title": "multilingual-e5-large-nep-16384",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/multilingual-e5-large-nep-32768",
+      "f": "hfm__alphaedge-ai__multilingual-e5-large-nep-32768",
+      "title": "multilingual-e5-large-nep-32768",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/multilingual-e5-small-nep-16384",
+      "f": "hfm__alphaedge-ai__multilingual-e5-small-nep-16384",
+      "title": "multilingual-e5-small-nep-16384",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/multilingual-e5-small-nep-32768",
+      "f": "hfm__alphaedge-ai__multilingual-e5-small-nep-32768",
+      "title": "multilingual-e5-small-nep-32768",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:andrewarkadie21/e5-small-mtaaworks",
+      "f": "hfm__andrewarkadie21__e5-small-mtaaworks",
+      "title": "e5-small-mtaaworks",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:anuccikpmg/multilingual-e5-large-instruct-openvino-int8",
+      "f": "hfm__anuccikpmg__multilingual-e5-large-instruct-openvino-int8",
+      "title": "multilingual-e5-large-instruct-openvino-int8",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:anuccikpmg/multilingual-e5-large-instruct",
+      "f": "hfm__anuccikpmg__multilingual-e5-large-instruct",
+      "title": "multilingual-e5-large-instruct",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:arkam23/multilingual-e5-base",
+      "f": "hfm__arkam23__multilingual-e5-base",
+      "title": "multilingual-e5-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:baby2008/multilingual-e5-large-instruct",
+      "f": "hfm__baby2008__multilingual-e5-large-instruct",
+      "title": "multilingual-e5-large-instruct",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:baseten/multilingual-e5-large-instruct-cls",
+      "f": "hfm__baseten__multilingual-e5-large-instruct-cls",
+      "title": "multilingual-e5-large-instruct-cls",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:beademiguelperez/sentence-transformers-multilingual-e5-small",
+      "f": "hfm__beademiguelperez__sentence-transformers-multilingual-e5-small",
+      "title": "sentence-transformers-multilingual-e5-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:cern6959/intfloat_multilingual-e5-base",
+      "f": "hfm__cern6959__intfloat_multilingual-e5-base",
+      "title": "intfloat_multilingual-e5-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:cocongy/e5-finetuned",
+      "f": "hfm__cocongy__e5-finetuned",
+      "title": "e5-finetuned",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:deepfile/multilingual-e5-small-openvino",
+      "f": "hfm__deepfile__multilingual-e5-small-openvino",
+      "title": "multilingual-e5-small-openvino",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:hajkis-glami/multilingual-e5-base-embeddings",
+      "f": "hfm__hajkis-glami__multilingual-e5-base-embeddings",
+      "title": "multilingual-e5-base-embeddings",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ildodeltaRule/multilingual-e5-large",
+      "f": "hfm__ildodeltaRule__multilingual-e5-large",
+      "title": "multilingual-e5-large",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:iliakabanov/multillingual-dense-retriever",
+      "f": "hfm__iliakabanov__multillingual-dense-retriever",
+      "title": "multillingual-dense-retriever",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:intfloat/multilingual-e5-base",
+      "f": "hfm__intfloat__multilingual-e5-base",
+      "title": "multilingual-e5-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:intfloat/multilingual-e5-large-instruct",
+      "f": "hfm__intfloat__multilingual-e5-large-instruct",
+      "title": "multilingual-e5-large-instruct",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:intfloat/multilingual-e5-large",
+      "f": "hfm__intfloat__multilingual-e5-large",
+      "title": "multilingual-e5-large",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:intfloat/multilingual-e5-small",
+      "f": "hfm__intfloat__multilingual-e5-small",
+      "title": "multilingual-e5-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:jncraton/multilingual-e5-small-ct2-int8",
+      "f": "hfm__jncraton__multilingual-e5-small-ct2-int8",
+      "title": "multilingual-e5-small-ct2-int8",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:linhha2705/multilingual-e5-nutrition",
+      "f": "hfm__linhha2705__multilingual-e5-nutrition",
+      "title": "multilingual-e5-nutrition",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:luluw/Multilingual-E5-Large-Nep-GGUF",
+      "f": "hfm__luluw__Multilingual-E5-Large-Nep-GGUF",
+      "title": "Multilingual-E5-Large-Nep-GGUF",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:manuelmoreno149/multilingual-e5-base",
+      "f": "hfm__manuelmoreno149__multilingual-e5-base",
+      "title": "multilingual-e5-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:microsoft/bitnet-embedding-0.6b",
+      "f": "hfm__microsoft__bitnet-embedding-0.6b",
+      "title": "bitnet-embedding-0.6b",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:microsoft/bitnet-embedding-270m",
+      "f": "hfm__microsoft__bitnet-embedding-270m",
+      "title": "bitnet-embedding-270m",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:mihaylovnikitos/multilingual-e5-small-softenginer",
+      "f": "hfm__mihaylovnikitos__multilingual-e5-small-softenginer",
+      "title": "multilingual-e5-small-softenginer",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:mikelalda/multilingual-e5-base",
+      "f": "hfm__mikelalda__multilingual-e5-base",
+      "title": "multilingual-e5-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:mikelalda/multilingual-e5-small",
+      "f": "hfm__mikelalda__multilingual-e5-small",
+      "title": "multilingual-e5-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:nilay-sam-23/multilingual-e5-large-onnx",
+      "f": "hfm__nilay-sam-23__multilingual-e5-large-onnx",
+      "title": "multilingual-e5-large-onnx",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:nilay-sam-23/multilingual-e5-small-onnx",
+      "f": "hfm__nilay-sam-23__multilingual-e5-small-onnx",
+      "title": "multilingual-e5-small-onnx",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:nleeson/multilingual-e5-small",
+      "f": "hfm__nleeson__multilingual-e5-small",
+      "title": "multilingual-e5-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:nounagnonsavoedo/multilingual-e5-base",
+      "f": "hfm__nounagnonsavoedo__multilingual-e5-base",
+      "title": "multilingual-e5-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:nounou567/lingua-rag-e5-ar-ft",
+      "f": "hfm__nounou567__lingua-rag-e5-ar-ft",
+      "title": "lingua-rag-e5-ar-ft",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:nounou567/lingua-rag-e5-fr-ft",
+      "f": "hfm__nounou567__lingua-rag-e5-fr-ft",
+      "title": "lingua-rag-e5-fr-ft",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:onelevelstudio/M-E5-BASE",
+      "f": "hfm__onelevelstudio__M-E5-BASE",
+      "title": "M-E5-BASE",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:onelevelstudio/ML-E5-0.3B",
+      "f": "hfm__onelevelstudio__ML-E5-0.3B",
+      "title": "ML-E5-0.3B",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:onelevelstudio/ML-E5-0.6B-Instruct",
+      "f": "hfm__onelevelstudio__ML-E5-0.6B-Instruct",
+      "title": "ML-E5-0.6B-Instruct",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:onelevelstudio/ML-E5-0.6B",
+      "f": "hfm__onelevelstudio__ML-E5-0.6B",
+      "title": "ML-E5-0.6B",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:onnx-community/multilingual-e5-base-ONNX",
+      "f": "hfm__onnx-community__multilingual-e5-base-ONNX",
+      "title": "multilingual-e5-base-ONNX",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:qxx1/multilingual-e5-large-instruct",
+      "f": "hfm__qxx1__multilingual-e5-large-instruct",
+      "title": "multilingual-e5-large-instruct",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:santhosh/multilingual-e5-base-int8-ov",
+      "f": "hfm__santhosh__multilingual-e5-base-int8-ov",
+      "title": "multilingual-e5-base-int8-ov",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:sergabrr/tourrf-e5-large-full-v3",
+      "f": "hfm__sergabrr__tourrf-e5-large-full-v3",
+      "title": "tourrf-e5-large-full-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:shannondata/multilingual-e5-small",
+      "f": "hfm__shannondata__multilingual-e5-small",
+      "title": "multilingual-e5-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:sultanbi/e5-base-kazakh",
+      "f": "hfm__sultanbi__e5-base-kazakh",
+      "title": "e5-base-kazakh",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:thkmon/multilingual-e5-small",
+      "f": "hfm__thkmon__multilingual-e5-small",
+      "title": "multilingual-e5-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:thuan220401/multilingual-e5-large",
+      "f": "hfm__thuan220401__multilingual-e5-large",
+      "title": "multilingual-e5-large",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:upskyy/e5-base-korean",
+      "f": "hfm__upskyy__e5-base-korean",
+      "title": "e5-base-korean",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:upskyy/e5-large-korean",
+      "f": "hfm__upskyy__e5-large-korean",
+      "title": "e5-large-korean",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:upskyy/e5-small-korean",
+      "f": "hfm__upskyy__e5-small-korean",
+      "title": "e5-small-korean",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:vllm/multilingual-e5-base",
+      "f": "hfm__vllm__multilingual-e5-base",
+      "title": "multilingual-e5-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:vllm/multilingual-e5-large-instruct",
+      "f": "hfm__vllm__multilingual-e5-large-instruct",
+      "title": "multilingual-e5-large-instruct",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:vllm/multilingual-e5-large",
+      "f": "hfm__vllm__multilingual-e5-large",
+      "title": "multilingual-e5-large",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:vllm/multilingual-e5-small",
+      "f": "hfm__vllm__multilingual-e5-small",
+      "title": "multilingual-e5-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:yixuan-chia/multilingual-e5-base-gguf",
+      "f": "hfm__yixuan-chia__multilingual-e5-base-gguf",
+      "title": "multilingual-e5-base-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:yixuan-chia/multilingual-e5-large-instruct-gguf",
+      "f": "hfm__yixuan-chia__multilingual-e5-large-instruct-gguf",
+      "title": "multilingual-e5-large-instruct-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "fetched_at": "2026-11-27T06:27:54.542Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:27:54.542Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50"
+      }
+    ]
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "id": "hf:nltk-data-hub/stopwords",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "NLTK Stopwords",
+  "hf_id": "nltk-data-hub/stopwords",
+  "url": "https://huggingface.co/datasets/nltk-data-hub/stopwords",
+  "author": "nltk-data-hub",
+  "description": "NLTK Stopwords Stopword lists from NLTK, covering 33 languages. Each language is a separate config. Each row is one stopword. Usage from datasets import load_dataset # Load one language ds = load_dataset(\"nltk-data-hub/stopwords\", \"portuguese\") words = ds[\"stopwords\"][\"word\"] # Load all languages for lang in ['albanian', 'arabic', 'azerbaijani', 'basque', 'belarusian', 'bengali', 'catalan', 'chinese', 'danish', 'dutch', 'english', 'finnish', 'french', 'german'…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 33,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification",
+    "token-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "other",
+  "gated": false,
+  "downloads": 182,
+  "likes": 0,
+  "created_at": "2026-04-28T11:14:54.000Z",
+  "last_modified": "2026-04-28T11:36:49.000Z",
+  "upstream_sha": "e09fab1423d68130b780ffc54bacac14afacb19a",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/nltk-data-hub/stopwords",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "e09fab1423d68130b780ffc54bacac14afacb19a",
+    "upstream_last_modified": "2026-04-28T11:36:49.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha e09fab1)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/nltk-data-hub/stopwords",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "nltk-data-hub"
+      ],
+      "source": "https://huggingface.co/datasets/nltk-data-hub/stopwords",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification",
+        "token-classification"
+      ],
+      "source": "https://huggingface.co/datasets/nltk-data-hub/stopwords",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@book{nltk,\n  author    = {Bird, Steven and Klein, Ewan and Loper, Edward},\n  title     = {Natural Language Processing with Python},\n  publisher = {O'Reilly Media},\n  year      = {2009},\n  url       = {https://www.nltk.org/}\n}",
+      "source": "https://huggingface.co/datasets/nltk-data-hub/stopwords/raw/e09fab1423d68130b780ffc54bacac14afacb19a/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/nltk-data-hub/stopwords/raw/e09fab1423d68130b780ffc54bacac14afacb19a/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:21.672Z",
+      "upstream_sha": "e09fab1423d68130b780ffc54bacac14afacb19a"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

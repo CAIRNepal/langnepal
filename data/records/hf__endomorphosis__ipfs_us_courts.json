@@ -1,0 +1,110 @@
+{
+  "id": "hf:endomorphosis/ipfs_us_courts",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "United States court forms (federal catalogue plus TX, KY, PA state catalogues)",
+  "hf_id": "endomorphosis/ipfs_us_courts",
+  "url": "https://huggingface.co/datasets/endomorphosis/ipfs_us_courts",
+  "author": "endomorphosis",
+  "description": "United States court forms Unofficial research copies of official court-forms catalogues. Each row is one official file: form number (when published), title, category, language, revision or effective date, file URL, SHA-256 of the official file, and extracted text. Binaries are not stored. This is not an official court publication and is not legal advice. The live official file prevails. The forms config reads every data/forms-*.parquet shard. Coverage Shard…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 15,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "other",
+  "gated": false,
+  "downloads": 95,
+  "likes": 0,
+  "created_at": "2026-12-01T18:30:46.000Z",
+  "last_modified": "2026-12-01T18:35:05.000Z",
+  "upstream_sha": "3d2093043dc53df70e80c3bfbe93943d2cfe16a1",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/endomorphosis/ipfs_us_courts",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-01T21:08:41.990Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "3d2093043dc53df70e80c3bfbe93943d2cfe16a1",
+    "upstream_last_modified": "2026-12-01T18:35:05.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-01T21:08:41.990Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 3d20930)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/46745413978"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/endomorphosis/ipfs_us_courts",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "- Federal rows (`data/forms-00000.parquet`): United States government works, 17 U.S.C. §105 (public domain). The live uscourts.gov file prevails.\n- State rows (`data/forms-00001.parquet`): see each row's `license` field and the source site terms. These are not claimed as United States government works (17 U.S.C. §105).\n\nDataset-card `license` is `other`. `license_name` is `mixed-per-row`.",
+      "source": "https://huggingface.co/datasets/endomorphosis/ipfs_us_courts/raw/3d2093043dc53df70e80c3bfbe93943d2cfe16a1/README.md",
+      "via": "dataset card § Licence"
+    },
+    "curators": {
+      "value": [
+        "endomorphosis"
+      ],
+      "source": "https://huggingface.co/datasets/endomorphosis/ipfs_us_courts",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/endomorphosis/ipfs_us_courts/raw/3d2093043dc53df70e80c3bfbe93943d2cfe16a1/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-01T21:09:10.545Z",
+      "upstream_sha": "3d2093043dc53df70e80c3bfbe93943d2cfe16a1"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

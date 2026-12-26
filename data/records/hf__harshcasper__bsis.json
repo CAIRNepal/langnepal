@@ -1,0 +1,118 @@
+{
+  "id": "hf:harshcasper/bsis",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "bsis",
+  "hf_id": "harshcasper/bsis",
+  "url": "https://huggingface.co/datasets/harshcasper/bsis",
+  "author": "harshcasper",
+  "description": "BSIS: Indian Scam Message Detection Dataset Synthetic training data for on-device scam detection on Indian SMS and WhatsApp traffic. Every row was produced by the BSIS red-team/blue-team simulation arena: a scammer (or a genuine sender) talks to a simulated victim in an Indian language, and a privacy-preserving defender scores each message. Labels come from deterministic Rust logic over ground truth, never from model opinion. This dataset is synthetic. It contains no real user…",
+  "languages": [
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 23,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "other",
+  "gated": false,
+  "downloads": 169,
+  "likes": 0,
+  "created_at": "2026-11-20T04:43:55.000Z",
+  "last_modified": "2026-11-22T16:44:08.000Z",
+  "upstream_sha": "7a921a0b8c2446f4001a46120961654b824f6905",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/harshcasper/bsis",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "7a921a0b8c2446f4001a46120961654b824f6905",
+    "upstream_last_modified": "2026-11-22T16:44:08.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 7a921a0)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/harshcasper/bsis",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This dataset is released for research and educational use in scam\ndetection and cyber-safety training. It is synthetic and carries no\nwarranty. Do not use it to contact anyone or to send any message. If you\nneed a different license, open an issue in the source repository.",
+      "source": "https://huggingface.co/datasets/harshcasper/bsis/raw/7a921a0b8c2446f4001a46120961654b824f6905/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "harshcasper"
+      ],
+      "source": "https://huggingface.co/datasets/harshcasper/bsis",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "```python\nfrom datasets import load_dataset\n\ndataset = load_dataset(\"harshcasper/bsis\", \"classifier\")\n```",
+      "source": "https://huggingface.co/datasets/harshcasper/bsis/raw/7a921a0b8c2446f4001a46120961654b824f6905/README.md",
+      "via": "dataset card § Use"
+    },
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/harshcasper/bsis/raw/7a921a0b8c2446f4001a46120961654b824f6905/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:13.742Z",
+      "upstream_sha": "7a921a0b8c2446f4001a46120961654b824f6905"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "citation"
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "id": "hf:Titung/nepali-brihat-sabdakosh",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepali-brihat-sabdakosh",
+  "hf_id": "Titung/nepali-brihat-sabdakosh",
+  "url": "https://huggingface.co/datasets/Titung/nepali-brihat-sabdakosh",
+  "author": "Titung",
+  "description": "Nepali Brihat Sabdakosh 122,000 words from the Nepali Brihat Sabdakosh (Nepal Academy). Fields: word, grammar, etymology, definition (HTML-stripped, pipe-separated senses). Source: https://github.com/bikashpadhikari/nepali-brihat-sabdakosh-json Usage from datasets import load_dataset ds = load_dataset(\"Titung/nepali-brihat-sabdakosh\")",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "mit",
+  "gated": false,
+  "downloads": 31,
+  "likes": 0,
+  "created_at": "2026-04-07T11:09:30.000Z",
+  "last_modified": "2026-04-07T11:09:39.000Z",
+  "upstream_sha": "ffa5898731221f0bf778ec613c0615f33628fe14",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Titung/nepali-brihat-sabdakosh",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "ffa5898731221f0bf778ec613c0615f33628fe14",
+    "upstream_last_modified": "2026-04-07T11:09:39.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha ffa5898)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/Titung/nepali-brihat-sabdakosh",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Titung"
+      ],
+      "source": "https://huggingface.co/datasets/Titung/nepali-brihat-sabdakosh",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/Titung/nepali-brihat-sabdakosh",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Titung/nepali-brihat-sabdakosh/raw/ffa5898731221f0bf778ec613c0615f33628fe14/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:21.896Z",
+      "upstream_sha": "ffa5898731221f0bf778ec613c0615f33628fe14"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

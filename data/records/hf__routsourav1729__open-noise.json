@@ -1,0 +1,130 @@
+{
+  "id": "hf:routsourav1729/open-noise",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Open Noise — background packs and voice stems for audio pipeline testing",
+  "hf_id": "routsourav1729/open-noise",
+  "url": "https://huggingface.co/datasets/routsourav1729/open-noise",
+  "author": "routsourav1729",
+  "description": "Open Noise — background packs and voice stems for audio pipeline testing Background audio built to be injected under a live signal — a phone call, a voice-agent conversation, any speech recording — so that noise-robustness, voice activity detection, denoising and diarization can be exercised at a signal-to-noise or signal-to-interferer ratio you choose, rather than one baked in. No file here contains a foreground speaker. Every clip is background only. That is what lets one pack…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 5,
+  "scope": "focused",
+  "tasks": [
+    "voice-activity-detection",
+    "audio-to-audio"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "other",
+  "gated": false,
+  "downloads": 203,
+  "likes": 0,
+  "created_at": "2026-08-31T09:07:21.000Z",
+  "last_modified": "2026-08-31T09:24:14.000Z",
+  "upstream_sha": "c957e1ff18ff8b147a07f98469945f81af4408cc",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/routsourav1729/open-noise",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "c957e1ff18ff8b147a07f98469945f81af4408cc",
+    "upstream_last_modified": "2026-08-31T09:24:14.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha c957e1f)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/routsourav1729/open-noise",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This is a derivative of the above. The binding terms are the **union** of theirs,\r\nwhich is effectively **non-commercial + share-alike**, with TAU's non-commercial\r\nresearch licence on top. Research and evaluation use; not for commercial\r\nredistribution. Cite the source corpora, not just this dataset.",
+      "source": "https://huggingface.co/datasets/routsourav1729/open-noise/raw/c957e1ff18ff8b147a07f98469945f81af4408cc/README.md",
+      "via": "dataset card § Licence"
+    },
+    "curators": {
+      "value": [
+        "routsourav1729"
+      ],
+      "source": "https://huggingface.co/datasets/routsourav1729/open-noise",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "| dataset | used for | licence |\r\n|---|---|---|\r\n| [DEMAND](https://zenodo.org/record/1227121) | multi-minute stationary scene beds (channel 1 only) | CC BY-SA 3.0 |\r\n| [TAU Urban Acoustic Scenes 2020 Mobile, dev](https://zenodo.org/record/3819968) | urban scene beds; 48 kHz downmixed to mono, resampled soxr VHQ | TAU non-commercial research |\r\n| [MUSAN](https://www.openslr.org/17/) | technical/ambient bed layers — **noise subset only** | CC BY 4.0 |\r\n| [WHAM!](http://wham.whisper.ai/) | cafe/bar ambience under the canteen scene | CC BY-NC 4.0 |\r\n| [ESC-50](https://github.com/karolpiczak/ESC-50) | scene-gated transients, appliance and monsoon drones | CC BY-NC 3.0 |\r\n| Indic DiarBench (near-field) | every voice stem (hi, mr, ne, or, ur) | see its dataset card |",
+      "source": "https://huggingface.co/datasets/routsourav1729/open-noise/raw/c957e1ff18ff8b147a07f98469945f81af4408cc/README.md",
+      "via": "dataset card § Source datasets"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "- **Noise perturbation / data augmentation** — mix under clean speech to generate\r\n  training or evaluation data at controlled SNR.\r\n- **Denoiser testing** — a spectral or learned denoiser can be scored against a wide,\r\n  labeled span of noise types (stationary vs. non-stationary, broadband vs.\r\n  narrowband, impulsive vs. continuous) rather than one arbitrary noise floor.\r\n- **Voice activity detection / turn-detection robustness** — the `voice/` stems are\r\n  real background *speech* (not noise), which is the case a denoiser is not supposed\r\n  to remove and a VAD must not mistake for the foreground speaker.\r\n- **Speaker diarization stress-testing** — the multispeaker stems are genuine\r\n  concurrent conversations, useful for testing overlap handling.\r\n- **General audio robustness evaluation** — 14 real-world acoustic environments,\r\n  each with three difficulty variants, for building an SNR/scene sweep.\r\n\r\nTwo independent sets, deliberately not pre-combined:\r\n\r\n| set | files | each | what it is |\r\n|---|---|---|---|\r\n| `noise/` | 42 | 10 min | 14 acoustic scenes × 3 variants. **No voices added.** |\r\n| `voice/multispeaker/` | 5 | 30 min | Many-speaker chatter, one language per file. Pure voice. |\r\n| `voice/two_speaker/` | 1 | 30 min | Exactly two people in conversation. Pure voice. |\r\n\r\nYou pick the room, pick the voices, and set the ratio between them. Every file is\r\n16 kHz mono PCM_16 and **seamlessly loopable** — the tail is crossfaded into the\r\nhead, so a random injection of…",
+      "source": "https://huggingface.co/datasets/routsourav1729/open-noise/raw/c957e1ff18ff8b147a07f98469945f81af4408cc/README.md",
+      "via": "dataset card § Applications"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "voice-activity-detection",
+        "audio-to-audio"
+      ],
+      "source": "https://huggingface.co/datasets/routsourav1729/open-noise",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Only `noise/` is voice-free of *added* speech**, and five of its scenes inherit\r\n  distant voices from their source recordings — flagged per file.\r\n- **No Indian bazaar or station corpus exists**, so `market_square` and\r\n  `station_layered` layer TAU and DEMAND recordings. Closer than any single source;\r\n  audit before drawing product conclusions from them.\r\n- **Reference levels are close but not identical.** 36 of the 42 packs land exactly\r\n  on −30.00 dBFS; six sit lower, down to −35.33. Two causes, both inherent. The\r\n  source recordings have their own crest — the loudest sample in `meeting_room` is a\r\n  scrape inside DEMAND OMEETING at 484 s, nothing we added — and a `c_dynamic` file\r\n  with 14 dB of deliberate level variation has a higher peak relative to its own\r\n  average by construction. Always use the file's own published `rms_dbfs`. If you\r\n  would rather gain-match on the loud passages of a `c_dynamic` pack than on its\r\n  average, `window_rms_dbfs_5s.p95` is in every manifest.\r\n- **Mono, 16 kHz.** No spatialisation, and no reverb applied on top — the source\r\n  recordings carry their own rooms.\r\n- **These are stimuli, not a labelled benchmark.** There is no ground truth, because\r\n  there is no foreground speaker; the labels belong to whichever call you inject\r\n  them into.\r\n- Not covered at all: codec, packet loss and jitter (channel effects below the\r\n  denoiser — they need a trace replayer, not a mixer), and non-Indian background\r\n  voices.",
+      "source": "https://huggingface.co/datasets/routsourav1729/open-noise/raw/c957e1ff18ff8b147a07f98469945f81af4408cc/README.md",
+      "via": "dataset card § Known limitations"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/routsourav1729/open-noise/raw/c957e1ff18ff8b147a07f98469945f81af4408cc/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:08.101Z",
+      "upstream_sha": "c957e1ff18ff8b147a07f98469945f81af4408cc"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "citation"
+    ]
+  }
+}

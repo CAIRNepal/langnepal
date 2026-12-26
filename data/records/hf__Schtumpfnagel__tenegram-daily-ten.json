@@ -1,0 +1,360 @@
+{
+  "id": "hf:Schtumpfnagel/tenegram-daily-ten",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Tenegram Daily Ten: Multilingual 10-Word Knowledge Corpus",
+  "hf_id": "Schtumpfnagel/tenegram-daily-ten",
+  "url": "https://huggingface.co/datasets/Schtumpfnagel/tenegram-daily-ten",
+  "author": "Schtumpfnagel",
+  "description": "Tenegram Daily Ten: Multilingual 10-Word Knowledge Corpus A multilingual constrained-writing and factual micro-knowledge corpus from Tenegram — the minimalist, text-only 10-word microblog (\"Ten words. No fluff.\"). Every entry in Tenegram Daily Ten distills a verifiable historical event, scientific law, cognitive bias, mathematical theorem, etymology, idiom, classical quote, or open-ended daily question into at most 10 body words (1 <= word_count <= 10, validated by Tenegram's…",
+  "languages": [
+    "sat",
+    "mai",
+    "npi",
+    "bho"
+  ],
+  "language_count": 190,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "summarization",
+    "text-classification",
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 65,
+  "likes": 0,
+  "created_at": "2026-12-17T14:50:48.000Z",
+  "last_modified": "2026-12-17T14:58:55.000Z",
+  "upstream_sha": "38f7ee5d9ec3e9b0b618110e20e679204771c9c7",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Schtumpfnagel/tenegram-daily-ten",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:bho",
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-12-18T09:39:42.074Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "38f7ee5d9ec3e9b0b618110e20e679204771c9c7",
+    "upstream_last_modified": "2026-12-17T14:58:55.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-18T09:39:42.074Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 38f7ee5)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50268160170"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/Schtumpfnagel/tenegram-daily-ten",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Schtumpfnagel"
+      ],
+      "source": "https://huggingface.co/datasets/Schtumpfnagel/tenegram-daily-ten",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "1. **Extreme Compression & Constrained Generation:** Training and evaluating LLMs on hard lexical budgets (`<= 10` words) across morphologically diverse languages (isolating, agglutinative, fusional, and polysynthetic).\n2. **Multilingual Micro-Factuality & Dense Retrieval:** Compact standalone factual statements across history, physics, biology, mathematics, psychology, economics, and architecture.\n3. **Cross-Lingual Register & Idiom Modeling:** Native-language idioms, word origins, and classical Latin maxims paired with ultra-concise translations across high- and low-resource languages.",
+      "source": "https://huggingface.co/datasets/Schtumpfnagel/tenegram-daily-ten/raw/38f7ee5d9ec3e9b0b618110e20e679204771c9c7/README.md",
+      "via": "dataset card § Research & NLP Benchmark Applications"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "summarization",
+        "text-classification",
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/Schtumpfnagel/tenegram-daily-ten",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{bergstrom_2026_tenegram_daily_ten,\n  author       = {Bergstr{\\\"o}m, Mattias},\n  title        = {{Tenegram Daily Ten: Multilingual 10-Word Knowledge Corpus}},\n  year         = {2026},\n  version      = {1.0.0},\n  publisher    = {Zenodo},\n  doi          = {10.5281/zenodo.25332013},\n  url          = {https://doi.org/10.5281/zenodo.25332013}\n}",
+      "source": "https://huggingface.co/datasets/Schtumpfnagel/tenegram-daily-ten/raw/38f7ee5d9ec3e9b0b618110e20e679204771c9c7/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Schtumpfnagel/tenegram-daily-ten/raw/38f7ee5d9ec3e9b0b618110e20e679204771c9c7/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-18T09:40:09.751Z",
+      "upstream_sha": "38f7ee5d9ec3e9b0b618110e20e679204771c9c7"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.5281/zenodo.25324084",
+      "title": "Tenegram Multilingual UI Corpus: Parallel Microblog Interface Strings Across 192 Languages",
+      "year": 2026,
+      "authors": [
+        "Tenegram"
+      ],
+      "venue": "Zenodo",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25324084",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/Schtumpfnagel/tenegram-daily-ten/raw/38f7ee5d9ec3e9b0b618110e20e679204771c9c7/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.5281/zenodo.25332013",
+      "title": "Tenegram Daily Ten: Multilingual 10-Word Knowledge Corpus",
+      "year": 2026,
+      "authors": [
+        "Mattias Bergström"
+      ],
+      "venue": "Zenodo",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.25332013",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/Schtumpfnagel/tenegram-daily-ten/raw/38f7ee5d9ec3e9b0b618110e20e679204771c9c7/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.5281/zenodo.25332013`",
+      "title": "doi:10.5281/zenodo.25332013`",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": null,
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/Schtumpfnagel/tenegram-daily-ten/raw/38f7ee5d9ec3e9b0b618110e20e679204771c9c7/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.6084/m9.figshare.35358232",
+      "title": "Tenegram Multilingual UI Corpus: Parallel Microblog Interface Strings Across 192 Languages",
+      "year": 2026,
+      "authors": [
+        "Mattias Bergström"
+      ],
+      "venue": "figshare",
+      "url": "https://figshare.com/articles/dataset/Tenegram_Multilingual_UI_Corpus_Parallel_Microblog_Interface_Strings_Across_192_Languages/35358232",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/Schtumpfnagel/tenegram-daily-ten/raw/38f7ee5d9ec3e9b0b618110e20e679204771c9c7/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.6084/m9.figshare.35360467",
+      "title": "Tenegram Daily Ten: Multilingual 10-Word Knowledge Corpus",
+      "year": 2026,
+      "authors": [
+        "Mattias Bergström"
+      ],
+      "venue": "figshare",
+      "url": "https://figshare.com/articles/dataset/Tenegram_Daily_Ten_Multilingual_10-Word_Knowledge_Corpus/35360467",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/Schtumpfnagel/tenegram-daily-ten/raw/38f7ee5d9ec3e9b0b618110e20e679204771c9c7/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.6084/m9.figshare.35360467`",
+      "title": "doi:10.6084/m9.figshare.35360467`",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": null,
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/Schtumpfnagel/tenegram-daily-ten/raw/38f7ee5d9ec3e9b0b618110e20e679204771c9c7/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.7910/dvn/cxqc77",
+      "title": "doi:10.7910/dvn/cxqc77",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": null,
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/Schtumpfnagel/tenegram-daily-ten/raw/38f7ee5d9ec3e9b0b618110e20e679204771c9c7/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

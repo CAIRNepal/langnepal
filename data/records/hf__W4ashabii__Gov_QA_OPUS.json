@@ -1,0 +1,124 @@
+{
+  "id": "hf:W4ashabii/Gov_QA_OPUS",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepal Gov QA (Opus smoke run)",
+  "hf_id": "W4ashabii/Gov_QA_OPUS",
+  "url": "https://huggingface.co/datasets/W4ashabii/Gov_QA_OPUS",
+  "author": "W4ashabii",
+  "description": "Nepal Gov QA: Opus smoke run Synthetic Nepali search queries for chunks of Nepali government web pages and PDFs, each paired with the chunk that answers it. Built for training retrieval and embedding models. This is a 300-chunk smoke run. The queries were written by Claude Opus 5.5, and the chunks were pre-filtered for text quality and personal data. It replaces the rejected W4ashabii/Gov_QA_test run, which used gemma3:4b and unfiltered text. ⚠️ Not fully verified. No person…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-retrieval"
+  ],
+  "task_ids": [
+    "document-retrieval"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 56,
+  "likes": 0,
+  "created_at": "2026-10-05T11:10:00.000Z",
+  "last_modified": "2026-10-05T11:26:01.000Z",
+  "upstream_sha": "883578d79ee90aedd5a3b05191cf096078c59ef7",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/W4ashabii/Gov_QA_OPUS",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "883578d79ee90aedd5a3b05191cf096078c59ef7",
+    "upstream_last_modified": "2026-10-05T11:26:01.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 883578d)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/W4ashabii/Gov_QA_OPUS",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Released under CC BY 4.0, following the source corpus. That licence covers the compilation and the generated queries. The `passage` text comes from Nepali government websites and keeps whatever rights and terms the original pages carry. Check the source at `document_url` before reusing passage text, and credit the original source.",
+      "source": "https://huggingface.co/datasets/W4ashabii/Gov_QA_OPUS/raw/883578d79ee90aedd5a3b05191cf096078c59ef7/README.md",
+      "via": "dataset card § Licence and attribution"
+    },
+    "curators": {
+      "value": [
+        "W4ashabii"
+      ],
+      "source": "https://huggingface.co/datasets/W4ashabii/Gov_QA_OPUS",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-retrieval"
+      ],
+      "source": "https://huggingface.co/datasets/W4ashabii/Gov_QA_OPUS",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Coverage.** Only 300 chunks, with heavy filtering: 53% of sampled chunks produced pairs.\n- **Undetected garbling.** Some passage text may still be garbled in ways the filters don't detect.\n- **Coverage bias.** Strict filtering favours chunks from sites with clean Unicode text, so older PDFs typed in legacy fonts are under-represented.\n- **Personal data.** Chunks with phone numbers or emails were removed, but names of officials can still appear in passages.",
+      "source": "https://huggingface.co/datasets/W4ashabii/Gov_QA_OPUS/raw/883578d79ee90aedd5a3b05191cf096078c59ef7/README.md",
+      "via": "dataset card § Known limitations"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/W4ashabii/Gov_QA_OPUS/raw/883578d79ee90aedd5a3b05191cf096078c59ef7/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:16.616Z",
+      "upstream_sha": "883578d79ee90aedd5a3b05191cf096078c59ef7"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

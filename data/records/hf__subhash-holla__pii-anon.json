@@ -1,0 +1,118 @@
+{
+  "id": "hf:subhash-holla/pii-anon",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "PII-Anon",
+  "hf_id": "subhash-holla/pii-anon",
+  "url": "https://huggingface.co/datasets/subhash-holla/pii-anon",
+  "author": "subhash-holla",
+  "description": "PII-Anon A CC0 multilingual PII benchmark corpus of 782,677 records carrying 3,107,240 entity annotations across 66 entity types and 60 languages, spanning 7 evaluation dimensions. Each record exposes the five legally-distinct regulatory regime signals (gov-02 / FR-022) as separate reg_* columns — no merged compliance verdict. Train vs. evaluation substrate The 159,891 tier3_evaluation records are the EVALUATION substrate of the 782,677-record corpus…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 60,
+  "scope": "multilingual",
+  "tasks": [
+    "token-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "cc0-1.0",
+  "gated": false,
+  "downloads": 187,
+  "likes": 0,
+  "created_at": "2026-06-14T14:50:58.000Z",
+  "last_modified": "2026-07-06T00:35:12.000Z",
+  "upstream_sha": "80f9f680e5afd64fe4705214e213e095cf951f95",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/subhash-holla/pii-anon",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "80f9f680e5afd64fe4705214e213e095cf951f95",
+    "upstream_last_modified": "2026-07-06T00:35:12.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 80f9f68)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc0-1.0",
+      "source": "https://huggingface.co/datasets/subhash-holla/pii-anon",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "The **data** is released under **CC0-1.0** (public-domain dedication); the accompanying **code** (loaders, scorers, exporters) is licensed **Apache-2.0**. The two licenses are distinct — using the data does not subject you to the code license, and vice versa.",
+      "source": "https://huggingface.co/datasets/subhash-holla/pii-anon/raw/80f9f680e5afd64fe4705214e213e095cf951f95/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "subhash-holla"
+      ],
+      "source": "https://huggingface.co/datasets/subhash-holla/pii-anon",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "token-classification"
+      ],
+      "source": "https://huggingface.co/datasets/subhash-holla/pii-anon",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/subhash-holla/pii-anon/raw/80f9f680e5afd64fe4705214e213e095cf951f95/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:43.855Z",
+      "upstream_sha": "80f9f680e5afd64fe4705214e213e095cf951f95"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

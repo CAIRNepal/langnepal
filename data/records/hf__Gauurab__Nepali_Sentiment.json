@@ -1,0 +1,170 @@
+{
+  "id": "hf:Gauurab/Nepali_Sentiment",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "NEPSEE Nepali Sentiment Benchmark",
+  "hf_id": "Gauurab/Nepali_Sentiment",
+  "url": "https://huggingface.co/datasets/Gauurab/Nepali_Sentiment",
+  "author": "Gauurab",
+  "description": "NEPSEE: A Double-Annotated Benchmark for Nepali Sentiment Analysis Please cite our preprint if you use this data. If this dataset, or anything derived from it, is used in a paper, model, or other work, please cite NEPSEE (arXiv:2610.19190). The BibTeX entry is in Citation. NEPSEE is a benchmark of 3,189 Nepali sentences from public tweets, labelled for sentiment. Two annotators labelled each sentence independently and without seeing each other's labels. The benchmark keeps…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [
+    "sentiment-classification"
+  ],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "mit",
+  "gated": false,
+  "downloads": 165,
+  "likes": 1,
+  "created_at": "2026-11-09T19:17:03.000Z",
+  "last_modified": "2026-11-09T19:23:51.000Z",
+  "upstream_sha": "a806abcbfe578d9a4561ca6b8a529ab57fb449c5",
+  "arxiv": [
+    "2610.19190"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Gauurab/Nepali_Sentiment",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "a806abcbfe578d9a4561ca6b8a529ab57fb449c5",
+    "upstream_last_modified": "2026-11-09T19:23:51.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha a806abc)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/Gauurab/Nepali_Sentiment",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This dataset is released under the MIT License.",
+      "source": "https://huggingface.co/datasets/Gauurab/Nepali_Sentiment/raw/a806abcbfe578d9a4561ca6b8a529ab57fb449c5/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "Gauurab"
+      ],
+      "source": "https://huggingface.co/datasets/Gauurab/Nepali_Sentiment",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/Gauurab/Nepali_Sentiment",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Filtered for agreement.** Only sentences with polarity agreement are included, so the benchmark leaves out ambiguous sentences and is likely easier than unfiltered Nepali text. Scores on it may not carry over to text in general.\n- **Narrow set of speakers.** All text comes from 11 prominent accounts, in a public and often political register, and the accounts contribute unevenly (94 to 535 sentences each). Results should not be generalised to everyday Nepali social media.\n- **Class imbalance.** Both annotators chose a strong label on few sentences: 63 `strongly_positive` and 22 `strongly_negative`.\n- **Text cleaning artifacts.** Script stripping is based on character runs and can split words joined to Latin text. Sentence splitting is simple and does not handle every case, such as quoted speech.\n- **Uneven time coverage.** Tweets are not evenly distributed across the date range.",
+      "source": "https://huggingface.co/datasets/Gauurab/Nepali_Sentiment/raw/a806abcbfe578d9a4561ca6b8a529ab57fb449c5/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{baral2026nepsee,\n  title         = {{NEPSEE}: A Double-Annotated Benchmark for Nepali Sentiment Analysis},\n  author        = {Baral, Gaurab and Nepal, Mimansak and Basnet, Grishma},\n  year          = {2026},\n  eprint        = {2610.19190},\n  archivePrefix = {arXiv},\n  primaryClass  = {cs.CL},\n  url           = {https://arxiv.org/abs/2610.19190}\n}",
+      "source": "https://huggingface.co/datasets/Gauurab/Nepali_Sentiment/raw/a806abcbfe578d9a4561ca6b8a529ab57fb449c5/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Gauurab/Nepali_Sentiment/raw/a806abcbfe578d9a4561ca6b8a529ab57fb449c5/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:44.442Z",
+      "upstream_sha": "a806abcbfe578d9a4561ca6b8a529ab57fb449c5"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2610.19190",
+      "title": "NEPSEE: A Double-Annotated Benchmark for Nepali Sentiment Analysis",
+      "year": 2026,
+      "authors": [
+        "Gaurab Baral",
+        "Mimansak Nepal",
+        "Grishma Basnet"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2610.19190",
+      "pdf": "https://arxiv.org/pdf/2610.19190",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/Gauurab/Nepali_Sentiment",
+          "https://huggingface.co/datasets/Gauurab/Nepali_Sentiment/raw/a806abcbfe578d9a4561ca6b8a529ab57fb449c5/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "id": "paper:arxiv:2503.23108",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "SupertonicTTS: Towards Highly Efficient and Streamlined Text-to-Speech System",
+  "url": "https://arxiv.org/abs/2503.23108",
+  "author": "Hyeongju Kim, Jinhyeok Yang, Yechan Yu et al.",
+  "description": "We introduce SupertonicTTS, a novel text-to-speech (TTS) system designed for efficient and streamlined speech synthesis. SupertonicTTS comprises three components: a speech autoencoder for continuous latent representation, a text-to-latent module leveraging flow-matching for text-to-latent mapping, and an utterance-level duration predictor. To enable a lightweight architecture, we employ a low-dimensional latent space, temporal compression of latents, and ConvNeXt blocks. The TTS pipeline is further simplified by operating directly on raw character-level text and employing cross-attention for text-speech alignment, thus eliminating the need for grapheme-to-phoneme (G2P) modules and external aligners. In addition, we propose context-sharing batch expansion that accelerates loss convergence and stabilizes text-speech alignment with minimal memory and I/O overhead. Experimental results demon",
+  "languages": [
+    "npi"
+  ],
+  "scope": "focused",
+  "tasks": [
+    "text-to-speech"
+  ],
+  "year": 2025,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2503.23108",
+    "arxiv": "2503.23108",
+    "title": "SupertonicTTS: Towards Highly Efficient and Streamlined Text-to-Speech System",
+    "abstract": "We introduce SupertonicTTS, a novel text-to-speech (TTS) system designed for efficient and streamlined speech synthesis. SupertonicTTS comprises three components: a speech autoencoder for continuous latent representation, a text-to-latent module leveraging flow-matching for text-to-latent mapping, and an utterance-level duration predictor. To enable a lightweight architecture, we employ a low-dimensional latent space, temporal compression of latents, and ConvNeXt blocks. The TTS pipeline is further simplified by operating directly on raw character-level text and employing cross-attention for text-speech alignment, thus eliminating the need for grapheme-to-phoneme (G2P) modules and external aligners. In addition, we propose context-sharing batch expansion that accelerates loss convergence and stabilizes text-speech alignment with minimal memory and I/O overhead. Experimental results demonstrate that SupertonicTTS delivers performance comparable to contemporary zero-shot TTS models with only 44M parameters, while significantly reducing architectural complexity and computational cost. Audio samples are available at: https://supertonictts.github.io/.",
+    "authors": [
+      "Hyeongju Kim",
+      "Jinhyeok Yang",
+      "Yechan Yu",
+      "Seunghun Ji",
+      "Jacob Morton",
+      "Frederik Bous",
+      "Joon Byun",
+      "Juheon Lee"
+    ],
+    "published": "2025-03-29T14:59:32Z",
+    "year": 2025,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "eess.AS",
+      "cs.LG",
+      "cs.SD"
+    ],
+    "url": "https://arxiv.org/abs/2503.23108",
+    "pdf": "https://arxiv.org/pdf/2503.23108",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2612.07804,2603.13518,2509.15969,2503.23108&max_results=4",
+    "status": "resolved",
+    "fetched_at": "2026-12-07T13:31:07.219Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:nikhanal/nepali-tts-supertonic-3",
+      "f": "hfm__nikhanal__nepali-tts-supertonic-3",
+      "title": "nepali-tts-supertonic-3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2612.07804,2603.13518,2509.15969,2503.23108&max_results=4",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2612.07804,2603.13518,2509.15969,2503.23108&max_results=4",
+    "fetched_at": "2026-12-07T13:31:07.219Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-12-07T13:31:07.219Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2612.07804,2603.13518,2509.15969,2503.23108&max_results=4"
+      }
+    ]
+  }
+}

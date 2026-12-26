@@ -1,0 +1,253 @@
+{
+  "id": "hf:zouhar/wmt-human-all",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "WMT Human Evaluation",
+  "hf_id": "zouhar/wmt-human-all",
+  "url": "https://huggingface.co/datasets/zouhar/wmt-human-all",
+  "author": "zouhar",
+  "description": "This dataset is continuously updated and contains a compilation of human translation quality assessment from past WMT campaigns. Specifically, this dataset merges all annotation protocols (DA, MQM, ESA) on a semi-unified scale (0 to 100). The current version of the dataset includes human scores up to WMT 2025 (inclusive) and has been created with the following script: import subset2evaluate # version 1.0.20 import json import statistics data =…",
+  "languages": [
+    "bho"
+  ],
+  "language_count": 33,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 171,
+  "likes": 1,
+  "created_at": "2025-07-09T00:11:34.000Z",
+  "last_modified": "2026-01-20T08:45:45.000Z",
+  "upstream_sha": "dd8fa8151d9426e031cf3d15c71f76aea7a564ff",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/zouhar/wmt-human-all",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:bho"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "dd8fa8151d9426e031cf3d15c71f76aea7a564ff",
+    "upstream_last_modified": "2026-01-20T08:45:45.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha dd8fa81)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/zouhar/wmt-human-all",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "zouhar"
+      ],
+      "source": "https://huggingface.co/datasets/zouhar/wmt-human-all",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{kocmi-etal-2025-findings,\n    title = \"Findings of the {WMT}25 General Machine Translation Shared Task: Time to Stop Evaluating on Easy Test Sets\",\n    author = \"Kocmi, Tom  and\n      Artemova, Ekaterina  and\n      Avramidis, Eleftherios  and\n      Bawden, Rachel  and\n      Bojar, Ond{\\v{r}}ej  and\n      Dranch, Konstantin  and\n      Dvorkovich, Anton  and\n      Dukanov, Sergey  and\n      Fishel, Mark  and\n      Freitag, Markus  and\n      Gowda, Thamme  and\n      Grundkiewicz, Roman  and\n      Haddow, Barry  and\n      Karpinska, Marzena  and\n      Koehn, Philipp  and\n      Lakougna, Howard  and\n      Lundin, Jessica  and\n      Monz, Christof  and\n      Murray, Kenton  and\n      Nagata, Masaaki  and\n      Perrella, Stefano  and\n      Proietti, Lorenzo  and\n      Popel, Martin  and\n      Popovi{\\'c}, Maja  and\n      Riley, Parker  and\n      Shmatova, Mariya  and\n      Steingr{\\'i}msson, Steinth{\\'o}r  and\n      Yankovskaya, Lisa  and\n      Zouhar, Vil{\\'e}m\",\n    editor = \"Haddow, Barry  and\n      Kocmi, Tom  and\n      Koehn, Philipp  and\n      Monz, Christof\",\n    booktitle = \"Proceedings of the Tenth Conference on Machine Translation\",\n    month = nov,\n    year = \"2025\",\n    address = \"Suzhou, China\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2025.wmt-1.22/\",\n    doi = \"10.18653/v1/2025.wmt-1.22\",\n    pages = \"355--413\",\n    ISBN = \"979-8-89176-341-8\",\n    abstract = \"This paper presents the results of the General Machine Translation Task organized as part of the 2025 Conference on Machine Translation (WMT). Participants were invited to build systems for any of 30 language pairs. For half of these pairs, we conducted a human evaluation on test sets spanning four to five different domains.We evaluated 60 systems in total: 36 submitted by participants and 24 for which we collected translations from large language models (LLMs) and popular online translation providers.This year, we focused on creating challenging test sets by developing a difficulty sampling technique and using more complex source data. We evaluated system outputs with professional annotators using the Error Span Annotation (ESA) protocol, except for two language pairs, for which we used Multidimensional Quality Metrics (MQM) instead.We continued the trend of increasingly moving towards document-level translation, providing the source texts as whole documents containing multiple paragraphs.\"\n}\n\n@inproceedings{kocmi-etal-2024-findings,\n    title = \"Findings of the {WMT}24 General Machine Translation Shared Task: The {LLM} Era Is Here but {MT} Is Not Solved Yet\",\n    author = \"Kocmi, Tom  and\n      Avramidis, Eleftherios  and\n      Bawden, Rachel  and\n      Bojar, Ond{\\v{r}}ej  and\n      Dvorkovich, Anton  and\n      Federmann, Christian  and\n      Fishel, Mark  and\n      Freitag, Markus  and\n      Gowda, Thamme  and\n      Grundkiewicz, Roman  and\n      Haddow, Barry  and\n      Karpinska, Marzena  and\n      Koehn, Philipp  and\n      Marie, Benjamin  and\n      Monz, Christof  and\n      Murray, Kenton  and\n      Nagata, Masaaki  and\n      Popel, Martin  and\n      Popovi{\\'c}, Maja  and\n      Shmatova, Mariya  and\n      Steingr{\\'i}msson, Steinth{\\'o}r  and\n      Zouhar, Vil{\\'e}m\",\n    editor = \"Haddow, Barry  and\n      Kocmi, Tom  and\n      Koehn, Philipp  and\n      Monz, Christof\",\n    booktitle = \"Proceedings of the Ninth Conference on Machine Translation\",\n    month = nov,\n    year = \"2024\",\n    address = \"Miami, Florida, USA\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2024.wmt-1.1/\",\n    doi = \"10.18653/v1/2024.wmt-1.1\",\n    pages = \"1--46\",\n    abstract = \"This overview paper presents the results of the General Machine Translation Task organised as part of the 2024 Conference on Machine Translation (WMT). In the general MT task, participants were asked to build machine translation systems for any of 11 language pairs, to be evaluated on test sets consisting of three to five different domains. In addition to participating systems, we collected translations from 8 different large language models (LLMs) and 4 online translation providers. We evaluate system outputs with professional human annotators using a new protocol called Error Span Annotations (ESA).\"\n}",
+      "source": "https://huggingface.co/datasets/zouhar/wmt-human-all/raw/dd8fa8151d9426e031cf3d15c71f76aea7a564ff/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/zouhar/wmt-human-all/raw/dd8fa8151d9426e031cf3d15c71f76aea7a564ff/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:00.348Z",
+      "upstream_sha": "dd8fa8151d9426e031cf3d15c71f76aea7a564ff"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "acl:2024.wmt-1.1",
+      "title": "acl:2024.wmt-1.1",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/2024.wmt-1.1",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/zouhar/wmt-human-all/raw/dd8fa8151d9426e031cf3d15c71f76aea7a564ff/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "acl:2025.wmt-1.22",
+      "title": "acl:2025.wmt-1.22",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/2025.wmt-1.22",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/zouhar/wmt-human-all/raw/dd8fa8151d9426e031cf3d15c71f76aea7a564ff/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.18653/v1/2024.wmt-1.1",
+      "title": "Findings of the WMT24 General Machine Translation Shared Task: The LLM Era Is Here but MT Is Not Solved Yet",
+      "year": 2024,
+      "authors": [
+        "Tom Kocmi",
+        "Eleftherios Avramidis",
+        "Rachel Bawden",
+        "Ondřej Bojar",
+        "Anton Dvorkovich",
+        "Christian Federmann",
+        "Mark Fishel",
+        "Markus Freitag"
+      ],
+      "venue": "Proceedings of the Ninth Conference on Machine Translation",
+      "url": "http://dx.doi.org/10.18653/v1/2024.wmt-1.1",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/zouhar/wmt-human-all/raw/dd8fa8151d9426e031cf3d15c71f76aea7a564ff/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.18653/v1/2025.wmt-1.22",
+      "title": "Findings of the WMT25 General Machine Translation Shared Task: Time to Stop Evaluating on Easy Test Sets",
+      "year": 2025,
+      "authors": [
+        "Tom Kocmi",
+        "Ekaterina Artemova",
+        "Eleftherios Avramidis",
+        "Rachel Bawden",
+        "Ondřej Bojar",
+        "Konstantin Dranch",
+        "Anton Dvorkovich",
+        "Sergey Dukanov"
+      ],
+      "venue": "Proceedings of the Tenth Conference on Machine Translation",
+      "url": "http://dx.doi.org/10.18653/v1/2025.wmt-1.22",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/zouhar/wmt-human-all/raw/dd8fa8151d9426e031cf3d15c71f76aea7a564ff/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

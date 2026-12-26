@@ -1,0 +1,190 @@
+{
+  "id": "hf:pmdon123/Aksharantar",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Aksharantar",
+  "hf_id": "pmdon123/Aksharantar",
+  "url": "https://huggingface.co/datasets/pmdon123/Aksharantar",
+  "author": "pmdon123",
+  "description": "Dataset Card for Aksharantar Dataset Summary Aksharantar is the largest publicly available transliteration dataset for 20 Indic languages. The corpus has 26M Indic language-English transliteration pairs. Supported Tasks and Leaderboards [More Information Needed] Languages Assamese (asm) Hindi (hin) Maithili (mai) Marathi (mar) Punjabi (pan) Tamil (tam) Bengali (ben) Kannada (kan) Malayalam (mal) Nepali (nep)…",
+  "languages": [
+    "mai",
+    "npi"
+  ],
+  "language_count": 21,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": null,
+  "license": "cc",
+  "gated": false,
+  "downloads": 48,
+  "likes": 0,
+  "created_at": "2025-12-07T09:02:02.000Z",
+  "last_modified": "2025-12-07T09:02:02.000Z",
+  "upstream_sha": "5f0128ba8206da9f1eba4cb0f5d3807ff5cc231b",
+  "arxiv": [
+    "2205.03018"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/pmdon123/Aksharantar",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:nep"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "5f0128ba8206da9f1eba4cb0f5d3807ff5cc231b",
+    "upstream_last_modified": "2025-12-07T09:02:02.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 5f0128b)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc",
+      "source": "https://huggingface.co/datasets/pmdon123/Aksharantar",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This data is released under the following licensing scheme:\n\n- Manually collected data: Released under CC-BY license. \n- Mined dataset (from Samanantar and IndicCorp): Released under CC0 license. \n- Existing sources: Released under CC0 license. \n\n**CC-BY License**\n\n  \n\n**CC0 License Statement**\n\n  \n\n- We do not own any of the text from which this data has been extracted.\n- We license the actual packaging of the mined data under the [Creative Commons CC0 license (“no rights reserved”)](http://creativecommons.org/publicdomain/zero/1.0).\n- To the extent possible under law,  AI4Bharat has waived all copyright and related or neighboring rights to Aksharantar manually collected data and existing sources.\n- This work is published from: India.",
+      "source": "https://huggingface.co/datasets/pmdon123/Aksharantar/raw/5f0128ba8206da9f1eba4cb0f5d3807ff5cc231b/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "pmdon123"
+      ],
+      "source": "https://huggingface.co/datasets/pmdon123/Aksharantar",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "Information in the paper. [Aksharantar: Towards building open transliteration tools for the next billion users](https://arxiv.org/abs/2205.03018)",
+      "source": "https://huggingface.co/datasets/pmdon123/Aksharantar/raw/5f0128ba8206da9f1eba4cb0f5d3807ff5cc231b/README.md",
+      "via": "dataset card § Initial Data Collection and Normalization"
+    },
+    "source_producers": null,
+    "annotation": {
+      "value": "Information in the paper. [Aksharantar: Towards building open transliteration tools for the next billion users](https://arxiv.org/abs/2205.03018)",
+      "source": "https://huggingface.co/datasets/pmdon123/Aksharantar/raw/5f0128ba8206da9f1eba4cb0f5d3807ff5cc231b/README.md",
+      "via": "dataset card § Annotations"
+    },
+    "annotations_creators": null,
+    "language_creators": {
+      "value": [
+        "crowdsourced",
+        "expert-generated",
+        "machine-generated",
+        "found",
+        "other"
+      ],
+      "source": "https://huggingface.co/datasets/pmdon123/Aksharantar/raw/5f0128ba8206da9f1eba4cb0f5d3807ff5cc231b/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/pmdon123/Aksharantar/raw/5f0128ba8206da9f1eba4cb0f5d3807ff5cc231b/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/pmdon123/Aksharantar",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{madhani2022aksharantar,\n      title={Aksharantar: Towards Building Open Transliteration Tools for the Next Billion Users}, \n      author={Yash Madhani and Sushane Parthan and Priyanka Bedekar and Ruchi Khapra and Anoop Kunchukuttan and Pratyush Kumar and Mitesh Shantadevi Khapra},\n      year={2022},\n      eprint={},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL}\n}",
+      "source": "https://huggingface.co/datasets/pmdon123/Aksharantar/raw/5f0128ba8206da9f1eba4cb0f5d3807ff5cc231b/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/pmdon123/Aksharantar/raw/5f0128ba8206da9f1eba4cb0f5d3807ff5cc231b/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:33.142Z",
+      "upstream_sha": "5f0128ba8206da9f1eba4cb0f5d3807ff5cc231b"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2205.03018",
+      "title": "Aksharantar: Open Indic-language Transliteration datasets and models for the Next Billion Users",
+      "year": 2022,
+      "authors": [
+        "Yash Madhani",
+        "Sushane Parthan",
+        "Priyanka Bedekar",
+        "Gokul NC",
+        "Ruchi Khapra",
+        "Anoop Kunchukuttan",
+        "Pratyush Kumar",
+        "Mitesh M. Khapra"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2205.03018",
+      "pdf": "https://arxiv.org/pdf/2205.03018",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/pmdon123/Aksharantar",
+          "https://huggingface.co/datasets/pmdon123/Aksharantar/raw/5f0128ba8206da9f1eba4cb0f5d3807ff5cc231b/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

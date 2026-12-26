@@ -1,0 +1,121 @@
+{
+  "id": "hf:unicorn-s/nepal-border-sentiment-dataset",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepal Border Sentiment Dataset",
+  "hf_id": "unicorn-s/nepal-border-sentiment-dataset",
+  "url": "https://huggingface.co/datasets/unicorn-s/nepal-border-sentiment-dataset",
+  "author": "unicorn-s",
+  "description": "Nepal Border Sentiment Dataset YouTube comments scraped from 17 Nepali news and commentary channels covering the 2026 Nepal–India border dispute, including the Prime Minister's parliamentary remarks. The dataset is labeled for 3-class sentiment (positive / neutral / negative). Files nepal_border_comments.csv — Raw scraped comments with channel and video URL nepal_comments_labelled.csv — Translated and auto-labeled (silver standard) using…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "mit",
+  "gated": false,
+  "downloads": 70,
+  "likes": 0,
+  "created_at": "2026-06-19T00:14:44.000Z",
+  "last_modified": "2026-06-19T12:48:58.000Z",
+  "upstream_sha": "3e2d6aefa020ba9221f8f3a008d387b7ca7d5123",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/unicorn-s/nepal-border-sentiment-dataset",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "3e2d6aefa020ba9221f8f3a008d387b7ca7d5123",
+    "upstream_last_modified": "2026-06-19T12:48:58.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 3e2d6ae)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/unicorn-s/nepal-border-sentiment-dataset",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "unicorn-s"
+      ],
+      "source": "https://huggingface.co/datasets/unicorn-s/nepal-border-sentiment-dataset",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/unicorn-s/nepal-border-sentiment-dataset",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- Single annotator for gold-standard labels (no inter-annotator agreement score)\n- Translation quality varies for Nepali slang and idioms\n- Class imbalance in auto-labels skewed toward negative sentiment\n- Sample focused on a specific political event — may not generalize broadly",
+      "source": "https://huggingface.co/datasets/unicorn-s/nepal-border-sentiment-dataset/raw/3e2d6aefa020ba9221f8f3a008d387b7ca7d5123/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "Published as a baseline for low-resource Nepali political sentiment NLP. Contributions welcome — see the [GitHub repo](https://github.com/samirasharma/nepal-border-sentiment) for the full pipeline.",
+      "source": "https://huggingface.co/datasets/unicorn-s/nepal-border-sentiment-dataset/raw/3e2d6aefa020ba9221f8f3a008d387b7ca7d5123/README.md",
+      "via": "dataset card § Use & Citation"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/unicorn-s/nepal-border-sentiment-dataset/raw/3e2d6aefa020ba9221f8f3a008d387b7ca7d5123/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:28.577Z",
+      "upstream_sha": "3e2d6aefa020ba9221f8f3a008d387b7ca7d5123"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

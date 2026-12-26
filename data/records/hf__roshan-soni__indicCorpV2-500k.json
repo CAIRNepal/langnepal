@@ -1,0 +1,207 @@
+{
+  "id": "hf:roshan-soni/indicCorpV2-500k",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "indicCorpV2-500k",
+  "hf_id": "roshan-soni/indicCorpV2-500k",
+  "url": "https://huggingface.co/datasets/roshan-soni/indicCorpV2-500k",
+  "author": "roshan-soni",
+  "description": "Indic Unified Corpus (8M) A 8.25M-row multilingual Indic text corpus spanning 21 languages, built by streaming ai4bharat/IndicCorpV2 and unifying it into a single dataset with a lang tag column. Designed as monolingual pretraining data for multilingual encoder-decoder (denoising / translation) models on Indic languages. Dataset Details Rows: 8,283,550 Languages: 22 Columns: text (string), lang (string) Size: ~1.56 GB (Arrow) Source: ai4bharat/IndicCorpV2 License:…",
+  "languages": [
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 22,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "fill-mask",
+    "translation"
+  ],
+  "task_ids": [
+    "language-modeling"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 8283550,
+      "bytes": 1558875763
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1M<n<10M",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 150,
+  "likes": 0,
+  "created_at": "2026-09-11T05:40:17.000Z",
+  "last_modified": "2026-09-11T06:53:24.000Z",
+  "upstream_sha": "e0ef7f680cad920b2f54674ec05c7450499df2cd",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/roshan-soni/indicCorpV2-500k",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "e0ef7f680cad920b2f54674ec05c7450499df2cd",
+    "upstream_last_modified": "2026-09-11T06:53:24.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha e0ef7f6)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/roshan-soni/indicCorpV2-500k",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "roshan-soni"
+      ],
+      "source": "https://huggingface.co/datasets/roshan-soni/indicCorpV2-500k",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "fill-mask",
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/roshan-soni/indicCorpV2-500k",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{doddapaneni-etal-2022-towards,\n    title = \"Towards Leaving No {I}ndic Language Behind: Building Monolingual Corpora, Benchmark and Models for {I}ndic Languages\",\n    author = \"Doddapaneni, Sumanth and Aralikatte, Rahul and Ramesh, Gowtham and Goyal, Shreya and Khapra, Mitesh M. and others\",\n    booktitle = \"Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)\",\n    month = may,\n    year = \"2022\",\n    address = \"Dublin, Ireland\",\n    publisher = \"Association for Computational Linguistics\",\n    pages = \"6930--6946\",\n    url = \"https://aclanthology.org/2022.acl-long.478\",\n    doi = \"10.18653/v1/2022.acl-long.478\",\n}",
+      "source": "https://huggingface.co/datasets/roshan-soni/indicCorpV2-500k/raw/e0ef7f680cad920b2f54674ec05c7450499df2cd/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/roshan-soni/indicCorpV2-500k/raw/e0ef7f680cad920b2f54674ec05c7450499df2cd/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:01.112Z",
+      "upstream_sha": "e0ef7f680cad920b2f54674ec05c7450499df2cd"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "acl:2022.acl-long.478",
+      "title": "acl:2022.acl-long.478",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/2022.acl-long.478",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/roshan-soni/indicCorpV2-500k/raw/e0ef7f680cad920b2f54674ec05c7450499df2cd/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.18653/v1/2022.acl-long.478",
+      "title": "MILIE: Modular &amp; Iterative Multilingual Open Information Extraction",
+      "year": 2022,
+      "authors": [
+        "Bhushan Kotnis",
+        "Kiril Gashteovski",
+        "Daniel Rubio",
+        "Ammar Shaker",
+        "Vanesa Rodriguez-Tembras",
+        "Makoto Takamoto",
+        "Mathias Niepert",
+        "Carolin Lawrence"
+      ],
+      "venue": "Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+      "url": "http://dx.doi.org/10.18653/v1/2022.acl-long.478",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/roshan-soni/indicCorpV2-500k/raw/e0ef7f680cad920b2f54674ec05c7450499df2cd/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "id": "hf:JeevanDai/OpenSLR54-Nepali-ASR-parquet",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "OpenSLR 54 Nepali ASR (unmodified repackaging)",
+  "hf_id": "JeevanDai/OpenSLR54-Nepali-ASR-parquet",
+  "url": "https://huggingface.co/datasets/JeevanDai/OpenSLR54-Nepali-ASR-parquet",
+  "author": "JeevanDai",
+  "description": "OpenSLR 54: Large Nepali ASR training data set (unmodified parquet repackaging) This is an unofficial repackaging of the official OpenSLR 54 release (SLR54, https://www.openslr.org/54/), converted to parquet so it can be streamed with 🤗 datasets. It is not affiliated with or endorsed by OpenSLR or the original authors. All credit for the data belongs to the original creators (see Citation). What's inside 157,905 utterances, 16 shards: one per original zip…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 736,
+  "likes": 0,
+  "created_at": "2026-09-24T14:36:44.000Z",
+  "last_modified": "2026-09-24T14:56:41.000Z",
+  "upstream_sha": "c300ab16d8d6f08ac9937b1d4868c8477c338a00",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/JeevanDai/OpenSLR54-Nepali-ASR-parquet",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "c300ab16d8d6f08ac9937b1d4868c8477c338a00",
+    "upstream_last_modified": "2026-09-24T14:56:41.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha c300ab1)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/JeevanDai/OpenSLR54-Nepali-ASR-parquet",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "**CC BY-SA 4.0**, inherited from the original data set (https://creativecommons.org/licenses/by-sa/4.0/).\nYou must give appropriate credit (cite the paper below) and distribute derivatives under the same license.",
+      "source": "https://huggingface.co/datasets/JeevanDai/OpenSLR54-Nepali-ASR-parquet/raw/c300ab16d8d6f08ac9937b1d4868c8477c338a00/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "JeevanDai"
+      ],
+      "source": "https://huggingface.co/datasets/JeevanDai/OpenSLR54-Nepali-ASR-parquet",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/datasets/JeevanDai/OpenSLR54-Nepali-ASR-parquet",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{kjartansson-etal-sltu2018,\n    title     = {Crowd-Sourced Speech Corpora for Javanese, Sundanese, Sinhala, Nepali, and Bangladeshi Bengali},\n    author    = {Oddur Kjartansson and Supheakmungkol Sarin and Knot Pipatsrisawat and Martin Jansche and Linne Ha},\n    booktitle = {Proc. 6th Intl. Workshop on Spoken Language Technologies for Under-Resourced Languages (SLTU)},\n    year      = {2018},\n    address   = {Gurugram, India},\n    month     = aug,\n    pages     = {52--55},\n    url       = {http://dx.doi.org/10.21437/SLTU.2018-11}\n}",
+      "source": "https://huggingface.co/datasets/JeevanDai/OpenSLR54-Nepali-ASR-parquet/raw/c300ab16d8d6f08ac9937b1d4868c8477c338a00/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/JeevanDai/OpenSLR54-Nepali-ASR-parquet/raw/c300ab16d8d6f08ac9937b1d4868c8477c338a00/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:12.117Z",
+      "upstream_sha": "c300ab16d8d6f08ac9937b1d4868c8477c338a00"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.21437/sltu.2018-11",
+      "title": "Crowd-Sourced Speech Corpora for Javanese, Sundanese, Sinhala, Nepali, and Bangladeshi Bengali",
+      "year": 2018,
+      "authors": [
+        "Oddur Kjartansson",
+        "Supheakmungkol Sarin",
+        "Knot Pipatsrisawat",
+        "Martin Jansche",
+        "Linne Ha"
+      ],
+      "venue": "6th Workshop on Spoken Language Technologies for Under-Resourced Languages (SLTU 2018)",
+      "url": "http://dx.doi.org/10.21437/sltu.2018-11",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/JeevanDai/OpenSLR54-Nepali-ASR-parquet/raw/c300ab16d8d6f08ac9937b1d4868c8477c338a00/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

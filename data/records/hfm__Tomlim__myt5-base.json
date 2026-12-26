@@ -1,0 +1,223 @@
+{
+  "id": "hfm:Tomlim/myt5-base",
+  "type": "model",
+  "source": "huggingface",
+  "title": "myt5-base",
+  "hf_id": "Tomlim/myt5-base",
+  "url": "https://huggingface.co/Tomlim/myt5-base",
+  "author": "Tomlim",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 103,
+  "scope": "multilingual",
+  "tasks": [],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [],
+  "datasets_used": [
+    "mc4"
+  ],
+  "license": "mit",
+  "gated": false,
+  "downloads": 1825,
+  "likes": 1,
+  "created_at": "2024-04-03T22:22:22.000Z",
+  "last_modified": "2024-06-06T14:27:12.000Z",
+  "upstream_sha": "67a29e1836730ad4cd423eac0ecf3d87855adcfc",
+  "arxiv": [
+    "2403.10691",
+    "2207.04672",
+    "2305.11938"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/Tomlim/myt5-base",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "67a29e1836730ad4cd423eac0ecf3d87855adcfc",
+    "upstream_last_modified": "2024-06-06T14:27:12.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 67a29e1)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/Tomlim/myt5-base",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Tomlim"
+      ],
+      "source": "https://huggingface.co/Tomlim/myt5-base",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2207.04672",
+      "title": "No Language Left Behind: Scaling Human-Centered Machine Translation",
+      "year": 2022,
+      "authors": [
+        "NLLB Team",
+        "Marta R. Costa-jussà",
+        "James Cross",
+        "Onur Çelebi",
+        "Maha Elbayad",
+        "Kenneth Heafield",
+        "Kevin Heffernan",
+        "Elahe Kalbassi"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2207.04672",
+      "pdf": "https://arxiv.org/pdf/2207.04672",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.994Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/Tomlim/myt5-base"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2305.11938",
+      "title": "XTREME-UP: A User-Centric Scarce-Data Benchmark for Under-Represented Languages",
+      "year": 2023,
+      "authors": [
+        "Sebastian Ruder",
+        "Jonathan H. Clark",
+        "Alexander Gutkin",
+        "Mihir Kale",
+        "Min Ma",
+        "Massimo Nicosia",
+        "Shruti Rijhwani",
+        "Parker Riley"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2305.11938",
+      "pdf": "https://arxiv.org/pdf/2305.11938",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.994Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/Tomlim/myt5-base"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2403.10691",
+      "title": "MYTE: Morphology-Driven Byte Encoding for Better and Fairer Multilingual Language Modeling",
+      "year": 2024,
+      "authors": [
+        "Tomasz Limisiewicz",
+        "Terra Blevins",
+        "Hila Gonen",
+        "Orevaoghene Ahia",
+        "Luke Zettlemoyer"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2403.10691",
+      "pdf": "https://arxiv.org/pdf/2403.10691",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.994Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/Tomlim/myt5-base"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

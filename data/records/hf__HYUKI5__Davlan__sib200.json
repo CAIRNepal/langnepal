@@ -1,0 +1,207 @@
+{
+  "id": "hf:HYUKI5/Davlan__sib200",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Davlan/sib200 (mirror)",
+  "hf_id": "HYUKI5/Davlan__sib200",
+  "url": "https://huggingface.co/datasets/HYUKI5/Davlan__sib200",
+  "author": "HYUKI5",
+  "description": "Davlan/sib200（複製） データの内容 Flores-200 に基づく、205 の言語と方言のトピック分類のデータ。1 行が 1 文で、text、トピックを表す category、Flores-200 の文番号 index_id を含む。トピックは科学・技術、旅行、政治、スポーツ、健康、エンターテインメント、地理の 7 つである。元の文は新聞社や通信社の記事で、アノテーターは Masakhane から募集された。報道の文章だけなので、他の分野への適用は限られる。 データの概要 項目 値 行数 205,820（205 構成・615 分割の合計） 列数 3 容量 43.87 MB（ファイル 822 本） ファイルの形式 tsv 148、txt 50 言語 ace, acm, acq, aeb, af, ajp, ak, als, am, apc, ar, ars, ary, arz, as, ast, awa, ayr, azb, azj, ba…",
+  "languages": [
+    "awa",
+    "bho",
+    "mag",
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 197,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [
+    "topic-classification"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 146,
+  "likes": 0,
+  "created_at": "2026-11-14T02:44:39.000Z",
+  "last_modified": "2026-11-14T02:49:38.000Z",
+  "upstream_sha": "4972a74a09d34f07cdd1336fe36cb6bc221a53a1",
+  "arxiv": [
+    "2309.07445"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/HYUKI5/Davlan__sib200",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bho",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:npi",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "4972a74a09d34f07cdd1336fe36cb6bc221a53a1",
+    "upstream_last_modified": "2026-11-14T02:49:38.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 4972a74)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/HYUKI5/Davlan__sib200",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "The licensing status of the data is CC 4.0 Commercial",
+      "source": "https://huggingface.co/datasets/HYUKI5/Davlan__sib200/raw/4972a74a09d34f07cdd1336fe36cb6bc221a53a1/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "HYUKI5"
+      ],
+      "source": "https://huggingface.co/datasets/HYUKI5/Davlan__sib200",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "The source of the data is from the news domain, details can be found here ****",
+      "source": "https://huggingface.co/datasets/HYUKI5/Davlan__sib200/raw/4972a74a09d34f07cdd1336fe36cb6bc221a53a1/README.md",
+      "via": "dataset card § Source Data"
+    },
+    "source_producers": {
+      "value": "The source language was produced by journalists and writers employed by the news agency and newspaper mentioned above.",
+      "source": "https://huggingface.co/datasets/HYUKI5/Davlan__sib200/raw/4972a74a09d34f07cdd1336fe36cb6bc221a53a1/README.md",
+      "via": "dataset card § Who are the source language producers?"
+    },
+    "annotation": {
+      "value": "Details can be found here **",
+      "source": "https://huggingface.co/datasets/HYUKI5/Davlan__sib200/raw/4972a74a09d34f07cdd1336fe36cb6bc221a53a1/README.md",
+      "via": "dataset card § Annotation process"
+    },
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "Davlan/sib200"
+      ],
+      "source": "https://huggingface.co/datasets/HYUKI5/Davlan__sib200/raw/4972a74a09d34f07cdd1336fe36cb6bc221a53a1/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": {
+      "value": "- `topic classification`: categorize wikipedia sentences into topics e.g science/technology, sports or politics.",
+      "source": "https://huggingface.co/datasets/HYUKI5/Davlan__sib200/raw/4972a74a09d34f07cdd1336fe36cb6bc221a53a1/README.md",
+      "via": "dataset card § Supported Tasks and Leaderboards"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/HYUKI5/Davlan__sib200",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "Users should keep in mind that the dataset only contains news text, which might limit the applicability of the developed systems to other domains.",
+      "source": "https://huggingface.co/datasets/HYUKI5/Davlan__sib200/raw/4972a74a09d34f07cdd1336fe36cb6bc221a53a1/README.md",
+      "via": "dataset card § Other Known Limitations"
+    },
+    "personal_info": {
+      "value": "The data is sourced from newspaper source and only contains mentions of public figures or individuals",
+      "source": "https://huggingface.co/datasets/HYUKI5/Davlan__sib200/raw/4972a74a09d34f07cdd1336fe36cb6bc221a53a1/README.md",
+      "via": "dataset card § Personal and Sensitive Information"
+    },
+    "citation": {
+      "value": "@misc{adelani2023sib200,\n      title={SIB-200: A Simple, Inclusive, and Big Evaluation Dataset for Topic Classification in 200+ Languages and Dialects}, \n      author={David Ifeoluwa Adelani and Hannah Liu and Xiaoyu Shen and Nikita Vassilyev and Jesujoba O. Alabi and Yanke Mao and Haonan Gao and Annie En-Shiun Lee},\n      year={2023},\n      eprint={2309.07445},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL}\n}",
+      "source": "https://huggingface.co/datasets/HYUKI5/Davlan__sib200/raw/4972a74a09d34f07cdd1336fe36cb6bc221a53a1/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/HYUKI5/Davlan__sib200/raw/4972a74a09d34f07cdd1336fe36cb6bc221a53a1/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:12.388Z",
+      "upstream_sha": "4972a74a09d34f07cdd1336fe36cb6bc221a53a1"
+    },
+    "landing_page": null,
+    "score": 4,
+    "missing": [
+      "curators"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2309.07445",
+      "title": "SIB-200: A Simple, Inclusive, and Big Evaluation Dataset for Topic Classification in 200+ Languages and Dialects",
+      "year": 2023,
+      "authors": [
+        "David Ifeoluwa Adelani",
+        "Hannah Liu",
+        "Xiaoyu Shen",
+        "Nikita Vassilyev",
+        "Jesujoba O. Alabi",
+        "Yanke Mao",
+        "Haonan Gao",
+        "Annie En-Shiun Lee"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2309.07445",
+      "pdf": "https://arxiv.org/pdf/2309.07445",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/HYUKI5/Davlan__sib200",
+          "https://huggingface.co/datasets/HYUKI5/Davlan__sib200/raw/4972a74a09d34f07cdd1336fe36cb6bc221a53a1/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "id": "hfm:severinsimmler/xlm-roberta-longformer-base-16384",
+  "type": "model",
+  "source": "huggingface",
+  "title": "xlm-roberta-longformer-base-16384",
+  "hf_id": "severinsimmler/xlm-roberta-longformer-base-16384",
+  "url": "https://huggingface.co/severinsimmler/xlm-roberta-longformer-base-16384",
+  "author": "severinsimmler",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 94,
+  "scope": "multilingual",
+  "tasks": [
+    "feature-extraction"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [],
+  "datasets_used": [],
+  "license": "mit",
+  "gated": false,
+  "downloads": 4912,
+  "likes": 28,
+  "created_at": "2023-04-20T15:41:44.000Z",
+  "last_modified": "2023-07-10T22:15:52.000Z",
+  "upstream_sha": "859ef84305e96f73f61b3ce9f2d44892421a8965",
+  "arxiv": [
+    "2004.05150"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/severinsimmler/xlm-roberta-longformer-base-16384",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "859ef84305e96f73f61b3ce9f2d44892421a8965",
+    "upstream_last_modified": "2023-07-10T22:15:52.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 859ef84)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/severinsimmler/xlm-roberta-longformer-base-16384",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "severinsimmler"
+      ],
+      "source": "https://huggingface.co/severinsimmler/xlm-roberta-longformer-base-16384",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "feature-extraction"
+      ],
+      "source": "https://huggingface.co/severinsimmler/xlm-roberta-longformer-base-16384",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2004.05150",
+      "title": "Longformer: The Long-Document Transformer",
+      "year": 2020,
+      "authors": [
+        "Iz Beltagy",
+        "Matthew E. Peters",
+        "Arman Cohan"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2004.05150",
+      "pdf": "https://arxiv.org/pdf/2004.05150",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.002Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/severinsimmler/xlm-roberta-longformer-base-16384"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

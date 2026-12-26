@@ -1,0 +1,154 @@
+{
+  "id": "hf:liboaccn/nmt-parallel-corpus",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nmt-parallel-corpus",
+  "hf_id": "liboaccn/nmt-parallel-corpus",
+  "url": "https://huggingface.co/datasets/liboaccn/nmt-parallel-corpus",
+  "author": "liboaccn",
+  "description": "Neural Machine Translation parallel corpora Introduction We use OpusTools to extract resources from the OPUS project, a renowned platform for parallel corpora, and create a multilingual dataset. Specifically, we collect the parallel corpora from prominent projects within OPUS, including NLLB, CCMatrix, and OpenSubtitles. This comprehensive data collection process results in a corpus of more than 3T, covering 60 languages and over 1900 language pairs.…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 63,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10B<n<100B",
+  "license": "cc-by-nc-4.0",
+  "gated": true,
+  "downloads": 615,
+  "likes": 26,
+  "created_at": "2025-05-26T17:45:16.000Z",
+  "last_modified": "2025-06-01T14:50:19.000Z",
+  "upstream_sha": "97dac1faeea352c4c7dbf6939b252e72a025e008",
+  "arxiv": [
+    "2505.14256"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/liboaccn/nmt-parallel-corpus",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "97dac1faeea352c4c7dbf6939b252e72a025e008",
+    "upstream_last_modified": "2025-06-01T14:50:19.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 97dac1f)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/datasets/liboaccn/nmt-parallel-corpus",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "liboaccn"
+      ],
+      "source": "https://huggingface.co/datasets/liboaccn/nmt-parallel-corpus",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/liboaccn/nmt-parallel-corpus",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/liboaccn/nmt-parallel-corpus/raw/97dac1faeea352c4c7dbf6939b252e72a025e008/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:10.885Z",
+      "upstream_sha": "97dac1faeea352c4c7dbf6939b252e72a025e008"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2505.14256",
+      "title": "FuxiMT: Sparsifying Large Language Models for Chinese-Centric Multilingual Machine Translation",
+      "year": 2025,
+      "authors": [
+        "Shaolin Zhu",
+        "Tianyu Dong",
+        "Bo Li",
+        "Deyi Xiong"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2505.14256",
+      "pdf": "https://arxiv.org/pdf/2505.14256",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/liboaccn/nmt-parallel-corpus"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

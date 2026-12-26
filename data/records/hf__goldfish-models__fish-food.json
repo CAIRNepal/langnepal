@@ -1,0 +1,162 @@
+{
+  "id": "hf:goldfish-models/fish-food",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Goldfish Datasets",
+  "hf_id": "goldfish-models/fish-food",
+  "url": "https://huggingface.co/datasets/goldfish-models/fish-food",
+  "author": "goldfish-models",
+  "description": "Goldfish Datasets These are the training datasets for the Goldfish models, as described in our paper, Goldfish: Monolingual Language Models for 350 Languages (Chang et al., 2026). Citation Along with citing the Goldfish paper, if using this dataset, we encourage researchers to cite the individual datasets listed in our paper. @inproceedings{chang-etal-2026-goldfish, title={Goldfish: Monolingual Language Models for 350 Languages}, author={Chang, Tyler A. and…",
+  "languages": [
+    "bho",
+    "mag",
+    "mai",
+    "npi",
+    "new",
+    "sat"
+  ],
+  "language_count": 340,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1B<n<10B",
+  "license": "cc-by-nc-sa-4.0",
+  "gated": false,
+  "downloads": 16677,
+  "likes": 3,
+  "created_at": "2025-11-13T21:00:34.000Z",
+  "last_modified": "2026-05-06T04:44:41.000Z",
+  "upstream_sha": "78ebeecb8a650267094071d87fbc8241c36ec96f",
+  "arxiv": [
+    "2408.10441"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/goldfish-models/fish-food",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:bho",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:nep",
+      "tag:language:new",
+      "tag:language:npi",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "78ebeecb8a650267094071d87fbc8241c36ec96f",
+    "upstream_last_modified": "2026-05-06T04:44:41.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 78ebeec)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-sa-4.0",
+      "source": "https://huggingface.co/datasets/goldfish-models/fish-food",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "goldfish-models"
+      ],
+      "source": "https://huggingface.co/datasets/goldfish-models/fish-food",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{chang-etal-2026-goldfish,\n  title={Goldfish: Monolingual Language Models for 350 Languages},\n  author={Chang, Tyler A. and Arnett, Catherine and Tu, Zhuowen and Bergen, Benjamin K.},\n  booktitle={Proceedings of the 15th Language Resources and Evaluation Conference (LREC)},\n  year={2026},\n  url={https://www.arxiv.org/abs/2408.10441},\n}",
+      "source": "https://huggingface.co/datasets/goldfish-models/fish-food/raw/78ebeecb8a650267094071d87fbc8241c36ec96f/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/goldfish-models/fish-food/raw/78ebeecb8a650267094071d87fbc8241c36ec96f/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:24.697Z",
+      "upstream_sha": "78ebeecb8a650267094071d87fbc8241c36ec96f"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2408.10441",
+      "title": "Goldfish: Monolingual Language Models for 350 Languages",
+      "year": 2024,
+      "authors": [
+        "Tyler A. Chang",
+        "Catherine Arnett",
+        "Zhuowen Tu",
+        "Benjamin K. Bergen"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2408.10441",
+      "pdf": "https://arxiv.org/pdf/2408.10441",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/goldfish-models/fish-food",
+          "https://huggingface.co/datasets/goldfish-models/fish-food/raw/78ebeecb8a650267094071d87fbc8241c36ec96f/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

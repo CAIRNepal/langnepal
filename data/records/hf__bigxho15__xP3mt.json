@@ -1,0 +1,172 @@
+{
+  "id": "hf:bigxho15/xP3mt",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "xP3",
+  "hf_id": "bigxho15/xP3mt",
+  "url": "https://huggingface.co/datasets/bigxho15/xP3mt",
+  "author": "bigxho15",
+  "description": "xP3 (Crosslingual Public Pool of Prompts) is a collection of prompts & datasets across 46 of languages & 16 NLP tasks. It is used for the training of BLOOMZ and mT0, multilingual language models capable of following human instructions in dozens of languages zero-shot.",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 46,
+  "scope": "multilingual",
+  "tasks": [
+    "other"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": "100M<n<1B",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 5824,
+  "likes": 0,
+  "created_at": "2026-09-20T01:27:44.000Z",
+  "last_modified": "2026-09-20T01:27:45.000Z",
+  "upstream_sha": "3b1134d45135a78db238c16152d821942ab11a14",
+  "arxiv": [
+    "2211.01786"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/bigxho15/xP3mt",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "3b1134d45135a78db238c16152d821942ab11a14",
+    "upstream_last_modified": "2026-09-20T01:27:45.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 3b1134d)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/bigxho15/xP3mt",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "The dataset is released under Apache 2.0.",
+      "source": "https://huggingface.co/datasets/bigxho15/xP3mt/raw/3b1134d45135a78db238c16152d821942ab11a14/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "bigxho15"
+      ],
+      "source": "https://huggingface.co/datasets/bigxho15/xP3mt",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "expert-generated",
+        "crowdsourced"
+      ],
+      "source": "https://huggingface.co/datasets/bigxho15/xP3mt/raw/3b1134d45135a78db238c16152d821942ab11a14/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "other"
+      ],
+      "source": "https://huggingface.co/datasets/bigxho15/xP3mt",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{muennighoff2022crosslingual,\n      title={Crosslingual Generalization through Multitask Finetuning}, \n      author={Niklas Muennighoff and Thomas Wang and Lintang Sutawika and Adam Roberts and Stella Biderman and Teven Le Scao and M Saiful Bari and Sheng Shen and Zheng-Xin Yong and Hailey Schoelkopf and Xiangru Tang and Dragomir Radev and Alham Fikri Aji and Khalid Almubarak and Samuel Albanie and Zaid Alyafeai and Albert Webson and Edward Raff and Colin Raffel},\n      year={2022},\n      eprint={2211.01786},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL}\n}",
+      "source": "https://huggingface.co/datasets/bigxho15/xP3mt/raw/3b1134d45135a78db238c16152d821942ab11a14/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/bigxho15/xP3mt/raw/3b1134d45135a78db238c16152d821942ab11a14/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:35.131Z",
+      "upstream_sha": "3b1134d45135a78db238c16152d821942ab11a14"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2211.01786",
+      "title": "Crosslingual Generalization through Multitask Finetuning",
+      "year": 2022,
+      "authors": [
+        "Niklas Muennighoff",
+        "Thomas Wang",
+        "Lintang Sutawika",
+        "Adam Roberts",
+        "Stella Biderman",
+        "Teven Le Scao",
+        "M Saiful Bari",
+        "Sheng Shen"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2211.01786",
+      "pdf": "https://arxiv.org/pdf/2211.01786",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/bigxho15/xP3mt",
+          "https://huggingface.co/datasets/bigxho15/xP3mt/raw/3b1134d45135a78db238c16152d821942ab11a14/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

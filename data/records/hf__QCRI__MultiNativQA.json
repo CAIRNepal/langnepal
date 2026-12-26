@@ -1,0 +1,243 @@
+{
+  "id": "hf:QCRI/MultiNativQA",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "MultiNativQA -- Multilingual Native and Culturally Aligned QA",
+  "hf_id": "QCRI/MultiNativQA",
+  "url": "https://huggingface.co/datasets/QCRI/MultiNativQA",
+  "author": "QCRI",
+  "description": "MultiNativQA: Multilingual Culturally-Aligned Natural Queries For LLMs Overview The MultiNativQA dataset is a multilingual, native, and culturally aligned question-answering resource. It spans 7 languages, ranging from high- to extremely low-resource, and covers 9 different locations/cities. To capture linguistic diversity, the dataset includes several dialects for dialect-rich languages like Arabic. In addition to Modern Standard Arabic (MSA), MultiNativQA…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 7,
+  "scope": "focused",
+  "tasks": [
+    "question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 63757,
+      "bytes": 0
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10K<n<100K",
+  "license": "cc-by-nc-sa-4.0",
+  "gated": false,
+  "downloads": 391,
+  "likes": 4,
+  "created_at": "2024-10-08T19:00:16.000Z",
+  "last_modified": "2026-03-31T17:41:51.000Z",
+  "upstream_sha": "018bd34d17d234b9ba1a134a6a4b437b4767c176",
+  "arxiv": [
+    "2504.05995"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/QCRI/MultiNativQA",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "018bd34d17d234b9ba1a134a6a4b437b4767c176",
+    "upstream_last_modified": "2026-03-31T17:41:51.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 018bd34)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-sa-4.0",
+      "source": "https://huggingface.co/datasets/QCRI/MultiNativQA",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "The dataset is distributed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0). The full license text can be found in the accompanying licenses_by-nc-sa_4.0_legalcode.txt file.",
+      "source": "https://huggingface.co/datasets/QCRI/MultiNativQA/raw/018bd34d17d234b9ba1a134a6a4b437b4767c176/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "QCRI"
+      ],
+      "source": "https://huggingface.co/datasets/QCRI/MultiNativQA",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/QCRI/MultiNativQA",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{hasan-etal-2025-nativqa,\n    title = \"{N}ativ{QA}: Multilingual Culturally-Aligned Natural Query for {LLM}s\",\n    author = \"Hasan, Md. Arid  and\n      Hasanain, Maram  and\n      Ahmad, Fatema  and\n      Laskar, Sahinur Rahman  and\n      Upadhyay, Sunaya  and\n      Sukhadia, Vrunda N  and\n      Kutlu, Mucahid  and\n      Chowdhury, Shammur Absar  and\n      Alam, Firoj\",\n    editor = \"Che, Wanxiang  and\n      Nabende, Joyce  and\n      Shutova, Ekaterina  and\n      Pilehvar, Mohammad Taher\",\n    booktitle = \"Findings of the Association for Computational Linguistics: ACL 2025\",\n    month = jul,\n    year = \"2025\",\n    address = \"Vienna, Austria\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2025.findings-acl.770/\",\n    doi = \"10.18653/v1/2025.findings-acl.770\",\n    pages = \"14886--14909\",\n    ISBN = \"979-8-89176-256-5\",\n    abstract = \"Natural Question Answering (QA) datasets play a crucial role in evaluating the capabilities of large language models (LLMs), ensuring their effectiveness in real-world applications. Despite the numerous QA datasets that have been developed and some work done in parallel, there is a notable lack of a framework and large-scale region-specific datasets queried by native users in their own languages. This gap hinders effective benchmarking and the development of fine-tuned models for regional and cultural specificities. In this study, we propose a scalable, language-independent framework, NativQA, to seamlessly construct culturally and regionally aligned QA datasets in native languages for LLM evaluation and tuning. We demonstrate the efficacy of the proposed framework by designing a multilingual natural QA dataset, MultiNativQA, consisting of approximately {\\textasciitilde}64K manually annotated QA pairs in seven languages, ranging from high- to extremely low-resource, based on queries from native speakers from 9 regions covering 18 topics. We benchmark both open- and closed-source LLMs using the MultiNativQA dataset. The dataset and related experimental scripts are publicly available for the community at: https://huggingface.co/datasets/QCRI/MultiNativQAand https://gitlab.com/nativqa/multinativqa.\"\n}\n\n@article{alam2025nativqa,\n  title = {{NativQA Framework:} Enabling llms with native, local, and everyday knowledge},\n  author = {Alam, Firoj and Hasan, Md Arid and Laskar, Sahinur Rahman and Kutlu, Mucahid and Darwish, Kareem and Chowdhury, Shammur Absar},\n  journal = {arXiv preprint arXiv:2504.05995},\n  year = {2025},\n}",
+      "source": "https://huggingface.co/datasets/QCRI/MultiNativQA/raw/018bd34d17d234b9ba1a134a6a4b437b4767c176/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/QCRI/MultiNativQA/raw/018bd34d17d234b9ba1a134a6a4b437b4767c176/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:26.148Z",
+      "upstream_sha": "018bd34d17d234b9ba1a134a6a4b437b4767c176"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "acl:2025.findings-acl.770",
+      "title": "acl:2025.findings-acl.770",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/2025.findings-acl.770",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/QCRI/MultiNativQA/raw/018bd34d17d234b9ba1a134a6a4b437b4767c176/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2504.05995",
+      "title": "NativQA Framework: Enabling LLMs and VLMs with Native, Local, and Everyday Knowledge",
+      "year": 2025,
+      "authors": [
+        "Firoj Alam",
+        "Md Arid Hasan",
+        "Sahinur Rahman Laskar",
+        "Mucahid Kutlu",
+        "Kareem Darwish",
+        "Shammur Absar Chowdhury"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2504.05995",
+      "pdf": "https://arxiv.org/pdf/2504.05995",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/QCRI/MultiNativQA",
+          "https://huggingface.co/datasets/QCRI/MultiNativQA/raw/018bd34d17d234b9ba1a134a6a4b437b4767c176/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.18653/v1/2025.findings-acl.770",
+      "title": "NativQA: Multilingual Culturally-Aligned Natural Query for LLMs",
+      "year": 2025,
+      "authors": [
+        "Md. Arid Hasan",
+        "Maram Hasanain",
+        "Fatema Ahmad",
+        "Sahinur Rahman Laskar",
+        "Sunaya Upadhyay",
+        "Vrunda N Sukhadia",
+        "Mucahid Kutlu",
+        "Shammur Absar Chowdhury"
+      ],
+      "venue": "Findings of the Association for Computational Linguistics: ACL 2025",
+      "url": "http://dx.doi.org/10.18653/v1/2025.findings-acl.770",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/QCRI/MultiNativQA/raw/018bd34d17d234b9ba1a134a6a4b437b4767c176/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

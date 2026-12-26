@@ -1,0 +1,117 @@
+{
+  "id": "hf:Ujwal112233/asr-04-whisper-large-v3-pilot",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "asr-04-whisper-large-v3-pilot",
+  "hf_id": "Ujwal112233/asr-04-whisper-large-v3-pilot",
+  "url": "https://huggingface.co/datasets/Ujwal112233/asr-04-whisper-large-v3-pilot",
+  "author": "Ujwal112233",
+  "description": "ASR-04 Whisper Large-v3 Inference Results This dataset contains transcriptions of 450 Nepali audio segments using OpenAI's Whisper Large-v3 model. Dataset Information Model: openai/whisper-large-v3 Language: Nepali (ne) Segments: 450 Total Audio: ~56.1 minutes Inference Time: 50.5 minutes Average per segment: 6.7 seconds Purpose This is the second teacher model output for ASR-04 task. These transcriptions will be compared with indic_transcribe…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "mit",
+  "gated": false,
+  "downloads": 52,
+  "likes": 0,
+  "created_at": "2026-12-20T14:12:57.000Z",
+  "last_modified": "2026-12-20T14:13:13.000Z",
+  "upstream_sha": "77a2ef256815856fc93d2794540bec4566ed12a5",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Ujwal112233/asr-04-whisper-large-v3-pilot",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-21T10:38:40.525Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "77a2ef256815856fc93d2794540bec4566ed12a5",
+    "upstream_last_modified": "2026-12-20T14:13:13.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-21T10:38:40.525Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 77a2ef2)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50782055557"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/Ujwal112233/asr-04-whisper-large-v3-pilot",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Ujwal112233"
+      ],
+      "source": "https://huggingface.co/datasets/Ujwal112233/asr-04-whisper-large-v3-pilot",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/datasets/Ujwal112233/asr-04-whisper-large-v3-pilot",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "Part of the Tilicho Voice Platform ASR development pipeline.",
+      "source": "https://huggingface.co/datasets/Ujwal112233/asr-04-whisper-large-v3-pilot/raw/77a2ef256815856fc93d2794540bec4566ed12a5/README.md",
+      "via": "dataset card § Citation"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Ujwal112233/asr-04-whisper-large-v3-pilot/raw/77a2ef256815856fc93d2794540bec4566ed12a5/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-21T10:39:09.044Z",
+      "upstream_sha": "77a2ef256815856fc93d2794540bec4566ed12a5"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

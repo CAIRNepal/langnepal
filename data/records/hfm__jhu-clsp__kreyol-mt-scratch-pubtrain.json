@@ -1,0 +1,142 @@
+{
+  "id": "hfm:jhu-clsp/kreyol-mt-scratch-pubtrain",
+  "type": "model",
+  "source": "huggingface",
+  "title": "kreyol-mt-scratch-pubtrain",
+  "hf_id": "jhu-clsp/kreyol-mt-scratch-pubtrain",
+  "url": "https://huggingface.co/jhu-clsp/kreyol-mt-scratch-pubtrain",
+  "author": "jhu-clsp",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 49,
+  "scope": "multilingual",
+  "tasks": [],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [],
+  "datasets_used": [],
+  "license": "mit",
+  "gated": false,
+  "downloads": 55,
+  "likes": 0,
+  "created_at": "2024-05-21T21:39:31.000Z",
+  "last_modified": "2024-06-01T16:04:12.000Z",
+  "upstream_sha": "7be22f6cb05c1eaf10383f691f0b522c3ccdb8de",
+  "arxiv": [
+    "2405.05376"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/jhu-clsp/kreyol-mt-scratch-pubtrain",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:nep"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "7be22f6cb05c1eaf10383f691f0b522c3ccdb8de",
+    "upstream_last_modified": "2024-06-01T16:04:12.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 7be22f6)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/jhu-clsp/kreyol-mt-scratch-pubtrain",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "jhu-clsp"
+      ],
+      "source": "https://huggingface.co/jhu-clsp/kreyol-mt-scratch-pubtrain",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2405.05376",
+      "title": "Kreyòl-MT: Building MT for Latin American, Caribbean and Colonial African Creole Languages",
+      "year": 2024,
+      "authors": [
+        "Nathaniel R. Robinson",
+        "Raj Dabre",
+        "Ammon Shurtz",
+        "Rasul Dent",
+        "Onenamiyi Onesi",
+        "Claire Bizon Monroc",
+        "Loïc Grobol",
+        "Hasan Muhammad"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2405.05376",
+      "pdf": "https://arxiv.org/pdf/2405.05376",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.999Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/jhu-clsp/kreyol-mt-scratch-pubtrain"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

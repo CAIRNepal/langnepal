@@ -1,0 +1,219 @@
+{
+  "id": "hf:ARTPARK-IISc/Vaani-Benchmark-V1.0",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Vaani-Benchmark-V1.0",
+  "hf_id": "ARTPARK-IISc/Vaani-Benchmark-V1.0",
+  "url": "https://huggingface.co/datasets/ARTPARK-IISc/Vaani-Benchmark-V1.0",
+  "author": "ARTPARK-IISc",
+  "description": "Vaani-Benchmark-V1.0 A curated multilingual ASR evaluation set collected as part of the Vaani project at IISc Bengaluru. This is a separate, held-out collection — distinct from the publicly released Vaani dataset — built specifically for benchmarking. This benchmark contains 25,588 audio segments from 7,698 speakers in 50 languages (Hindi, Telugu, Malayalam, Mizo, Nepali, Khortha, Bengali, Assamese, Chhattisgarhi, Gujarati, Manipuri, Nyishi, Tamil, English, Idu Mishmi, Surgujia…",
+  "languages": [
+    "npi",
+    "mai",
+    "vjk",
+    "bho",
+    "mag",
+    "lep",
+    "sat"
+  ],
+  "language_count": 47,
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "image",
+    "text"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc-by-4.0",
+  "gated": true,
+  "downloads": 10987,
+  "likes": 44,
+  "created_at": "2026-06-05T11:50:15.000Z",
+  "last_modified": "2026-12-18T13:58:19.000Z",
+  "upstream_sha": "716314fa00dd92574290e050b6f0d1c5d5434f3c",
+  "arxiv": [
+    "2606.21408",
+    "2603.28714"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/ARTPARK-IISc/Vaani-Benchmark-V1.0",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:bho",
+      "tag:language:lep",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat",
+      "tag:language:vjk"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "716314fa00dd92574290e050b6f0d1c5d5434f3c",
+    "upstream_last_modified": "2026-12-18T13:58:19.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha fd0c16b)",
+        "run_url": null
+      },
+      {
+        "at": "2026-12-19T09:16:01.014Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha fd0c16b → 716314f",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50469582805"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/ARTPARK-IISc/Vaani-Benchmark-V1.0",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ARTPARK-IISc"
+      ],
+      "source": "https://huggingface.co/datasets/ARTPARK-IISc/Vaani-Benchmark-V1.0",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/datasets/ARTPARK-IISc/Vaani-Benchmark-V1.0",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/ARTPARK-IISc/Vaani-Benchmark-V1.0/raw/716314fa00dd92574290e050b6f0d1c5d5434f3c/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-12-19T09:16:34.039Z",
+      "upstream_sha": "716314fa00dd92574290e050b6f0d1c5d5434f3c"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2603.28714",
+      "title": "VAANI: Capturing the language landscape for an inclusive digital India",
+      "year": 2026,
+      "authors": [
+        "Sujith Pulikodan",
+        "Abhayjeet Singh",
+        "Agneedh Basu",
+        "Nihar Desai",
+        "Pavan Kumar J",
+        "Pranav D Bhat",
+        "Raghu Dharmaraju",
+        "Ritika Gupta"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2603.28714",
+      "pdf": "https://arxiv.org/pdf/2603.28714",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.986Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/ARTPARK-IISc/Vaani-Benchmark-V1.0"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2606.21408",
+      "title": "Vaani Benchmark V1.0: An Inclusive Multimodal Benchmark Dataset for Hindi",
+      "year": 2026,
+      "authors": [
+        "Sujith Pulikodan",
+        "Agneedh Basu",
+        "Saurabh Kumar",
+        "Pranav Bhat",
+        "Pavan Kumar J",
+        "Nihar Desai",
+        "Prasanta Kumar Ghosh"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2606.21408",
+      "pdf": "https://arxiv.org/pdf/2606.21408",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.986Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/ARTPARK-IISc/Vaani-Benchmark-V1.0"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

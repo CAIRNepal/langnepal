@@ -1,0 +1,113 @@
+{
+  "id": "hf:jiangzhuo9357/sherpa-onnx-tts-models",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Sokuji sherpa-onnx TTS packages",
+  "hf_id": "jiangzhuo9357/sherpa-onnx-tts-models",
+  "url": "https://huggingface.co/datasets/jiangzhuo9357/sherpa-onnx-tts-models",
+  "author": "jiangzhuo9357",
+  "description": "Sokuji sherpa-onnx TTS packages Browser-ready WebAssembly packages of text-to-speech models, downloaded by the Local (Offline) mode of Sokuji. Each folder is one package: the sherpa-onnx WebAssembly runtime and an Emscripten .data file holding the model files. Licenses None of these models were made by Sokuji. Each was published by its own author under its own license, and each package keeps that license. The model files are the ones in the sherpa-onnx release…",
+  "languages": [
+    "xsr"
+  ],
+  "language_count": 0,
+  "scope": "focused",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "other",
+  "gated": false,
+  "downloads": 2839,
+  "likes": 0,
+  "created_at": "2026-02-26T01:47:46.000Z",
+  "last_modified": "2026-10-02T17:15:42.000Z",
+  "upstream_sha": "c17064a360099d72cf3973cfdaaddc46acf98bfb",
+  "arxiv": [],
+  "doi": null,
+  "inferred_languages": [
+    "xsr"
+  ],
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/jiangzhuo9357/sherpa-onnx-tts-models",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:sherpa=>xsr"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "c17064a360099d72cf3973cfdaaddc46acf98bfb",
+    "upstream_last_modified": "2026-10-02T17:15:42.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha c17064a)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/jiangzhuo9357/sherpa-onnx-tts-models",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "None of these models were made by Sokuji. Each was published by its own author under its own license, and each package keeps that license. The model files are the ones in the sherpa-onnx release archive named in the table, packed unchanged into the package's `.data` file by [`model-packs/tts/pack.py`](https://github.com/kizuna-ai-lab/sokuji/blob/main/model-packs/tts/pack.py); the conversion to ONNX, and any quantization, was done by the sherpa-onnx project.\n\nSome packages are licensed for non-commercial use only, and some upstreams state no license at all. They are listed as published, with what their terms restrict. Using a package means following its upstream terms. The same information, for every model Sokuji offers, is at https://sokuji.kizuna.ai/docs/local-models.\n\n135 packages: 96 open, 17 non-commercial, 15 no license stated, 7 conditions apply.\n\n| Folder | Model | Upstream | Built from | License | Terms |\n|---|---|---|---|---|---|\n| `wasm-mimic3-af-google_nwu-low` | Mimic3 (Afrikaans) | [Mimic 3 af_ZA/google-nwu_low](https://github.com/MycroftAI/mimic3-voices/tree/master/voices/af_ZA/google-nwu_low) | [vits-mimic3-af_ZA-google-nwu_low](https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-mimic3-af_ZA-google-nwu_low.tar.bz2) | [CC-BY-SA-4.0](https://raw.githubusercontent.com/MycroftAI/mimic3-voices/master/voices/af_ZA/google-nwu_low/LICENSE) | Open |\n| `wasm-piper-ar-kareem-low` | Piper Kareem Low (Arabic, male) | [Piper ar_JO-kareem-low](https://hu…",
+      "source": "https://huggingface.co/datasets/jiangzhuo9357/sherpa-onnx-tts-models/raw/c17064a360099d72cf3973cfdaaddc46acf98bfb/README.md",
+      "via": "dataset card § Licenses"
+    },
+    "curators": {
+      "value": [
+        "jiangzhuo9357"
+      ],
+      "source": "https://huggingface.co/datasets/jiangzhuo9357/sherpa-onnx-tts-models",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/jiangzhuo9357/sherpa-onnx-tts-models/raw/c17064a360099d72cf3973cfdaaddc46acf98bfb/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:21.012Z",
+      "upstream_sha": "c17064a360099d72cf3973cfdaaddc46acf98bfb"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

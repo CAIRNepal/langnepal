@@ -1,0 +1,90 @@
+{
+  "id": "paper:arxiv:2612.07804",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "VoXtream3: Efficient Streaming Multilingual TTS",
+  "url": "https://arxiv.org/abs/2612.07804",
+  "author": "Nikita Torgashov, Gustav Eje Henter, Gabriel Skantze",
+  "description": "We present VoXtream3, a zero-shot text-to-speech (TTS) model that speaks 80 languages and streams both its text input and its audio output. It extends the full-stream VoXtream models in two ways. First, a hybrid head generates the 32 codebooks of the Mimi codec in four steps per frame, three autoregressive steps and one mixture-of-Gaussians step that predicts the continuous latent of the remaining 28 codebooks, instead of one autoregressive step per codebook. Second, text is represented by phonemes of the International Phonetic Alphabet rather than by subwords: every phoneme is decomposed into a root and its stress, length, tone and articulation attributes, so that 157 root phonemes are shared by all languages, and a language embedding is added to every phoneme. Trained on 103.3k hours of speech, against 0.6M to more than 10M hours for comparable systems, VoXtream3 is competitive with mu",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "text-to-speech"
+  ],
+  "year": 2026,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2612.07804",
+    "arxiv": "2612.07804",
+    "title": "VoXtream3: Efficient Streaming Multilingual TTS",
+    "abstract": "We present VoXtream3, a zero-shot text-to-speech (TTS) model that speaks 80 languages and streams both its text input and its audio output. It extends the full-stream VoXtream models in two ways. First, a hybrid head generates the 32 codebooks of the Mimi codec in four steps per frame, three autoregressive steps and one mixture-of-Gaussians step that predicts the continuous latent of the remaining 28 codebooks, instead of one autoregressive step per codebook. Second, text is represented by phonemes of the International Phonetic Alphabet rather than by subwords: every phoneme is decomposed into a root and its stress, length, tone and articulation attributes, so that 157 root phonemes are shared by all languages, and a language embedding is added to every phoneme. Trained on 103.3k hours of speech, against 0.6M to more than 10M hours for comparable systems, VoXtream3 is competitive with much larger models on English, Chinese, multilingual and cross-lingual zero-shot benchmarks, and its character error rate is below 10% in 71 of the 72 FLEURS languages it was evaluated on. It generates speech 11 times faster than real time with a first-packet latency of 20 ms on a consumer GPU, runs in real time on a single CPU core, and keeps both intelligibility and the voice of the prompt over several minutes of speech. The code https://github.com/herimor/voxtream and the model https://huggingface.co/herimor/voxtream3 are available.",
+    "authors": [
+      "Nikita Torgashov",
+      "Gustav Eje Henter",
+      "Gabriel Skantze"
+    ],
+    "published": "2026-12-04T16:53:33Z",
+    "year": 2026,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "eess.AS",
+      "cs.CL",
+      "cs.LG",
+      "cs.SD"
+    ],
+    "url": "https://arxiv.org/abs/2612.07804",
+    "pdf": "https://arxiv.org/pdf/2612.07804",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2612.07804,2603.13518,2509.15969,2503.23108&max_results=4",
+    "status": "resolved",
+    "fetched_at": "2026-12-07T13:31:07.219Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:anbufff2/voxtream3",
+      "f": "hfm__anbufff2__voxtream3",
+      "title": "voxtream3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:dilit/VoXtream3-MLX",
+      "f": "hfm__dilit__VoXtream3-MLX",
+      "title": "VoXtream3-MLX",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:herimor/voxtream3",
+      "f": "hfm__herimor__voxtream3",
+      "title": "voxtream3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:infosave/VoXtream3-cmf",
+      "f": "hfm__infosave__VoXtream3-cmf",
+      "title": "VoXtream3-cmf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2612.07804,2603.13518,2509.15969,2503.23108&max_results=4",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2612.07804,2603.13518,2509.15969,2503.23108&max_results=4",
+    "fetched_at": "2026-12-07T13:31:07.219Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-12-07T13:31:07.219Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2612.07804,2603.13518,2509.15969,2503.23108&max_results=4"
+      }
+    ]
+  }
+}

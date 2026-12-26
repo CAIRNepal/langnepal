@@ -1,0 +1,117 @@
+{
+  "id": "hf:BramVanroy/stack_md_lid",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "stack_md_lid",
+  "hf_id": "BramVanroy/stack_md_lid",
+  "url": "https://huggingface.co/datasets/BramVanroy/stack_md_lid",
+  "author": "BramVanroy",
+  "description": "A copy of the deduplicated the stack Markdown files, annotated with fastText to include language labels (lid column) and probabilities (lid_prob). This was done using the NLLB fastText model facebook/fasttext-language-identification. The following languages were detected: abk_Cyrl ace_Arab ace_Latn ady_Cyrl afr_Latn aka_Latn als_Latn amh_Ethi arb_Arab arb_Latn arn_Latn asm_Beng ast_Latn ayr_Latn azb_Arab azj_Latn bak_Cyrl bam_Latn ban_Latn bel_Cyrl bem_Latn ben_Beng bho_Deva bis_Latn bjn_Arab…",
+  "languages": [
+    "bho",
+    "mag",
+    "mai",
+    "npi"
+  ],
+  "language_count": 205,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 21045171,
+      "bytes": 93050507367
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10M<n<100M",
+  "license": null,
+  "gated": false,
+  "downloads": 881,
+  "likes": 4,
+  "created_at": "2024-06-05T15:47:24.000Z",
+  "last_modified": "2024-08-22T14:47:59.000Z",
+  "upstream_sha": "6c1997d8013226eb572b800523f2c77b50716e38",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/BramVanroy/stack_md_lid",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:bho",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:npi"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "6c1997d8013226eb572b800523f2c77b50716e38",
+    "upstream_last_modified": "2024-08-22T14:47:59.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 6c1997d)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "BramVanroy"
+      ],
+      "source": "https://huggingface.co/datasets/BramVanroy/stack_md_lid",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/BramVanroy/stack_md_lid/raw/6c1997d8013226eb572b800523f2c77b50716e38/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:12.030Z",
+      "upstream_sha": "6c1997d8013226eb572b800523f2c77b50716e38"
+    },
+    "landing_page": null,
+    "score": 0,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

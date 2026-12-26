@@ -1,0 +1,180 @@
+{
+  "id": "hf:ashtok897/indic-hplt-v2",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Indic HPLT v2 — 34.6M docs, 14 languages",
+  "hf_id": "ashtok897/indic-hplt-v2",
+  "url": "https://huggingface.co/datasets/ashtok897/indic-hplt-v2",
+  "author": "ashtok897",
+  "description": "Indic HPLT v2 A multilingual pretraining corpus of 34,605,630 documents (~25.5B estimated tokens, ~218 GB raw JSONL) across 13 Indic languages and English, built from HPLT Monolingual v3 high-quality web crawl data. This is the larger successor to Indic HPLT v1 (9.8M docs, 11 languages). Compared to v1, this release adds 3 new Indic languages (Nepali, Odia, Assamese) and ~3.5× more documents overall. Quick Start from datasets import load_dataset # Full training…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 14,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "fill-mask"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10M<n<100M",
+  "license": "cc0-1.0",
+  "gated": false,
+  "downloads": 792,
+  "likes": 4,
+  "created_at": "2026-05-19T21:30:15.000Z",
+  "last_modified": "2026-06-09T23:26:43.000Z",
+  "upstream_sha": "5c4ec3ff627f29aa8e8cf3f2062b9a20ac61330f",
+  "arxiv": [
+    "2511.01066"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/ashtok897/indic-hplt-v2",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "5c4ec3ff627f29aa8e8cf3f2062b9a20ac61330f",
+    "upstream_last_modified": "2026-06-09T23:26:43.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 5c4ec3f)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc0-1.0",
+      "source": "https://huggingface.co/datasets/ashtok897/indic-hplt-v2",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "[CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/) — inherited from HPLT v3.",
+      "source": "https://huggingface.co/datasets/ashtok897/indic-hplt-v2/raw/5c4ec3ff627f29aa8e8cf3f2062b9a20ac61330f/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "ashtok897"
+      ],
+      "source": "https://huggingface.co/datasets/ashtok897/indic-hplt-v2",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "hplt-project/hplt_monolingual_v3"
+      ],
+      "source": "https://huggingface.co/datasets/ashtok897/indic-hplt-v2/raw/5c4ec3ff627f29aa8e8cf3f2062b9a20ac61330f/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "fill-mask"
+      ],
+      "source": "https://huggingface.co/datasets/ashtok897/indic-hplt-v2",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Web text only** — no books, Wikipedia, or structured data\n- **~6.8% machine-translated content** — identifiable via `web-register: MT`\n- **English is still underrepresented** in document count (5.1%), though its token share is much higher (~27%) because English documents are on average ~5× longer than Indic ones in this corpus\n- **Assamese is data-limited** at 446K docs — included because it meets the 10% threshold but smaller than other Indic languages\n- **6 Indic languages excluded** due to insufficient HPLT v3 coverage — see Excluded Languages\n- **No PII filtering beyond HPLT defaults**",
+      "source": "https://huggingface.co/datasets/ashtok897/indic-hplt-v2/raw/5c4ec3ff627f29aa8e8cf3f2062b9a20ac61330f/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{indicHPLTv2_2026,\n  author    = {Mahajan, Ashutosh},\n  title     = {Indic {HPLT} v2: A 34.6M-document Multilingual Corpus for 13 Indic Languages and English},\n  year      = {2026},\n  publisher = {Hugging Face},\n  url       = {https://huggingface.co/datasets/ashtok897/indic-hplt-v2}\n}\n\n@article{oepen2025hplt,\n  title   = {{HPLT} 3.0: Very Large-Scale Multilingual Resources for {LLM} and {MT}},\n  author  = {Oepen, Stephan and others},\n  journal = {arXiv preprint arXiv:2511.01066},\n  year    = {2025}\n}",
+      "source": "https://huggingface.co/datasets/ashtok897/indic-hplt-v2/raw/5c4ec3ff627f29aa8e8cf3f2062b9a20ac61330f/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/ashtok897/indic-hplt-v2/raw/5c4ec3ff627f29aa8e8cf3f2062b9a20ac61330f/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:34.259Z",
+      "upstream_sha": "5c4ec3ff627f29aa8e8cf3f2062b9a20ac61330f"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2511.01066",
+      "title": "HPLT 3.0: Very Large-Scale Multilingual Resources for LLMs and MT. Mono- and Bi-lingual Data, Multilingual Evaluation, and Pre-Trained Models",
+      "year": 2025,
+      "authors": [
+        "Stephan Oepen",
+        "Nikolay Arefev",
+        "Mikko Aulamo",
+        "Marta Bañón",
+        "Maja Buljan",
+        "Laurie Burchell",
+        "Lucas Charpentier",
+        "Pinzhen Chen"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2511.01066",
+      "pdf": "https://arxiv.org/pdf/2511.01066",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/ashtok897/indic-hplt-v2",
+          "https://huggingface.co/datasets/ashtok897/indic-hplt-v2/raw/5c4ec3ff627f29aa8e8cf3f2062b9a20ac61330f/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

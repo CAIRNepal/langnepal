@@ -1,0 +1,159 @@
+{
+  "id": "hf:IWSLT/ted_talks_iwslt",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Web Inventory of Transcribed & Translated (WIT) Ted Talks",
+  "hf_id": "IWSLT/ted_talks_iwslt",
+  "url": "https://huggingface.co/datasets/IWSLT/ted_talks_iwslt",
+  "author": "IWSLT",
+  "description": "The core of WIT3 is the TED Talks corpus, that basically redistributes the original content published by the TED Conference website (http://www.ted.com). Since 2007, the TED Conference, based in California, has been posting all video recordings of its talks together with subtitles in English and their translations in more than 80 languages. Aside from its cultural and social relevance, this content, which is published under the Creative Commons BYNC-ND license, also represents a precious language resource for the machine translation research community, thanks to its size, variety of topics, and covered languages. This effort repurposes the original content in a way which is more convenient…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 104,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 21599,
+      "bytes": 8991336
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1K<n<10K",
+  "license": "cc-by-nc-nd-4.0",
+  "gated": false,
+  "downloads": 691,
+  "likes": 27,
+  "created_at": "2022-03-02T23:29:22.000Z",
+  "last_modified": "2024-01-18T11:16:58.000Z",
+  "upstream_sha": "39479634113d3d716305d294dfa5581fa29df496",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/IWSLT/ted_talks_iwslt",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "39479634113d3d716305d294dfa5581fa29df496",
+    "upstream_last_modified": "2024-01-18T11:16:58.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 3947963)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-nd-4.0",
+      "source": "https://huggingface.co/datasets/IWSLT/ted_talks_iwslt",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "cc-by-nc-nd-4.0",
+      "source": "https://huggingface.co/datasets/IWSLT/ted_talks_iwslt/raw/39479634113d3d716305d294dfa5581fa29df496/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": "The original dataset was curated by:\n[Mauro Cettolo](mailto:cettolo@fbk.eu)\n[Roldano Cattoni](mailto:cattoni@fbk.eu)\n\nAuthor: \nChristian Girardi\n\nFor issues with the HuggingFace Dataset implementation, reach out: [Aakash Gupta](mailto:aakashg80@gmail.com)",
+      "source": "https://huggingface.co/datasets/IWSLT/ted_talks_iwslt/raw/39479634113d3d716305d294dfa5581fa29df496/README.md",
+      "via": "dataset card § Dataset Curators"
+    },
+    "curation_rationale": {
+      "value": "TED Conference, based in California, has been posting all video recordings of its talks together with subtitles in English and their translations in more than 80 languages. Aside from its cultural and social relevance, this content, which is published under the Creative Commons BYNC-ND license, also represents a precious language resource for the machine translation research community, thanks to its size, variety of topics, and covered languages.",
+      "source": "https://huggingface.co/datasets/IWSLT/ted_talks_iwslt/raw/39479634113d3d716305d294dfa5581fa29df496/README.md",
+      "via": "dataset card § Curation Rationale"
+    },
+    "collection": {
+      "value": "The talks were collected from the [Ted Conference website](http://www.ted.com/)",
+      "source": "https://huggingface.co/datasets/IWSLT/ted_talks_iwslt/raw/39479634113d3d716305d294dfa5581fa29df496/README.md",
+      "via": "dataset card § Initial Data Collection and Normalization"
+    },
+    "source_producers": null,
+    "annotation": {
+      "value": "Translation has been contributed by volunteers",
+      "source": "https://huggingface.co/datasets/IWSLT/ted_talks_iwslt/raw/39479634113d3d716305d294dfa5581fa29df496/README.md",
+      "via": "dataset card § Who are the annotators?"
+    },
+    "annotations_creators": {
+      "value": [
+        "expert-generated"
+      ],
+      "source": "https://huggingface.co/datasets/IWSLT/ted_talks_iwslt/raw/39479634113d3d716305d294dfa5581fa29df496/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "crowdsourced",
+        "expert-generated"
+      ],
+      "source": "https://huggingface.co/datasets/IWSLT/ted_talks_iwslt/raw/39479634113d3d716305d294dfa5581fa29df496/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/IWSLT/ted_talks_iwslt/raw/39479634113d3d716305d294dfa5581fa29df496/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": {
+      "value": "machine learning task, language modeling and generation",
+      "source": "https://huggingface.co/datasets/IWSLT/ted_talks_iwslt/raw/39479634113d3d716305d294dfa5581fa29df496/README.md",
+      "via": "dataset card § Supported Tasks and Leaderboards"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/IWSLT/ted_talks_iwslt",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": {
+      "value": "No personal and sensitive information is provided in the dataset. All talks are publicly available",
+      "source": "https://huggingface.co/datasets/IWSLT/ted_talks_iwslt/raw/39479634113d3d716305d294dfa5581fa29df496/README.md",
+      "via": "dataset card § Personal and Sensitive Information"
+    },
+    "citation": {
+      "value": "@inproceedings{cettolo-etal-2012-wit3,\n    title = \"{WIT}3: Web Inventory of Transcribed and Translated Talks\",\n    author = \"Cettolo, Mauro  and\n      Girardi, Christian  and\n      Federico, Marcello\",\n    booktitle = \"Proceedings of the 16th Annual conference of the European Association for Machine Translation\",\n    month = may # \" 28{--}30\",\n    year = \"2012\",\n    address = \"Trento, Italy\",\n    publisher = \"European Association for Machine Translation\",\n    url = \"https://www.aclweb.org/anthology/2012.eamt-1.60\",\n    pages = \"261--268\",\n}",
+      "source": "https://huggingface.co/datasets/IWSLT/ted_talks_iwslt/raw/39479634113d3d716305d294dfa5581fa29df496/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/IWSLT/ted_talks_iwslt/raw/39479634113d3d716305d294dfa5581fa29df496/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:03.487Z",
+      "upstream_sha": "39479634113d3d716305d294dfa5581fa29df496"
+    },
+    "landing_page": null,
+    "score": 5,
+    "missing": []
+  }
+}

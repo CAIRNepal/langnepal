@@ -1,0 +1,130 @@
+{
+  "id": "hf:agentlans/multilingual-document-classification",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "multilingual-document-classification",
+  "hf_id": "agentlans/multilingual-document-classification",
+  "url": "https://huggingface.co/datasets/agentlans/multilingual-document-classification",
+  "author": "agentlans",
+  "description": "Multilingual Document Classification Dataset This dataset contains 100,000 text passages across 100 non-English language-script pairs sourced from the agentlans/HuggingFaceFW-finetranslations-100-languages-sample collection. Each original text passage is paired with its English translation and has been programmatically annotated with domain, writing genre, and educational classifications to facilitate cross-lingual classification and domain adaptation tasks. Dataset…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 99,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": null,
+  "gated": false,
+  "downloads": 92,
+  "likes": 0,
+  "created_at": "2026-05-02T20:32:40.000Z",
+  "last_modified": "2026-05-02T22:56:15.000Z",
+  "upstream_sha": "e8599db3153078af43daad5445fda7d9582d86f8",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/agentlans/multilingual-document-classification",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:npi"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "e8599db3153078af43daad5445fda7d9582d86f8",
+    "upstream_last_modified": "2026-05-02T22:56:15.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha e8599db)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": {
+      "value": "This dataset is released under the **Open Data Commons Attribution License (ODC-BY)**, matching the terms of the source datasets.",
+      "source": "https://huggingface.co/datasets/agentlans/multilingual-document-classification/raw/e8599db3153078af43daad5445fda7d9582d86f8/README.md",
+      "via": "dataset card § Licence"
+    },
+    "curators": {
+      "value": [
+        "agentlans"
+      ],
+      "source": "https://huggingface.co/datasets/agentlans/multilingual-document-classification",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": {
+      "value": "To generate granular metadata for domain, genre, and cognitive level, two primary text classifiers were applied to the **English translations**:\n\n1. **[`nvidia/domain-classifier`](https://huggingface.co/nvidia/domain-classifier)** – Extracts high-level topical domains.\n2. **[`EssentialAI/eai-distill-0.5b`](https://huggingface.co/EssentialAI/eai-distill-0.5b)** – Extracts genre, cognitive depth, and educational level. See the [EAI Taxonomy Schema](https://github.com/Essential-AI/eai-taxonomy#dataset-schema-documentation) for detailed definitions.",
+      "source": "https://huggingface.co/datasets/agentlans/multilingual-document-classification/raw/e8599db3153078af43daad5445fda7d9582d86f8/README.md",
+      "via": "dataset card § Annotation & Classification Details"
+    },
+    "annotations_creators": null,
+    "language_creators": {
+      "value": [
+        "machine-translated",
+        "curated"
+      ],
+      "source": "https://huggingface.co/datasets/agentlans/multilingual-document-classification/raw/e8599db3153078af43daad5445fda7d9582d86f8/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/agentlans/multilingual-document-classification",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "Users should keep the following limitations in mind when utilizing this dataset:\n\n* **Source Translation Quality:** Since the source texts are derived from `HuggingFaceFW-finetranslations`, any artifacts, vocabulary choices, or grammatical inaccuracies in the underlying translations will carry over.\n* **Language Distribution:** The dataset contains an uniform number of samples across languages. As a result, high-resource languages (for example, Mandarin Chinese) have the same number of rows as lower-resource languages (for example, Assamese).\n* **Class Imbalance:** Certain topical domains and document types are heavily over-represented compared to others. For instance, there are far more promotional news articles than niche categories like culinary recipes.",
+      "source": "https://huggingface.co/datasets/agentlans/multilingual-document-classification/raw/e8599db3153078af43daad5445fda7d9582d86f8/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/agentlans/multilingual-document-classification/raw/e8599db3153078af43daad5445fda7d9582d86f8/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:25.008Z",
+      "upstream_sha": "e8599db3153078af43daad5445fda7d9582d86f8"
+    },
+    "landing_page": null,
+    "score": 0,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

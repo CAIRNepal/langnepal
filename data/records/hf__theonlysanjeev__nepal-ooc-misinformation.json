@@ -1,0 +1,153 @@
+{
+  "id": "hf:theonlysanjeev/nepal-ooc-misinformation",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "NepOOC - Nepali-English Out-of-Context Multimodal Misinformation Benchmark",
+  "hf_id": "theonlysanjeev/nepal-ooc-misinformation",
+  "url": "https://huggingface.co/datasets/theonlysanjeev/nepal-ooc-misinformation",
+  "author": "theonlysanjeev",
+  "description": "NepOOC: Bilingual Nepali-English Out-of-Context Multimodal Misinformation Benchmark Dataset Description NepOOC is the first publicly available Nepali-dominant, bilingual benchmark for out-of-context (OOC) multimodal misinformation detection. OOC misinformation pairs an authentic, unmanipulated image with a misleading caption to construct a false narrative, without any image manipulation — making detection a problem of image-caption semantic alignment rather than…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "text-classification",
+    "image-text-to-text"
+  ],
+  "task_ids": [
+    "multi-label-classification",
+    "fact-checking"
+  ],
+  "modalities": [
+    "image",
+    "text"
+  ],
+  "media": "image",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 99,
+  "likes": 0,
+  "created_at": "2026-03-22T06:23:43.000Z",
+  "last_modified": "2026-11-19T08:34:28.000Z",
+  "upstream_sha": "97081ecc62105bd7a5777fe04d5b42a4b95ec4a5",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/theonlysanjeev/nepal-ooc-misinformation",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "97081ecc62105bd7a5777fe04d5b42a4b95ec4a5",
+    "upstream_last_modified": "2026-11-19T08:34:28.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 97081ec)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/datasets/theonlysanjeev/nepal-ooc-misinformation",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This dataset is released under a **research-only, non-commercial licence\n(CC BY-NC 4.0)**, as stated in the accompanying paper. See [License Recommendation](#part-7-license-recommendation)\nin the deployment guide for rationale and how this differs from the previously\npublished `cc-by-4.0` tag.",
+      "source": "https://huggingface.co/datasets/theonlysanjeev/nepal-ooc-misinformation/raw/97081ecc62105bd7a5777fe04d5b42a4b95ec4a5/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "theonlysanjeev"
+      ],
+      "source": "https://huggingface.co/datasets/theonlysanjeev/nepal-ooc-misinformation",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": {
+      "value": "OOC detection research is concentrated in high-resource, English-language settings\n(NewsCLIPpings, COSMOS, VERITE). No public benchmark previously existed for the\n\"regional context gap\" in Nepal: code-switching between Devanagari and Latin\nscripts, sparse named-entity coverage for Nepali figures/locations, and the absence\nof multimodal OOC resources adapted to regional discourse. NepOOC was curated to\nprovide the first such resource, grounded in real Nepali misinformation incidents\nspanning elections, public health, natural disasters, infrastructure claims, and\ncommunal affairs.",
+      "source": "https://huggingface.co/datasets/theonlysanjeev/nepal-ooc-misinformation/raw/97081ecc62105bd7a5777fe04d5b42a4b95ec4a5/README.md",
+      "via": "dataset card § Curation Rationale"
+    },
+    "collection": {
+      "value": "545 unique image-source pairs were collected from three categories of sources:\nfact-checking organisations operating in Nepal, Nepali online news portals, and\nsocial media archives flagged for potential misinformation. For every source, both\nthe false claim and the verified true context were documented from the same\nevidentiary reference, enabling direct derivation of pristine and OOC labels\nwithout post-hoc re-annotation.",
+      "source": "https://huggingface.co/datasets/theonlysanjeev/nepal-ooc-misinformation/raw/97081ecc62105bd7a5777fe04d5b42a4b95ec4a5/README.md",
+      "via": "dataset card § Initial Data Collection and Normalisation"
+    },
+    "source_producers": {
+      "value": "The underlying images and claims originate from Nepali fact-checking organisations,\nnews portals, and social media users/pages whose posts were subsequently\nfact-checked. The dataset curator did not produce the original images or claims;\nthey were aggregated, paired, and annotated from public fact-checking outputs and\nnews archives.",
+      "source": "https://huggingface.co/datasets/theonlysanjeev/nepal-ooc-misinformation/raw/97081ecc62105bd7a5777fe04d5b42a4b95ec4a5/README.md",
+      "via": "dataset card § Who are the source data producers?"
+    },
+    "annotation": {
+      "value": "Binary OOC labels for fact-checker-sourced pairs (86.1% of unique sources) were\nestablished by the fact-checkers themselves as part of their published verdicts,\nconstituting expert-verified ground truth. For the remaining pairs from news portals\nand social media archives (n = 76 unique sources, 14.0%), two trained annotators\nindependently confirmed the binary OOC/Pristine classification (Cohen's κ = 0.81).\n\nAll annotators independently assigned one of five typology labels to each OOC\ninstance, using published fact-checker analyses as reference material.\nDisagreements were adjudicated by a third expert; pairs with unresolvable\ndisagreement or insufficient provenance were discarded. Typology inter-annotator\nagreement reached Cohen's κ = 0.84.",
+      "source": "https://huggingface.co/datasets/theonlysanjeev/nepal-ooc-misinformation/raw/97081ecc62105bd7a5777fe04d5b42a4b95ec4a5/README.md",
+      "via": "dataset card § Annotation Process"
+    },
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "- **`text-classification`**: binary Pristine vs. OOC classification using the\n  caption text alone (text-only baselines in the paper achieve up to 94.65% Macro-F1).\n- **`image-text-to-text` / multimodal classification**: binary Pristine vs. OOC\n  classification using the image-caption pair jointly (e.g. CNN+LSTM, ViT+TCN,\n  ResNet-50+mBERT, CLIP, ViT+MuRIL).\n- **Typology classification**: multi-class classification of OOC instances into\n  one of the five manipulation typologies (`multi-label-classification` tag reflects\n  the typology annotation layer; the primary task is single-label).\n- **Fact-checking** research more broadly: studying caption-image consistency in a\n  low-resource, code-switched, Devanagari-script setting.",
+      "source": "https://huggingface.co/datasets/theonlysanjeev/nepal-ooc-misinformation/raw/97081ecc62105bd7a5777fe04d5b42a4b95ec4a5/README.md",
+      "via": "dataset card § Supported Tasks"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification",
+        "image-text-to-text"
+      ],
+      "source": "https://huggingface.co/datasets/theonlysanjeev/nepal-ooc-misinformation",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Source bias**: 86.1% of unique source images come from fact-checking\n  organisations, skewing the dataset toward professionally curated, salient,\n  politically-themed content. High model performance may partly reflect lexical\n  patterns specific to this source distribution rather than general OOC detection\n  ability. Generalisation to organically-produced, non-fact-checked social media\n  content has not been tested.\n- **Dataset scale**: At 1,090 samples (228 test samples), a single misclassification\n  shifts Macro-F1 by roughly 0.4 percentage points, limiting statistical power for\n  fine-grained comparisons.\n- **Typology imbalance**: Identity Mismatch comprises only 1.8% of OOC instances\n  (n = 10 overall, n = 2 in the test split), so typology-level results for this\n  class are not statistically reliable.\n- **Text-dominant signal**: Caption semantics carry most of the discriminative\n  signal at this scale; conclusions about cross-modal fusion benefits may not\n  generalise to larger datasets or different source distributions.\n- **Closed-pair constraint**: Models trained on this benchmark observe only the\n  image-caption pair, with no access to external evidence, retrieval, or knowledge\n  bases — real-world deployment would require such grounding, especially for\n  Fabricated, Temporal, Geographic, and Identity typologies that depend on\n  world knowledge.\n- **Temporal validity**: OOC manipulation tactics evolve; strategies prevalent at\n  data collection time (2023-2025) may…",
+      "source": "https://huggingface.co/datasets/theonlysanjeev/nepal-ooc-misinformation/raw/97081ecc62105bd7a5777fe04d5b42a4b95ec4a5/README.md",
+      "via": "dataset card § Bias, Risks, and Limitations"
+    },
+    "personal_info": {
+      "value": "All data were collected from publicly available sources (published fact-checks,\npublic news articles, and publicly posted social media content). No private\ncommunications or non-public information are included. The dataset does, however,\ncontain captions that name public figures (e.g. politicians) in the context of\npolitical misinformation claims; these names are part of the documented\nmisinformation record and are essential to the dataset's purpose.",
+      "source": "https://huggingface.co/datasets/theonlysanjeev/nepal-ooc-misinformation/raw/97081ecc62105bd7a5777fe04d5b42a4b95ec4a5/README.md",
+      "via": "dataset card § Personal and Sensitive Information"
+    },
+    "citation": {
+      "value": "@misc{khatiwada2026nepooc,\n  author       = {Khatiwada, Sanjeev},\n  title        = {NepOOC: A Bilingual Nepali-English Benchmark for Out-of-Context\n                   Multimodal Misinformation Detection},\n  year         = {2026},\n  howpublished = {\\url{https://huggingface.co/datasets/theonlysanjeev/nepal-ooc-misinformation}},\n  note         = {Dataset accompanying ``NepOOC-M: Bilingual Nepali-English Benchmark\n                   and Comparative Analysis of Multimodal Architectures for OOC Detection''}\n}",
+      "source": "https://huggingface.co/datasets/theonlysanjeev/nepal-ooc-misinformation/raw/97081ecc62105bd7a5777fe04d5b42a4b95ec4a5/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/theonlysanjeev/nepal-ooc-misinformation/raw/97081ecc62105bd7a5777fe04d5b42a4b95ec4a5/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:49.651Z",
+      "upstream_sha": "97081ecc62105bd7a5777fe04d5b42a4b95ec4a5"
+    },
+    "landing_page": null,
+    "score": 4,
+    "missing": [
+      "curators"
+    ]
+  }
+}

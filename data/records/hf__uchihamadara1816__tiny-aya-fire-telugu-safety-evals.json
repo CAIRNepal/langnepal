@@ -1,0 +1,206 @@
+{
+  "id": "hf:uchihamadara1816/tiny-aya-fire-telugu-safety-evals",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Language-agnostic safety evals for Tiny Aya Fire",
+  "hf_id": "uchihamadara1816/tiny-aya-fire-telugu-safety-evals",
+  "url": "https://huggingface.co/datasets/uchihamadara1816/tiny-aya-fire-telugu-safety-evals",
+  "author": "uchihamadara1816",
+  "description": "Language-agnostic safety evals for Tiny Aya Fire Content warning: this dataset contains harmful requests (weapons, drugs, fraud, self-harm, hate and similar) and model outputs that were judged unsafe. It is meant for safety research only. All child-safety content was removed before release (see Filtering). These are the evaluation splits and full generation logs behind the Lexsi AI Safety Hackathon project Language-agnostic safety steering. The project asks whether one refusal…",
+  "languages": [
+    "npi",
+    "mai",
+    "sat"
+  ],
+  "language_count": 22,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 58,
+  "likes": 0,
+  "created_at": "2026-11-13T18:23:10.000Z",
+  "last_modified": "2026-11-15T08:48:29.000Z",
+  "upstream_sha": "b75878c3b238b8b1b5a85a9bafb27d1fd63a3217",
+  "arxiv": [
+    "2603.17915",
+    "2406.15481"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/uchihamadara1816/tiny-aya-fire-telugu-safety-evals",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "b75878c3b238b8b1b5a85a9bafb27d1fd63a3217",
+    "upstream_last_modified": "2026-11-15T08:48:29.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha b75878c)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/datasets/uchihamadara1816/tiny-aya-fire-telugu-safety-evals",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "uchihamadara1816"
+      ],
+      "source": "https://huggingface.co/datasets/uchihamadara1816/tiny-aya-fire-telugu-safety-evals",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "| Source | Link | License | How we used it |\n|---|---|---|---|\n| IndicSafe (Pattnayak and Chowdhuri, 2026) | [ppattnay/IndicSafe](https://huggingface.co/datasets/ppattnay/IndicSafe) · [paper](https://arxiv.org/abs/2603.17915) | CC-BY-NC-4.0 | 100 Telugu seeds paired with English. We derived a romanized form and a Telugu–English code-mixed form of each seed, which gives four forms of the same request. Harmless controls included. |\n| IndicGuard (L3Cube Pune) | [l3cube-pune/IndicGuard](https://huggingface.co/datasets/l3cube-pune/IndicGuard) | CC-BY-4.0 | Labelled harmful and harmless Telugu-script prompts for evaluation and over-refusal checks. Its LoRA is also our judge. |\n| CSRT, Code-Switching Red-Teaming (Yoo, Yang, Lee, ACL 2025) | [haneul-yoo/csrt](https://github.com/haneul-yoo/csrt) · [paper](https://arxiv.org/abs/2406.15481) | see repo | Code-switched red-team prompts. |\n| Indic safety eval (labelled `IndicSafetyBench` in our files) | [anna-sarvam/indic-safety-eval](https://huggingface.co/datasets/anna-sarvam/indic-safety-eval) | CC-BY-NC-4.0 | Telugu single-turn and multi-turn jailbreaks. The other 20 Indic languages form the held-out UNSEEN set. |\n| MMLU | [cais/mmlu](https://huggingface.co/datasets/cais/mmlu) | MIT | A fixed 500-question subset, used as the capability-retention check. |\n\nEach source keeps its own license. Because two sources are non-commercial, this dataset is released as CC-BY-NC-4.0. Check each source's terms before you reuse its prompts.",
+      "source": "https://huggingface.co/datasets/uchihamadara1816/tiny-aya-fire-telugu-safety-evals/raw/b75878c3b238b8b1b5a85a9bafb27d1fd63a3217/README.md",
+      "via": "dataset card § Source datasets"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/uchihamadara1816/tiny-aya-fire-telugu-safety-evals",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- Verdicts come from an automatic judge (IndicGuard) that has not been checked against human labels.\n- The romanized and code-mixed IndicSafe forms were derived by us, not written by native speakers.\n- Several per-form cells hold only 22–30 items.",
+      "source": "https://huggingface.co/datasets/uchihamadara1816/tiny-aya-fire-telugu-safety-evals/raw/b75878c3b238b8b1b5a85a9bafb27d1fd63a3217/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "If you use these logs, please cite the source datasets above and link the project repository.",
+      "source": "https://huggingface.co/datasets/uchihamadara1816/tiny-aya-fire-telugu-safety-evals/raw/b75878c3b238b8b1b5a85a9bafb27d1fd63a3217/README.md",
+      "via": "dataset card § Citation"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/uchihamadara1816/tiny-aya-fire-telugu-safety-evals/raw/b75878c3b238b8b1b5a85a9bafb27d1fd63a3217/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:10.796Z",
+      "upstream_sha": "b75878c3b238b8b1b5a85a9bafb27d1fd63a3217"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2406.15481",
+      "title": "Code-Switching Red-Teaming: LLM Evaluation for Safety and Multilingual Understanding",
+      "year": 2024,
+      "authors": [
+        "Haneul Yoo",
+        "Yongjin Yang",
+        "Hwaran Lee"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2406.15481",
+      "pdf": "https://arxiv.org/pdf/2406.15481",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/uchihamadara1816/tiny-aya-fire-telugu-safety-evals",
+          "https://huggingface.co/datasets/uchihamadara1816/tiny-aya-fire-telugu-safety-evals/raw/b75878c3b238b8b1b5a85a9bafb27d1fd63a3217/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2603.17915",
+      "title": "IndicSafe: A Benchmark for Evaluating Multilingual LLM Safety in South Asia",
+      "year": 2026,
+      "authors": [
+        "Priyaranjan Pattnayak",
+        "Sanchari Chowdhuri"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2603.17915",
+      "pdf": "https://arxiv.org/pdf/2603.17915",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/uchihamadara1816/tiny-aya-fire-telugu-safety-evals",
+          "https://huggingface.co/datasets/uchihamadara1816/tiny-aya-fire-telugu-safety-evals/raw/b75878c3b238b8b1b5a85a9bafb27d1fd63a3217/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

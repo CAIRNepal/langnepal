@@ -1,0 +1,139 @@
+{
+  "id": "hf:chhatramani/nepali-vyakaran-pretraining-corpus",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali Vyakaran Pretraining Corpus",
+  "hf_id": "chhatramani/nepali-vyakaran-pretraining-corpus",
+  "url": "https://huggingface.co/datasets/chhatramani/nepali-vyakaran-pretraining-corpus",
+  "author": "chhatramani",
+  "description": "Nepali Vyakaran Pretraining Corpus Author: Chhatramani Yadav Size: 10,000 rows · 17 grammar categories · ~1,462 distinct concepts · train 9,500 / validation 500 Design target: pretraining a small Nepali language model with a 1024-token context window — every row is a self-contained Nepali text that teaches one grammar (व्याकरण) concept with examples, sized to fit the context. Companion datasets: GNLB Benchmark · Nepali SFT — 20 Tasks · Romanized Nepali SFT · Nepal Government…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 86,
+  "likes": 0,
+  "created_at": "2026-12-10T14:04:05.000Z",
+  "last_modified": "2026-12-10T14:05:00.000Z",
+  "upstream_sha": "c446bd75c0e42a49820c3962af119543b45940b9",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/nepali-vyakaran-pretraining-corpus",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-10T18:15:43.939Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "c446bd75c0e42a49820c3962af119543b45940b9",
+    "upstream_last_modified": "2026-12-10T14:05:00.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-10T18:15:43.939Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha c446bd7)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48613873335"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/chhatramani/nepali-vyakaran-pretraining-corpus",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "**CC BY-SA 4.0**",
+      "source": "https://huggingface.co/datasets/chhatramani/nepali-vyakaran-pretraining-corpus/raw/c446bd75c0e42a49820c3962af119543b45940b9/README.md",
+      "via": "dataset card § Licence"
+    },
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepali-vyakaran-pretraining-corpus",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "machine-generated"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepali-vyakaran-pretraining-corpus/raw/c446bd75c0e42a49820c3962af119543b45940b9/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "machine-generated"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepali-vyakaran-pretraining-corpus/raw/c446bd75c0e42a49820c3962af119543b45940b9/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepali-vyakaran-pretraining-corpus",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **No human linguist/native-speaker validation.** AI-generated and AI-reviewed only; this is a training corpus, not a gold-standard grammar reference. A residual defect rate around the last measured ~10% (before the final sweep) should be assumed.\n- Template artefacts remain: some vacuous-but-true filler, repeated example banks, and scene-setting frames; surface diversity is below hand-written data.\n- Difficulty labels are generator-assigned and uncalibrated; concept labels are fine-grained (1,462 distinct) and not fully normalised.\n- Token lengths are estimated from character counts, not measured with a specific tokenizer — verify against your own tokenizer.\n- Aspect terminology follows the convention that -एछ forms are अज्ञात भूत पक्ष; minor orthography variants (e.g. colloquial spellings in dialogue rows) are retained deliberately in places.",
+      "source": "https://huggingface.co/datasets/chhatramani/nepali-vyakaran-pretraining-corpus/raw/c446bd75c0e42a49820c3962af119543b45940b9/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@techreport{bal_structure_nepali_grammar,\n  author      = {Bal Krishna Bal},\n  title       = {Structure of Nepali Grammar},\n  institution = {Madan Puraskar Pustakalaya, Nepal},\n  series      = {Working Papers 2004--2007}\n}",
+      "source": "https://huggingface.co/datasets/chhatramani/nepali-vyakaran-pretraining-corpus/raw/c446bd75c0e42a49820c3962af119543b45940b9/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/nepali-vyakaran-pretraining-corpus/raw/c446bd75c0e42a49820c3962af119543b45940b9/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-10T18:16:17.800Z",
+      "upstream_sha": "c446bd75c0e42a49820c3962af119543b45940b9"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

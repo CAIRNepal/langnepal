@@ -1,0 +1,106 @@
+{
+  "id": "hf:proustpunk/languages",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Newar (Nepal Bhasa) Wikipedia text, cleaned and clustered",
+  "hf_id": "proustpunk/languages",
+  "url": "https://huggingface.co/datasets/proustpunk/languages",
+  "author": "proustpunk",
+  "description": "Newar (Nepal Bhasa) Wikipedia text Source Newar Wikipedia (new.wikipedia.org), from the official Wikimedia dump. Wikipedia text is licensed CC BY-SA. This dataset keeps that license (ShareAlike applies to anything derived from it). What was done Extracted article text from the dump (normal articles only; no redirects or talk pages). Removed lines shorter than 20 characters. Removed lines where under 80% of letters were Devanagari or Newa script…",
+  "languages": [
+    "new"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "cc-by-sa-4.0",
+  "gated": true,
+  "downloads": 14,
+  "likes": 0,
+  "created_at": "2026-10-10T04:01:04.000Z",
+  "last_modified": "2026-10-12T03:30:13.000Z",
+  "upstream_sha": "d545ab535f1a58c1be5d58a95ad28b707b3b7458",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/proustpunk/languages",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:new"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "d545ab535f1a58c1be5d58a95ad28b707b3b7458",
+    "upstream_last_modified": "2026-10-12T03:30:13.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha d545ab5)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/proustpunk/languages",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "proustpunk"
+      ],
+      "source": "https://huggingface.co/datasets/proustpunk/languages",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/proustpunk/languages/raw/d545ab535f1a58c1be5d58a95ad28b707b3b7458/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:17:07.720Z",
+      "upstream_sha": "d545ab535f1a58c1be5d58a95ad28b707b3b7458"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

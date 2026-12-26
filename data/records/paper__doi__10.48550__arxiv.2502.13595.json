@@ -1,0 +1,272 @@
+{
+  "id": "paper:doi:10.48550/arxiv.2502.13595",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "MMTEB: Massive Multilingual Text Embedding Benchmark",
+  "url": "https://arxiv.org/abs/2502.13595",
+  "author": "Kenneth Enevoldsen, Isaac Chung, Imene Kerboua et al.",
+  "description": "Text embeddings are typically evaluated on a limited set of tasks, which are constrained by language, domain, and task diversity. To address these limitations and provide a more comprehensive evaluation, we introduce the Massive Multilingual Text Embedding Benchmark (MMTEB) - a large-scale, community-driven expansion of MTEB, covering over 500 quality-controlled evaluation tasks across 250+ languages. MMTEB includes a diverse set of challenging, novel tasks such as instruction following, long-document retrieval, and code retrieval, representing the largest multilingual collection of evaluation tasks for embedding models to date. Using this collection, we develop several highly multilingual benchmarks, which we use to evaluate a representative set of models. We find that while large language models (LLMs) with billions of parameters can achieve state-of-the-art performance on certain lang",
+  "languages": [
+    "awa",
+    "bho",
+    "mag",
+    "mai",
+    "npi",
+    "sat",
+    "lif",
+    "suz",
+    "taj"
+  ],
+  "scope": "focused",
+  "tasks": [
+    "text-classification",
+    "translation"
+  ],
+  "year": 2025,
+  "license": null,
+  "paper": {
+    "id": "doi:10.48550/arxiv.2502.13595",
+    "status": "resolved",
+    "resolved_via": "https://doi.org/10.48550/arxiv.2502.13595",
+    "title": "MMTEB: Massive Multilingual Text Embedding Benchmark",
+    "authors": [
+      "Kenneth Enevoldsen",
+      "Isaac Chung",
+      "Imene Kerboua",
+      "Márton Kardos",
+      "Ashwin Mathur",
+      "David Stap",
+      "Jay Gala",
+      "Wissam Siblini",
+      "Dominik Krzemiński",
+      "Genta Indra Winata",
+      "Saba Sturua",
+      "Saiteja Utpala",
+      "Mathieu Ciancone",
+      "Marion Schaeffer",
+      "Gabriel Sequeira",
+      "Diganta Misra",
+      "Shreeya Dhakal",
+      "Jonathan Rystrøm",
+      "Roman Solomatin",
+      "Ömer Çağatan",
+      "Akash Kundu",
+      "Martin Bernstorff",
+      "Shitao Xiao",
+      "Akshita Sukhlecha",
+      "Bhavish Pahwa",
+      "Rafał Poświata",
+      "Kranthi Kiran GV",
+      "Shawon Ashraf",
+      "Daniel Auras",
+      "Björn Plüster",
+      "Jan Philipp Harries",
+      "Loïc Magne",
+      "Isabelle Mohr",
+      "Mariya Hendriksen",
+      "Dawei Zhu",
+      "Hippolyte Gisserot-Boukhlef",
+      "Tom Aarsen",
+      "Jan Kostkan",
+      "Konrad Wojtasik",
+      "Taemin Lee",
+      "Marek Šuppa",
+      "Crystina Zhang",
+      "Roberta Rocca",
+      "Mohammed Hamdy",
+      "Andrianos Michail",
+      "John Yang",
+      "Manuel Faysse",
+      "Aleksei Vatolin",
+      "Nandan Thakur",
+      "Manan Dey",
+      "Dipam Vasani",
+      "Pranjal Chitale",
+      "Simone Tedeschi",
+      "Nguyen Tai",
+      "Artem Snegirev",
+      "Michael Günther",
+      "Mengzhou Xia",
+      "Weijia Shi",
+      "Xing Han Lù",
+      "Jordan Clive",
+      "Gayatri Krishnakumar",
+      "Anna Maksimova",
+      "Silvan Wehrli",
+      "Maria Tikhonova",
+      "Henil Panchal",
+      "Aleksandr Abramov",
+      "Malte Ostendorff",
+      "Zheng Liu",
+      "Simon Clematide",
+      "Lester James Miranda",
+      "Alena Fenogenova",
+      "Guangyu Song",
+      "Ruqiya Bin Safi",
+      "Wen-Ding Li",
+      "Alessia Borghini",
+      "Federico Cassano",
+      "Hongjin Su",
+      "Jimmy Lin",
+      "Howard Yen",
+      "Lasse Hansen",
+      "Sara Hooker",
+      "Chenghao Xiao",
+      "Vaibhav Adlakha",
+      "Orion Weller",
+      "Siva Reddy",
+      "Niklas Muennighoff"
+    ],
+    "year": 2025,
+    "venue": "arXiv",
+    "abstract": "Text embeddings are typically evaluated on a limited set of tasks, which are constrained by language, domain, and task diversity. To address these limitations and provide a more comprehensive evaluation, we introduce the Massive Multilingual Text Embedding Benchmark (MMTEB) - a large-scale, community-driven expansion of MTEB, covering over 500 quality-controlled evaluation tasks across 250+ languages. MMTEB includes a diverse set of challenging, novel tasks such as instruction following, long-document retrieval, and code retrieval, representing the largest multilingual collection of evaluation tasks for embedding models to date. Using this collection, we develop several highly multilingual benchmarks, which we use to evaluate a representative set of models. We find that while large language models (LLMs) with billions of parameters can achieve state-of-the-art performance on certain language subsets and task categories, the best-performing publicly available model is multilingual-e5-large-instruct with only 560 million parameters. To facilitate accessibility and reduce computational cost, we introduce a novel downsampling method based on inter-task correlation, ensuring a diverse selection while preserving relative model rankings. Furthermore, we optimize tasks such as retrieval by sampling hard negatives, creating smaller but effective splits. These optimizations allow us to introduce benchmarks that drastically reduce computational demands. For instance, our newly introduced zero-shot English benchmark maintains a ranking order similar to the full-scale version but at a fraction of the computational cost.",
+    "url": "https://arxiv.org/abs/2502.13595",
+    "doi": "10.48550/arxiv.2502.13595",
+    "type": "article",
+    "fetched_at": "2026-11-27T06:21:19.230Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:HYUKI5/mteb__HinDialectClassification",
+      "f": "hf__HYUKI5__mteb__HinDialectClassification",
+      "title": "mteb/HinDialectClassification (mirror)",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:Sahas7/IndicLangClassification",
+      "f": "hf__Sahas7__IndicLangClassification",
+      "title": "IndicLangClassification",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:mteb/FloresBitextMining",
+      "f": "hf__mteb__FloresBitextMining",
+      "title": "FloresBitextMining",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:mteb/HinDialectClassification",
+      "f": "hf__mteb__HinDialectClassification",
+      "title": "HinDialectClassification",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:mteb/IN22-Conv",
+      "f": "hf__mteb__IN22-Conv",
+      "title": "in22-conv",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:mteb/IN22-Gen",
+      "f": "hf__mteb__IN22-Gen",
+      "title": "in22-gen",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:mteb/IN22ConvBitextMining",
+      "f": "hf__mteb__IN22ConvBitextMining",
+      "title": "IN22ConvBitextMining",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:mteb/IN22GenBitextMining",
+      "f": "hf__mteb__IN22GenBitextMining",
+      "title": "IN22GenBitextMining",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:mteb/IndicGenBenchFloresBitextMining",
+      "f": "hf__mteb__IndicGenBenchFloresBitextMining",
+      "title": "IndicGenBenchFloresBitextMining",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:mteb/IndicLangClassification",
+      "f": "hf__mteb__IndicLangClassification",
+      "title": "IndicLangClassification",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:mteb/NTREXBitextMining",
+      "f": "hf__mteb__NTREXBitextMining",
+      "title": "NTREXBitextMining",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:mteb/NTREX",
+      "f": "hf__mteb__NTREX",
+      "title": "NTREX",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:mteb/NepaliNewsClassification",
+      "f": "hf__mteb__NepaliNewsClassification",
+      "title": "NepaliNewsClassification",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:mteb/XNLIV2",
+      "f": "hf__mteb__XNLIV2",
+      "title": "XNLIV2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:mteb/biblenlp-corpus-mmteb",
+      "f": "hf__mteb__biblenlp-corpus-mmteb",
+      "title": "biblenlp-corpus-mmteb",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:mteb/flores",
+      "f": "hf__mteb__flores",
+      "title": "flores",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:mteb/sib200",
+      "f": "hf__mteb__sib200",
+      "title": "sib200",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:mteb/tatoeba-bitext-mining",
+      "f": "hf__mteb__tatoeba-bitext-mining",
+      "title": "tatoeba-bitext-mining",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://doi.org/10.48550/arxiv.2502.13595",
+    "resolved_via": "https://doi.org/10.48550/arxiv.2502.13595",
+    "fetched_at": "2026-11-27T06:21:19.230Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:19.230Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from doi.org",
+        "ref": "https://doi.org/10.48550/arxiv.2502.13595"
+      }
+    ]
+  }
+}

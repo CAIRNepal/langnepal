@@ -1,0 +1,183 @@
+{
+  "id": "hf:cfilt/IITB-IndicMonoDoc",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "IITB-IndicMonoDoc",
+  "hf_id": "cfilt/IITB-IndicMonoDoc",
+  "url": "https://huggingface.co/datasets/cfilt/IITB-IndicMonoDoc",
+  "author": "cfilt",
+  "description": "IITB Document level Monolingual Corpora for Indian languages. 22 scheduled languages of India + English (1) Assamese, (2) Bengali, (3) Gujarati, (4) Hindi, (5) Kannada, (6) Kashmiri, (7) Konkani, (8) Malayalam, (9) Manipuri, (10) Marathi, (11) Nepali, (12) Oriya, (13) Punjabi, (14) Sanskrit, (15) Sindhi, (16) Tamil, (17) Telugu, (18) Urdu (19) Bodo, (20) Santhali, (21) Maithili and (22) Dogri. Language Total (#Mil Tokens) bn 5258.47 en 11986.53 gu 887.18 hi 11268.33 kn…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 16,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": "10B<n<100B",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 64027,
+  "likes": 11,
+  "created_at": "2024-03-20T13:40:03.000Z",
+  "last_modified": "2025-02-18T09:44:38.000Z",
+  "upstream_sha": "6d5ca366f1f846c68cbf63444cbcf42918683dc3",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/cfilt/IITB-IndicMonoDoc",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "6d5ca366f1f846c68cbf63444cbcf42918683dc3",
+    "upstream_last_modified": "2025-02-18T09:44:38.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 6d5ca36)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/cfilt/IITB-IndicMonoDoc",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "cfilt"
+      ],
+      "source": "https://huggingface.co/datasets/cfilt/IITB-IndicMonoDoc",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/cfilt/IITB-IndicMonoDoc",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{doshi-etal-2024-pretraining,\n    title = \"Pretraining Language Models Using Translationese\",\n    author = \"Doshi, Meet  and\n      Dabre, Raj  and\n      Bhattacharyya, Pushpak\",\n    editor = \"Al-Onaizan, Yaser  and\n      Bansal, Mohit  and\n      Chen, Yun-Nung\",\n    booktitle = \"Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing\",\n    month = nov,\n    year = \"2024\",\n    address = \"Miami, Florida, USA\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2024.emnlp-main.334/\",\n    doi = \"10.18653/v1/2024.emnlp-main.334\",\n    pages = \"5843--5862\",\n}",
+      "source": "https://huggingface.co/datasets/cfilt/IITB-IndicMonoDoc/raw/6d5ca366f1f846c68cbf63444cbcf42918683dc3/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/cfilt/IITB-IndicMonoDoc/raw/6d5ca366f1f846c68cbf63444cbcf42918683dc3/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:14.406Z",
+      "upstream_sha": "6d5ca366f1f846c68cbf63444cbcf42918683dc3"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "acl:2024.emnlp-main.334",
+      "title": "acl:2024.emnlp-main.334",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/2024.emnlp-main.334",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/cfilt/IITB-IndicMonoDoc/raw/6d5ca366f1f846c68cbf63444cbcf42918683dc3/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.18653/v1/2024.emnlp-main.334",
+      "title": "Pretraining Language Models Using Translationese",
+      "year": 2024,
+      "authors": [
+        "Meet Doshi",
+        "Raj Dabre",
+        "Pushpak Bhattacharyya"
+      ],
+      "venue": "Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing",
+      "url": "http://dx.doi.org/10.18653/v1/2024.emnlp-main.334",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/cfilt/IITB-IndicMonoDoc/raw/6d5ca366f1f846c68cbf63444cbcf42918683dc3/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "id": "hf:Crypticluminary/nepali-contextual-ambiguity-swar-maya-v1",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali Contextual Ambiguity — Swar–Maya Synthetic Speech (Review Corpus)",
+  "hf_id": "Crypticluminary/nepali-contextual-ambiguity-swar-maya-v1",
+  "url": "https://huggingface.co/datasets/Crypticluminary/nepali-contextual-ambiguity-swar-maya-v1",
+  "author": "Crypticluminary",
+  "description": "Nepali contextual ambiguity: synthetic-speech review corpus This dataset is a provisional, AI-assisted Nepali ambiguity research corpus. It tests discourse-dependent interpretation and syntactic/semantic ambiguity in Nepali-to-English speech translation. It is not a human-validated linguistic Gold benchmark. Inventory and configurations Hugging Face configuration Split Rows Description default review 304 All 152 utterances, each in two different…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "automatic-speech-recognition",
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "tabular",
+    "text"
+  ],
+  "media": "audio",
+  "volume": {
+    "total": {
+      "rows": 742,
+      "bytes": 112634649
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "n<1K",
+  "license": null,
+  "gated": false,
+  "downloads": 51,
+  "likes": 0,
+  "created_at": "2026-11-13T11:07:56.000Z",
+  "last_modified": "2026-11-13T11:09:57.000Z",
+  "upstream_sha": "12e3924de566754ce1a607cfe73d340e36b9701e",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Crypticluminary/nepali-contextual-ambiguity-swar-maya-v1",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "12e3924de566754ce1a607cfe73d340e36b9701e",
+    "upstream_last_modified": "2026-11-13T11:09:57.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 12e3924)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Crypticluminary"
+      ],
+      "source": "https://huggingface.co/datasets/Crypticluminary/nepali-contextual-ambiguity-swar-maya-v1",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition",
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/Crypticluminary/nepali-contextual-ambiguity-swar-maya-v1",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Crypticluminary/nepali-contextual-ambiguity-swar-maya-v1/raw/12e3924de566754ce1a607cfe73d340e36b9701e/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:12.998Z",
+      "upstream_sha": "12e3924de566754ce1a607cfe73d340e36b9701e"
+    },
+    "landing_page": null,
+    "score": 0,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

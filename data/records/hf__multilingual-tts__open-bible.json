@@ -1,0 +1,183 @@
+{
+  "id": "hf:multilingual-tts/open-bible",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "OpenBibleTTS",
+  "hf_id": "multilingual-tts/open-bible",
+  "url": "https://huggingface.co/datasets/multilingual-tts/open-bible",
+  "author": "multilingual-tts",
+  "description": "OpenBibleTTS OpenBibleTTS is a large-scale, multilingual speech corpus for low-resource text-to-speech (TTS), spanning 37 underrepresented languages across five regions. It contains ~3,469 hours of aligned, verse-level read speech and 1,121,956 utterances, derived from the Open Bible platform and released under a permissive license. Alignment pipeline: https://github.com/davidguzmanr/open-bible-resources Source: Open Bible (CC BY-SA) Languages Africa (19), South…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 36,
+  "scope": "multilingual",
+  "tasks": [
+    "text-to-speech",
+    "automatic-speech-recognition"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": {
+    "total": {
+      "rows": 1121956,
+      "bytes": 1006469376436
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1M<n<10M",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 12919,
+  "likes": 2,
+  "created_at": "2026-05-24T05:33:36.000Z",
+  "last_modified": "2026-06-25T04:33:44.000Z",
+  "upstream_sha": "775aaeaa1e486b84c43757ccbdacd8b5f7305b22",
+  "arxiv": [
+    "2606.09553"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/multilingual-tts/open-bible",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:nep"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "775aaeaa1e486b84c43757ccbdacd8b5f7305b22",
+    "upstream_last_modified": "2026-06-25T04:33:44.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 775aaea)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/multilingual-tts/open-bible",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "All audio and transcripts come from [Open Bible](https://www.open.bible/) under **CC BY-SA**; derivatives must be shared under compatible terms with attribution retained. Provided as a speech-technology resource only.",
+      "source": "https://huggingface.co/datasets/multilingual-tts/open-bible/raw/775aaeaa1e486b84c43757ccbdacd8b5f7305b22/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "multilingual-tts"
+      ],
+      "source": "https://huggingface.co/datasets/multilingual-tts/open-bible",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-to-speech",
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/datasets/multilingual-tts/open-bible",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "Read, scripture-domain speech with a narrow vocabulary and formal register, models may not transfer well to conversational speech. Speaker labels and forced alignments are automatic and may contain errors.",
+      "source": "https://huggingface.co/datasets/multilingual-tts/open-bible/raw/775aaeaa1e486b84c43757ccbdacd8b5f7305b22/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{guzmán2026openbiblettslargescalespeechresources,\n      title={OpenBibleTTS: Large-Scale Speech Resources and TTS Models for Low-Resource Languages}, \n      author={David Guzmán and Luel Hagos Beyene and Jesujoba Oluwadara Alabi and Yejin Jeon and Dietrich Klakow and David Ifeoluwa Adelani},\n      year={2026},\n      eprint={2606.09553},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2606.09553}, \n}",
+      "source": "https://huggingface.co/datasets/multilingual-tts/open-bible/raw/775aaeaa1e486b84c43757ccbdacd8b5f7305b22/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": {
+      "value": 3469,
+      "source": "https://huggingface.co/datasets/multilingual-tts/open-bible/raw/775aaeaa1e486b84c43757ccbdacd8b5f7305b22/README.md",
+      "via": "dataset card text: “, spanning **37 underrepresented languages** across five regions. It contains **~3,469 hours** of aligned, verse-level read speech and **1,121,956 utterances**, derived fro”"
+    },
+    "card": {
+      "url": "https://huggingface.co/datasets/multilingual-tts/open-bible/raw/775aaeaa1e486b84c43757ccbdacd8b5f7305b22/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:54.800Z",
+      "upstream_sha": "775aaeaa1e486b84c43757ccbdacd8b5f7305b22"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2606.09553",
+      "title": "OpenBibleTTS: Large-Scale Speech Resources and TTS Models for Low-Resource Languages",
+      "year": 2026,
+      "authors": [
+        "David Guzmán",
+        "Luel Hagos Beyene",
+        "Jesujoba Oluwadara Alabi",
+        "Yejin Jeon",
+        "Dietrich Klakow",
+        "David Ifeoluwa Adelani"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2606.09553",
+      "pdf": "https://arxiv.org/pdf/2606.09553",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/multilingual-tts/open-bible",
+          "https://huggingface.co/datasets/multilingual-tts/open-bible/raw/775aaeaa1e486b84c43757ccbdacd8b5f7305b22/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

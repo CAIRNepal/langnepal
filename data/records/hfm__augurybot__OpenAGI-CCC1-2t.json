@@ -1,0 +1,143 @@
+{
+  "id": "hfm:augurybot/OpenAGI-CCC1-2t",
+  "type": "model",
+  "source": "huggingface",
+  "title": "OpenAGI-CCC1-2t",
+  "hf_id": "augurybot/OpenAGI-CCC1-2t",
+  "url": "https://huggingface.co/augurybot/OpenAGI-CCC1-2t",
+  "author": "augurybot",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 184,
+  "scope": "multilingual",
+  "tasks": [],
+  "modalities": [],
+  "media": "text",
+  "library": null,
+  "base_model": [
+    "zai-org/GLM-5.2",
+    "HauhauCS/Gemma-4-E4B-Uncensored-HauhauCS-Aggressive",
+    "huihui-ai/Huihui-Qwythos-9B-Claude-Mythos-5-1M-abliterated-GGUF",
+    "DavidAU/Qwen3.6-40B-Grand-Intelligence-Fable-Fusion-Uncensored-Heretic",
+    "huihui-ai/Huihui-Qwen3.6-35B-A3B-Claude-4.7-Opus-abliterated-MTP-GGUF"
+  ],
+  "datasets_used": [
+    "Nexusflow/NVDLibraryBenchmark",
+    "Kushalkhemka/embedding-cve-nvd-dataset",
+    "nvidia/Retrieval-Synthetic-NVDocs-v1",
+    "CodyJiang/nvda-option-chains",
+    "reapxdev/nvd-cve-scraper",
+    "SEC-bench/SEC-bench",
+    "CyberNative/Code_Vulnerability_Security_DPO",
+    "cyber2a/2026GeoAIArcticChallengeDataset",
+    "ethanolivertroy/nist-cybersecurity-training",
+    "oyildirim/cyberstrike-sft-120k",
+    "sunblaze-ucb/cybergym",
+    "WhitzardAgent/CyberSecurity-100B",
+    "clouditera/security-paper-datasets",
+    "galcan/terraform_sec",
+    "Vyber07/cyber-security",
+    "AI-Secure/DTap-Bench-Agent-Trajectories",
+    "Multilingual-Multimodal-NLP/SEVENLLM-Dataset",
+    "puyang2025/seven-phishing-email-datasets",
+    "ninty-seven/MultiAgentFraudBench",
+    "sevendaystoglory/influence_results",
+    "zefang-liu/cyberbench",
+    "Cyb3rWard0g/ATTCKGroups",
+    "CIRCL/vulnerability-attack-techniques",
+    "AYI-NEDJIMI/ad-attacks-en",
+    "Genentech/binary-atac-tutorial-data",
+    "CIRCL/vulnerability-attack-techniques-llm-scaling",
+    "tom-gibbs/multi-turn_jailbreak_attack_datasets",
+    "p-doom/atari-demon_attack-dataset",
+    "dear-daddy/attck",
+    "MohitAgrawal404/commands_MITRE_ATTCK",
+    "AxonData/Replay_attack_mobile",
+    "TUM-ICS/Hide-and-Seek",
+    "AidanFerrara/attack_ICS",
+    "ggfox00000/dia-ICSIMeetingCorpus-all",
+    "QingyuLiu1/ICSD",
+    "own2pwn-fr/ctfhoard-corpus",
+    "Sakana-ctf/CTF-Crypto-Principles",
+    "autogenCTF/CTFAIA"
+  ],
+  "license": "mpl-2.0",
+  "gated": false,
+  "downloads": 0,
+  "likes": 4,
+  "created_at": "2026-08-17T06:36:36.000Z",
+  "last_modified": "2026-08-17T08:32:34.000Z",
+  "upstream_sha": "65d5435993d73ea75987edbae339a8ee56d01441",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/augurybot/OpenAGI-CCC1-2t",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "65d5435993d73ea75987edbae339a8ee56d01441",
+    "upstream_last_modified": "2026-08-17T08:32:34.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 65d5435)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mpl-2.0",
+      "source": "https://huggingface.co/augurybot/OpenAGI-CCC1-2t",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "augurybot"
+      ],
+      "source": "https://huggingface.co/augurybot/OpenAGI-CCC1-2t",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

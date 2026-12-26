@@ -1,0 +1,158 @@
+{
+  "id": "hf:ilprl-docse/NepSen-Nepali-Categorical-Sentences-Corpus",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "NepSen Sentence Corpus",
+  "hf_id": "ilprl-docse/NepSen-Nepali-Categorical-Sentences-Corpus",
+  "url": "https://huggingface.co/datasets/ilprl-docse/NepSen-Nepali-Categorical-Sentences-Corpus",
+  "author": "ilprl-docse",
+  "description": "dataset_summary The NepSen Dataset Collection is a large-scale Nepali sentence classification dataset consisting of two subsets: NepSen25k and NepSen100k. Both datasets contain sentences categorized into five major socio-domain categories, represented by fixed domain codes. These resources support research in Nepali NLP, including domain classification, domain adaptation, and benchmarking multilingual foundation models. NepSen25k (25,006 samples) is a balanced…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 43,
+  "likes": 0,
+  "created_at": "2025-12-03T09:18:36.000Z",
+  "last_modified": "2026-05-28T10:49:12.000Z",
+  "upstream_sha": "1797af12dbf25b3ffd311926c01c3a1dc63fd5c2",
+  "arxiv": [
+    "2602.23940"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/ilprl-docse/NepSen-Nepali-Categorical-Sentences-Corpus",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "1797af12dbf25b3ffd311926c01c3a1dc63fd5c2",
+    "upstream_last_modified": "2026-05-28T10:49:12.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 1797af1)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/datasets/ilprl-docse/NepSen-Nepali-Categorical-Sentences-Corpus",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": "- Nischal Karki, Bipesh Subedi, Prakash Poudyal, Rupak raj Ghimire, Bal Krishna Bal",
+      "source": "https://huggingface.co/datasets/ilprl-docse/NepSen-Nepali-Categorical-Sentences-Corpus/raw/1797af12dbf25b3ffd311926c01c3a1dc63fd5c2/README.md",
+      "via": "dataset card § authors"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/ilprl-docse/NepSen-Nepali-Categorical-Sentences-Corpus",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{karki2026benchmarkingbertbasedmodelssentencelevel,\n  title={Benchmarking BERT-based Models for Sentence-level Topic Classification in Nepali Language},\n  author={Nischal Karki and Bipesh Subedi and Prakash Poudyal and Rupak Raj Ghimire and Bal Krishna Bal},\n  year={2026},\n  eprint={2602.23940},\n  archivePrefix={arXiv},\n  primaryClass={cs.CL},\n  url={https://arxiv.org/abs/2602.23940}\n}",
+      "source": "https://huggingface.co/datasets/ilprl-docse/NepSen-Nepali-Categorical-Sentences-Corpus/raw/1797af12dbf25b3ffd311926c01c3a1dc63fd5c2/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/ilprl-docse/NepSen-Nepali-Categorical-Sentences-Corpus/raw/1797af12dbf25b3ffd311926c01c3a1dc63fd5c2/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:17:21.333Z",
+      "upstream_sha": "1797af12dbf25b3ffd311926c01c3a1dc63fd5c2"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2602.23940",
+      "title": "Benchmarking BERT-based Models for Sentence-level Topic Classification in Nepali Language",
+      "year": 2026,
+      "authors": [
+        "Nischal Karki",
+        "Bipesh Subedi",
+        "Prakash Poudyal",
+        "Rupak Raj Ghimire",
+        "Bal Krishna Bal"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2602.23940",
+      "pdf": "https://arxiv.org/pdf/2602.23940",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/ilprl-docse/NepSen-Nepali-Categorical-Sentences-Corpus",
+          "https://huggingface.co/datasets/ilprl-docse/NepSen-Nepali-Categorical-Sentences-Corpus/raw/1797af12dbf25b3ffd311926c01c3a1dc63fd5c2/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

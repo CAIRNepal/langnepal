@@ -1,0 +1,174 @@
+{
+  "id": "hf:bltlab/ParaNames",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "ParaNames",
+  "hf_id": "bltlab/ParaNames",
+  "url": "https://huggingface.co/datasets/bltlab/ParaNames",
+  "author": "bltlab",
+  "description": "Dataset Card for Dataset Name This dataset card aims to be a base template for new datasets. It has been generated using this raw template. Dataset Details Dataset Description Curated by: [More Information Needed] Funded by [optional]: [More Information Needed] Shared by [optional]: [More Information Needed] Language(s) (NLP): [More Information Needed] License: [More Information Needed] Dataset Sources [optional]…",
+  "languages": [
+    "mai",
+    "sat",
+    "dty",
+    "bho",
+    "npi",
+    "awa",
+    "new"
+  ],
+  "language_count": 377,
+  "scope": "multilingual",
+  "tasks": [
+    "token-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 140140300,
+      "bytes": 9154111537
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100M<n<1B",
+  "license": "mit",
+  "gated": false,
+  "downloads": 666,
+  "likes": 3,
+  "created_at": "2024-05-16T11:36:42.000Z",
+  "last_modified": "2024-05-16T11:54:17.000Z",
+  "upstream_sha": "b9fd0e773dda2fac29db0aaf84a0e6bf873e2183",
+  "arxiv": [
+    "2405.09496"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/bltlab/ParaNames",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bho",
+      "tag:language:dty",
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:new",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "b9fd0e773dda2fac29db0aaf84a0e6bf873e2183",
+    "upstream_last_modified": "2024-05-16T11:54:17.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha b9fd0e7)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/bltlab/ParaNames",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "bltlab"
+      ],
+      "source": "https://huggingface.co/datasets/bltlab/ParaNames",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "token-classification"
+      ],
+      "source": "https://huggingface.co/datasets/bltlab/ParaNames",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{sälevä2024paranames,\n      title={ParaNames 1.0: Creating an Entity Name Corpus for 400+ Languages using Wikidata}, \n      author={Jonne Sälevä and Constantine Lignos},\n      year={2024},\n      eprint={2405.09496},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL}\n}",
+      "source": "https://huggingface.co/datasets/bltlab/ParaNames/raw/b9fd0e773dda2fac29db0aaf84a0e6bf873e2183/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/bltlab/ParaNames/raw/b9fd0e773dda2fac29db0aaf84a0e6bf873e2183/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:28.506Z",
+      "upstream_sha": "b9fd0e773dda2fac29db0aaf84a0e6bf873e2183"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2405.09496",
+      "title": "ParaNames 1.0: Creating an Entity Name Corpus for 400+ Languages using Wikidata",
+      "year": 2024,
+      "authors": [
+        "Jonne Sälevä",
+        "Constantine Lignos"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2405.09496",
+      "pdf": "https://arxiv.org/pdf/2405.09496",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/bltlab/ParaNames"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "id": "hfm:Anjaan-Khadka/summarization_nepali",
+  "type": "model",
+  "source": "huggingface",
+  "title": "summarization_nepali",
+  "hf_id": "Anjaan-Khadka/summarization_nepali",
+  "url": "https://huggingface.co/Anjaan-Khadka/summarization_nepali",
+  "author": "Anjaan-Khadka",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "summarization"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [],
+  "datasets_used": [
+    "csebuetnlp/xlsum"
+  ],
+  "license": null,
+  "gated": true,
+  "downloads": 0,
+  "likes": 1,
+  "created_at": "2023-02-15T12:04:40.000Z",
+  "last_modified": "2023-02-23T08:34:44.000Z",
+  "upstream_sha": "d73b3ec4f94cef66825873461a99a7acfb371b57",
+  "arxiv": [],
+  "doi": "10.57967/hf/0399",
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/Anjaan-Khadka/summarization_nepali",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "d73b3ec4f94cef66825873461a99a7acfb371b57",
+    "upstream_last_modified": "2023-02-23T08:34:44.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha d73b3ec)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Anjaan-Khadka"
+      ],
+      "source": "https://huggingface.co/Anjaan-Khadka/summarization_nepali",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "summarization"
+      ],
+      "source": "https://huggingface.co/Anjaan-Khadka/summarization_nepali",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 0,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.57967/hf/0399",
+      "title": "summarization_nepali",
+      "year": 2023,
+      "authors": [
+        "Anjan Khadka"
+      ],
+      "venue": "Hugging Face",
+      "url": "https://huggingface.co/Anjaan-Khadka/summarization_nepali",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.991Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/Anjaan-Khadka/summarization_nepali"
+        ],
+        "method": [
+          "hf-tag:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

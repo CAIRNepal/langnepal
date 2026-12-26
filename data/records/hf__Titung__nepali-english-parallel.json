@@ -1,0 +1,115 @@
+{
+  "id": "hf:Titung/nepali-english-parallel",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepali-english-parallel",
+  "hf_id": "Titung/nepali-english-parallel",
+  "url": "https://huggingface.co/datasets/Titung/nepali-english-parallel",
+  "author": "Titung",
+  "description": "Nepali-English Parallel Corpus ~200k NE-EN sentence pairs with quality filters: devanagari ratio, length bounds, length-ratio check, URL filter, deduplication. Usage from datasets import load_dataset ds = load_dataset(\"Titung/nepali-english-parallel\") # Columns: \"ne\" (Nepali), \"en\" (English)",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 78,
+  "likes": 0,
+  "created_at": "2026-04-19T12:51:36.000Z",
+  "last_modified": "2026-04-19T12:52:10.000Z",
+  "upstream_sha": "5c43844b3bd3c7654d25a9d4df6768956ba90e86",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Titung/nepali-english-parallel",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "5c43844b3bd3c7654d25a9d4df6768956ba90e86",
+    "upstream_last_modified": "2026-04-19T12:52:10.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 5c43844)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/Titung/nepali-english-parallel",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Titung"
+      ],
+      "source": "https://huggingface.co/datasets/Titung/nepali-english-parallel",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/Titung/nepali-english-parallel",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Titung/nepali-english-parallel/raw/5c43844b3bd3c7654d25a9d4df6768956ba90e86/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:08.875Z",
+      "upstream_sha": "5c43844b3bd3c7654d25a9d4df6768956ba90e86"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

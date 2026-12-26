@@ -1,0 +1,340 @@
+{
+  "id": "hf:nthakur/indic-swim-ir-cross-lingual",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Indic SWIM-IR (Cross-lingual)",
+  "hf_id": "nthakur/indic-swim-ir-cross-lingual",
+  "url": "https://huggingface.co/datasets/nthakur/indic-swim-ir-cross-lingual",
+  "author": "nthakur",
+  "description": "Dataset Card for Indic SWIM-IR (Cross-lingual) This is the cross-lingual Indic subset of the SWIM-IR dataset, where the query generated is in the Indo-European language and the passage is in English. The SWIM-IR dataset is available as CC-BY-SA 4.0. 18 languages (including English) are available in the cross-lingual dataset. For full details of the dataset, please read our upcoming NAACL 2024 paper and check out our website. What is SWIM-IR? SWIM-IR dataset is…",
+  "languages": [
+    "bho",
+    "mai"
+  ],
+  "language_count": 16,
+  "scope": "multilingual",
+  "tasks": [
+    "text-retrieval",
+    "question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 92954,
+      "bytes": 50047781
+    },
+    "per_language": {
+      "bho": {
+        "rows": 5763,
+        "bytes": 3132621,
+        "configs": [
+          "bho"
+        ]
+      },
+      "mai": {
+        "rows": 5768,
+        "bytes": 3106563,
+        "configs": [
+          "mai"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10K<n<100K",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 188,
+  "likes": 2,
+  "created_at": "2024-04-27T23:12:46.000Z",
+  "last_modified": "2024-04-28T05:10:02.000Z",
+  "upstream_sha": "46b608be1e9dbfa90728d60c831e3caf2051e4fc",
+  "arxiv": [
+    "2311.05800"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/nthakur/indic-swim-ir-cross-lingual",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:bho",
+      "tag:language:mai"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "46b608be1e9dbfa90728d60c831e3caf2051e4fc",
+    "upstream_last_modified": "2024-04-28T05:10:02.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 46b608b)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/nthakur/indic-swim-ir-cross-lingual",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "nthakur"
+      ],
+      "source": "https://huggingface.co/datasets/nthakur/indic-swim-ir-cross-lingual",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "**Collection Type**\n\n**Source:** TyDI-QA dataset which provided the English Wikipedia dataset for SWIM cross-lingual IR dataset. MIRACL\nprovided the language-specific Wikipedia datasets for monolingual SWIM-IR datasets.\n\n**Is this source considered sensitive or high-risk?** [Yes/**No**]\n\n**Dates of Collection:** TyDI-QA [unknown - 01/02/2019], MIRACL [unknown - 01/02/2023], XTREME-UP [unknown - 01/02/2023]\n\n**Primary modality of collection data:**\n- Text Data\n\n**Update Frequency for collected data:**\n- Static",
+      "source": "https://huggingface.co/datasets/nthakur/indic-swim-ir-cross-lingual/raw/46b608be1e9dbfa90728d60c831e3caf2051e4fc/README.md",
+      "via": "dataset card § Methodology Detail(s)"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": {
+      "value": [
+        "machine-generated"
+      ],
+      "source": "https://huggingface.co/datasets/nthakur/indic-swim-ir-cross-lingual/raw/46b608be1e9dbfa90728d60c831e3caf2051e4fc/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/nthakur/indic-swim-ir-cross-lingual/raw/46b608be1e9dbfa90728d60c831e3caf2051e4fc/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": {
+      "value": "`Multilingual Dense Retrieval`, `Synthetic Dataset`",
+      "source": "https://huggingface.co/datasets/nthakur/indic-swim-ir-cross-lingual/raw/46b608be1e9dbfa90728d60c831e3caf2051e4fc/README.md",
+      "via": "dataset card § Domain(s) of Application"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-retrieval",
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/nthakur/indic-swim-ir-cross-lingual",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": {
+      "value": "We used algorithmic methods and relied on other classifiers for data filtration. Specifically, we (1) did a human inspection of text samples, with the questions automatically translated to English; (2) our observations motivated using a classifier to filter text containing sensitive subjects and adult content.",
+      "source": "https://huggingface.co/datasets/nthakur/indic-swim-ir-cross-lingual/raw/46b608be1e9dbfa90728d60c831e3caf2051e4fc/README.md",
+      "via": "dataset card § Security and Privacy Handling"
+    },
+    "citation": {
+      "value": "@article{thakur:2023,\n  author       = {Nandan Thakur and\n                  Jianmo Ni and\n                  Gustavo Hern{\\'{a}}ndez {\\'{A}}brego and\n                  John Wieting and\n                  Jimmy Lin and\n                  Daniel Cer},\n  title        = {Leveraging LLMs for Synthesizing Training Data Across Many Languages\n                  in Multilingual Dense Retrieval},\n  journal      = {CoRR},\n  volume       = {abs/2311.05800},\n  year         = {2023},\n  url          = {https://doi.org/10.48550/arXiv.2311.05800},\n  doi          = {10.48550/ARXIV.2311.05800},\n  eprinttype    = {arXiv},\n  eprint       = {2311.05800},\n  timestamp    = {Tue, 14 Nov 2023 14:47:55 +0100},\n  biburl       = {https://dblp.org/rec/journals/corr/abs-2311-05800.bib},\n  bibsource    = {dblp computer science bibliography, https://dblp.org}\n}",
+      "source": "https://huggingface.co/datasets/nthakur/indic-swim-ir-cross-lingual/raw/46b608be1e9dbfa90728d60c831e3caf2051e4fc/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/nthakur/indic-swim-ir-cross-lingual/raw/46b608be1e9dbfa90728d60c831e3caf2051e4fc/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:36.993Z",
+      "upstream_sha": "46b608be1e9dbfa90728d60c831e3caf2051e4fc"
+    },
+    "landing_page": null,
+    "score": 4,
+    "missing": [
+      "curators"
+    ]
+  },
+  "papers": [
+    {
+      "id": "acl:2020.tacl-1.30",
+      "title": "acl:2020.tacl-1.30",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/2020.tacl-1.30",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/nthakur/indic-swim-ir-cross-lingual/raw/46b608be1e9dbfa90728d60c831e3caf2051e4fc/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "acl:2023.findings-emnlp.125",
+      "title": "acl:2023.findings-emnlp.125",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/2023.findings-emnlp.125",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/nthakur/indic-swim-ir-cross-lingual/raw/46b608be1e9dbfa90728d60c831e3caf2051e4fc/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2311.05800",
+      "title": "Leveraging LLMs for Synthesizing Training Data Across Many Languages in Multilingual Dense Retrieval",
+      "year": 2023,
+      "authors": [
+        "Nandan Thakur",
+        "Jianmo Ni",
+        "Gustavo Hernández Ábrego",
+        "John Wieting",
+        "Jimmy Lin",
+        "Daniel Cer"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2311.05800",
+      "pdf": "https://arxiv.org/pdf/2311.05800",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/nthakur/indic-swim-ir-cross-lingual",
+          "https://huggingface.co/datasets/nthakur/indic-swim-ir-cross-lingual/raw/46b608be1e9dbfa90728d60c831e3caf2051e4fc/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.1162/tacl_a_00595/117438/miracl-a-multilingual-retrieval-dataset-covering",
+      "title": "doi:10.1162/tacl_a_00595/117438/miracl-a-multilingual-retrieval-dataset-covering",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": null,
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/nthakur/indic-swim-ir-cross-lingual/raw/46b608be1e9dbfa90728d60c831e3caf2051e4fc/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.48550/arxiv.2311.05800",
+      "title": "Leveraging LLMs for Synthesizing Training Data Across Many Languages in Multilingual Dense Retrieval",
+      "year": 2023,
+      "authors": [
+        "Nandan Thakur",
+        "Jianmo Ni",
+        "Gustavo Hernández Ábrego",
+        "John Wieting",
+        "Jimmy Lin",
+        "Daniel Cer"
+      ],
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2311.05800",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/nthakur/indic-swim-ir-cross-lingual/raw/46b608be1e9dbfa90728d60c831e3caf2051e4fc/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

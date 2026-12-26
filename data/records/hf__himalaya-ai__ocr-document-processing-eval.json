@@ -1,0 +1,112 @@
+{
+  "id": "hf:himalaya-ai/ocr-document-processing-eval",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Ocr Document Processing Eval",
+  "hf_id": "himalaya-ai/ocr-document-processing-eval",
+  "url": "https://huggingface.co/datasets/himalaya-ai/ocr-document-processing-eval",
+  "author": "himalaya-ai",
+  "description": "ocr_document_processing_eval Document-processing OCR proxy for digitization, KYC-like numeric fields, and RAG extraction checks. Repo: himalaya-ai/ocr-document-processing-eval Task: document_processing_ocr Main raw file: *.ocr.jsonl with image, ocr, source_repo, and language/provenance columns. Optional fine-tuning/eval file: *.sharegpt.json with messages and images. Core Columns id: unique sample identifier image: relative path to the image file ocr:…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 3,
+  "scope": "focused",
+  "tasks": [
+    "image-to-text"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "image",
+    "text"
+  ],
+  "media": "image",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": null,
+  "gated": false,
+  "downloads": 1354,
+  "likes": 1,
+  "created_at": "2026-06-02T16:02:11.000Z",
+  "last_modified": "2026-06-15T11:24:14.000Z",
+  "upstream_sha": "eefcdd2ca06abf29aa967231fc2dc40ee79cb540",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/himalaya-ai/ocr-document-processing-eval",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "eefcdd2ca06abf29aa967231fc2dc40ee79cb540",
+    "upstream_last_modified": "2026-06-15T11:24:14.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha eefcdd2)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "himalaya-ai"
+      ],
+      "source": "https://huggingface.co/datasets/himalaya-ai/ocr-document-processing-eval",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "image-to-text"
+      ],
+      "source": "https://huggingface.co/datasets/himalaya-ai/ocr-document-processing-eval",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/himalaya-ai/ocr-document-processing-eval/raw/eefcdd2ca06abf29aa967231fc2dc40ee79cb540/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:26.362Z",
+      "upstream_sha": "eefcdd2ca06abf29aa967231fc2dc40ee79cb540"
+    },
+    "landing_page": null,
+    "score": 0,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

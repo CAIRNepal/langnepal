@@ -1,0 +1,113 @@
+{
+  "id": "hf:prashant0919/nepali-synthetic-ocr-lines",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali Synthetic OCR Document Line Dataset",
+  "hf_id": "prashant0919/nepali-synthetic-ocr-lines",
+  "url": "https://huggingface.co/datasets/prashant0919/nepali-synthetic-ocr-lines",
+  "author": "prashant0919",
+  "description": "Nepali Synthetic OCR/HTR Document Line Dataset A dataset of synthetic Devanagari text line images imitating historical and official scanned document conditions, designed for OCR (Optical Character Recognition) and HTR (Handwritten Text Recognition) models such as TrOCR, CRNN, and PaddleOCR. This dataset was generated using the Mountmind PeakOCR Studio synthetic corpus generator pipeline, introducing realistic document aging artifacts like: Skew Angle Rotations (Hough line…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "image-to-text"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "image",
+    "text"
+  ],
+  "media": "image",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": null,
+  "gated": false,
+  "downloads": 311,
+  "likes": 1,
+  "created_at": "2026-06-10T10:36:44.000Z",
+  "last_modified": "2026-06-11T08:55:36.000Z",
+  "upstream_sha": "e518b53108ad9650daa2616774bb61ecfa46ea75",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/prashant0919/nepali-synthetic-ocr-lines",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "e518b53108ad9650daa2616774bb61ecfa46ea75",
+    "upstream_last_modified": "2026-06-11T08:55:36.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha e518b53)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "prashant0919"
+      ],
+      "source": "https://huggingface.co/datasets/prashant0919/nepali-synthetic-ocr-lines",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "image-to-text"
+      ],
+      "source": "https://huggingface.co/datasets/prashant0919/nepali-synthetic-ocr-lines",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/prashant0919/nepali-synthetic-ocr-lines/raw/e518b53108ad9650daa2616774bb61ecfa46ea75/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:27.962Z",
+      "upstream_sha": "e518b53108ad9650daa2616774bb61ecfa46ea75"
+    },
+    "landing_page": null,
+    "score": 0,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

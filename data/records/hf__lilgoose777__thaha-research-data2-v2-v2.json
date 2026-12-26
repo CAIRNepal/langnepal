@@ -1,0 +1,115 @@
+{
+  "id": "hf:lilgoose777/thaha-research-data2-v2-v2",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "thaha-research-data2-v2-v2",
+  "hf_id": "lilgoose777/thaha-research-data2-v2-v2",
+  "url": "https://huggingface.co/datasets/lilgoose777/thaha-research-data2-v2-v2",
+  "author": "lilgoose777",
+  "description": "Nepali Speech Dataset (YouTube-sourced) 76 labeled speech segments, split by channel (not by individual video) so the same speaker/recording can't appear in more than one split. Splits train: 76 segments validation: 0 segments test: 0 segments Transcript columns — read this before training Each segment carries three transcript variants. They are NOT interchangeable: text_original — the YouTube caption text (if any) that overlapped this segment's…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "unknown",
+  "gated": true,
+  "downloads": 19,
+  "likes": 0,
+  "created_at": "2026-08-30T03:15:49.000Z",
+  "last_modified": "2026-08-30T03:15:54.000Z",
+  "upstream_sha": "8c34250def2da9089ecc0fbb3365e4ed9ac9288d",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/lilgoose777/thaha-research-data2-v2-v2",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "8c34250def2da9089ecc0fbb3365e4ed9ac9288d",
+    "upstream_last_modified": "2026-08-30T03:15:54.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 8c34250)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "unknown",
+      "source": "https://huggingface.co/datasets/lilgoose777/thaha-research-data2-v2-v2",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "lilgoose777"
+      ],
+      "source": "https://huggingface.co/datasets/lilgoose777/thaha-research-data2-v2-v2",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/datasets/lilgoose777/thaha-research-data2-v2-v2",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/lilgoose777/thaha-research-data2-v2-v2/raw/8c34250def2da9089ecc0fbb3365e4ed9ac9288d/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:37.174Z",
+      "upstream_sha": "8c34250def2da9089ecc0fbb3365e4ed9ac9288d"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

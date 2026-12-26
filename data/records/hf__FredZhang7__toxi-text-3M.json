@@ -1,0 +1,120 @@
+{
+  "id": "hf:FredZhang7/toxi-text-3M",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "toxi-text-3M",
+  "hf_id": "FredZhang7/toxi-text-3M",
+  "url": "https://huggingface.co/datasets/FredZhang7/toxi-text-3M",
+  "author": "FredZhang7",
+  "description": "This is a large multilingual toxicity dataset with 3M rows of text data from 55 natural languages, all of which are written/sent by humans, not machine translation models. The preprocessed training data alone consists of 2,880,667 rows of comments, tweets, and messages. Among these rows, 416,529 are classified as toxic, while the remaining 2,463,773 are considered neutral. Below is a table to illustrate the data composition: Toxic Neutral Total multilingual-train-deduplicated.csv…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 55,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification",
+    "zero-shot-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 622,
+  "likes": 33,
+  "created_at": "2023-06-28T23:28:34.000Z",
+  "last_modified": "2025-04-27T19:07:53.000Z",
+  "upstream_sha": "e1e50df2f511e62d921448c40bd64b7308ac6ede",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/FredZhang7/toxi-text-3M",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "e1e50df2f511e62d921448c40bd64b7308ac6ede",
+    "upstream_last_modified": "2025-04-27T19:07:53.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha e1e50df)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/FredZhang7/toxi-text-3M",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "FredZhang7"
+      ],
+      "source": "https://huggingface.co/datasets/FredZhang7/toxi-text-3M",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification",
+        "zero-shot-classification"
+      ],
+      "source": "https://huggingface.co/datasets/FredZhang7/toxi-text-3M",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "Limitations include:\n- All labels were rounded to the nearest integer. If a text was classified as 46%-54% toxic, the text itself might not be noticeably toxic or neutral.\n- There were disagreements among moderators on some labels, due to ambiguity and lack of context.\n- When there're only URL(s), emojis, or anything that's unrecognizable as natural language in the \"text\" column, the corresponding \"lang\" is \"unknown\".\n\nHave fun modelling!",
+      "source": "https://huggingface.co/datasets/FredZhang7/toxi-text-3M/raw/e1e50df2f511e62d921448c40bd64b7308ac6ede/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/FredZhang7/toxi-text-3M/raw/e1e50df2f511e62d921448c40bd64b7308ac6ede/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:09.454Z",
+      "upstream_sha": "e1e50df2f511e62d921448c40bd64b7308ac6ede"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

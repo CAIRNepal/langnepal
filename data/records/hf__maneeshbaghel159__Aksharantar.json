@@ -1,0 +1,130 @@
+{
+  "id": "hf:maneeshbaghel159/Aksharantar",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Aksharantar",
+  "hf_id": "maneeshbaghel159/Aksharantar",
+  "url": "https://huggingface.co/datasets/maneeshbaghel159/Aksharantar",
+  "author": "maneeshbaghel159",
+  "description": "Aksharantar This Dataset is derived from Aksharantar. Languages Assamese (asm) Hindi (hin) Maithili (mai) Marathi (mar) Punjabi (pan) Tamil (tam) Bengali (ben) Kannada (kan) Malayalam (mal) Nepali (nep) Sanskrit (san) Telugu (tel) Bodo(brx) Kashmiri (kas) Manipuri (mni) Oriya (ori) Sindhi (snd) Urdu (urd) Gujarati (guj) Konkani (kok) Dogri (doi)",
+  "languages": [
+    "mai",
+    "npi"
+  ],
+  "language_count": 21,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 25102623,
+      "bytes": 1291792866
+    },
+    "per_language": {
+      "mai": {
+        "rows": 291878,
+        "bytes": 11428945,
+        "configs": [
+          "mai"
+        ]
+      },
+      "npi": {
+        "rows": 2404319,
+        "bytes": 115993660,
+        "configs": [
+          "nep"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10M<n<100M",
+  "license": "cc",
+  "gated": false,
+  "downloads": 93,
+  "likes": 0,
+  "created_at": "2026-04-02T18:30:58.000Z",
+  "last_modified": "2026-04-02T18:30:58.000Z",
+  "upstream_sha": "b1229c44df2bad16d54016caea625e3d384df454",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/maneeshbaghel159/Aksharantar",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:nep"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "b1229c44df2bad16d54016caea625e3d384df454",
+    "upstream_last_modified": "2026-04-02T18:30:58.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha b1229c4)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc",
+      "source": "https://huggingface.co/datasets/maneeshbaghel159/Aksharantar",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "maneeshbaghel159"
+      ],
+      "source": "https://huggingface.co/datasets/maneeshbaghel159/Aksharantar",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/maneeshbaghel159/Aksharantar/raw/b1229c44df2bad16d54016caea625e3d384df454/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:08.533Z",
+      "upstream_sha": "b1229c44df2bad16d54016caea625e3d384df454"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

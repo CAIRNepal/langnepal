@@ -1,0 +1,126 @@
+{
+  "id": "hf:agentlans/high-quality-multilingual-sentences",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "high-quality-multilingual-sentences",
+  "hf_id": "agentlans/high-quality-multilingual-sentences",
+  "url": "https://huggingface.co/datasets/agentlans/high-quality-multilingual-sentences",
+  "author": "agentlans",
+  "description": "High Quality Multilingual Sentences This dataset contains multilingual sentences derived from the agentlans/LinguaNova dataset. It includes 1.58 million rows across 51 different languages, each in its own configuration. Example row (from the all config): { \"text\": \"امام جمعه اصفهان گفت: میزان نیاز آب شرب اصفهان ۱۱.۵ متر مکعب است که تمام استان اصفهان را پوشش میدهد و نسبت به قبل از انقلاب یکی از پیشرفتها در حوزه آب بوده است.\", \"fasttext\": \"fa\", \"gcld3\": \"fa\" }…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 52,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "text-classification",
+    "text-retrieval"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 400,
+  "likes": 10,
+  "created_at": "2025-02-20T21:49:12.000Z",
+  "last_modified": "2025-02-21T02:46:29.000Z",
+  "upstream_sha": "2fb2c9f0ce952639ad996274e7aad0cffc77eda9",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/agentlans/high-quality-multilingual-sentences",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "2fb2c9f0ce952639ad996274e7aad0cffc77eda9",
+    "upstream_last_modified": "2025-02-21T02:46:29.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 2fb2c9f)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/agentlans/high-quality-multilingual-sentences",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This dataset is released under a [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) licence, allowing for free use and distribution as long as proper attribution is given to the original source.",
+      "source": "https://huggingface.co/datasets/agentlans/high-quality-multilingual-sentences/raw/2fb2c9f0ce952639ad996274e7aad0cffc77eda9/README.md",
+      "via": "dataset card § Licence"
+    },
+    "curators": {
+      "value": [
+        "agentlans"
+      ],
+      "source": "https://huggingface.co/datasets/agentlans/high-quality-multilingual-sentences",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "text-classification",
+        "text-retrieval"
+      ],
+      "source": "https://huggingface.co/datasets/agentlans/high-quality-multilingual-sentences",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Multilingual content bias**: The quality classifier is biased towards educational and more formal content.\n- **Language coverage**: Limited to the 50 written languages from LinguaNova. There's a lack of African and indigenous languages.\n- **Short input issues**: Language identification accuracy can suffer when working with short inputs like single sentences.\n- **Sentence segmentation challenges**: Some languages' delimiters might not be handled correctly.\n- **Redundancy**: The filtering was only done on exact matches so some sentences may be similar (but not identical).\n\nAdditionally:\n- **Thai data imbalance**: Fewer examples are available for `th` (Thai) than expected. Could be a sentence segmentation problem.\n- **Malay and Indonesian**: There are few examples for the `ms` (Malay) subset. Consider also using the `id` (Indonesian) subset when training models.\n- **Chinese written forms**: This dataset does not distinguish between different Chinese character variations.",
+      "source": "https://huggingface.co/datasets/agentlans/high-quality-multilingual-sentences/raw/2fb2c9f0ce952639ad996274e7aad0cffc77eda9/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/agentlans/high-quality-multilingual-sentences/raw/2fb2c9f0ce952639ad996274e7aad0cffc77eda9/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:41.393Z",
+      "upstream_sha": "2fb2c9f0ce952639ad996274e7aad0cffc77eda9"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

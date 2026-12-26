@@ -1,0 +1,114 @@
+{
+  "id": "hf:ampixa/pvspeech",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "PVSpeech",
+  "hf_id": "ampixa/pvspeech",
+  "url": "https://huggingface.co/datasets/ampixa/pvspeech",
+  "author": "ampixa",
+  "description": "PVSpeech Clean read Nepali speech for evaluating speech recognition, from Ampixa Labs: 50 clips, 4.2 minutes, 16-bit PCM mono at 24 kHz, from two adult speakers who consented to public release. Evaluation only. Please do not train on this data. Contents audio/: one WAV per clip. references.json: each clip's reference text, speaker, duration, sha256, and whether it is in the 93-sentence panel (in_pv93). What this set is The full PVSpeech set is 100…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 128,
+  "likes": 0,
+  "created_at": "2026-11-09T07:09:05.000Z",
+  "last_modified": "2026-11-09T07:09:49.000Z",
+  "upstream_sha": "83dd31d7af18914d4e05554d124740474aba3d94",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/ampixa/pvspeech",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "83dd31d7af18914d4e05554d124740474aba3d94",
+    "upstream_last_modified": "2026-11-09T07:09:49.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 83dd31d)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/ampixa/pvspeech",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ampixa"
+      ],
+      "source": "https://huggingface.co/datasets/ampixa/pvspeech",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/datasets/ampixa/pvspeech",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/ampixa/pvspeech/raw/83dd31d7af18914d4e05554d124740474aba3d94/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:07.816Z",
+      "upstream_sha": "83dd31d7af18914d4e05554d124740474aba3d94"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "id": "hf:OWwey4a/finetranslations-edu",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "FineTranslations-Edu",
+  "hf_id": "OWwey4a/finetranslations-edu",
+  "url": "https://huggingface.co/datasets/OWwey4a/finetranslations-edu",
+  "author": "OWwey4a",
+  "description": "💬 FineTranslations The world's knowledge in 1+1T tokens of parallel text NOTE: this is the Edu version of the dataset, containing only the top 10% scoring data based on an educational classifier applied to the English translations. It has no splits. For the base dataset, see here. What is it? This dataset contains over 1 trillion tokens of parallel text in English and 500+ languages. It was obtained by translating data from 🥂 FineWeb2 into English…",
+  "languages": [
+    "awa",
+    "bho",
+    "dty",
+    "kru",
+    "mag",
+    "mai",
+    "new",
+    "npi",
+    "rjs",
+    "sat",
+    "thl"
+  ],
+  "language_count": 497,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100M<n<1B",
+  "license": "odc-by",
+  "gated": false,
+  "downloads": 60,
+  "likes": 0,
+  "created_at": "2026-12-20T13:07:32.000Z",
+  "last_modified": "2026-12-20T13:07:33.000Z",
+  "upstream_sha": "d60fd8a85c6194eef9cb96f08b8a2118526c55b7",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/OWwey4a/finetranslations-edu",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bho",
+      "tag:language:dty",
+      "tag:language:kru",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:new",
+      "tag:language:npi",
+      "tag:language:rjs",
+      "tag:language:sat",
+      "tag:language:thl"
+    ],
+    "first_seen_at": "2026-12-21T10:38:40.525Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "d60fd8a85c6194eef9cb96f08b8a2118526c55b7",
+    "upstream_last_modified": "2026-12-20T13:07:33.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-21T10:38:40.525Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha d60fd8a)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50782055557"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "odc-by",
+      "source": "https://huggingface.co/datasets/OWwey4a/finetranslations-edu",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "The dataset is released under the **Open Data Commons Attribution License (ODC-By) v1.0** [license](https://opendatacommons.org/licenses/by/1-0/). The use of this dataset is also subject to [CommonCrawl's Terms of Use](https://commoncrawl.org/terms-of-use).",
+      "source": "https://huggingface.co/datasets/OWwey4a/finetranslations-edu/raw/d60fd8a85c6194eef9cb96f08b8a2118526c55b7/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "OWwey4a"
+      ],
+      "source": "https://huggingface.co/datasets/OWwey4a/finetranslations-edu",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": {
+      "value": "The main motivation behind the creation of this dataset was improving **translation capabilities**. While models are generally strong at translating from other languages into English (X->English), the opposite is often not true, particularly for lower resource languages. Our approach was to take data that was originally in non-English languages (from **🥂 [FineWeb2](https://huggingface.co/datasets/HuggingFaceFW/fineweb-2)**, our large multilingual pre-training dataset), chunk it, and translate it. This dataset can then be used to improve English->X translations by finetuning existing models.\n\nAdditionally, the resulting English data contains relevant cultural information for different countries and languages, and our experiments show that the 1T tokens we obtained perform on a similar level as our **🍷 [FineWeb](https://huggingface.co/datasets/HuggingFaceFW/fineweb)** dataset. This data can therefore also be used for English only model training (potentially as an extension of FineWeb).",
+      "source": "https://huggingface.co/datasets/OWwey4a/finetranslations-edu/raw/d60fd8a85c6194eef9cb96f08b8a2118526c55b7/README.md",
+      "via": "dataset card § Curation Rationale"
+    },
+    "collection": {
+      "value": "The source data for **💬 FineTranslations** is **🥂 [FineWeb2](https://huggingface.co/datasets/HuggingFaceFW/fineweb-2)**, a large scale pre-training dataset covering over a thousand languages sourced from CommonCrawl webpages crawled over the 2013-2024 time period.\n\nAs many of these language subsets consisted in large part of religious content (mostly bibles) or Wikipedia pages, we only included the languages whose subset had a `bible_wiki_ratio` (ratio of documents with this type of content) under `0.5` (around 500 languages).\n\nWe processed up to 50B tokens per language. For languages that originally had more than 50B tokens, we employed quality classifiers from [FineWeb2-HQ](https://huggingface.co/datasets/epfml/FineWeb2-HQ) and kept the top 50B tokens. When a classifier wasn't available, we randomly sampled 50B tokens worth of documents.",
+      "source": "https://huggingface.co/datasets/OWwey4a/finetranslations-edu/raw/d60fd8a85c6194eef9cb96f08b8a2118526c55b7/README.md",
+      "via": "dataset card § Source Data"
+    },
+    "source_producers": null,
+    "annotation": {
+      "value": "We augment the original samples with translation-related annotations including `translated_text`, `translated_chunks`, `og_chunks`, `og_full_text`, `og_language`, `og_language_score`, `og_token_count`, `og_quality_score`, `translated_token_count`, `early_stop`, `edu_score_raw`, and `edu_score`. The original language annotations (`og_language`, `og_language_score`) are inherited from FineWeb2 and were automatically generated by the [language filter](https://github.com/huggingface/datatrove/blob/main/src/datatrove/pipeline/filters/language_filter.py). The `minhash_cluster_size` is also inherited from FineWeb2 and was computed during the deduplication process. Translation-specific annotations track the translation process, quality, and educational scores.",
+      "source": "https://huggingface.co/datasets/OWwey4a/finetranslations-edu/raw/d60fd8a85c6194eef9cb96f08b8a2118526c55b7/README.md",
+      "via": "dataset card § Annotations"
+    },
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/OWwey4a/finetranslations-edu",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "The dataset inherits biases from both the source data (FineWeb2) and the translation process:\n\n**Source data biases**: As FineWeb2 was sourced from the web, any harmful biases typically present in web content may be reproduced in this dataset. Efforts were made in the source dataset to minimize NSFW and toxic content through URL-level filtering, but some toxic or harmful content may still be present.\n\n**Translation model biases**: The translations were generated using Gemma3 27B, which may introduce its own biases:\n- The model may translate certain concepts or cultural references in ways that don't fully capture the original meaning\n- Translation quality may vary across languages, with lower resource languages potentially receiving lower quality translations\n- The model's training data biases may be reflected in the translations\n\n**Content filtering**: We employed early exit mechanisms to flag adult/spam content before translation, but some content that passed these filters may still be considered inappropriate. The formatting preservation requirements may also have led to some translations that don't read as naturally as human translations.",
+      "source": "https://huggingface.co/datasets/OWwey4a/finetranslations-edu/raw/d60fd8a85c6194eef9cb96f08b8a2118526c55b7/README.md",
+      "via": "dataset card § Discussion of Biases"
+    },
+    "personal_info": {
+      "value": "The source data (FineWeb2) anonymizes email addresses and public IP addresses. \n\nFor emails, a regex pattern is applied and any occurrence of an email address is replaced with either `email@example.com` or `firstname.lastname@example.org`. For IP addresses, a regex pattern is employed and then further filtered to only anonymize IP addresses [allocated for public networks](https://www.iana.org/assignments/iana-ipv4-special-registry/iana-ipv4-special-registry.xhtml). Matched IP addresses are then replaced with one of the following randomly generated IP addresses, which at the time of dataset creation were not responding to ping requests: `22.214.171.124`, `126.96.36.199`, `188.8.131.52`, `184.108.40.206`, `220.127.116.11`, and `18.104.22.168`. The source dataset decided against applying regex patterns for phone numbers due to the high false positive rate.\n\nDespite these efforts, given that **💬 FineTranslations** is sourced from web content at large, it is very likely that some personally identifiable information (PII) will be present. If you find your own PII in **💬 FineTranslations** and would like it removed, please fill out our [PII removal/opt out form](https://forms.gle/VyNT3ZAUPZjPuWp39).\n\nCommonCrawl respects robots.txt at crawl time, but if you are a webmaster and find your website in **💬 FineTranslations** and would like to have it removed, you may also use the [PII removal/opt out form](https://forms.gle/VyNT3ZAUPZjPuWp39).",
+      "source": "https://huggingface.co/datasets/OWwey4a/finetranslations-edu/raw/d60fd8a85c6194eef9cb96f08b8a2118526c55b7/README.md",
+      "via": "dataset card § Personal and Sensitive Information and opt-out"
+    },
+    "citation": {
+      "value": "@misc{penedo2026finetranslations,\n      title={FineTranslations}, \n      author={Guilherme Penedo and Hynek Kydl{\\'\\i}{\\v{c}}ek and Amir Hossein Kargaran and Leandro von Werra},\n      year={2026},\n      publisher = {Hugging Face},\n      journal = {Hugging Face repository},\n      howpublished = {\\url{https://huggingface.co/datasets/HuggingFaceFW/finetranslations}}\n}",
+      "source": "https://huggingface.co/datasets/OWwey4a/finetranslations-edu/raw/d60fd8a85c6194eef9cb96f08b8a2118526c55b7/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/OWwey4a/finetranslations-edu/raw/d60fd8a85c6194eef9cb96f08b8a2118526c55b7/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-21T10:39:11.050Z",
+      "upstream_sha": "d60fd8a85c6194eef9cb96f08b8a2118526c55b7"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "uses"
+    ]
+  }
+}

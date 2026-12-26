@@ -1,0 +1,122 @@
+{
+  "id": "hf:Samrachana-1/nepali_gov_factual_qa_200",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali Government Factual QA 200",
+  "hf_id": "Samrachana-1/nepali_gov_factual_qa_200",
+  "url": "https://huggingface.co/datasets/Samrachana-1/nepali_gov_factual_qa_200",
+  "author": "Samrachana-1",
+  "description": "Nepali Government Factual QA 200 A 200-row Nepali factual question-answering dataset based on government-related source documents. Dataset Summary This dataset contains exactly 200 factual QA pairs in Nepali. Each row contains: id source domain subdomain passage query answer Intended Use The dataset is intended for: Nepali language QA research Government information QA Factual question answering Nepali NLP evaluation Dataset development and…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 35,
+  "likes": 0,
+  "created_at": "2026-10-08T16:42:24.000Z",
+  "last_modified": "2026-10-08T17:00:29.000Z",
+  "upstream_sha": "3338d62f79cf1237e1e442f2ea05a3f418c064de",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Samrachana-1/nepali_gov_factual_qa_200",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "3338d62f79cf1237e1e442f2ea05a3f418c064de",
+    "upstream_last_modified": "2026-10-08T17:00:29.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 3338d62)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/Samrachana-1/nepali_gov_factual_qa_200",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Samrachana-1"
+      ],
+      "source": "https://huggingface.co/datasets/Samrachana-1/nepali_gov_factual_qa_200",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "The dataset is intended for:\n\n- Nepali language QA research\n- Government information QA\n- Factual question answering\n- Nepali NLP evaluation\n- Dataset development and experimentation",
+      "source": "https://huggingface.co/datasets/Samrachana-1/nepali_gov_factual_qa_200/raw/3338d62f79cf1237e1e442f2ea05a3f418c064de/README.md",
+      "via": "dataset card § Intended Use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/Samrachana-1/nepali_gov_factual_qa_200",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "This dataset is intended as a factual QA research resource.\n\nAlthough human review and automated quality checks were performed, the dataset may still contain occasional wording or source-quality limitations. Users should consult the original source material when factual accuracy is critical.\n\nThis dataset should not be treated as authoritative legal, medical, financial, or professional advice.",
+      "source": "https://huggingface.co/datasets/Samrachana-1/nepali_gov_factual_qa_200/raw/3338d62f79cf1237e1e442f2ea05a3f418c064de/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Samrachana-1/nepali_gov_factual_qa_200/raw/3338d62f79cf1237e1e442f2ea05a3f418c064de/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:35.295Z",
+      "upstream_sha": "3338d62f79cf1237e1e442f2ea05a3f418c064de"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "citation"
+    ]
+  }
+}

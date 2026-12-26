@@ -1,0 +1,145 @@
+{
+  "id": "hf:willwade/floravox-lexicons",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Floravox pronunciation lexicons",
+  "hf_id": "willwade/floravox-lexicons",
+  "url": "https://huggingface.co/datasets/willwade/floravox-lexicons",
+  "author": "willwade",
+  "description": "Floravox pronunciation lexicons Pronunciation dictionaries for text to speech, in 167 bundles for 167 languages and varieties, 4,292,640 entries in all. To speak a word, a speech engine needs to know how it is pronounced; the usual way is a lookup from the word to its sounds written as phonemes. These are those lookups, built from open sources: Wiktionary (through kaikki.org and WikiPron), gruut, CMUDict and a few hand-checked additions. Version v0.8.1 of voicegarden-lexicons…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 83,
+  "scope": "multilingual",
+  "tasks": [
+    "text-to-speech"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 221,
+  "likes": 0,
+  "created_at": "2026-12-02T18:35:43.000Z",
+  "last_modified": "2026-12-25T18:59:01.000Z",
+  "upstream_sha": "883e7c0c303a8598c8ef0e5e6dc5a2505f41eef7",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/willwade/floravox-lexicons",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-03T02:21:14.076Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "883e7c0c303a8598c8ef0e5e6dc5a2505f41eef7",
+    "upstream_last_modified": "2026-12-25T18:59:01.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-03T02:21:14.076Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 467115c)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47018902133"
+      },
+      {
+        "at": "2026-12-25T10:36:41.804Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 467115c → 20f1f34",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51771461777"
+      },
+      {
+        "at": "2026-12-26T10:02:26.516Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 20f1f34 → 883e7c0",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/willwade/floravox-lexicons",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Each bundle carries its data source's licence, recorded in `lexicons.json` and in the NOTICE inside the bundle: Wiktionary-derived data is **CC BY-SA 4.0** (attribution to Wiktionary contributors; adaptations carry the same licence), gruut's and the tooling's MIT, CMUDict BSD. No GPL data is included.",
+      "source": "https://huggingface.co/datasets/willwade/floravox-lexicons/raw/883e7c0c303a8598c8ef0e5e6dc5a2505f41eef7/README.md",
+      "via": "dataset card § Licences"
+    },
+    "curators": {
+      "value": [
+        "willwade"
+      ],
+      "source": "https://huggingface.co/datasets/willwade/floravox-lexicons",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": {
+      "value": [
+        "crowdsourced",
+        "expert-generated"
+      ],
+      "source": "https://huggingface.co/datasets/willwade/floravox-lexicons/raw/883e7c0c303a8598c8ef0e5e6dc5a2505f41eef7/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/willwade/floravox-lexicons/raw/883e7c0c303a8598c8ef0e5e6dc5a2505f41eef7/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-to-speech"
+      ],
+      "source": "https://huggingface.co/datasets/willwade/floravox-lexicons",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/willwade/floravox-lexicons/raw/883e7c0c303a8598c8ef0e5e6dc5a2505f41eef7/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-26T10:02:54.307Z",
+      "upstream_sha": "883e7c0c303a8598c8ef0e5e6dc5a2505f41eef7"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

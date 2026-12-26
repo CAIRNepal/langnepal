@@ -1,0 +1,117 @@
+{
+  "id": "hf:SamaFiroz/nepali-english-codeswitch-podcasts",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali-English Code-Switched Podcast Evaluation Benchmark",
+  "hf_id": "SamaFiroz/nepali-english-codeswitch-podcasts",
+  "url": "https://huggingface.co/datasets/SamaFiroz/nepali-english-codeswitch-podcasts",
+  "author": "SamaFiroz",
+  "description": "Nepali-English Code-Switched Podcast Evaluation Benchmark This dataset is a gold-standard evaluation benchmark for Nepali-English code-switched Automatic Speech Recognition (ASR). It features 13,044 natural conversational speech clips (15.45 hours) across 28 distinct long-form podcast episodes recorded in Nepal. Dataset Structure Validation Split (validation): 2,830 clips (3.55 hours) Test Split (test): 10,214 clips (11.90 hours) Schema…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": null,
+  "gated": false,
+  "downloads": 340,
+  "likes": 0,
+  "created_at": "2026-10-21T07:46:58.000Z",
+  "last_modified": "2026-10-21T08:39:33.000Z",
+  "upstream_sha": "740e25277698d71ca5688bd3152910efc712da24",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/SamaFiroz/nepali-english-codeswitch-podcasts",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "740e25277698d71ca5688bd3152910efc712da24",
+    "upstream_last_modified": "2026-10-21T08:39:33.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 740e252)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "SamaFiroz"
+      ],
+      "source": "https://huggingface.co/datasets/SamaFiroz/nepali-english-codeswitch-podcasts",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/datasets/SamaFiroz/nepali-english-codeswitch-podcasts",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": {
+      "value": 15.45,
+      "source": "https://huggingface.co/datasets/SamaFiroz/nepali-english-codeswitch-podcasts/raw/740e25277698d71ca5688bd3152910efc712da24/README.md",
+      "via": "dataset card text: “eech Recognition (ASR). It features 13,044 natural conversational speech clips (15.45 hours) across 28 distinct long-form podcast episodes recorded in Nepal. ## Dataset S”"
+    },
+    "card": {
+      "url": "https://huggingface.co/datasets/SamaFiroz/nepali-english-codeswitch-podcasts/raw/740e25277698d71ca5688bd3152910efc712da24/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:08.574Z",
+      "upstream_sha": "740e25277698d71ca5688bd3152910efc712da24"
+    },
+    "landing_page": null,
+    "score": 0,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

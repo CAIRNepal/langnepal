@@ -1,0 +1,121 @@
+{
+  "id": "hf:himalaya-ai/nepalipixel-synthetic-ocr-benchmark",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "NepaliPixel-synthetic-ocr-benchmark",
+  "hf_id": "himalaya-ai/nepalipixel-synthetic-ocr-benchmark",
+  "url": "https://huggingface.co/datasets/himalaya-ai/nepalipixel-synthetic-ocr-benchmark",
+  "author": "himalaya-ai",
+  "description": "NepaliPixel Benchmark Dataset Model Card Overview The output_benchmark directory contains a synthetic OCR benchmark dataset for Nepali (Devanagari) script generated using the Nepali Pixel pipeline. The dataset is designed for evaluation of OCR models with minimal augmentation noise and fully rendered pages. Data Samples: Approximately 15,000 image‑text pairs (generated with -n 15000). Granularity: Includes all five levels – word, sentence…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "image-to-text"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "image",
+    "text"
+  ],
+  "media": "image",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "mit",
+  "gated": false,
+  "downloads": 155,
+  "likes": 5,
+  "created_at": "2026-07-09T04:48:57.000Z",
+  "last_modified": "2026-07-09T07:22:41.000Z",
+  "upstream_sha": "14f9108a1f3409c041a520981c0474ee07a210a8",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/himalaya-ai/nepalipixel-synthetic-ocr-benchmark",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "14f9108a1f3409c041a520981c0474ee07a210a8",
+    "upstream_last_modified": "2026-07-09T07:22:41.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 14f9108)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/himalaya-ai/nepalipixel-synthetic-ocr-benchmark",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "himalaya-ai"
+      ],
+      "source": "https://huggingface.co/datasets/himalaya-ai/nepalipixel-synthetic-ocr-benchmark",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "- **Evaluation** of OCR models (VLMs) on Nepali script.\n- **Baseline comparison** with synthetic training data.\n- **Fine‑tuning validation** when training on the larger Nepali Pixel dataset.",
+      "source": "https://huggingface.co/datasets/himalaya-ai/nepalipixel-synthetic-ocr-benchmark/raw/14f9108a1f3409c041a520981c0474ee07a210a8/README.md",
+      "via": "dataset card § Intended Use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "image-to-text"
+      ],
+      "source": "https://huggingface.co/datasets/himalaya-ai/nepalipixel-synthetic-ocr-benchmark",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{cc100_nepali,\n  title    = {CC-100 Nepali Corpus},\n  author   = {Wang, Alex et al.},\n  url      = {https://data.statmt.org/cc-100/},\n  version  = {2023},\n  license  = {CC-BY-4.0}\n}",
+      "source": "https://huggingface.co/datasets/himalaya-ai/nepalipixel-synthetic-ocr-benchmark/raw/14f9108a1f3409c041a520981c0474ee07a210a8/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/himalaya-ai/nepalipixel-synthetic-ocr-benchmark/raw/14f9108a1f3409c041a520981c0474ee07a210a8/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:30.164Z",
+      "upstream_sha": "14f9108a1f3409c041a520981c0474ee07a210a8"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  }
+}

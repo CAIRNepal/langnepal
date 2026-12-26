@@ -1,0 +1,157 @@
+{
+  "id": "hf:community-datasets/udhr",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "The Universal Declaration of Human Rights (UDHR)",
+  "hf_id": "community-datasets/udhr",
+  "url": "https://huggingface.co/datasets/community-datasets/udhr",
+  "author": "community-datasets",
+  "description": "The Universal Declaration of Human Rights (UDHR) is a milestone document in the history of human rights. Drafted by representatives with different legal and cultural backgrounds from all regions of the world, it set out, for the first time, fundamental human rights to be universally protected. The Declaration was adopted by the UN General Assembly in Paris on 10 December 1948 during its 183rd plenary meeting. The dataset includes translations of the document in 464+ languages and dialects. © 1996 – 2009 The Office of the High Commissioner for Human Rights This plain text version prepared by the “UDHR in Unicode” project, https://www.unicode.org/udhr.",
+  "languages": [
+    "bho",
+    "mag",
+    "mai",
+    "npi",
+    "taj"
+  ],
+  "language_count": 414,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 488,
+      "bytes": 6753383
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "n<1K",
+  "license": "unknown",
+  "gated": false,
+  "downloads": 311,
+  "likes": 2,
+  "created_at": "2022-03-02T23:29:22.000Z",
+  "last_modified": "2024-01-18T11:17:42.000Z",
+  "upstream_sha": "bd8e3b36f543b2adb1959678450a7092811ebb24",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/community-datasets/udhr",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:bho",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:taj"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "bd8e3b36f543b2adb1959678450a7092811ebb24",
+    "upstream_last_modified": "2024-01-18T11:17:42.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha bd8e3b3)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "unknown",
+      "source": "https://huggingface.co/datasets/community-datasets/udhr",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Source text © 1996 – 2022 The Office of the High Commissioner for Human Rights\n\nThe [Unicode license](https://www.unicode.org/license.txt) applies to these translations.",
+      "source": "https://huggingface.co/datasets/community-datasets/udhr/raw/bd8e3b36f543b2adb1959678450a7092811ebb24/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": "The txt/xml data files used here were compiled by The Unicode Consortium, which can be found\n[here](https://unicode.org/udhr/index.html). The original texts can be found on the\n[United Nations website](https://www.ohchr.org/EN/UDHR/Pages/UDHRIndex.aspx).",
+      "source": "https://huggingface.co/datasets/community-datasets/udhr/raw/bd8e3b36f543b2adb1959678450a7092811ebb24/README.md",
+      "via": "dataset card § Dataset Curators"
+    },
+    "curation_rationale": {
+      "value": "In addition to its social significance, the document set a world record in 1999 for being the most translated\ndocument in the world and as such can be useful for settings requiring paired text between many languages.",
+      "source": "https://huggingface.co/datasets/community-datasets/udhr/raw/bd8e3b36f543b2adb1959678450a7092811ebb24/README.md",
+      "via": "dataset card § Curation Rationale"
+    },
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "no-annotation"
+      ],
+      "source": "https://huggingface.co/datasets/community-datasets/udhr/raw/bd8e3b36f543b2adb1959678450a7092811ebb24/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/community-datasets/udhr/raw/bd8e3b36f543b2adb1959678450a7092811ebb24/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/community-datasets/udhr/raw/bd8e3b36f543b2adb1959678450a7092811ebb24/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/community-datasets/udhr",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "Although the document is translated into a very large number of languages, the text is very short and therefore may\nhave limited usefulness for most types of modeling and evaluation.",
+      "source": "https://huggingface.co/datasets/community-datasets/udhr/raw/bd8e3b36f543b2adb1959678450a7092811ebb24/README.md",
+      "via": "dataset card § Other Known Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "United Nations. (1998). The Universal Declaration of Human Rights, 1948-1998. New York: United Nations Dept. of Public Information.",
+      "source": "https://huggingface.co/datasets/community-datasets/udhr/raw/bd8e3b36f543b2adb1959678450a7092811ebb24/README.md",
+      "via": "dataset card § Citation Information"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/community-datasets/udhr/raw/bd8e3b36f543b2adb1959678450a7092811ebb24/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:38.666Z",
+      "upstream_sha": "bd8e3b36f543b2adb1959678450a7092811ebb24"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "collection",
+      "uses"
+    ]
+  }
+}

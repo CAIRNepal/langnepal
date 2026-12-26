@@ -1,0 +1,182 @@
+{
+  "id": "hf:gsarti/flores_101",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "flores101",
+  "hf_id": "gsarti/flores_101",
+  "url": "https://huggingface.co/datasets/gsarti/flores_101",
+  "author": "gsarti",
+  "description": "One of the biggest challenges hindering progress in low-resource and multilingual machine translation is the lack of good evaluation benchmarks. Current evaluation benchmarks either lack good coverage of low-resource languages, consider only restricted domains, or are low quality because they are constructed using semi-automatic procedures. In this work, we introduce the FLORES evaluation benchmark, consisting of 3001 sentences extracted from English Wikipedia and covering a variety of different topics and domains. These sentences have been translated in 101 languages by professional translators through a carefully controlled process. The resulting dataset enables better assessment of model…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 101,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": null,
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 4428,
+  "likes": 35,
+  "created_at": "2022-03-02T23:29:22.000Z",
+  "last_modified": "2022-10-27T08:37:36.000Z",
+  "upstream_sha": "bc58ae43b22607b3e1e2bf3ae1bc5cb053495abb",
+  "arxiv": [
+    "2106.03193"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/gsarti/flores_101",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "bc58ae43b22607b3e1e2bf3ae1bc5cb053495abb",
+    "upstream_last_modified": "2022-10-27T08:37:36.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha bc58ae4)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/gsarti/flores_101",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Licensed with Creative Commons Attribution Share Alike 4.0. License available [here](https://creativecommons.org/licenses/by-sa/4.0/).",
+      "source": "https://huggingface.co/datasets/gsarti/flores_101/raw/bc58ae43b22607b3e1e2bf3ae1bc5cb053495abb/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": "The original authors of FLORES-101 are the curators of the original dataset. For problems or updates on this 🤗 Datasets version, please contact [gabriele.sarti996@gmail.com](mailto:gabriele.sarti996@gmail.com).",
+      "source": "https://huggingface.co/datasets/gsarti/flores_101/raw/bc58ae43b22607b3e1e2bf3ae1bc5cb053495abb/README.md",
+      "via": "dataset card § Dataset Curators"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/gsarti/flores_101/raw/bc58ae43b22607b3e1e2bf3ae1bc5cb053495abb/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "expert-generated"
+      ],
+      "source": "https://huggingface.co/datasets/gsarti/flores_101/raw/bc58ae43b22607b3e1e2bf3ae1bc5cb053495abb/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "extended|flores"
+      ],
+      "source": "https://huggingface.co/datasets/gsarti/flores_101/raw/bc58ae43b22607b3e1e2bf3ae1bc5cb053495abb/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/gsarti/flores_101",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{flores101,\n  title={The FLORES-101  Evaluation Benchmark for Low-Resource and Multilingual Machine Translation},\n  author={Goyal, Naman and Gao, Cynthia and Chaudhary, Vishrav and Chen, Peng-Jen and Wenzek, Guillaume and Ju, Da and Krishnan, Sanjana and Ranzato, Marc'Aurelio and Guzm\\'{a}n, Francisco and Fan, Angela},\n  journal={arXiv preprint arXiv:2106.03193},\n  year={2021}\n}",
+      "source": "https://huggingface.co/datasets/gsarti/flores_101/raw/bc58ae43b22607b3e1e2bf3ae1bc5cb053495abb/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/gsarti/flores_101/raw/bc58ae43b22607b3e1e2bf3ae1bc5cb053495abb/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:43.931Z",
+      "upstream_sha": "bc58ae43b22607b3e1e2bf3ae1bc5cb053495abb"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2106.03193",
+      "title": "The FLORES-101 Evaluation Benchmark for Low-Resource and Multilingual Machine Translation",
+      "year": 2021,
+      "authors": [
+        "Naman Goyal",
+        "Cynthia Gao",
+        "Vishrav Chaudhary",
+        "Peng-Jen Chen",
+        "Guillaume Wenzek",
+        "Da Ju",
+        "Sanjana Krishnan",
+        "Marc'Aurelio Ranzato"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2106.03193",
+      "pdf": "https://arxiv.org/pdf/2106.03193",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/gsarti/flores_101",
+          "https://huggingface.co/datasets/gsarti/flores_101/raw/bc58ae43b22607b3e1e2bf3ae1bc5cb053495abb/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

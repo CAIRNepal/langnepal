@@ -1,0 +1,122 @@
+{
+  "id": "hf:SughamKharel/NepLRL-NER",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "NepLRL-NER: Named Entity Recognition for Low-Resource Languages of Nepal",
+  "hf_id": "SughamKharel/NepLRL-NER",
+  "url": "https://huggingface.co/datasets/SughamKharel/NepLRL-NER",
+  "author": "SughamKharel",
+  "description": "NepLRL-NER: Named Entity Recognition for Low-Resource Languages of Nepal A manually annotated named entity recognition (NER) benchmark for low-resource languages spoken in Nepal. It currently covers Maithili and Newari (Nepal Bhasa). Sentences are annotated by native speakers with five entity types: Person (PER), Location (LOC), Organization (ORG), Date (DAT), and Event (EVT). Dataset Statistics Sentences Tokens PER LOC DAT ORG EVT Total Maithili 1,228…",
+  "languages": [
+    "mai",
+    "new"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "token-classification"
+  ],
+  "task_ids": [
+    "named-entity-recognition"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 98,
+  "likes": 0,
+  "created_at": "2026-10-17T03:21:44.000Z",
+  "last_modified": "2026-11-26T07:47:18.000Z",
+  "upstream_sha": "682a9540d645185949f36688dff7fa0bb993cdd3",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/SughamKharel/NepLRL-NER",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:new"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "682a9540d645185949f36688dff7fa0bb993cdd3",
+    "upstream_last_modified": "2026-11-26T07:47:18.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 682a954)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/SughamKharel/NepLRL-NER",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "SughamKharel"
+      ],
+      "source": "https://huggingface.co/datasets/SughamKharel/NepLRL-NER",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": {
+      "value": "The sentences were collected from Maithili and Newari news websites. The entity types and annotation guidelines follow the Nepali [EverestNER](https://journals.flvc.org/FLAIRS/article/view/130725) dataset (Niraula and Chapagain, 2022).\n\nFor each language, two native speakers independently annotated the same sentences, and a third native speaker adjudicated the disagreements. All annotators were volunteers without formal linguistic training and were briefed on the guidelines before annotating. The adjudicated spans were then mapped to tokens and converted to BIO tags (the `*_bio` configurations); the two annotators' original spans are kept in the `*_annotators` configurations.",
+      "source": "https://huggingface.co/datasets/SughamKharel/NepLRL-NER/raw/682a9540d645185949f36688dff7fa0bb993cdd3/README.md",
+      "via": "dataset card § Annotation"
+    },
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "token-classification"
+      ],
+      "source": "https://huggingface.co/datasets/SughamKharel/NepLRL-NER",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/SughamKharel/NepLRL-NER/raw/682a9540d645185949f36688dff7fa0bb993cdd3/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:54.495Z",
+      "upstream_sha": "682a9540d645185949f36688dff7fa0bb993cdd3"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "id": "hf:Samrachana-1/nepali_gov",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali Government, Legal and Health Factual QA (Evaluation Only)",
+  "hf_id": "Samrachana-1/nepali_gov",
+  "url": "https://huggingface.co/datasets/Samrachana-1/nepali_gov",
+  "author": "Samrachana-1",
+  "description": "Nepali Government/Legal/Health Factual QA (Human Test Set) EVALUATION ONLY. This dataset must never be used for training or fine-tuning. 184 Nepali question-answer pairs. Each row has id, query, passage, answer. Answers are verbatim spans from the passage. Questions test factual content, not document appearance. Sources Public Nepali government documents (acts, regulations, policies, directives, the Constitution) collected by the nepal-pixel-synthesis pipeline.…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": null,
+  "gated": false,
+  "downloads": 26,
+  "likes": 0,
+  "created_at": "2026-10-06T10:56:54.000Z",
+  "last_modified": "2026-10-06T11:32:29.000Z",
+  "upstream_sha": "b3830ab5db21650f5c0b4b75f5d8f2919526dcd8",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Samrachana-1/nepali_gov",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "b3830ab5db21650f5c0b4b75f5d8f2919526dcd8",
+    "upstream_last_modified": "2026-10-06T11:32:29.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha b3830ab)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Samrachana-1"
+      ],
+      "source": "https://huggingface.co/datasets/Samrachana-1/nepali_gov",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/Samrachana-1/nepali_gov",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- Some passages contain residual OCR noise.\n- In some rows the document name appears only in the question (taken from the source file), not in the passage.\n- Few citizen-charter style questions (fees, required documents, processing time); the sources are mostly acts and policies.\n- Some rows are tied to a specific policy version or year.",
+      "source": "https://huggingface.co/datasets/Samrachana-1/nepali_gov/raw/b3830ab5db21650f5c0b4b75f5d8f2919526dcd8/README.md",
+      "via": "dataset card § Known limitations"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Samrachana-1/nepali_gov/raw/b3830ab5db21650f5c0b4b75f5d8f2919526dcd8/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:16:21.989Z",
+      "upstream_sha": "b3830ab5db21650f5c0b4b75f5d8f2919526dcd8"
+    },
+    "landing_page": null,
+    "score": 0,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "id": "hf:manan-u/updesh_updated",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "updesh_updated",
+  "hf_id": "manan-u/updesh_updated",
+  "url": "https://huggingface.co/datasets/manan-u/updesh_updated",
+  "author": "manan-u",
+  "description": "📢 Updesh: Synthetic Multilingual Instruction Tuning Dataset for 13 Indic Languages NOTE: This is an initial $\\beta$-release. We plan to release subsequent versions of Updesh with expanded coverage and enhanced quality control. Future iterations will include larger datasets, improved filtering pipelines. Updesh is a large-scale synthetic dataset designed to advance post-training of LLMs for Indic languages. It integrates translated reasoning data and synthesized open-domain…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 14,
+  "scope": "multilingual",
+  "tasks": [
+    "question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "other",
+  "gated": false,
+  "downloads": 1831,
+  "likes": 0,
+  "created_at": "2025-10-06T07:16:50.000Z",
+  "last_modified": "2025-10-12T18:16:09.000Z",
+  "upstream_sha": "f879fba2ea3b646c9f481d2580d53f15ea8dc747",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/manan-u/updesh_updated",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "f879fba2ea3b646c9f481d2580d53f15ea8dc747",
+    "upstream_last_modified": "2025-10-12T18:16:09.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha f879fba)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/manan-u/updesh_updated",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "manan-u"
+      ],
+      "source": "https://huggingface.co/datasets/manan-u/updesh_updated",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "- **Primary:**  \n  - Research in multilingual reasoning adaptation and Instruction-tuning LLMs for Indic languages.\n\n- **Not Recommended For:**  \n  - Non-Indic languages or high-risk domains  \n  - Commercial deployment without further validation \n  - Use in educational, health, or legal systems without rigorous downstream testing.\n\n---",
+      "source": "https://huggingface.co/datasets/manan-u/updesh_updated/raw/f879fba2ea3b646c9f481d2580d53f15ea8dc747/README.md",
+      "via": "dataset card § 🎯 Intended Use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/manan-u/updesh_updated",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Translation Quality:** Potential minor errors in automated translation with LLMs.\n- **Coverage:** Limited to Orca / Wikipedia-derived content, which is general-purpose and not domain-specific. Our data curation methodology is extensible to other domains.  \n- **Bias:** Not systematically audited for sociocultural/demographic biases  \n- **Scope:** 13 Indic languages only  \n- **Synthetic Nature**: As this data is fully synthetic, it may not fully reflect real-world distributions or generalize to all real-world cases.\n\n---",
+      "source": "https://huggingface.co/datasets/manan-u/updesh_updated/raw/f879fba2ea3b646c9f481d2580d53f15ea8dc747/README.md",
+      "via": "dataset card § ⚠️ Limitations"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/manan-u/updesh_updated/raw/f879fba2ea3b646c9f481d2580d53f15ea8dc747/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:50.626Z",
+      "upstream_sha": "f879fba2ea3b646c9f481d2580d53f15ea8dc747"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "citation"
+    ]
+  }
+}

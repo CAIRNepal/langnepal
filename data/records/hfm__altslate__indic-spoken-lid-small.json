@@ -1,0 +1,118 @@
+{
+  "id": "hfm:altslate/indic-spoken-lid-small",
+  "type": "model",
+  "source": "huggingface",
+  "title": "indic-spoken-lid-small",
+  "hf_id": "altslate/indic-spoken-lid-small",
+  "url": "https://huggingface.co/altslate/indic-spoken-lid-small",
+  "author": "altslate",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 14,
+  "scope": "multilingual",
+  "tasks": [
+    "audio-classification"
+  ],
+  "modalities": [],
+  "media": "audio",
+  "library": "onnx",
+  "base_model": [
+    "openai/whisper-base"
+  ],
+  "datasets_used": [
+    "ai4bharat/IndicVoices",
+    "openslr/librispeech_asr"
+  ],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 127,
+  "likes": 0,
+  "created_at": "2026-12-08T03:04:11.000Z",
+  "last_modified": "2026-12-09T03:57:25.000Z",
+  "upstream_sha": "b775f8b7256590bedb29370ca03ce3f301f0dea3",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/altslate/indic-spoken-lid-small",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-12-08T14:29:43.157Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "b775f8b7256590bedb29370ca03ce3f301f0dea3",
+    "upstream_last_modified": "2026-12-09T03:57:25.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-12-08T14:29:43.157Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 8507107)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48081896085"
+      },
+      {
+        "at": "2026-12-09T16:48:11.208Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 8507107 → b775f8b",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48353458412"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/altslate/indic-spoken-lid-small",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "altslate"
+      ],
+      "source": "https://huggingface.co/altslate/indic-spoken-lid-small",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "audio-classification"
+      ],
+      "source": "https://huggingface.co/altslate/indic-spoken-lid-small",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

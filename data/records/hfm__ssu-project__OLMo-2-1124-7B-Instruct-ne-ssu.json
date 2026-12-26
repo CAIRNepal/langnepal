@@ -1,0 +1,142 @@
+{
+  "id": "hfm:ssu-project/OLMo-2-1124-7B-Instruct-ne-ssu",
+  "type": "model",
+  "source": "huggingface",
+  "title": "OLMo-2-1124-7B-Instruct-ne-ssu",
+  "hf_id": "ssu-project/OLMo-2-1124-7B-Instruct-ne-ssu",
+  "url": "https://huggingface.co/ssu-project/OLMo-2-1124-7B-Instruct-ne-ssu",
+  "author": "ssu-project",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [],
+  "modalities": [],
+  "media": "text",
+  "library": null,
+  "base_model": [
+    "allenai/OLMo-2-1124-7B-Instruct"
+  ],
+  "datasets_used": [
+    "allenai/MADLAD-400"
+  ],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 9,
+  "likes": 0,
+  "created_at": "2025-09-08T14:19:45.000Z",
+  "last_modified": "2025-12-06T08:58:51.000Z",
+  "upstream_sha": "6ecb49cf50b809b60a688da748fb6dac14a4cbac",
+  "arxiv": [
+    "2512.04844"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/ssu-project/OLMo-2-1124-7B-Instruct-ne-ssu",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "6ecb49cf50b809b60a688da748fb6dac14a4cbac",
+    "upstream_last_modified": "2025-12-06T08:58:51.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 6ecb49c)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/ssu-project/OLMo-2-1124-7B-Instruct-ne-ssu",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ssu-project"
+      ],
+      "source": "https://huggingface.co/ssu-project/OLMo-2-1124-7B-Instruct-ne-ssu",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2512.04844",
+      "title": "Mitigating Catastrophic Forgetting in Target Language Adaptation of LLMs via Source-Shielded Updates",
+      "year": 2025,
+      "authors": [
+        "Atsuki Yamaguchi",
+        "Terufumi Morishita",
+        "Aline Villavicencio",
+        "Nikolaos Aletras"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2512.04844",
+      "pdf": "https://arxiv.org/pdf/2512.04844",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.003Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/ssu-project/OLMo-2-1124-7B-Instruct-ne-ssu"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "id": "hf:Titung/nepali-oov-tts-benchmark",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali OOV TTS Benchmark",
+  "hf_id": "Titung/nepali-oov-tts-benchmark",
+  "url": "https://huggingface.co/datasets/Titung/nepali-oov-tts-benchmark",
+  "author": "Titung",
+  "description": "Nepali OOV TTS Benchmark Author: Anil Titung Tamang (Titung)Based on: Anand et al. 2024 — IndicOOV (arxiv.org/abs/2407.13435)GitHub: anil-titung-tamang/nepali-oov-tts-benchmark Dataset Description This dataset contains volunteer recordings and evaluation data for the Nepali OOV (Out-of-Vocabulary) TTS Benchmark — the first benchmark of its kind for Nepali TTS, adapted from the IndicOOV methodology. What is OOV? A word is OOV for a TTS model if it…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-to-speech"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "cc-by-4.0",
+  "gated": true,
+  "downloads": 41,
+  "likes": 0,
+  "created_at": "2026-06-25T10:32:33.000Z",
+  "last_modified": "2026-06-25T15:10:59.000Z",
+  "upstream_sha": "e1761bb4b4257d7d7e2650cf1eb13697bd32798e",
+  "arxiv": [
+    "2407.13435"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Titung/nepali-oov-tts-benchmark",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "e1761bb4b4257d7d7e2650cf1eb13697bd32798e",
+    "upstream_last_modified": "2026-06-25T15:10:59.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha e1761bb)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/Titung/nepali-oov-tts-benchmark",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Titung"
+      ],
+      "source": "https://huggingface.co/datasets/Titung/nepali-oov-tts-benchmark",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-to-speech"
+      ],
+      "source": "https://huggingface.co/datasets/Titung/nepali-oov-tts-benchmark",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Titung/nepali-oov-tts-benchmark/raw/e1761bb4b4257d7d7e2650cf1eb13697bd32798e/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:32.786Z",
+      "upstream_sha": "e1761bb4b4257d7d7e2650cf1eb13697bd32798e"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2407.13435",
+      "title": "Enhancing Out-of-Vocabulary Performance of Indian TTS Systems for Practical Applications through Low-Effort Data Strategies",
+      "year": 2024,
+      "authors": [
+        "Srija Anand",
+        "Praveen Srinivasa Varadhan",
+        "Ashwin Sankar",
+        "Giri Raju",
+        "Mitesh M. Khapra"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2407.13435",
+      "pdf": "https://arxiv.org/pdf/2407.13435",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/Titung/nepali-oov-tts-benchmark"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

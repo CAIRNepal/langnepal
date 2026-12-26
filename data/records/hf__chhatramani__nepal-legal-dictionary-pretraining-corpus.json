@@ -1,0 +1,114 @@
+{
+  "id": "hf:chhatramani/nepal-legal-dictionary-pretraining-corpus",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepal-legal-dictionary-pretraining-corpus",
+  "hf_id": "chhatramani/nepal-legal-dictionary-pretraining-corpus",
+  "url": "https://huggingface.co/datasets/chhatramani/nepal-legal-dictionary-pretraining-corpus",
+  "author": "chhatramani",
+  "description": "Nepal Legal Dictionary Pretraining Corpus What this is A pretraining text corpus built from कानूनी शब्दकोश (Legal Dictionary), first edition 2082 BS, published by the Nepal Law Commission (नेपाल कानून आयोग), Government of Nepal (ISBN 9789937187602). It contains one row per dictionary entry — 6,856 entries — plus 16 additional rows explaining the dictionary itself: 6,872 rows in total, in a single train split. Each row is a long, structured Nepali-English…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 115,
+  "likes": 0,
+  "created_at": "2026-12-10T13:36:36.000Z",
+  "last_modified": "2026-12-10T13:55:16.000Z",
+  "upstream_sha": "08c6d6d229e7743a40f7fef5c8e0d8165d124d43",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/nepal-legal-dictionary-pretraining-corpus",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-10T18:15:43.939Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "08c6d6d229e7743a40f7fef5c8e0d8165d124d43",
+    "upstream_last_modified": "2026-12-10T13:55:16.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-10T18:15:43.939Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 08c6d6d)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48613873335"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-legal-dictionary-pretraining-corpus",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-legal-dictionary-pretraining-corpus",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": {
+      "value": "1. **Extraction errors are possible.** The count and definitions come from automated extraction of a PDF. Spot-checks were done on the first, middle, long, homonym and short entries, but every one of the 6,856 entries has not been read by a human. Report errors against `printed_page` and the book.\n2. **Template text repeats.** The explanatory scaffolding is templated. The model will see the same sentence frames thousands of times with different terms in the slots. That is deliberate (it makes the term-definition pairing easy to learn), but it is not varied human prose, and it should be mixed with other pretraining data rather than used alone.\n3. **Not reviewed by an advocate.** The book's own definitions are the commission's; the expanded explanations are generated text grounded in them and have **not** been reviewed by a Nepal advocate. Do not use this corpus, or a model trained on it, as a source of legal advice, and re-check any term, section number or citation before citizen-facing or publication use.\n4. **Snapshot in time.** The book is the 2082 BS first edition. Law changes after that snapshot are not reflected.\n5. **Copyright / reuse.** The short definitions, glosses and citations are attributed to the Nepal Law Commission, which states copyright remains with the commission. The expanded explanatory text is original template text built from those entries. Check rights before commercial redistribution; this dataset card does not grant a licence over the commission's di…",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-legal-dictionary-pretraining-corpus/raw/08c6d6d229e7743a40f7fef5c8e0d8165d124d43/README.md",
+      "via": "dataset card § Limitations — please read before use"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{nyayalm_dictionary_2026,\n  title     = {Nepal Legal Dictionary Pretraining Corpus},\n  author    = {Chhatramani Yadav},\n  year      = {2026},\n  publisher = {Hugging Face},\n  url       = {https://huggingface.co/datasets/chhatramani/nepal-legal-dictionary-pretraining-corpus},\n  note      = {6,856 dictionary entries + 16 about-dictionary rows; single train split; source: Nepal Law Commission, Kanuni Shabdakosh (Legal Dictionary), 1st ed. 2082 BS; license: other}\n}",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-legal-dictionary-pretraining-corpus/raw/08c6d6d229e7743a40f7fef5c8e0d8165d124d43/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/nepal-legal-dictionary-pretraining-corpus/raw/08c6d6d229e7743a40f7fef5c8e0d8165d124d43/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-10T18:16:17.551Z",
+      "upstream_sha": "08c6d6d229e7743a40f7fef5c8e0d8165d124d43"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

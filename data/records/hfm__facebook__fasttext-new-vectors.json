@@ -1,0 +1,260 @@
+{
+  "id": "hfm:facebook/fasttext-new-vectors",
+  "type": "model",
+  "source": "huggingface",
+  "title": "fasttext-new-vectors",
+  "hf_id": "facebook/fasttext-new-vectors",
+  "url": "https://huggingface.co/facebook/fasttext-new-vectors",
+  "author": "facebook",
+  "description": "",
+  "languages": [
+    "new"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "feature-extraction"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "fasttext",
+  "base_model": [],
+  "datasets_used": [],
+  "license": "cc-by-sa-3.0",
+  "gated": false,
+  "downloads": 10,
+  "likes": 0,
+  "created_at": "2023-03-20T21:28:53.000Z",
+  "last_modified": "2023-06-03T22:14:33.000Z",
+  "upstream_sha": "3d1347ad44b1684502b63e3587a2a5ea3e9bf807",
+  "arxiv": [
+    "1607.04606",
+    "1802.06893",
+    "1607.01759",
+    "1612.03651"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/facebook/fasttext-new-vectors",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:new"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "3d1347ad44b1684502b63e3587a2a5ea3e9bf807",
+    "upstream_last_modified": "2023-06-03T22:14:33.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 3d1347a)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-3.0",
+      "source": "https://huggingface.co/facebook/fasttext-new-vectors",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "facebook"
+      ],
+      "source": "https://huggingface.co/facebook/fasttext-new-vectors",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "feature-extraction"
+      ],
+      "source": "https://huggingface.co/facebook/fasttext-new-vectors",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:1607.01759",
+      "title": "Bag of Tricks for Efficient Text Classification",
+      "year": 2016,
+      "authors": [
+        "Armand Joulin",
+        "Edouard Grave",
+        "Piotr Bojanowski",
+        "Tomas Mikolov"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1607.01759",
+      "pdf": "https://arxiv.org/pdf/1607.01759",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.998Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/facebook/fasttext-new-vectors"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:1607.04606",
+      "title": "Enriching Word Vectors with Subword Information",
+      "year": 2016,
+      "authors": [
+        "Piotr Bojanowski",
+        "Edouard Grave",
+        "Armand Joulin",
+        "Tomas Mikolov"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1607.04606",
+      "pdf": "https://arxiv.org/pdf/1607.04606",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.998Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/facebook/fasttext-new-vectors"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:1612.03651",
+      "title": "FastText.zip: Compressing text classification models",
+      "year": 2016,
+      "authors": [
+        "Armand Joulin",
+        "Edouard Grave",
+        "Piotr Bojanowski",
+        "Matthijs Douze",
+        "Hérve Jégou",
+        "Tomas Mikolov"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1612.03651",
+      "pdf": "https://arxiv.org/pdf/1612.03651",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.998Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/facebook/fasttext-new-vectors"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:1802.06893",
+      "title": "Learning Word Vectors for 157 Languages",
+      "year": 2018,
+      "authors": [
+        "Edouard Grave",
+        "Piotr Bojanowski",
+        "Prakhar Gupta",
+        "Armand Joulin",
+        "Tomas Mikolov"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1802.06893",
+      "pdf": "https://arxiv.org/pdf/1802.06893",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.998Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/facebook/fasttext-new-vectors"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

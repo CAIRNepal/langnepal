@@ -1,0 +1,193 @@
+{
+  "id": "hfm:zenmagnets/Nemotron-3-Embed-1B-Q4_K_M-GGUF",
+  "type": "model",
+  "source": "huggingface",
+  "title": "Nemotron-3-Embed-1B-Q4_K_M-GGUF",
+  "hf_id": "zenmagnets/Nemotron-3-Embed-1B-Q4_K_M-GGUF",
+  "url": "https://huggingface.co/zenmagnets/Nemotron-3-Embed-1B-Q4_K_M-GGUF",
+  "author": "zenmagnets",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 34,
+  "scope": "multilingual",
+  "tasks": [
+    "sentence-similarity"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "gguf",
+  "base_model": [
+    "nvidia/Nemotron-3-Embed-1B-BF16"
+  ],
+  "datasets_used": [],
+  "license": "openmdw-1.1",
+  "gated": false,
+  "downloads": 2700,
+  "likes": 8,
+  "created_at": "2026-07-17T05:07:46.000Z",
+  "last_modified": "2026-07-17T05:15:42.000Z",
+  "upstream_sha": "06df1fde6f7009c91f6cc3cd520081921929a678",
+  "arxiv": [
+    "2407.14679",
+    "2502.13595"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/zenmagnets/Nemotron-3-Embed-1B-Q4_K_M-GGUF",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "06df1fde6f7009c91f6cc3cd520081921929a678",
+    "upstream_last_modified": "2026-07-17T05:15:42.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 06df1fd)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "openmdw-1.1",
+      "source": "https://huggingface.co/zenmagnets/Nemotron-3-Embed-1B-Q4_K_M-GGUF",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "zenmagnets"
+      ],
+      "source": "https://huggingface.co/zenmagnets/Nemotron-3-Embed-1B-Q4_K_M-GGUF",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "sentence-similarity"
+      ],
+      "source": "https://huggingface.co/zenmagnets/Nemotron-3-Embed-1B-Q4_K_M-GGUF",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2407.14679",
+      "title": "Compact Language Models via Pruning and Knowledge Distillation",
+      "year": 2024,
+      "authors": [
+        "Saurav Muralidharan",
+        "Sharath Turuvekere Sreenivas",
+        "Raviraj Joshi",
+        "Marcin Chochowski",
+        "Mostofa Patwary",
+        "Mohammad Shoeybi",
+        "Bryan Catanzaro",
+        "Jan Kautz"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2407.14679",
+      "pdf": "https://arxiv.org/pdf/2407.14679",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/zenmagnets/Nemotron-3-Embed-1B-Q4_K_M-GGUF"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2502.13595",
+      "title": "MMTEB: Massive Multilingual Text Embedding Benchmark",
+      "year": 2025,
+      "authors": [
+        "Kenneth Enevoldsen",
+        "Isaac Chung",
+        "Imene Kerboua",
+        "Márton Kardos",
+        "Ashwin Mathur",
+        "David Stap",
+        "Jay Gala",
+        "Wissam Siblini"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2502.13595",
+      "pdf": "https://arxiv.org/pdf/2502.13595",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/zenmagnets/Nemotron-3-Embed-1B-Q4_K_M-GGUF"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

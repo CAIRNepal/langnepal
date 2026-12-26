@@ -1,0 +1,185 @@
+{
+  "id": "hf:tner/wikiann",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "WikiAnn",
+  "hf_id": "tner/wikiann",
+  "url": "https://huggingface.co/datasets/tner/wikiann",
+  "author": "tner",
+  "description": "[WikiAnn](https://aclanthology.org/P17-1178/)",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 166,
+  "scope": "multilingual",
+  "tasks": [
+    "token-classification"
+  ],
+  "task_ids": [
+    "named-entity-recognition"
+  ],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": null,
+  "license": null,
+  "gated": false,
+  "downloads": 3322,
+  "likes": 7,
+  "created_at": "2022-09-27T16:22:58.000Z",
+  "last_modified": "2022-09-27T18:39:42.000Z",
+  "upstream_sha": "e17a8195959cef8071410fd7fa8c4130a16a3a72",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/tner/wikiann",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "e17a8195959cef8071410fd7fa8c4130a16a3a72",
+    "upstream_last_modified": "2022-09-27T18:39:42.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha e17a819)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "tner"
+      ],
+      "source": "https://huggingface.co/datasets/tner/wikiann",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "token-classification"
+      ],
+      "source": "https://huggingface.co/datasets/tner/wikiann",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{pan-etal-2017-cross,\n    title = \"Cross-lingual Name Tagging and Linking for 282 Languages\",\n    author = \"Pan, Xiaoman  and\n      Zhang, Boliang  and\n      May, Jonathan  and\n      Nothman, Joel  and\n      Knight, Kevin  and\n      Ji, Heng\",\n    booktitle = \"Proceedings of the 55th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)\",\n    month = jul,\n    year = \"2017\",\n    address = \"Vancouver, Canada\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/P17-1178\",\n    doi = \"10.18653/v1/P17-1178\",\n    pages = \"1946--1958\",\n    abstract = \"The ambitious goal of this work is to develop a cross-lingual name tagging and linking framework for 282 languages that exist in Wikipedia. Given a document in any of these languages, our framework is able to identify name mentions, assign a coarse-grained or fine-grained type to each mention, and link it to an English Knowledge Base (KB) if it is linkable. We achieve this goal by performing a series of new KB mining methods: generating {``}silver-standard{''} annotations by transferring annotations from English to other languages through cross-lingual links and KB properties, refining annotations through self-training and topic selection, deriving language-specific morphology features from anchor links, and mining word translation pairs from cross-lingual links. Both name tagging and linking results for 282 languages are promising on Wikipedia data and on-Wikipedia data.\",\n}",
+      "source": "https://huggingface.co/datasets/tner/wikiann/raw/e17a8195959cef8071410fd7fa8c4130a16a3a72/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/tner/wikiann/raw/e17a8195959cef8071410fd7fa8c4130a16a3a72/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:05.738Z",
+      "upstream_sha": "e17a8195959cef8071410fd7fa8c4130a16a3a72"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "acl:P17-1178",
+      "title": "acl:P17-1178",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/P17-1178",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/tner/wikiann/raw/e17a8195959cef8071410fd7fa8c4130a16a3a72/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.18653/v1/p17-1178",
+      "title": "Cross-lingual Name Tagging and Linking for 282 Languages",
+      "year": 2017,
+      "authors": [
+        "Xiaoman Pan",
+        "Boliang Zhang",
+        "Jonathan May",
+        "Joel Nothman",
+        "Kevin Knight",
+        "Heng Ji"
+      ],
+      "venue": "Proceedings of the 55th Annual Meeting of the Association for\n          Computational Linguistics (Volume 1: Long Papers)",
+      "url": "http://dx.doi.org/10.18653/v1/p17-1178",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/tner/wikiann/raw/e17a8195959cef8071410fd7fa8c4130a16a3a72/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

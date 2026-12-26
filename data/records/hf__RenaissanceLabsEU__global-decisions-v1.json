@@ -1,0 +1,128 @@
+{
+  "id": "hf:RenaissanceLabsEU/global-decisions-v1",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Global Decisions v1 (53 Languages, EU + Global)",
+  "hf_id": "RenaissanceLabsEU/global-decisions-v1",
+  "url": "https://huggingface.co/datasets/RenaissanceLabsEU/global-decisions-v1",
+  "author": "RenaissanceLabsEU",
+  "description": "Global Decisions v1 (RenaissanceLabsEU/global-decisions-v1) A unified, openly licensed multilingual decision dataset of 40,359 decision tasks across 53 languages — covering all 23 official EU languages + Basque, plus Arabic, Hebrew, Persian, Turkish, Japanese, Korean, Chinese, Indonesian, Malay, Tagalog, Vietnamese, Hindi, Bengali, Urdu, Tamil, Telugu, Malayalam, Nepali, Russian, Ukrainian, Belarusian, Serbian, Albanian, North Macedonian, Armenian, Azerbaijani, Georgian, Kazakh…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 53,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification",
+    "question-answering",
+    "text-generation",
+    "multiple-choice"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 340,
+  "likes": 0,
+  "created_at": "2026-11-29T08:06:06.000Z",
+  "last_modified": "2026-11-29T08:24:58.000Z",
+  "upstream_sha": "6465091f7b39d1dbd73b4dd09db8d91d7d33263e",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/RenaissanceLabsEU/global-decisions-v1",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-29T11:58:58.710Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "6465091f7b39d1dbd73b4dd09db8d91d7d33263e",
+    "upstream_last_modified": "2026-11-29T08:24:58.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-29T11:58:58.710Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 6465091)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/46259810090"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/RenaissanceLabsEU/global-decisions-v1",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "- **`CC-BY-4.0`**: 16,256 rows (40.3%)\n- **`Apache-2.0`**: 13,903 rows (34.4%)\n- **`CC-BY-SA-4.0`**: 9,200 rows (22.8% — `mteb/eurlex-multilingual`)\n- **`CC0-1.0`**: 1,000 rows (2.5% — `mrfg/turkish-court-decisions`)\n\nBecause `mteb/eurlex-multilingual` carries `CC-BY-SA-4.0`, the combined repository is published under **`CC-BY-SA-4.0`**.",
+      "source": "https://huggingface.co/datasets/RenaissanceLabsEU/global-decisions-v1/raw/6465091f7b39d1dbd73b4dd09db8d91d7d33263e/README.md",
+      "via": "dataset card § License Mix"
+    },
+    "curators": {
+      "value": [
+        "RenaissanceLabsEU"
+      ],
+      "source": "https://huggingface.co/datasets/RenaissanceLabsEU/global-decisions-v1",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification",
+        "question-answering",
+        "text-generation",
+        "multiple-choice"
+      ],
+      "source": "https://huggingface.co/datasets/RenaissanceLabsEU/global-decisions-v1",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Verdict-free / masked inputs where available**: `rsavic/austrian-asylum-corpus` uses the upstream `procedural_history_masked` and `findings_masked` columns; `overthelex/echr-livehrb-temporal-2k` uses `verdict_free_text` with the court's assessment stripped; `overthelex/indian-court-decisions` retains only the opening half of each filing (capped at 4,000 chars) to avoid leaking the closing disposal line.\n- **Strict exclusion of frozen Swedish holdouts**: Zero rows from `swedish-decision-dataset-v1` (532 holdout tasks) or `swedish-workflow-training-v1` (88 Elsäkerhetsverket holdout tasks) are included.\n- **Heterogeneous label spaces**: `target_label` reflects each task's native taxonomy (`A`–`D` for national licensing/professional exams, `violation`/`no_violation` for ECtHR, `dismissed`/`granted` for Austrian asylum, `avslag`/`bifall`/`kritik` for Swedish agencies, EuroVoc Level-1 domains for EU legislation).\n- **Not legal advice**: Intended for multilingual decision-model research, calibration studies, and workflow prototyping — never automated binding legal or administrative rulings.",
+      "source": "https://huggingface.co/datasets/RenaissanceLabsEU/global-decisions-v1/raw/6465091f7b39d1dbd73b4dd09db8d91d7d33263e/README.md",
+      "via": "dataset card § Provenance, Leakage Controls & Limitations"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/RenaissanceLabsEU/global-decisions-v1/raw/6465091f7b39d1dbd73b4dd09db8d91d7d33263e/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-29T11:59:32.235Z",
+      "upstream_sha": "6465091f7b39d1dbd73b4dd09db8d91d7d33263e"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

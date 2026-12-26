@@ -1,0 +1,161 @@
+{
+  "id": "hf:l3cube-pune/IndicQuest-v2",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "IndicQuest-v2",
+  "hf_id": "l3cube-pune/IndicQuest-v2",
+  "url": "https://huggingface.co/datasets/l3cube-pune/IndicQuest-v2",
+  "author": "l3cube-pune",
+  "description": "IndicQuest v2 A gold-standard multilingual question-answering benchmark for evaluating the India-specific factual knowledge of Large Language Models. 3,471 curriculum-grounded English question–answer pairs across nine domains, translated into 19 Indic languages: 69,420 parallel pairs across 20 languages. More details can be found in our paper. Dataset structure One CSV per language, named <language>.csv (english.csv, hindi.csv, marathi.csv, …). Every file has the…",
+  "languages": [
+    "mai",
+    "npi"
+  ],
+  "language_count": 20,
+  "scope": "multilingual",
+  "tasks": [
+    "question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 279,
+  "likes": 0,
+  "created_at": "2026-08-14T14:11:10.000Z",
+  "last_modified": "2026-08-24T18:33:46.000Z",
+  "upstream_sha": "bcaa9fbb1c1f531b0021554680dec36511f2cc07",
+  "arxiv": [
+    "2608.15535"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/l3cube-pune/IndicQuest-v2",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "bcaa9fbb1c1f531b0021554680dec36511f2cc07",
+    "upstream_last_modified": "2026-08-24T18:33:46.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha bcaa9fb)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/l3cube-pune/IndicQuest-v2",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "l3cube-pune"
+      ],
+      "source": "https://huggingface.co/datasets/l3cube-pune/IndicQuest-v2",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/l3cube-pune/IndicQuest-v2",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{jain2026l3cube,\n  title={L3Cube-IndicQuest v2: A Large-Scale Multilingual Benchmark for Evaluating Factual Knowledge of Large Language Models Across Indic Languages},\n  author={Jain, Rinit and Mahajan, Tirthraj and Joshi, Advait and Joshi, Raviraj},\n  journal={arXiv preprint arXiv:2608.15535},\n  year={2026}\n}",
+      "source": "https://huggingface.co/datasets/l3cube-pune/IndicQuest-v2/raw/bcaa9fbb1c1f531b0021554680dec36511f2cc07/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/l3cube-pune/IndicQuest-v2/raw/bcaa9fbb1c1f531b0021554680dec36511f2cc07/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:36.027Z",
+      "upstream_sha": "bcaa9fbb1c1f531b0021554680dec36511f2cc07"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2608.15535",
+      "title": "L3Cube-IndicQuest v2: A Large-Scale Multilingual Benchmark for Evaluating Factual Knowledge of Large Language Models Across Indic Languages",
+      "year": 2026,
+      "authors": [
+        "Rinit Jain",
+        "Tirthraj Mahajan",
+        "Advait Joshi",
+        "Raviraj Joshi"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2608.15535",
+      "pdf": "https://arxiv.org/pdf/2608.15535",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/l3cube-pune/IndicQuest-v2",
+          "https://huggingface.co/datasets/l3cube-pune/IndicQuest-v2/raw/bcaa9fbb1c1f531b0021554680dec36511f2cc07/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

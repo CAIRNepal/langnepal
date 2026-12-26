@@ -1,0 +1,119 @@
+{
+  "id": "hfm:prasanacodes/svara-tts-v1-Q4_K_M-GGUF",
+  "type": "model",
+  "source": "huggingface",
+  "title": "svara-tts-v1-Q4_K_M-GGUF",
+  "hf_id": "prasanacodes/svara-tts-v1-Q4_K_M-GGUF",
+  "url": "https://huggingface.co/prasanacodes/svara-tts-v1-Q4_K_M-GGUF",
+  "author": "prasanacodes",
+  "description": "",
+  "languages": [
+    "npi",
+    "mai",
+    "bho",
+    "mag"
+  ],
+  "language_count": 19,
+  "scope": "multilingual",
+  "tasks": [
+    "text-to-speech"
+  ],
+  "modalities": [],
+  "media": "audio",
+  "library": "transformers",
+  "base_model": [
+    "kenpath/svara-tts-v1"
+  ],
+  "datasets_used": [
+    "SYSPIN",
+    "RASA",
+    "IndicTTS",
+    "SPICOR"
+  ],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 238,
+  "likes": 0,
+  "created_at": "2026-05-03T15:58:41.000Z",
+  "last_modified": "2026-05-03T15:58:57.000Z",
+  "upstream_sha": "d3c7840f2594962ceeb15a0f38e8305b23a96962",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/prasanacodes/svara-tts-v1-Q4_K_M-GGUF",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:bho",
+      "model-tag:mag",
+      "model-tag:mai",
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "d3c7840f2594962ceeb15a0f38e8305b23a96962",
+    "upstream_last_modified": "2026-05-03T15:58:57.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha d3c7840)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/prasanacodes/svara-tts-v1-Q4_K_M-GGUF",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "prasanacodes"
+      ],
+      "source": "https://huggingface.co/prasanacodes/svara-tts-v1-Q4_K_M-GGUF",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-to-speech"
+      ],
+      "source": "https://huggingface.co/prasanacodes/svara-tts-v1-Q4_K_M-GGUF",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

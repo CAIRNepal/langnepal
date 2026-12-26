@@ -1,0 +1,124 @@
+{
+  "id": "hf:sarvamai/indic-ocr-bench",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "indic-ocr-bench",
+  "hf_id": "sarvamai/indic-ocr-bench",
+  "url": "https://huggingface.co/datasets/sarvamai/indic-ocr-bench",
+  "author": "sarvamai",
+  "description": "Sarvam Indic OCR Bench Global benchmarks focus heavily on English document parsing, and to the best of our knowledge there is no Indic OCR benchmark of comparable breadth and rigor. Sarvam Indic OCR Bench fills this gap with 6,909 curated text-block samples drawn from document pages spanning the 19th century to the present, across a wide range of scan quality and content types—including textbooks, newspapers, magazines, and other published material. The benchmark covers 23…",
+  "languages": [
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 23,
+  "scope": "multilingual",
+  "tasks": [
+    "image-to-text",
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "image",
+    "text"
+  ],
+  "media": "image",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 1354,
+  "likes": 21,
+  "created_at": "2026-05-25T05:47:01.000Z",
+  "last_modified": "2026-09-21T14:49:18.000Z",
+  "upstream_sha": "84ce7ce447456a92bcbf25f3c0a55d6a5a44a24b",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/sarvamai/indic-ocr-bench",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "84ce7ce447456a92bcbf25f3c0a55d6a5a44a24b",
+    "upstream_last_modified": "2026-09-21T14:49:18.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 84ce7ce)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/sarvamai/indic-ocr-bench",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "sarvamai"
+      ],
+      "source": "https://huggingface.co/datasets/sarvamai/indic-ocr-bench",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "image-to-text",
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/sarvamai/indic-ocr-bench",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{sarvam-indic-ocr-bench,\n  title={Sarvam Indic OCR Bench},\n  author={Sarvam AI},\n  year={2026},\n  url={https://huggingface.co/datasets/sarvam/indic-ocr-bench}\n}",
+      "source": "https://huggingface.co/datasets/sarvamai/indic-ocr-bench/raw/84ce7ce447456a92bcbf25f3c0a55d6a5a44a24b/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/sarvamai/indic-ocr-bench/raw/84ce7ce447456a92bcbf25f3c0a55d6a5a44a24b/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:03.687Z",
+      "upstream_sha": "84ce7ce447456a92bcbf25f3c0a55d6a5a44a24b"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

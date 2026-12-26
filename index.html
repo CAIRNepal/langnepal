@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <!-- Consent Mode v2 defaults: must run before the Google tag (assets/consent.js, D-024) -->
+  <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {analytics_storage: 'denied', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied'});
+  try { if (localStorage.getItem('langnepal-consent') === 'granted') gtag('consent', 'update', {analytics_storage: 'granted'}); } catch (e) {}</script>
+  <!-- Google tag (gtm.js), as given by Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-ND7FFWZK"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <script src="assets/consent.js?v=ed359a4df1a5"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LangNepal — Languages of Nepal</title>
+  <meta name="description" content="LangNepal: Discovering, Connecting, and Advancing Nepal's Languages. An open, provenance-tracked catalog of datasets, models and papers for the languages of Nepal." />
+  <link rel="icon" href="assets/brand/favicon.ico" sizes="any" />
+  <link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png" />
+  <link rel="manifest" href="site.webmanifest" />
+  <meta name="theme-color" content="#09234C" />
+  <meta name="apple-mobile-web-app-title" content="LangNepal" />
+  <meta property="og:title" content="LangNepal — Connecting Nepal’s Languages to the Digital World" />
+  <meta property="og:description" content="An open, provenance-tracked catalog of datasets, models and papers for the languages of Nepal. A CAIR-Nepal initiative." />
+  <meta property="og:image" content="https://langnepal.org/assets/brand/social-preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" />
+  <link rel="stylesheet" href="assets/style.css?v=bfdb5fd4b697" />
+  <link rel="stylesheet" href="assets/editorial.css?v=aae09e1bd3da" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="#/" aria-label="LangNepal home">
+        <img class="brand-logo brand-logo-header" src="assets/brand/logo.svg" alt="LangNepal — Connecting Nepal’s Languages to the Digital World" width="232" height="58" />
+      </a>
+      <button class="menu-btn" aria-label="Menu" aria-expanded="false" id="menuBtn">☰</button>
+      <nav class="nav" id="nav">
+        <a href="#/catalog">Catalog</a>
+        <a href="#/languages">Languages</a>
+        <a href="#/map">Data map</a>
+        <a href="#/catalog?type=paper">Papers</a>
+        <a href="#/about">About &amp; provenance</a>
+        <a class="btn btn-primary" href="#/submit">Submit a resource</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap" tabindex="-1"><p class="loading">Loading catalog…</p></main>
+  <footer class="footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <a class="brand" href="#/" aria-label="LangNepal home">
+            <img class="brand-logo brand-logo-full" src="assets/brand/logo.svg" alt="LangNepal — Connecting Nepal’s Languages to the Digital World" width="256" height="64" />
+          </a>
+          <p>Discovering, Connecting, and Advancing Nepal's Languages. An open, provenance-first catalog of language data, models and research.</p>
+          <a class="foot-org" href="https://cair-nepal.org" target="_blank" rel="noopener">A CAIR-Nepal initiative
+            <img src="assets/cair-nepal-logo.png" alt="CAIR-Nepal — Shaping the Future with AI" /></a>
+        </div>
+        <div><h5>Explore</h5><ul><li><a href="#/catalog">Catalog</a></li><li><a href="#/languages">Languages of Nepal</a></li><li><a href="#/map">Data map</a></li><li><a href="#/catalog?type=paper">Papers</a></li></ul></div>
+        <div><h5>Contribute</h5><ul><li><a href="#/submit">Submit a resource</a></li><li><a id="footCorrection" href="#/about">Report a correction</a></li><li><a href="#/about">How provenance works</a></li></ul></div>
+        <div><h5>Open data</h5><ul><li><a href="data/catalog.json">catalog.json</a></li><li><a href="data/catalog.csv">catalog.csv</a></li><li><a href="data/languages.json">languages.json</a></li><li><a href="data/graph.json">graph.json</a></li></ul></div>
+      </div>
+      <div class="foot-bottom"><span class="muted">Metadata CC0 · figures <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a> (please cite) · each resource keeps its own license · © CAIR-Nepal · <a href="#" data-consent-settings hidden>Cookie settings</a></span><span id="buildInfo" class="muted"></span></div>
+    </div>
+  </footer>
+  <script src="config.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="assets/home-network.js?v=7c872523a41a"></script>
+  <script src="assets/app.js?v=7e370e08db58"></script>
+</body>
+</html>

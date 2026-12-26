@@ -1,0 +1,125 @@
+{
+  "id": "hf:neurlang/ipa-lexicon-4v0-7M",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "IPA Phonetic Lexicon (7M words)",
+  "hf_id": "neurlang/ipa-lexicon-4v0-7M",
+  "url": "https://huggingface.co/datasets/neurlang/ipa-lexicon-4v0-7M",
+  "author": "neurlang",
+  "description": "IPA Phonetic Lexicon (6.9M words) This is an International Phonetic Language lexicon containing 6.9 million utterances across 350+ languages. All speech files were converted into IPA using our neurlang/ipa-whisper-medium model. Postprocessing to join multiword IPA into single-word IPA record for single-word headwords was performed for appropriate languages. Global Map Stats Total words: 6908075 Countries: 211 Languages: 356 Unique Speakers:…",
+  "languages": [
+    "npi",
+    "new"
+  ],
+  "language_count": 346,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification",
+    "text-generation",
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "other",
+  "gated": false,
+  "downloads": 202,
+  "likes": 7,
+  "created_at": "2026-05-04T16:21:38.000Z",
+  "last_modified": "2026-05-05T13:36:16.000Z",
+  "upstream_sha": "35f96c21c72cd294bba49598b04a28ee71d84fca",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/neurlang/ipa-lexicon-4v0-7M",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne",
+      "tag:language:new"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "35f96c21c72cd294bba49598b04a28ee71d84fca",
+    "upstream_last_modified": "2026-05-05T13:36:16.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 35f96c2)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/neurlang/ipa-lexicon-4v0-7M",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "neurlang"
+      ],
+      "source": "https://huggingface.co/datasets/neurlang/ipa-lexicon-4v0-7M",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification",
+        "text-generation",
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/neurlang/ipa-lexicon-4v0-7M",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- Speaker distribution is highly uneven across countries\n- Some languages are overrepresented (e.g. English, Spanish)\n- Country labels/languages may be inacurrate for some users (e.g. Antartica)\n- Audio quality varies by contributor\n- IPA generation is model-derived (not manually verified)\n- Regional dialect distinctions may be blurred",
+      "source": "https://huggingface.co/datasets/neurlang/ipa-lexicon-4v0-7M/raw/35f96c21c72cd294bba49598b04a28ee71d84fca/README.md",
+      "via": "dataset card § ⚠️ Limitations"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/neurlang/ipa-lexicon-4v0-7M/raw/35f96c21c72cd294bba49598b04a28ee71d84fca/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:01.334Z",
+      "upstream_sha": "35f96c21c72cd294bba49598b04a28ee71d84fca"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

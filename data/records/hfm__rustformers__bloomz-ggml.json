@@ -1,0 +1,152 @@
+{
+  "id": "hfm:rustformers/bloomz-ggml",
+  "type": "model",
+  "source": "huggingface",
+  "title": "bloomz-ggml",
+  "hf_id": "rustformers/bloomz-ggml",
+  "url": "https://huggingface.co/rustformers/bloomz-ggml",
+  "author": "rustformers",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 46,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [],
+  "datasets_used": [
+    "bigscience/xP3"
+  ],
+  "license": "bigscience-bloom-rail-1.0",
+  "gated": false,
+  "downloads": 110,
+  "likes": 6,
+  "created_at": "2023-05-28T12:38:15.000Z",
+  "last_modified": "2023-06-09T10:01:11.000Z",
+  "upstream_sha": "4af6a742ee0559194aa1e0964d33081480db165f",
+  "arxiv": [
+    "2211.01786"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/rustformers/bloomz-ggml",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "4af6a742ee0559194aa1e0964d33081480db165f",
+    "upstream_last_modified": "2023-06-09T10:01:11.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 4af6a74)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "bigscience-bloom-rail-1.0",
+      "source": "https://huggingface.co/rustformers/bloomz-ggml",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "rustformers"
+      ],
+      "source": "https://huggingface.co/rustformers/bloomz-ggml",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/rustformers/bloomz-ggml",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2211.01786",
+      "title": "Crosslingual Generalization through Multitask Finetuning",
+      "year": 2022,
+      "authors": [
+        "Niklas Muennighoff",
+        "Thomas Wang",
+        "Lintang Sutawika",
+        "Adam Roberts",
+        "Stella Biderman",
+        "Teven Le Scao",
+        "M Saiful Bari",
+        "Sheng Shen"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2211.01786",
+      "pdf": "https://arxiv.org/pdf/2211.01786",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.002Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/rustformers/bloomz-ggml"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

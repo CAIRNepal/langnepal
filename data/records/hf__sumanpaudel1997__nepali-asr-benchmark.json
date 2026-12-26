@@ -1,0 +1,218 @@
+{
+  "id": "hf:sumanpaudel1997/nepali-asr-benchmark",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali ASR Benchmark",
+  "hf_id": "sumanpaudel1997/nepali-asr-benchmark",
+  "url": "https://huggingface.co/datasets/sumanpaudel1997/nepali-asr-benchmark",
+  "author": "sumanpaudel1997",
+  "description": "Nepali ASR Benchmark Per-utterance reference, hypothesis, WER, and CER for the six released Nepali ASR checkpoints evaluated on three independent test sets. Released alongside the paper Comparative Analysis of Multilingual Pre-trained Models for Nepali Automatic Speech Recognition. Contents Field Type Description utterance_id string stable identifier {test_set}-{index} reference string NFC-normalised gold transcription (Devanagari) hypothesis string…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text",
+    "audio"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 66,
+  "likes": 0,
+  "created_at": "2026-05-31T04:50:21.000Z",
+  "last_modified": "2026-05-31T15:57:43.000Z",
+  "upstream_sha": "e1c97df8f28b74017c39846aa8dda3d65b4e8277",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/sumanpaudel1997/nepali-asr-benchmark",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "e1c97df8f28b74017c39846aa8dda3d65b4e8277",
+    "upstream_last_modified": "2026-05-31T15:57:43.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha e1c97df)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/datasets/sumanpaudel1997/nepali-asr-benchmark",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Released for **research use only** (`cc-by-nc-4.0`). The licences of the source\naudio datasets (OpenSLR SLR54, FLEURS, Common Voice) apply on top of this.",
+      "source": "https://huggingface.co/datasets/sumanpaudel1997/nepali-asr-benchmark/raw/e1c97df8f28b74017c39846aa8dda3d65b4e8277/README.md",
+      "via": "dataset card § Licence"
+    },
+    "curators": {
+      "value": [
+        "sumanpaudel1997"
+      ],
+      "source": "https://huggingface.co/datasets/sumanpaudel1997/nepali-asr-benchmark",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "Audio is **not** redistributed here. Please obtain the original audio and respect\nthe source licences from:",
+      "source": "https://huggingface.co/datasets/sumanpaudel1997/nepali-asr-benchmark/raw/e1c97df8f28b74017c39846aa8dda3d65b4e8277/README.md",
+      "via": "dataset card § Source datasets and citations"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "openslr/openslr",
+        "google/fleurs",
+        "mozilla-foundation/common_voice_17_0"
+      ],
+      "source": "https://huggingface.co/datasets/sumanpaudel1997/nepali-asr-benchmark/raw/e1c97df8f28b74017c39846aa8dda3d65b4e8277/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/datasets/sumanpaudel1997/nepali-asr-benchmark",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{kjartansson2018crowdsourced,\n  title     = {Crowd-Sourced Speech Corpora for {Javanese}, {Sundanese}, {Sinhala}, {Nepali}, and {Bangladeshi Bengali}},\n  author    = {Kjartansson, Oddur and Sarin, Supheakmungkol and Pipatsrisawat, Knot and Jansche, Martin and Ha, Linne},\n  booktitle = {Proceedings of the 6th Workshop on Spoken Language Technologies for Under-Resourced Languages (SLTU)},\n  pages     = {52--55},\n  year      = {2018},\n  doi       = {10.21437/SLTU.2018-11}\n}",
+      "source": "https://huggingface.co/datasets/sumanpaudel1997/nepali-asr-benchmark/raw/e1c97df8f28b74017c39846aa8dda3d65b4e8277/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": {
+      "value": 165,
+      "source": "https://huggingface.co/datasets/sumanpaudel1997/nepali-asr-benchmark/raw/e1c97df8f28b74017c39846aa8dda3d65b4e8277/README.md",
+      "via": "dataset card text: “and respect the source licences from: ### OpenSLR SLR54 — Nepali read speech (~165 hr) - Web: https://www.openslr.org/54/ - Used for training (80/10/10 speaker-disjo”"
+    },
+    "card": {
+      "url": "https://huggingface.co/datasets/sumanpaudel1997/nepali-asr-benchmark/raw/e1c97df8f28b74017c39846aa8dda3d65b4e8277/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:11.234Z",
+      "upstream_sha": "e1c97df8f28b74017c39846aa8dda3d65b4e8277"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.1109/slt54892.2023.10023141",
+      "title": "FLEURS: FEW-Shot Learning Evaluation of Universal Representations of Speech",
+      "year": 2023,
+      "authors": [
+        "Alexis Conneau",
+        "Min Ma",
+        "Simran Khanuja",
+        "Yu Zhang",
+        "Vera Axelrod",
+        "Siddharth Dalmia",
+        "Jason Riesa",
+        "Clara Rivera"
+      ],
+      "venue": "2022 IEEE Spoken Language Technology Workshop (SLT)",
+      "url": "http://dx.doi.org/10.1109/slt54892.2023.10023141",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/sumanpaudel1997/nepali-asr-benchmark/raw/e1c97df8f28b74017c39846aa8dda3d65b4e8277/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.21437/sltu.2018-11",
+      "title": "Crowd-Sourced Speech Corpora for Javanese, Sundanese, Sinhala, Nepali, and Bangladeshi Bengali",
+      "year": 2018,
+      "authors": [
+        "Oddur Kjartansson",
+        "Supheakmungkol Sarin",
+        "Knot Pipatsrisawat",
+        "Martin Jansche",
+        "Linne Ha"
+      ],
+      "venue": "6th Workshop on Spoken Language Technologies for Under-Resourced Languages (SLTU 2018)",
+      "url": "http://dx.doi.org/10.21437/sltu.2018-11",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/sumanpaudel1997/nepali-asr-benchmark/raw/e1c97df8f28b74017c39846aa8dda3d65b4e8277/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

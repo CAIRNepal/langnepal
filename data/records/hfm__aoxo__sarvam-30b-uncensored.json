@@ -1,0 +1,153 @@
+{
+  "id": "hfm:aoxo/sarvam-30b-uncensored",
+  "type": "model",
+  "source": "huggingface",
+  "title": "sarvam-30b-uncensored",
+  "hf_id": "aoxo/sarvam-30b-uncensored",
+  "url": "https://huggingface.co/aoxo/sarvam-30b-uncensored",
+  "author": "aoxo",
+  "description": "",
+  "languages": [
+    "npi",
+    "mai",
+    "sat"
+  ],
+  "language_count": 23,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [],
+  "datasets_used": [],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 74,
+  "likes": 10,
+  "created_at": "2026-03-07T20:15:08.000Z",
+  "last_modified": "2026-03-11T18:39:33.000Z",
+  "upstream_sha": "d4d34d77b1b7aaa7b48946a517a7db53b8a36094",
+  "arxiv": [
+    "2406.11717"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/aoxo/sarvam-30b-uncensored",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:mai",
+      "model-tag:ne",
+      "model-tag:sat"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "d4d34d77b1b7aaa7b48946a517a7db53b8a36094",
+    "upstream_last_modified": "2026-03-11T18:39:33.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha d4d34d7)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/aoxo/sarvam-30b-uncensored",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "aoxo"
+      ],
+      "source": "https://huggingface.co/aoxo/sarvam-30b-uncensored",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/aoxo/sarvam-30b-uncensored",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2406.11717",
+      "title": "Refusal in Language Models Is Mediated by a Single Direction",
+      "year": 2024,
+      "authors": [
+        "Andy Arditi",
+        "Oscar Obeso",
+        "Aaquib Syed",
+        "Daniel Paleka",
+        "Nina Panickssery",
+        "Wes Gurnee",
+        "Neel Nanda"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2406.11717",
+      "pdf": "https://arxiv.org/pdf/2406.11717",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.996Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/aoxo/sarvam-30b-uncensored"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

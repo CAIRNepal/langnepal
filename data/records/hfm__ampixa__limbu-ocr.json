@@ -1,0 +1,108 @@
+{
+  "id": "hfm:ampixa/limbu-ocr",
+  "type": "model",
+  "source": "huggingface",
+  "title": "limbu-ocr",
+  "hf_id": "ampixa/limbu-ocr",
+  "url": "https://huggingface.co/ampixa/limbu-ocr",
+  "author": "ampixa",
+  "description": "",
+  "languages": [
+    "npi",
+    "lif"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "image-to-text"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "paddleocr",
+  "base_model": [],
+  "datasets_used": [],
+  "license": "apache-2.0",
+  "gated": true,
+  "downloads": 0,
+  "likes": 0,
+  "created_at": "2026-11-28T07:34:11.000Z",
+  "last_modified": "2026-11-28T07:34:20.000Z",
+  "upstream_sha": "5f03139635008624a490e8b5a2767a7543e76260",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/ampixa/limbu-ocr",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:lif",
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-28T11:48:31.006Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "5f03139635008624a490e8b5a2767a7543e76260",
+    "upstream_last_modified": "2026-11-28T07:34:20.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-28T11:48:31.006Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 5f03139)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/46141522818"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/ampixa/limbu-ocr",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ampixa"
+      ],
+      "source": "https://huggingface.co/ampixa/limbu-ocr",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "image-to-text"
+      ],
+      "source": "https://huggingface.co/ampixa/limbu-ocr",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

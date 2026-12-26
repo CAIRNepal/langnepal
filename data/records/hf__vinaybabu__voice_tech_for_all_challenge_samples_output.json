@@ -1,0 +1,119 @@
+{
+  "id": "hf:vinaybabu/voice_tech_for_all_challenge_samples_output",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Voice Tech for All Challenge TTS Samples",
+  "hf_id": "vinaybabu/voice_tech_for_all_challenge_samples_output",
+  "url": "https://huggingface.co/datasets/vinaybabu/voice_tech_for_all_challenge_samples_output",
+  "author": "vinaybabu",
+  "description": "Voice Tech for All Challenge - TTS Evaluation Samples 110 samples across 11 Indian languages with embedded audio. Columns Column Type Description language string Language name sentence string Text synthesized reference_audio Audio Reference speaker audio synthesized_audio Audio TTS synthesized audio MOS float Mean Opinion Score (1-5) Languages (10 samples each) Telugu, Bhojpuri, Magahi, Gujarati, Bengali, Hindi, Marathi…",
+  "languages": [
+    "bho",
+    "mag",
+    "mai"
+  ],
+  "language_count": 11,
+  "scope": "multilingual",
+  "tasks": [
+    "text-to-speech"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 23,
+  "likes": 0,
+  "created_at": "2026-01-28T02:54:01.000Z",
+  "last_modified": "2026-01-28T02:54:19.000Z",
+  "upstream_sha": "4f78a129d7fdf2385c65bb21bfa4cfbd96531b98",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/vinaybabu/voice_tech_for_all_challenge_samples_output",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:bho",
+      "tag:language:mag",
+      "tag:language:mai"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "4f78a129d7fdf2385c65bb21bfa4cfbd96531b98",
+    "upstream_last_modified": "2026-01-28T02:54:19.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 4f78a12)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/vinaybabu/voice_tech_for_all_challenge_samples_output",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "vinaybabu"
+      ],
+      "source": "https://huggingface.co/datasets/vinaybabu/voice_tech_for_all_challenge_samples_output",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-to-speech"
+      ],
+      "source": "https://huggingface.co/datasets/vinaybabu/voice_tech_for_all_challenge_samples_output",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/vinaybabu/voice_tech_for_all_challenge_samples_output/raw/4f78a129d7fdf2385c65bb21bfa4cfbd96531b98/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:25:12.782Z",
+      "upstream_sha": "4f78a129d7fdf2385c65bb21bfa4cfbd96531b98"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

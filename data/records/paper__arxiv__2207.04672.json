@@ -1,0 +1,305 @@
+{
+  "id": "paper:arxiv:2207.04672",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "No Language Left Behind: Scaling Human-Centered Machine Translation",
+  "url": "https://arxiv.org/abs/2207.04672",
+  "author": "NLLB Team, Marta R. Costa-jussà, James Cross et al.",
+  "description": "Driven by the goal of eradicating language barriers on a global scale, machine translation has solidified itself as a key focus of artificial intelligence research today. However, such efforts have coalesced around a small subset of languages, leaving behind the vast majority of mostly low-resource languages. What does it take to break the 200 language barrier while ensuring safe, high quality results, all while keeping ethical considerations in mind? In No Language Left Behind, we took on this challenge by first contextualizing the need for low-resource language translation support through exploratory interviews with native speakers. Then, we created datasets and models aimed at narrowing the performance gap between low and high-resource languages. More specifically, we developed a conditional compute model based on Sparsely Gated Mixture of Experts that is trained on data obtained with",
+  "languages": [
+    "awa",
+    "bho",
+    "mag",
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "scope": "focused",
+  "tasks": [
+    "translation",
+    "text-generation"
+  ],
+  "year": 2022,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2207.04672",
+    "arxiv": "2207.04672",
+    "title": "No Language Left Behind: Scaling Human-Centered Machine Translation",
+    "abstract": "Driven by the goal of eradicating language barriers on a global scale, machine translation has solidified itself as a key focus of artificial intelligence research today. However, such efforts have coalesced around a small subset of languages, leaving behind the vast majority of mostly low-resource languages. What does it take to break the 200 language barrier while ensuring safe, high quality results, all while keeping ethical considerations in mind? In No Language Left Behind, we took on this challenge by first contextualizing the need for low-resource language translation support through exploratory interviews with native speakers. Then, we created datasets and models aimed at narrowing the performance gap between low and high-resource languages. More specifically, we developed a conditional compute model based on Sparsely Gated Mixture of Experts that is trained on data obtained with novel and effective data mining techniques tailored for low-resource languages. We propose multiple architectural and training improvements to counteract overfitting while training on thousands of tasks. Critically, we evaluated the performance of over 40,000 different translation directions using a human-translated benchmark, Flores-200, and combined human evaluation with a novel toxicity benchmark covering all languages in Flores-200 to assess translation safety. Our model achieves an improvement of 44% BLEU relative to the previous state-of-the-art, laying important groundwork towards realizing a universal translation system. Finally, we open source all contributions described in this work, accessible at https://github.com/facebookresearch/fairseq/tree/nllb.",
+    "authors": [
+      "NLLB Team",
+      "Marta R. Costa-jussà",
+      "James Cross",
+      "Onur Çelebi",
+      "Maha Elbayad",
+      "Kenneth Heafield",
+      "Kevin Heffernan",
+      "Elahe Kalbassi",
+      "Janice Lam",
+      "Daniel Licht",
+      "Jean Maillard",
+      "Anna Sun",
+      "Skyler Wang",
+      "Guillaume Wenzek",
+      "Al Youngblood",
+      "Bapi Akula",
+      "Loic Barrault",
+      "Gabriel Mejia Gonzalez",
+      "Prangthip Hansanti",
+      "John Hoffman",
+      "Semarley Jarrett",
+      "Kaushik Ram Sadagopan",
+      "Dirk Rowe",
+      "Shannon Spruit",
+      "Chau Tran",
+      "Pierre Andrews",
+      "Necip Fazil Ayan",
+      "Shruti Bhosale",
+      "Sergey Edunov",
+      "Angela Fan",
+      "Cynthia Gao",
+      "Vedanuj Goswami",
+      "Francisco Guzmán",
+      "Philipp Koehn",
+      "Alexandre Mourachko",
+      "Christophe Ropers",
+      "Safiyyah Saleem",
+      "Holger Schwenk",
+      "Jeff Wang"
+    ],
+    "published": "2022-07-11T07:33:36Z",
+    "year": 2022,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "url": "https://arxiv.org/abs/2207.04672",
+    "pdf": "https://arxiv.org/pdf/2207.04672",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:21:09.037Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:Muennighoff/flores200",
+      "f": "hf__Muennighoff__flores200",
+      "title": "flores200",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:SupriyoCode/flores200",
+      "f": "hf__SupriyoCode__flores200",
+      "title": "flores200",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:VarunGumma/Flores-Indic-Doc-Level",
+      "f": "hf__VarunGumma__Flores-Indic-Doc-Level",
+      "title": "flores-doc",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:arichoux/flores200",
+      "f": "hf__arichoux__flores200",
+      "title": "flores200",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:breakend/nllb-multi-domain",
+      "f": "hf__breakend__nllb-multi-domain",
+      "title": "nllb-multi-domain",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:caoxuhao/flores200",
+      "f": "hf__caoxuhao__flores200",
+      "title": "flores200",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:facebook/flores",
+      "f": "hf__facebook__flores",
+      "title": "flores200",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:meer3305/flores",
+      "f": "hf__meer3305__flores",
+      "title": "flores200",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:neulab/PangeaBench-flores",
+      "f": "hf__neulab__PangeaBench-flores",
+      "title": "flores200",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:openlanguagedata/flores_plus",
+      "f": "hf__openlanguagedata__flores_plus",
+      "title": "flores+",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:openlanguagedata/oldi_seed",
+      "f": "hf__openlanguagedata__oldi_seed",
+      "title": "OLDI-Seed",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:robinhad/long_flores",
+      "f": "hf__robinhad__long_flores",
+      "title": "flores200",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:slone/nllb-200-10M-sample",
+      "f": "hf__slone__nllb-200-10M-sample",
+      "title": "nllb-200-10M-sample",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:vansh62/nllb-200-10M-sample",
+      "f": "hf__vansh62__nllb-200-10M-sample",
+      "title": "nllb-200-10M-sample",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Abu-Dju/nllb-moe-54b",
+      "f": "hfm__Abu-Dju__nllb-moe-54b",
+      "title": "nllb-moe-54b",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:KnutJaegersberg/nllb-moe-54b-4bit",
+      "f": "hfm__KnutJaegersberg__nllb-moe-54b-4bit",
+      "title": "nllb-moe-54b-4bit",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:LangTech-MT/salamandraTA-7b-instruct-WMT25",
+      "f": "hfm__LangTech-MT__salamandraTA-7b-instruct-WMT25",
+      "title": "salamandraTA-7b-instruct-WMT25",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Tomlim/myt5-base",
+      "f": "hfm__Tomlim__myt5-base",
+      "title": "myt5-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Tomlim/myt5-large",
+      "f": "hfm__Tomlim__myt5-large",
+      "title": "myt5-large",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Tomlim/myt5-small",
+      "f": "hfm__Tomlim__myt5-small",
+      "title": "myt5-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:facebook/nllb-moe-54b",
+      "f": "hfm__facebook__nllb-moe-54b",
+      "title": "nllb-moe-54b",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:jknafou/nllb-200-3.3B-ct2-float16",
+      "f": "hfm__jknafou__nllb-200-3.3B-ct2-float16",
+      "title": "nllb-200-3.3B-ct2-float16",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:mijuanlo/nllb-200-3.3B-ct2-int8",
+      "f": "hfm__mijuanlo__nllb-200-3.3B-ct2-int8",
+      "title": "nllb-200-3.3B-ct2-int8",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:mijuanlo/nllb-200-distilled-1.3B-int8-ct2",
+      "f": "hfm__mijuanlo__nllb-200-distilled-1.3B-int8-ct2",
+      "title": "nllb-200-distilled-1.3B-int8-ct2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:mijuanlo/nllb-200-distilled-600M-ct2-int8",
+      "f": "hfm__mijuanlo__nllb-200-distilled-600M-ct2-int8",
+      "title": "nllb-200-distilled-600M-ct2-int8",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:panagoa/nllb-200-1.3b-kbd-pretrain",
+      "f": "hfm__panagoa__nllb-200-1.3b-kbd-pretrain",
+      "title": "nllb-200-1.3b-kbd-pretrain",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:panagoa/nllb-200-1.3b-kbd-v0.1",
+      "f": "hfm__panagoa__nllb-200-1.3b-kbd-v0.1",
+      "title": "nllb-200-1.3b-kbd-v0.1",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:panagoa/nllb-200-1.3b-kbd-v0.2",
+      "f": "hfm__panagoa__nllb-200-1.3b-kbd-v0.2",
+      "title": "nllb-200-1.3b-kbd-v0.2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:panagoa/nllb-200-distilled-600M-kbd-v0.1",
+      "f": "hfm__panagoa__nllb-200-distilled-600M-kbd-v0.1",
+      "title": "nllb-200-distilled-600M-kbd-v0.1",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50",
+    "fetched_at": "2026-11-27T06:21:09.037Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:09.037Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50"
+      }
+    ]
+  }
+}

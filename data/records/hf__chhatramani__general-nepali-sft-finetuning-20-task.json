@@ -1,0 +1,142 @@
+{
+  "id": "hf:chhatramani/general-nepali-sft-finetuning-20-task",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "General Nepali SFT Fine-Tuning Dataset (20 Tasks)",
+  "hf_id": "chhatramani/general-nepali-sft-finetuning-20-task",
+  "url": "https://huggingface.co/datasets/chhatramani/general-nepali-sft-finetuning-20-task",
+  "author": "chhatramani",
+  "description": "General Nepali SFT Fine-Tuning Dataset — 20 Tasks Author: Chhatramani Yadav Language: Nepali (नेपाली, ne, Devanagari script) Size: 5,500 examples · 20 task types · train 5,220 / validation 280 Format: Alpaca-style (id, instruction, input, output, task + metadata), outputs in Markdown Companion benchmark: GNLB — General Nepali Language Benchmark Overview A supervised fine-tuning (SFT) dataset for teaching pretrained (base) models to follow instructions in Nepali…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation",
+    "question-answering",
+    "multiple-choice"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 78,
+  "likes": 0,
+  "created_at": "2026-12-08T18:07:18.000Z",
+  "last_modified": "2026-12-08T18:07:46.000Z",
+  "upstream_sha": "f60dfa02dde5e215d4f620847f7a1bbbe7c9fde8",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/general-nepali-sft-finetuning-20-task",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-09T16:48:11.208Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "f60dfa02dde5e215d4f620847f7a1bbbe7c9fde8",
+    "upstream_last_modified": "2026-12-08T18:07:46.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-09T16:48:11.208Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha f60dfa0)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48353458412"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/chhatramani/general-nepali-sft-finetuning-20-task",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "**CC BY-SA 4.0**",
+      "source": "https://huggingface.co/datasets/chhatramani/general-nepali-sft-finetuning-20-task/raw/f60dfa02dde5e215d4f620847f7a1bbbe7c9fde8/README.md",
+      "via": "dataset card § Licence"
+    },
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/general-nepali-sft-finetuning-20-task",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "machine-generated"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/general-nepali-sft-finetuning-20-task/raw/f60dfa02dde5e215d4f620847f7a1bbbe7c9fde8/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "machine-generated"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/general-nepali-sft-finetuning-20-task/raw/f60dfa02dde5e215d4f620847f7a1bbbe7c9fde8/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "question-answering",
+        "multiple-choice"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/general-nepali-sft-finetuning-20-task",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **No human validation.** Construction and review were AI-assisted with automated checks; native Nepali speakers have not yet reviewed the data. Errors may remain — review a sample before production training runs.\n- Some template artefacts remain (e.g. scene-setting prefixes in commonsense items, report-style structure in many summaries).\n- Difficulty labels are generator-assigned, not calibrated on model performance.\n- Translation direction is mixed (ne→en and en→ne); English outputs appear only in machine_translation examples.",
+      "source": "https://huggingface.co/datasets/chhatramani/general-nepali-sft-finetuning-20-task/raw/f60dfa02dde5e215d4f620847f7a1bbbe7c9fde8/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{yadav2026nepali_sft,\n  author       = {Chhatramani Yadav},\n  title        = {General Nepali SFT Fine-Tuning Dataset (20 Tasks)},\n  year         = {2026},\n  howpublished = {Hugging Face Datasets}\n}",
+      "source": "https://huggingface.co/datasets/chhatramani/general-nepali-sft-finetuning-20-task/raw/f60dfa02dde5e215d4f620847f7a1bbbe7c9fde8/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/general-nepali-sft-finetuning-20-task/raw/f60dfa02dde5e215d4f620847f7a1bbbe7c9fde8/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-09T16:48:40.609Z",
+      "upstream_sha": "f60dfa02dde5e215d4f620847f7a1bbbe7c9fde8"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "hfm:sidskarki/qwen3-4b-nepali",
+  "type": "model",
+  "source": "huggingface",
+  "title": "qwen3-4b-nepali",
+  "hf_id": "sidskarki/qwen3-4b-nepali",
+  "url": "https://huggingface.co/sidskarki/qwen3-4b-nepali",
+  "author": "sidskarki",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "peft",
+  "base_model": [
+    "Qwen/Qwen3-4B"
+  ],
+  "datasets_used": [
+    "uonlp/CulturaX",
+    "HuggingFaceFW/fineweb",
+    "sharad461/wiseyak-sft-nepali"
+  ],
+  "license": "other",
+  "gated": false,
+  "downloads": 0,
+  "likes": 0,
+  "created_at": "2026-05-03T08:50:46.000Z",
+  "last_modified": "2026-05-12T07:28:25.000Z",
+  "upstream_sha": "c8d4664c5403b8f6e9f4271bb3bc0d2a4f426fbd",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/sidskarki/qwen3-4b-nepali",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "c8d4664c5403b8f6e9f4271bb3bc0d2a4f426fbd",
+    "upstream_last_modified": "2026-05-12T07:28:25.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha c8d4664)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/sidskarki/qwen3-4b-nepali",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "sidskarki"
+      ],
+      "source": "https://huggingface.co/sidskarki/qwen3-4b-nepali",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/sidskarki/qwen3-4b-nepali",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "id": "hf:chhatramani/nepal-legal-benchmark-20task",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepal Legal Benchmark — 20 Tasks (NyayaLM Bench)",
+  "hf_id": "chhatramani/nepal-legal-benchmark-20task",
+  "url": "https://huggingface.co/datasets/chhatramani/nepal-legal-benchmark-20task",
+  "author": "chhatramani",
+  "description": "🇳🇵 Nepal Legal Benchmark — 20 Tasks (NyayaLM Bench, 2,100 items) A bilingual (Nepali–English) held-out evaluation benchmark for Nepal legal language models, built for NyayaLM, a 200M small bilingual legal model built from scratch. It is not training data: do not fine-tune on it. Use it only to measure a model, with evaluate.py. This is the expanded successor to chhatramani/nepal-legal-benchmark (1,000 items, 9 tasks). The original 1,000 items are included verbatim with their…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "question-answering",
+    "text-classification",
+    "text-generation"
+  ],
+  "task_ids": [
+    "closed-domain-qa",
+    "multiple-choice-qa",
+    "natural-language-inference"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 154,
+  "likes": 0,
+  "created_at": "2026-12-08T17:18:15.000Z",
+  "last_modified": "2026-12-08T17:18:36.000Z",
+  "upstream_sha": "f06e55fa53360e97cce37ffaa6729fe326f3c965",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/nepal-legal-benchmark-20task",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-09T16:48:11.208Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "f06e55fa53360e97cce37ffaa6729fe326f3c965",
+    "upstream_last_modified": "2026-12-08T17:18:36.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-09T16:48:11.208Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha f06e55f)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48353458412"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-legal-benchmark-20task",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-legal-benchmark-20task",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering",
+        "text-classification",
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-legal-benchmark-20task",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- Outcome labels for judgement tasks are pattern-extracted, not\n  human-adjudicated. The strict operative-sentence rule is conservative\n  (multi-label judgements dropped), but a Nepal advocate should spot-check\n  the 100 outcome items before citing outcome-prediction accuracy.\n- Curated gold answers encode the law as summarised in the sources above;\n  a small number of section numbers (notably Penal Code offence numbering,\n  where secondary summaries differ) should be re-checked by a Nepal advocate\n  against the Law Commission text. Section numbers for corpus-derived items\n  come directly from the source dataset and are the most reliable rows.\n- No amendment-tracking, no long-document or multi-hop reasoning.\n  `difficulty` is author-assigned, not calibrated by model performance.\n- Amendments after the source snapshots (e.g. 2082 BS) are not reflected.\n- This benchmark is **not legal advice**. Gold answers summarise statutes\n  and judgements; they do not apply law to any person's facts.",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-legal-benchmark-20task/raw/f06e55fa53360e97cce37ffaa6729fe326f3c965/README.md",
+      "via": "dataset card § Limitations (expert review still required)"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{nyayalm_bench_20task_2026,\n  title  = {Nepal Legal Benchmark (NyayaLM Bench): 2,100-item bilingual evaluation set, 20 tasks},\n  author = {NyayaLM team},\n  year   = {2026},\n  note   = {instruction/input/output format; single test split; CC-BY-4.0}\n}",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-legal-benchmark-20task/raw/f06e55fa53360e97cce37ffaa6729fe326f3c965/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/nepal-legal-benchmark-20task/raw/f06e55fa53360e97cce37ffaa6729fe326f3c965/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-09T16:48:40.209Z",
+      "upstream_sha": "f06e55fa53360e97cce37ffaa6729fe326f3c965"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

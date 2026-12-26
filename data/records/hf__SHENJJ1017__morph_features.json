@@ -1,0 +1,224 @@
+{
+  "id": "hf:SHENJJ1017/morph_features",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "UniMorph + UniSegments Morph Data",
+  "hf_id": "SHENJJ1017/morph_features",
+  "url": "https://huggingface.co/datasets/SHENJJ1017/morph_features",
+  "author": "SHENJJ1017",
+  "description": "UniMorph + UniSegments Morph Data This dataset pairs UniMorph inflectional features with UniSegments segmentations. For languages without UniSegments coverage, segmentation defaults to the unsegmented word form itself. This resource is a necessary component for evaluating Tokenizer Morphological Plausibility, as introduced in Tokenizer Morphological Plausibility (https://arxiv.org/abs/2601.18536). The data generation process follows the implementation provided in the official…",
+  "languages": [
+    "klr",
+    "mag"
+  ],
+  "language_count": 179,
+  "scope": "multilingual",
+  "tasks": [
+    "token-classification",
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10M<n<100M",
+  "license": "other",
+  "gated": false,
+  "downloads": 619,
+  "likes": 1,
+  "created_at": "2026-02-16T23:11:26.000Z",
+  "last_modified": "2026-02-17T22:53:18.000Z",
+  "upstream_sha": "c0d6c4c9cdd8926fe973c6de1426c64ad36fb42d",
+  "arxiv": [
+    "2601.18536"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/SHENJJ1017/morph_features",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:klr",
+      "tag:language:mag"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "c0d6c4c9cdd8926fe973c6de1426c64ad36fb42d",
+    "upstream_last_modified": "2026-02-17T22:53:18.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha c0d6c4c)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/SHENJJ1017/morph_features",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Each language file inherits the more restrictive license between its UniMorph source and UniSegments source (when present). The table below lists the final per-language license and source licenses. If a license is `null`, it was not found in the source metadata.",
+      "source": "https://huggingface.co/datasets/SHENJJ1017/morph_features/raw/c0d6c4c9cdd8926fe973c6de1426c64ad36fb42d/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "SHENJJ1017"
+      ],
+      "source": "https://huggingface.co/datasets/SHENJJ1017/morph_features",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "token-classification",
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/SHENJJ1017/morph_features",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/SHENJJ1017/morph_features/raw/c0d6c4c9cdd8926fe973c6de1426c64ad36fb42d/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:11.552Z",
+      "upstream_sha": "c0d6c4c9cdd8926fe973c6de1426c64ad36fb42d"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "acl:2022.lrec-1.122",
+      "title": "acl:2022.lrec-1.122",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/2022.lrec-1.122",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/SHENJJ1017/morph_features/raw/c0d6c4c9cdd8926fe973c6de1426c64ad36fb42d/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "acl:2022.lrec-1.89",
+      "title": "acl:2022.lrec-1.89",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/2022.lrec-1.89",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/SHENJJ1017/morph_features/raw/c0d6c4c9cdd8926fe973c6de1426c64ad36fb42d/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2601.18536",
+      "title": "Evaluating Morphological Plausibility of Subword Tokenization via Statistical Alignment with Morpho-Syntactic Features",
+      "year": 2026,
+      "authors": [
+        "Abishek Stephen",
+        "Jindřich Libovický"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2601.18536",
+      "pdf": "https://arxiv.org/pdf/2601.18536",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/SHENJJ1017/morph_features",
+          "https://huggingface.co/datasets/SHENJJ1017/morph_features/raw/c0d6c4c9cdd8926fe973c6de1426c64ad36fb42d/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

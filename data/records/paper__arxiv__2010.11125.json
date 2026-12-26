@@ -1,0 +1,256 @@
+{
+  "id": "paper:arxiv:2010.11125",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Beyond English-Centric Multilingual Machine Translation",
+  "url": "https://arxiv.org/abs/2010.11125",
+  "author": "Angela Fan, Shruti Bhosale, Holger Schwenk et al.",
+  "description": "Existing work in translation demonstrated the potential of massively multilingual machine translation by training a single model able to translate between any pair of languages. However, much of this work is English-Centric by training only on data which was translated from or to English. While this is supported by large sources of training data, it does not reflect translation needs worldwide. In this work, we create a true Many-to-Many multilingual translation model that can translate directly between any pair of 100 languages. We build and open source a training dataset that covers thousands of language directions with supervised data, created through large-scale mining. Then, we explore how to effectively increase model capacity through a combination of dense scaling and language-specific sparse parameters to create high quality models. Our focus on non-English-Centric models brings ",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "year": 2020,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2010.11125",
+    "arxiv": "2010.11125",
+    "title": "Beyond English-Centric Multilingual Machine Translation",
+    "abstract": "Existing work in translation demonstrated the potential of massively multilingual machine translation by training a single model able to translate between any pair of languages. However, much of this work is English-Centric by training only on data which was translated from or to English. While this is supported by large sources of training data, it does not reflect translation needs worldwide. In this work, we create a true Many-to-Many multilingual translation model that can translate directly between any pair of 100 languages. We build and open source a training dataset that covers thousands of language directions with supervised data, created through large-scale mining. Then, we explore how to effectively increase model capacity through a combination of dense scaling and language-specific sparse parameters to create high quality models. Our focus on non-English-Centric models brings gains of more than 10 BLEU when directly translating between non-English directions while performing competitively to the best single systems of WMT. We open-source our scripts so that others may reproduce the data, evaluation, and final M2M-100 model.",
+    "authors": [
+      "Angela Fan",
+      "Shruti Bhosale",
+      "Holger Schwenk",
+      "Zhiyi Ma",
+      "Ahmed El-Kishky",
+      "Siddharth Goyal",
+      "Mandeep Baines",
+      "Onur Celebi",
+      "Guillaume Wenzek",
+      "Vishrav Chaudhary",
+      "Naman Goyal",
+      "Tom Birch",
+      "Vitaliy Liptchinsky",
+      "Sergey Edunov",
+      "Edouard Grave",
+      "Michael Auli",
+      "Armand Joulin"
+    ],
+    "published": "2020-10-21T17:01:23Z",
+    "year": 2020,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "url": "https://arxiv.org/abs/2010.11125",
+    "pdf": "https://arxiv.org/pdf/2010.11125",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2406.16783,2412.13860,2601.18536,2308.11596,1911.02116,1911.00359,2608.16344,2410.17973,2602.08600,2610.40516,2611.34785,2406.13748,2407.13435,2209.07562,2406.15481,2103.01913,1512.03385,1905.00641,2403.01926,2410.00037,2212.04356,2309.01859,2004.09813,1907.05791,2512.13884,2502.12852,2501.06117,1911.04944,2010.11125,2507.11832&max_results=30",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:21:09.038Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:xezpeleta/ccmatrix",
+      "f": "hf__xezpeleta__ccmatrix",
+      "title": "CCMatrixV1",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:yhavinga/ccmatrix",
+      "f": "hf__yhavinga__ccmatrix",
+      "title": "CCMatrixV1",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Abu-Dju/m2m100-12B-last-ckpt",
+      "f": "hfm__Abu-Dju__m2m100-12B-last-ckpt",
+      "title": "m2m100-12B-last-ckpt",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Ammad1Ali/m2m100_1.2B-2.0",
+      "f": "hfm__Ammad1Ali__m2m100_1.2B-2.0",
+      "title": "m2m100_1.2B-2.0",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Ammad1Ali/m2m100_418M-2.0",
+      "f": "hfm__Ammad1Ali__m2m100_418M-2.0",
+      "title": "m2m100_418M-2.0",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:CollectionStudio/m2m100_418M",
+      "f": "hfm__CollectionStudio__m2m100_418M",
+      "title": "m2m100_418M",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ExclusiveMoviesOfficial/m2m100_418M",
+      "f": "hfm__ExclusiveMoviesOfficial__m2m100_418M",
+      "title": "m2m100_418M",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:GGDesign-2026/m2m100-12B-avg-10-ckpt",
+      "f": "hfm__GGDesign-2026__m2m100-12B-avg-10-ckpt",
+      "title": "m2m100-12B-avg-10-ckpt",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:UIAFUQHFI/m2m100_418M",
+      "f": "hfm__UIAFUQHFI__m2m100_418M",
+      "title": "m2m100_418M",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:entai2965/m2m100-1.2B-ctranslate2",
+      "f": "hfm__entai2965__m2m100-1.2B-ctranslate2",
+      "title": "m2m100-1.2B-ctranslate2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:entai2965/m2m100-418M-ctranslate2",
+      "f": "hfm__entai2965__m2m100-418M-ctranslate2",
+      "title": "m2m100-418M-ctranslate2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:facebook/m2m100-12B-avg-10-ckpt",
+      "f": "hfm__facebook__m2m100-12B-avg-10-ckpt",
+      "title": "m2m100-12B-avg-10-ckpt",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:facebook/m2m100-12B-avg-5-ckpt",
+      "f": "hfm__facebook__m2m100-12B-avg-5-ckpt",
+      "title": "m2m100-12B-avg-5-ckpt",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:facebook/m2m100-12B-last-ckpt",
+      "f": "hfm__facebook__m2m100-12B-last-ckpt",
+      "title": "m2m100-12B-last-ckpt",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:facebook/m2m100_1.2B",
+      "f": "hfm__facebook__m2m100_1.2B",
+      "title": "m2m100_1.2B",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:facebook/m2m100_418M",
+      "f": "hfm__facebook__m2m100_418M",
+      "title": "m2m100_418M",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:icelake1234/m2m100_1.2B",
+      "f": "hfm__icelake1234__m2m100_1.2B",
+      "title": "m2m100_1.2B",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ikeno-ada/m2m100_418-mt-bitsandbytes-4bit",
+      "f": "hfm__ikeno-ada__m2m100_418-mt-bitsandbytes-4bit",
+      "title": "m2m100_418-mt-bitsandbytes-4bit",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:jncraton/m2m100_1.2B-ct2-int8",
+      "f": "hfm__jncraton__m2m100_1.2B-ct2-int8",
+      "title": "m2m100_1.2B-ct2-int8",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:jncraton/m2m100_418M-ct2-int8",
+      "f": "hfm__jncraton__m2m100_418M-ct2-int8",
+      "title": "m2m100_418M-ct2-int8",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:kuvyrcom/m2m100_418M",
+      "f": "hfm__kuvyrcom__m2m100_418M",
+      "title": "m2m100_418M",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:michaelfeil/ct2fast-m2m100-12B-last-ckpt",
+      "f": "hfm__michaelfeil__ct2fast-m2m100-12B-last-ckpt",
+      "title": "ct2fast-m2m100-12B-last-ckpt",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:michaelfeil/ct2fast-m2m100_1.2B",
+      "f": "hfm__michaelfeil__ct2fast-m2m100_1.2B",
+      "title": "ct2fast-m2m100_1.2B",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:michaelfeil/ct2fast-m2m100_418M",
+      "f": "hfm__michaelfeil__ct2fast-m2m100_418M",
+      "title": "ct2fast-m2m100_418M",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:pcq8848/m2m100_418M",
+      "f": "hfm__pcq8848__m2m100_418M",
+      "title": "m2m100_418M",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:zarnite/m2m100_418M",
+      "f": "hfm__zarnite__m2m100_418M",
+      "title": "m2m100_418M",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2406.16783,2412.13860,2601.18536,2308.11596,1911.02116,1911.00359,2608.16344,2410.17973,2602.08600,2610.40516,2611.34785,2406.13748,2407.13435,2209.07562,2406.15481,2103.01913,1512.03385,1905.00641,2403.01926,2410.00037,2212.04356,2309.01859,2004.09813,1907.05791,2512.13884,2502.12852,2501.06117,1911.04944,2010.11125,2507.11832&max_results=30",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2406.16783,2412.13860,2601.18536,2308.11596,1911.02116,1911.00359,2608.16344,2410.17973,2602.08600,2610.40516,2611.34785,2406.13748,2407.13435,2209.07562,2406.15481,2103.01913,1512.03385,1905.00641,2403.01926,2410.00037,2212.04356,2309.01859,2004.09813,1907.05791,2512.13884,2502.12852,2501.06117,1911.04944,2010.11125,2507.11832&max_results=30",
+    "fetched_at": "2026-11-27T06:21:09.038Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:09.038Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2406.16783,2412.13860,2601.18536,2308.11596,1911.02116,1911.00359,2608.16344,2410.17973,2602.08600,2610.40516,2611.34785,2406.13748,2407.13435,2209.07562,2406.15481,2103.01913,1512.03385,1905.00641,2403.01926,2410.00037,2212.04356,2309.01859,2004.09813,1907.05791,2512.13884,2502.12852,2501.06117,1911.04944,2010.11125,2507.11832&max_results=30"
+      }
+    ]
+  }
+}

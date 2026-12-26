@@ -1,0 +1,156 @@
+{
+  "id": "hf:cometadata/ror-matching-train-validation-test",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "ROR Affiliation Matching (DataCite + Crossref + AffRoDB + Synthetic OpenAlex)",
+  "hf_id": "cometadata/ror-matching-train-validation-test",
+  "url": "https://huggingface.co/datasets/cometadata/ror-matching-train-validation-test",
+  "author": "cometadata",
+  "description": "ROR Affiliation Matching (DataCite + Crossref + AffRoDB + Synthetic OpenAlex) Raw author-affiliation strings paired with the ROR (Research Organization Registry) identifiers they should resolve to, prepared for training and evaluating affiliation matching and entity-linking systems. The dataset ships six subsets (loadable as Hugging Face configs), each split into train/validation/test: Subset Records Source Empty-label rows crossref (default) 3,000 Crossref-derived…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 39,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification",
+    "token-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc0-1.0",
+  "gated": false,
+  "downloads": 273,
+  "likes": 1,
+  "created_at": "2026-06-15T05:48:17.000Z",
+  "last_modified": "2026-08-13T02:37:51.000Z",
+  "upstream_sha": "c7531a8a0b86145a2bffb6fe76994d607266fade",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/cometadata/ror-matching-train-validation-test",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "c7531a8a0b86145a2bffb6fe76994d607266fade",
+    "upstream_last_modified": "2026-08-13T02:37:51.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha c7531a8)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc0-1.0",
+      "source": "https://huggingface.co/datasets/cometadata/ror-matching-train-validation-test",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "cometadata"
+      ],
+      "source": "https://huggingface.co/datasets/cometadata/ror-matching-train-validation-test",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification",
+        "token-classification"
+      ],
+      "source": "https://huggingface.co/datasets/cometadata/ror-matching-train-validation-test",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{kallipoliti_2025_affrodb,\n  author    = {Kallipoliti, Myrto and Chatzopoulos, Serafeim and Vergoulis, Thanasis},\n  title     = {AffRoDB: Curated Mappings of affiliation strings to ROR identifiers},\n  year      = {2025},\n  version   = {1.0},\n  publisher = {Zenodo},\n  doi       = {10.5281/zenodo.15322097},\n  url       = {https://doi.org/10.5281/zenodo.15322097}\n}",
+      "source": "https://huggingface.co/datasets/cometadata/ror-matching-train-validation-test/raw/c7531a8a0b86145a2bffb6fe76994d607266fade/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/cometadata/ror-matching-train-validation-test/raw/c7531a8a0b86145a2bffb6fe76994d607266fade/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:51.719Z",
+      "upstream_sha": "c7531a8a0b86145a2bffb6fe76994d607266fade"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.5281/zenodo.15322097",
+      "title": "AffRoDB: Curated Mappings of affiliation strings to ROR identifiers",
+      "year": 2025,
+      "authors": [
+        "Myrto Kallipoliti",
+        "Serafeim Chatzopoulos",
+        "Thanasis Vergoulis"
+      ],
+      "venue": "Zenodo",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.15322097",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/cometadata/ror-matching-train-validation-test/raw/c7531a8a0b86145a2bffb6fe76994d607266fade/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

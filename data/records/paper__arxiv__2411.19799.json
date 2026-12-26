@@ -1,0 +1,136 @@
+{
+  "id": "paper:arxiv:2411.19799",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "INCLUDE: Evaluating Multilingual Language Understanding with Regional Knowledge",
+  "url": "https://arxiv.org/abs/2411.19799",
+  "author": "Angelika Romanou, Negar Foroutan, Anna Sotnikova et al.",
+  "description": "The performance differential of large language models (LLM) between languages hinders their effective deployment in many regions, inhibiting the potential economic and societal value of generative AI tools in many communities. However, the development of functional LLMs in many languages (\\ie, multilingual LLMs) is bottlenecked by the lack of high-quality evaluation resources in languages other than English. Moreover, current practices in multilingual benchmark construction often translate English resources, ignoring the regional and cultural knowledge of the environments in which multilingual systems would be used. In this work, we construct an evaluation suite of 197,243 QA pairs from local exam sources to measure the capabilities of multilingual LLMs in a variety of regional contexts. Our novel resource, INCLUDE, is a comprehensive knowledge- and reasoning-centric benchmark across 44 ",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "multiple-choice"
+  ],
+  "year": 2024,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2411.19799",
+    "arxiv": "2411.19799",
+    "title": "INCLUDE: Evaluating Multilingual Language Understanding with Regional Knowledge",
+    "abstract": "The performance differential of large language models (LLM) between languages hinders their effective deployment in many regions, inhibiting the potential economic and societal value of generative AI tools in many communities. However, the development of functional LLMs in many languages (\\ie, multilingual LLMs) is bottlenecked by the lack of high-quality evaluation resources in languages other than English. Moreover, current practices in multilingual benchmark construction often translate English resources, ignoring the regional and cultural knowledge of the environments in which multilingual systems would be used. In this work, we construct an evaluation suite of 197,243 QA pairs from local exam sources to measure the capabilities of multilingual LLMs in a variety of regional contexts. Our novel resource, INCLUDE, is a comprehensive knowledge- and reasoning-centric benchmark across 44 written languages that evaluates multilingual LLMs for performance in the actual language environments where they would be deployed.",
+    "authors": [
+      "Angelika Romanou",
+      "Negar Foroutan",
+      "Anna Sotnikova",
+      "Zeming Chen",
+      "Sree Harsha Nelaturu",
+      "Shivalika Singh",
+      "Rishabh Maheshwary",
+      "Micol Altomare",
+      "Mohamed A. Haggag",
+      "Snegha A",
+      "Alfonso Amayuelas",
+      "Azril Hafizi Amirudin",
+      "Viraat Aryabumi",
+      "Danylo Boiko",
+      "Michael Chang",
+      "Jenny Chim",
+      "Gal Cohen",
+      "Aditya Kumar Dalmia",
+      "Abraham Diress",
+      "Sharad Duwal",
+      "Daniil Dzenhaliou",
+      "Daniel Fernando Erazo Florez",
+      "Fabian Farestam",
+      "Joseph Marvin Imperial",
+      "Shayekh Bin Islam",
+      "Perttu Isotalo",
+      "Maral Jabbarishiviari",
+      "Börje F. Karlsson",
+      "Eldar Khalilov",
+      "Christopher Klamm",
+      "Fajri Koto",
+      "Dominik Krzemiński",
+      "Gabriel Adriano de Melo",
+      "Syrielle Montariol",
+      "Yiyang Nan",
+      "Joel Niklaus",
+      "Jekaterina Novikova",
+      "Johan Samir Obando Ceron",
+      "Debjit Paul",
+      "Esther Ploeger",
+      "Jebish Purbey",
+      "Swati Rajwal",
+      "Selvan Sunitha Ravi",
+      "Sara Rydell",
+      "Roshan Santhosh",
+      "Drishti Sharma",
+      "Marjana Prifti Skenduli",
+      "Arshia Soltani Moakhar",
+      "Bardia Soltani Moakhar",
+      "Ran Tamir",
+      "Ayush Kumar Tarun",
+      "Azmine Toushik Wasi",
+      "Thenuka Ovin Weerasinghe",
+      "Serhan Yilmaz",
+      "Mike Zhang",
+      "Imanol Schlag",
+      "Marzieh Fadaee",
+      "Sara Hooker",
+      "Antoine Bosselut"
+    ],
+    "published": "2024-11-29T16:03:14Z",
+    "year": 2024,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL"
+    ],
+    "url": "https://arxiv.org/abs/2411.19799",
+    "pdf": "https://arxiv.org/pdf/2411.19799",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2412.03304,2411.19799,2504.07072,2610.29968,2611.10044,2112.08804,2610.03367,2309.07445,2605.29637,2603.14563,2010.14571,2004.11867,1912.06670,2604.20549,2412.08274,2502.04314,2603.16309,2205.08533,2511.09690,2303.15265,2610.19190,2408.10441,2404.16816,2502.12301,2203.10752,2101.00390,2007.10310,2104.08524,2410.03115,2408.03326,2404.10690,2307.07049,2508.13079,2503.10267,2602.13139,2305.13820,2506.18421,2009.03300,2307.16039,1801.07779,2510.24081,2502.13595,2210.07316,2004.10643,2603.17512,2602.23940,2607.13081,2008.00401,2305.15011,2411.15734&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:21:09.038Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:CohereLabs/include-base-44",
+      "f": "hf__CohereLabs__include-base-44",
+      "title": "include-base-44",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:CohereLabs/include-lite-44",
+      "f": "hf__CohereLabs__include-lite-44",
+      "title": "include-lite-44",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:HYUKI5/CohereLabs__include-base-44",
+      "f": "hf__HYUKI5__CohereLabs__include-base-44",
+      "title": "CohereLabs/include-base-44 (mirror)",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2412.03304,2411.19799,2504.07072,2610.29968,2611.10044,2112.08804,2610.03367,2309.07445,2605.29637,2603.14563,2010.14571,2004.11867,1912.06670,2604.20549,2412.08274,2502.04314,2603.16309,2205.08533,2511.09690,2303.15265,2610.19190,2408.10441,2404.16816,2502.12301,2203.10752,2101.00390,2007.10310,2104.08524,2410.03115,2408.03326,2404.10690,2307.07049,2508.13079,2503.10267,2602.13139,2305.13820,2506.18421,2009.03300,2307.16039,1801.07779,2510.24081,2502.13595,2210.07316,2004.10643,2603.17512,2602.23940,2607.13081,2008.00401,2305.15011,2411.15734&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2412.03304,2411.19799,2504.07072,2610.29968,2611.10044,2112.08804,2610.03367,2309.07445,2605.29637,2603.14563,2010.14571,2004.11867,1912.06670,2604.20549,2412.08274,2502.04314,2603.16309,2205.08533,2511.09690,2303.15265,2610.19190,2408.10441,2404.16816,2502.12301,2203.10752,2101.00390,2007.10310,2104.08524,2410.03115,2408.03326,2404.10690,2307.07049,2508.13079,2503.10267,2602.13139,2305.13820,2506.18421,2009.03300,2307.16039,1801.07779,2510.24081,2502.13595,2210.07316,2004.10643,2603.17512,2602.23940,2607.13081,2008.00401,2305.15011,2411.15734&max_results=50",
+    "fetched_at": "2026-11-27T06:21:09.038Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:09.038Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2412.03304,2411.19799,2504.07072,2610.29968,2611.10044,2112.08804,2610.03367,2309.07445,2605.29637,2603.14563,2010.14571,2004.11867,1912.06670,2604.20549,2412.08274,2502.04314,2603.16309,2205.08533,2511.09690,2303.15265,2610.19190,2408.10441,2404.16816,2502.12301,2203.10752,2101.00390,2007.10310,2104.08524,2410.03115,2408.03326,2404.10690,2307.07049,2508.13079,2503.10267,2602.13139,2305.13820,2506.18421,2009.03300,2307.16039,1801.07779,2510.24081,2502.13595,2210.07316,2004.10643,2603.17512,2602.23940,2607.13081,2008.00401,2305.15011,2411.15734&max_results=50"
+      }
+    ]
+  }
+}

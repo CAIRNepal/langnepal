@@ -1,0 +1,111 @@
+{
+  "id": "hfm:ankitklakra/hindi-to-kurukh",
+  "type": "model",
+  "source": "huggingface",
+  "title": "hindi-to-kurukh",
+  "hf_id": "ankitklakra/hindi-to-kurukh",
+  "url": "https://huggingface.co/ankitklakra/hindi-to-kurukh",
+  "author": "ankitklakra",
+  "description": "",
+  "languages": [
+    "kru"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "translation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": null,
+  "base_model": [
+    "google/mt5-small"
+  ],
+  "datasets_used": [
+    "bharatavani-dictionary",
+    "community-data"
+  ],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 35,
+  "likes": 1,
+  "created_at": "2025-12-06T09:49:54.000Z",
+  "last_modified": "2025-12-13T14:50:16.000Z",
+  "upstream_sha": "4cc22ea7d13ad168afbecbfefb1b12a9e15fea77",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/ankitklakra/hindi-to-kurukh",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:kru"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "4cc22ea7d13ad168afbecbfefb1b12a9e15fea77",
+    "upstream_last_modified": "2025-12-13T14:50:16.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 4cc22ea)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/ankitklakra/hindi-to-kurukh",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ankitklakra"
+      ],
+      "source": "https://huggingface.co/ankitklakra/hindi-to-kurukh",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/ankitklakra/hindi-to-kurukh",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

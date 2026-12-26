@@ -1,0 +1,123 @@
+{
+  "id": "hf:himalaya-ai/devanagari_ocr_graphemes",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Devanagari OCR Graphemes",
+  "hf_id": "himalaya-ai/devanagari_ocr_graphemes",
+  "url": "https://huggingface.co/datasets/himalaya-ai/devanagari_ocr_graphemes",
+  "author": "himalaya-ai",
+  "description": "Devanagari OCR Grapheme Dataset This repository hosts a grapheme‑level OCR dataset for the Devanagari script. Each data point consists of an image of a single grapheme and its corresponding Unicode text. Dataset Structure . ├── data/ # Directory containing all PNG images (e.g., 00000.png, 00001.png, ...) ├── devanagari_ocr_graphemes.json # ShareGPT‑formatted JSON file └── README.md # This file data/ – Images are stored in…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 3,
+  "scope": "focused",
+  "tasks": [
+    "image-classification",
+    "image-to-text"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "image"
+  ],
+  "media": "image",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "mit",
+  "gated": false,
+  "downloads": 38,
+  "likes": 1,
+  "created_at": "2026-06-10T14:02:10.000Z",
+  "last_modified": "2026-06-10T17:12:38.000Z",
+  "upstream_sha": "d8058e81b47e2b047eba92c747df5237a4ad0f03",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/himalaya-ai/devanagari_ocr_graphemes",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "d8058e81b47e2b047eba92c747df5237a4ad0f03",
+    "upstream_last_modified": "2026-06-10T17:12:38.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha d8058e8)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/himalaya-ai/devanagari_ocr_graphemes",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "The dataset is released under the **CC‑BY‑4.0** license. Feel free to use, share, and adapt it, provided proper attribution is given.\n\n---",
+      "source": "https://huggingface.co/datasets/himalaya-ai/devanagari_ocr_graphemes/raw/d8058e81b47e2b047eba92c747df5237a4ad0f03/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "himalaya-ai"
+      ],
+      "source": "https://huggingface.co/datasets/himalaya-ai/devanagari_ocr_graphemes",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "image-classification",
+        "image-to-text"
+      ],
+      "source": "https://huggingface.co/datasets/himalaya-ai/devanagari_ocr_graphemes",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{devanagari_ocr_graphemes,\n  author    = {Shubham Karampure et al.},\n  title     = {Devanagari Grapheme OCR Dataset},\n  year      = {2024},\n  url       = {https://www.kaggle.com/datasets/shubhamkarampure/sanskrit-devanagari-graphemes},\n  license   = {CC BY 4.0}\n}",
+      "source": "https://huggingface.co/datasets/himalaya-ai/devanagari_ocr_graphemes/raw/d8058e81b47e2b047eba92c747df5237a4ad0f03/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/himalaya-ai/devanagari_ocr_graphemes/raw/d8058e81b47e2b047eba92c747df5237a4ad0f03/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:08.263Z",
+      "upstream_sha": "d8058e81b47e2b047eba92c747df5237a4ad0f03"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

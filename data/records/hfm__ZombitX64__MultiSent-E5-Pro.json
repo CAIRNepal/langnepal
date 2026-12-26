@@ -1,0 +1,150 @@
+{
+  "id": "hfm:ZombitX64/MultiSent-E5-Pro",
+  "type": "model",
+  "source": "huggingface",
+  "title": "MultiSent-E5-Pro",
+  "hf_id": "ZombitX64/MultiSent-E5-Pro",
+  "url": "https://huggingface.co/ZombitX64/MultiSent-E5-Pro",
+  "author": "ZombitX64",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 93,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [
+    "intfloat/multilingual-e5-large"
+  ],
+  "datasets_used": [],
+  "license": "cc-by-nc-nd-4.0",
+  "gated": false,
+  "downloads": 22,
+  "likes": 1,
+  "created_at": "2025-07-22T22:34:38.000Z",
+  "last_modified": "2025-08-04T06:03:40.000Z",
+  "upstream_sha": "71fba91e7e4dba37f68591799d17c143bd9ac1bc",
+  "arxiv": [
+    "2402.05672"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/ZombitX64/MultiSent-E5-Pro",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "71fba91e7e4dba37f68591799d17c143bd9ac1bc",
+    "upstream_last_modified": "2025-08-04T06:03:40.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 71fba91)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-nd-4.0",
+      "source": "https://huggingface.co/ZombitX64/MultiSent-E5-Pro",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ZombitX64"
+      ],
+      "source": "https://huggingface.co/ZombitX64/MultiSent-E5-Pro",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/ZombitX64/MultiSent-E5-Pro",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2402.05672",
+      "title": "Multilingual E5 Text Embeddings: A Technical Report",
+      "year": 2024,
+      "authors": [
+        "Liang Wang",
+        "Nan Yang",
+        "Xiaolong Huang",
+        "Linjun Yang",
+        "Rangan Majumder",
+        "Furu Wei"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2402.05672",
+      "pdf": "https://arxiv.org/pdf/2402.05672",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.995Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/ZombitX64/MultiSent-E5-Pro"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

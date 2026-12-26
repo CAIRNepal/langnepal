@@ -1,0 +1,219 @@
+{
+  "id": "hf:jake-anto/wiktionary",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Wiktionary Structured",
+  "hf_id": "jake-anto/wiktionary",
+  "url": "https://huggingface.co/datasets/jake-anto/wiktionary",
+  "author": "jake-anto",
+  "description": "Wiktionary Structured Wiktionary parsed into normalized, queryable tables. The raw wiktextract output is a single deeply-nested JSON object per entry; this dataset flattens it into seven relational tables joined on a shared key, so you can pull every IPA transcription, every usage example, or every synonym pair without writing a JSON parser. Covers 4,868 languages and 10,687,358 entries from the English Wiktionary dump of 2026-07-06. Quickstart from datasets…",
+  "languages": [
+    "klr",
+    "kru",
+    "mag",
+    "sat",
+    "ybh",
+    "xsr",
+    "kif",
+    "cdm",
+    "gvr",
+    "scp",
+    "dhi",
+    "npi",
+    "lep",
+    "mgp",
+    "kgg",
+    "mai",
+    "lif",
+    "taj",
+    "new",
+    "dty",
+    "rab",
+    "tdh",
+    "awa",
+    "suz",
+    "rjs",
+    "bap",
+    "wme",
+    "bee"
+  ],
+  "language_count": 4474,
+  "scope": "multilingual",
+  "tasks": [
+    "translation",
+    "text-retrieval",
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100M<n<1B",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 2041,
+  "likes": 4,
+  "created_at": "2026-07-27T07:35:00.000Z",
+  "last_modified": "2026-07-28T15:03:12.000Z",
+  "upstream_sha": "4952b37aa5e8259eccd4b06a60c45a4d316efcaa",
+  "arxiv": [],
+  "doi": "10.57967/hf/9756",
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/jake-anto/wiktionary",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bap",
+      "tag:language:bee",
+      "tag:language:cdm",
+      "tag:language:dhi",
+      "tag:language:dty",
+      "tag:language:gvr",
+      "tag:language:kgg",
+      "tag:language:kgj",
+      "tag:language:kif",
+      "tag:language:kip",
+      "tag:language:kjl",
+      "tag:language:klr",
+      "tag:language:kru",
+      "tag:language:lep",
+      "tag:language:lif",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:mgp",
+      "tag:language:ne",
+      "tag:language:new",
+      "tag:language:rab",
+      "tag:language:rjs",
+      "tag:language:sat",
+      "tag:language:scp",
+      "tag:language:suz",
+      "tag:language:taj",
+      "tag:language:tdg",
+      "tag:language:tdh",
+      "tag:language:wme",
+      "tag:language:xsr",
+      "tag:language:ybh"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "4952b37aa5e8259eccd4b06a60c45a4d316efcaa",
+    "upstream_last_modified": "2026-07-28T15:03:12.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 4952b37)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/jake-anto/wiktionary",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "jake-anto"
+      ],
+      "source": "https://huggingface.co/datasets/jake-anto/wiktionary",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation",
+        "text-retrieval",
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/jake-anto/wiktionary",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- 148 byte-identical duplicates were removed.\n- `word_fold` is NULL outside Latin, Greek and Cyrillic. Accent-stripping is meaningless for Han, Devanagari and Arabic script.\n- Coverage is deeply uneven. English dominates with a whopping 1,481,699 entries. Many languages have fewer than a hundred entries.\n- Quality is Wiktionary's quality.",
+      "source": "https://huggingface.co/datasets/jake-anto/wiktionary/raw/4952b37aa5e8259eccd4b06a60c45a4d316efcaa/README.md",
+      "via": "dataset card § Bias, Risks, and Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{ Jake2026 ,\n  title  = {Wiktionary Structured},\n  author = { Anto, Jake },\n  year   = { 2026 },\n  url    = {https://huggingface.co/datasets/jake-anto/wiktionary},\n  note   = {Derived from en Wiktionary via wiktextract. Dump 2026-07-06.}\n}",
+      "source": "https://huggingface.co/datasets/jake-anto/wiktionary/raw/4952b37aa5e8259eccd4b06a60c45a4d316efcaa/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/jake-anto/wiktionary/raw/4952b37aa5e8259eccd4b06a60c45a4d316efcaa/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:53.368Z",
+      "upstream_sha": "4952b37aa5e8259eccd4b06a60c45a4d316efcaa"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.57967/hf/9756",
+      "title": "wiktionary",
+      "year": 2026,
+      "authors": [
+        "Jake Anto"
+      ],
+      "venue": "Hugging Face",
+      "url": "https://huggingface.co/datasets/jake-anto/wiktionary",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/jake-anto/wiktionary"
+        ],
+        "method": [
+          "hf-tag:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

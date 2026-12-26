@@ -1,0 +1,186 @@
+{
+  "id": "hfm:dewdev/mdeberta-v3-base-squad2-onnx",
+  "type": "model",
+  "source": "huggingface",
+  "title": "mdeberta-v3-base-squad2-onnx",
+  "hf_id": "dewdev/mdeberta-v3-base-squad2-onnx",
+  "url": "https://huggingface.co/dewdev/mdeberta-v3-base-squad2-onnx",
+  "author": "dewdev",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 94,
+  "scope": "multilingual",
+  "tasks": [
+    "question-answering"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": null,
+  "base_model": [
+    "microsoft/mdeberta-v3-base"
+  ],
+  "datasets_used": [
+    "squad_v2"
+  ],
+  "license": "mit",
+  "gated": false,
+  "downloads": 45,
+  "likes": 1,
+  "created_at": "2025-02-20T13:10:01.000Z",
+  "last_modified": "2025-02-20T13:24:49.000Z",
+  "upstream_sha": "8e70bb4dd7955b69e39e0c7347302e536a4b5f27",
+  "arxiv": [
+    "2006.03654",
+    "2111.09543"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/dewdev/mdeberta-v3-base-squad2-onnx",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "8e70bb4dd7955b69e39e0c7347302e536a4b5f27",
+    "upstream_last_modified": "2025-02-20T13:24:49.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 8e70bb4)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/dewdev/mdeberta-v3-base-squad2-onnx",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "dewdev"
+      ],
+      "source": "https://huggingface.co/dewdev/mdeberta-v3-base-squad2-onnx",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/dewdev/mdeberta-v3-base-squad2-onnx",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2006.03654",
+      "title": "DeBERTa: Decoding-enhanced BERT with Disentangled Attention",
+      "year": 2020,
+      "authors": [
+        "Pengcheng He",
+        "Xiaodong Liu",
+        "Jianfeng Gao",
+        "Weizhu Chen"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2006.03654",
+      "pdf": "https://arxiv.org/pdf/2006.03654",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.997Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/dewdev/mdeberta-v3-base-squad2-onnx"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2111.09543",
+      "title": "DeBERTaV3: Improving DeBERTa using ELECTRA-Style Pre-Training with Gradient-Disentangled Embedding Sharing",
+      "year": 2021,
+      "authors": [
+        "Pengcheng He",
+        "Jianfeng Gao",
+        "Weizhu Chen"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2111.09543",
+      "pdf": "https://arxiv.org/pdf/2111.09543",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.997Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/dewdev/mdeberta-v3-base-squad2-onnx"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

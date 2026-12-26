@@ -1,0 +1,247 @@
+{
+  "id": "hf:obadakr/commonswire",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "CommonsWire",
+  "hf_id": "obadakr/commonswire",
+  "url": "https://huggingface.co/datasets/obadakr/commonswire",
+  "author": "obadakr",
+  "description": "CommonsWire 0.3.4 CommonsWire is a full-text corpus of news articles whose publishers allow their text to be shared again. Each row is one article: its body text as published, its metadata, its license, and the credit line its publisher asks for. Start here Which file. To look at articles in Excel or another spreadsheet: 00_start_here_sample.csv: 992 of the 297,624 articles, with every column and the whole text. It is a uniform random sample by article id (every…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 48,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "other",
+  "gated": false,
+  "downloads": 1136,
+  "likes": 0,
+  "created_at": "2026-11-14T02:37:46.000Z",
+  "last_modified": "2026-12-21T18:40:22.000Z",
+  "upstream_sha": "f05d031c52f9219929a9f9e76b0d52722468e09b",
+  "arxiv": [
+    "2612.05772"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/obadakr/commonswire",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "f05d031c52f9219929a9f9e76b0d52722468e09b",
+    "upstream_last_modified": "2026-12-21T18:40:22.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 72b0a1c)",
+        "run_url": null
+      },
+      {
+        "at": "2026-12-01T21:08:41.990Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 72b0a1c → 7c52401",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/46745413978"
+      },
+      {
+        "at": "2026-12-08T14:29:43.157Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 7c52401 → 2ab536a",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48081896085"
+      },
+      {
+        "at": "2026-12-15T23:10:07.609Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 2ab536a → 9bd48d7",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49670749021"
+      },
+      {
+        "at": "2026-12-22T10:17:11.225Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 9bd48d7 → f05d031",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51031764282"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/obadakr/commonswire",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "obadakr"
+      ],
+      "source": "https://huggingface.co/datasets/obadakr/commonswire",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": {
+      "value": "- The publishers are a small, uneven set: Global Voices (news), Wikinews (news), Factly\n  (fact-check), SciDev.Net (news), Alt News (fact-check), The Public Record (news), Africa Is a\n  Country (news), 360info (news), and Balkan Diskurs (news). Their mix of countries and topics\n  is not that of mainstream news.\n- 33,124 of the 101,619 rows of Global Voices' English site (33%) have fewer than 200\n  characters of text: short posts of a sentence or two, most of them with a link, from its\n  first years; the median row has 50 words. Filter by length if you need full stories.\n- 2,494 of the 10,151 rows of Wikinews in Chinese (25%) have fewer than 200 characters of text;\n  the median row has 5 words. Filter by length if you need full stories.\n- Global Voices' language sites are translations of its English stories: the same\n  story is often in the corpus in several languages (`other_versions` links them). Count\n  stories, not rows, when that matters.\n- Wikinews text is converted from wiki markup by rule; a few articles keep a stray bar,\n  bracket or brace where the wikitext itself has a slip.\n- Fact-check articles and Global Voices stories quote and describe posts from social media and\n  blogs. The embedded posts are removed, but the quoted words stay in the text.\n- `authors` is filled for 238,993 of 297,624 rows. Wikinews articles carry no bylines, and some\n  articles are credited to the source itself.\n- News articles name people. CommonsWire adds nothing to what was published, inf…",
+      "source": "https://huggingface.co/datasets/obadakr/commonswire/raw/f05d031c52f9219929a9f9e76b0d52722468e09b/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{kraishan2026commonswirepaper,\n  author        = {Kraishan, Obada},\n  title         = {{CommonsWire}: A Maintained, Rights-Checked Corpus of Openly Licensed News in 50 Languages},\n  year          = {2026},\n  eprint        = {2612.05772},\n  archivePrefix = {arXiv},\n  primaryClass  = {cs.CL},\n  doi           = {10.48550/arXiv.2612.05772},\n  url           = {https://arxiv.org/abs/2612.05772}\n}",
+      "source": "https://huggingface.co/datasets/obadakr/commonswire/raw/f05d031c52f9219929a9f9e76b0d52722468e09b/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/obadakr/commonswire/raw/f05d031c52f9219929a9f9e76b0d52722468e09b/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-22T10:17:39.769Z",
+      "upstream_sha": "f05d031c52f9219929a9f9e76b0d52722468e09b"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2612.05772",
+      "title": "CommonsWire: A Maintained, Rights-Checked Corpus of Openly Licensed News in 50 Languages",
+      "year": 2026,
+      "authors": [
+        "Obada Kraishan"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2612.05772",
+      "pdf": "https://arxiv.org/pdf/2612.05772",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/obadakr/commonswire",
+          "https://huggingface.co/datasets/obadakr/commonswire/raw/f05d031c52f9219929a9f9e76b0d52722468e09b/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.48550/arxiv.2612.05772",
+      "title": "CommonsWire: A Maintained, Rights-Checked Corpus of Openly Licensed News in 50 Languages",
+      "year": 2026,
+      "authors": [
+        "Obada Kraishan"
+      ],
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2612.05772",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/obadakr/commonswire/raw/f05d031c52f9219929a9f9e76b0d52722468e09b/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.5281/zenodo.24231835",
+      "title": "CommonsWire: code and source registry, no article text",
+      "year": 2026,
+      "authors": [
+        "Obada Kraishan"
+      ],
+      "venue": "Zenodo",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.24231835",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/obadakr/commonswire/raw/f05d031c52f9219929a9f9e76b0d52722468e09b/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

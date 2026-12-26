@@ -1,0 +1,151 @@
+{
+  "id": "hf:alexandrainst/m_arc",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "m_arc",
+  "hf_id": "alexandrainst/m_arc",
+  "url": "https://huggingface.co/datasets/alexandrainst/m_arc",
+  "author": "alexandrainst",
+  "description": "Multilingual ARC Dataset Summary This dataset is a machine translated version of the ARC dataset. The Icelandic (is) part was translated with Miðeind's Greynir model and Norwegian (nb) was translated with DeepL. The rest of the languages was translated using GPT-3.5-turbo by the University of Oregon, and this part of the dataset was originally uploaded to this Github repository.",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 35,
+  "scope": "multilingual",
+  "tasks": [
+    "question-answering"
+  ],
+  "task_ids": [
+    "multiple-choice-qa"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 6355,
+  "likes": 4,
+  "created_at": "2023-12-27T20:54:59.000Z",
+  "last_modified": "2024-01-15T14:53:25.000Z",
+  "upstream_sha": "69b0991ee606079105c4f9e271bcc1fef0014e03",
+  "arxiv": [],
+  "doi": "10.57967/hf/5619",
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/alexandrainst/m_arc",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "69b0991ee606079105c4f9e271bcc1fef0014e03",
+    "upstream_last_modified": "2024-01-15T14:53:25.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 69b0991)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/datasets/alexandrainst/m_arc",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "alexandrainst"
+      ],
+      "source": "https://huggingface.co/datasets/alexandrainst/m_arc",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/alexandrainst/m_arc",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/alexandrainst/m_arc/raw/69b0991ee606079105c4f9e271bcc1fef0014e03/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:31.180Z",
+      "upstream_sha": "69b0991ee606079105c4f9e271bcc1fef0014e03"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.57967/hf/5619",
+      "title": "m_arc",
+      "year": 2025,
+      "authors": [
+        "Alexandra Institute"
+      ],
+      "venue": "Hugging Face",
+      "url": "https://huggingface.co/datasets/alexandrainst/m_arc",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/alexandrainst/m_arc"
+        ],
+        "method": [
+          "hf-tag:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

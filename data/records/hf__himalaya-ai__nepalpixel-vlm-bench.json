@@ -1,0 +1,120 @@
+{
+  "id": "hf:himalaya-ai/nepalpixel-vlm-bench",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "NepalPixel VLM Bench",
+  "hf_id": "himalaya-ai/nepalpixel-vlm-bench",
+  "url": "https://huggingface.co/datasets/himalaya-ai/nepalpixel-vlm-bench",
+  "author": "himalaya-ai",
+  "description": "NepalPixel VLM Bench A benchmark for vision-language models on Nepali government documents: reading fields off a page, transcribing it, recovering its layout, and saying so when the answer is not there. 2,130 documents across 213 document types in 12 categories, rendered by nepal-pixel-synthesis from schemas transcribed off real Nepali government forms: citizenship certificates, lalpurja, court filings, tax clearances, tender notices, meeting minutes, ward recommendation letters…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "visual-question-answering",
+    "image-to-text",
+    "document-question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "image",
+    "text",
+    "timeseries"
+  ],
+  "media": "image",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-nc-4.0",
+  "gated": true,
+  "downloads": 270,
+  "likes": 1,
+  "created_at": "2026-10-12T22:51:01.000Z",
+  "last_modified": "2026-11-05T15:51:27.000Z",
+  "upstream_sha": "36c843bac025aeae455a8e2e1b8e90dae699972d",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/himalaya-ai/nepalpixel-vlm-bench",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "36c843bac025aeae455a8e2e1b8e90dae699972d",
+    "upstream_last_modified": "2026-11-05T15:51:27.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 36c843b)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/datasets/himalaya-ai/nepalpixel-vlm-bench",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "himalaya-ai"
+      ],
+      "source": "https://huggingface.co/datasets/himalaya-ai/nepalpixel-vlm-bench",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "visual-question-answering",
+        "image-to-text",
+        "document-question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/himalaya-ai/nepalpixel-vlm-bench",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/himalaya-ai/nepalpixel-vlm-bench/raw/36c843bac025aeae455a8e2e1b8e90dae699972d/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:20.602Z",
+      "upstream_sha": "36c843bac025aeae455a8e2e1b8e90dae699972d"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

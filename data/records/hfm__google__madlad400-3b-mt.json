@@ -1,0 +1,166 @@
+{
+  "id": "hfm:google/madlad400-3b-mt",
+  "type": "model",
+  "source": "huggingface",
+  "title": "madlad400-3b-mt",
+  "hf_id": "google/madlad400-3b-mt",
+  "url": "https://huggingface.co/google/madlad400-3b-mt",
+  "author": "google",
+  "description": "",
+  "languages": [
+    "npi",
+    "mai",
+    "bho",
+    "taj",
+    "awa",
+    "new",
+    "mag",
+    "suz"
+  ],
+  "language_count": 419,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [],
+  "datasets_used": [
+    "allenai/MADLAD-400"
+  ],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 60963,
+  "likes": 236,
+  "created_at": "2023-11-27T15:58:33.000Z",
+  "last_modified": "2023-11-27T15:58:35.000Z",
+  "upstream_sha": "fa184c675da0b5c9e1c8694fccd4e12e2d422094",
+  "arxiv": [
+    "2309.04662"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/google/madlad400-3b-mt",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:awa",
+      "model-tag:bho",
+      "model-tag:mag",
+      "model-tag:mai",
+      "model-tag:ne",
+      "model-tag:new",
+      "model-tag:suz",
+      "model-tag:taj"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "fa184c675da0b5c9e1c8694fccd4e12e2d422094",
+    "upstream_last_modified": "2023-11-27T15:58:35.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha fa184c6)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/google/madlad400-3b-mt",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "google"
+      ],
+      "source": "https://huggingface.co/google/madlad400-3b-mt",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/google/madlad400-3b-mt",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2309.04662",
+      "title": "MADLAD-400: A Multilingual And Document-Level Large Audited Dataset",
+      "year": 2023,
+      "authors": [
+        "Sneha Kudugunta",
+        "Isaac Caswell",
+        "Biao Zhang",
+        "Xavier Garcia",
+        "Christopher A. Choquette-Choo",
+        "Katherine Lee",
+        "Derrick Xin",
+        "Aditya Kusupati"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2309.04662",
+      "pdf": "https://arxiv.org/pdf/2309.04662",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.998Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/google/madlad400-3b-mt"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

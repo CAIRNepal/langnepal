@@ -1,0 +1,113 @@
+{
+  "id": "hfm:tomaarsen/gte-multilingual-mlm-base-native",
+  "type": "model",
+  "source": "huggingface",
+  "title": "gte-multilingual-mlm-base-native",
+  "hf_id": "tomaarsen/gte-multilingual-mlm-base-native",
+  "url": "https://huggingface.co/tomaarsen/gte-multilingual-mlm-base-native",
+  "author": "tomaarsen",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 75,
+  "scope": "multilingual",
+  "tasks": [
+    "fill-mask"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [
+    "Alibaba-NLP/gte-multilingual-mlm-base"
+  ],
+  "datasets_used": [
+    "allenai/c4",
+    "wikimedia/wikipedia",
+    "Skywork/SkyPile-150B",
+    "uonlp/CulturaX"
+  ],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 89,
+  "likes": 1,
+  "created_at": "2026-11-19T16:41:30.000Z",
+  "last_modified": "2026-11-23T08:45:50.000Z",
+  "upstream_sha": "5b4867209569fec4153393a0a3916ee980fdddb9",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/tomaarsen/gte-multilingual-mlm-base-native",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "5b4867209569fec4153393a0a3916ee980fdddb9",
+    "upstream_last_modified": "2026-11-23T08:45:50.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 5b48672)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/tomaarsen/gte-multilingual-mlm-base-native",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "tomaarsen"
+      ],
+      "source": "https://huggingface.co/tomaarsen/gte-multilingual-mlm-base-native",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "fill-mask"
+      ],
+      "source": "https://huggingface.co/tomaarsen/gte-multilingual-mlm-base-native",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

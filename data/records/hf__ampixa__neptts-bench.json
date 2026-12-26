@@ -1,0 +1,117 @@
+{
+  "id": "hf:ampixa/neptts-bench",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "neptts-bench",
+  "hf_id": "ampixa/neptts-bench",
+  "url": "https://huggingface.co/datasets/ampixa/neptts-bench",
+  "author": "ampixa",
+  "description": "NepTTS-Bench Dataset First comprehensive benchmark for evaluating Nepali text-to-speech systems. Contents sentences.json — 365 phonologically-designed Nepali sentences with metadata audio/ — TTS outputs from 12 systems (~2000 audio files) results/ — Pre-computed evaluation results (SCOREQ, Chirp2, MMS, XLS-R, Whisper) baselines.json — Aggregate scores for all baseline systems model/ — NepaliMOS predictor checkpoint (Spearman 0.587) Systems Evaluated…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-to-speech"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "mit",
+  "gated": false,
+  "downloads": 767,
+  "likes": 0,
+  "created_at": "2026-04-12T19:28:18.000Z",
+  "last_modified": "2026-06-09T06:46:16.000Z",
+  "upstream_sha": "d07d5495968f5e1ec4e18e852bb926f8babc1335",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/ampixa/neptts-bench",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "d07d5495968f5e1ec4e18e852bb926f8babc1335",
+    "upstream_last_modified": "2026-06-09T06:46:16.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha d07d549)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/ampixa/neptts-bench",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ampixa"
+      ],
+      "source": "https://huggingface.co/datasets/ampixa/neptts-bench",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-to-speech"
+      ],
+      "source": "https://huggingface.co/datasets/ampixa/neptts-bench",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{neptts-bench-2026,\n  title={NepTTS-Bench: A Comprehensive Benchmark for Nepali Text-to-Speech Evaluation},\n  author={Ampixa},\n  year={2026}\n}",
+      "source": "https://huggingface.co/datasets/ampixa/neptts-bench/raw/d07d5495968f5e1ec4e18e852bb926f8babc1335/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/ampixa/neptts-bench/raw/d07d5495968f5e1ec4e18e852bb926f8babc1335/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:05.428Z",
+      "upstream_sha": "d07d5495968f5e1ec4e18e852bb926f8babc1335"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

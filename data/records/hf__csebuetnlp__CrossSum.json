@@ -1,0 +1,194 @@
+{
+  "id": "hf:csebuetnlp/CrossSum",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "CrossSum",
+  "hf_id": "csebuetnlp/CrossSum",
+  "url": "https://huggingface.co/datasets/csebuetnlp/CrossSum",
+  "author": "csebuetnlp",
+  "description": "We present CrossSum, a large-scale dataset comprising 1.70 million cross-lingual article summary samples in 1500+ language-pairs constituting 45 languages. We use the multilingual XL-Sum dataset and align identical articles written in different languages via crosslingual retrieval using a language-agnostic representation model.",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 43,
+  "scope": "multilingual",
+  "tasks": [
+    "summarization"
+  ],
+  "task_ids": [
+    "news-articles-summarization"
+  ],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "cc-by-nc-sa-4.0",
+  "gated": false,
+  "downloads": 626,
+  "likes": 15,
+  "created_at": "2022-04-20T08:27:10.000Z",
+  "last_modified": "2024-06-19T17:09:58.000Z",
+  "upstream_sha": "b3fb19e9c135397c65f11fc9cf4ce58bf86aa29b",
+  "arxiv": [
+    "2112.08804"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/csebuetnlp/CrossSum",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "b3fb19e9c135397c65f11fc9cf4ce58bf86aa29b",
+    "upstream_last_modified": "2024-06-19T17:09:58.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha b3fb19e)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-sa-4.0",
+      "source": "https://huggingface.co/datasets/csebuetnlp/CrossSum",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Contents of this repository are restricted to only non-commercial research purposes under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). Copyright of the dataset contents belongs to the original copyright holders.",
+      "source": "https://huggingface.co/datasets/csebuetnlp/CrossSum/raw/b3fb19e9c135397c65f11fc9cf4ce58bf86aa29b/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "csebuetnlp"
+      ],
+      "source": "https://huggingface.co/datasets/csebuetnlp/CrossSum",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "[BBC News](https://www.bbc.co.uk/ws/languages)",
+      "source": "https://huggingface.co/datasets/csebuetnlp/CrossSum/raw/b3fb19e9c135397c65f11fc9cf4ce58bf86aa29b/README.md",
+      "via": "dataset card § Source Data"
+    },
+    "source_producers": {
+      "value": "[Detailed in the paper](https://arxiv.org/abs/2112.08804/)",
+      "source": "https://huggingface.co/datasets/csebuetnlp/CrossSum/raw/b3fb19e9c135397c65f11fc9cf4ce58bf86aa29b/README.md",
+      "via": "dataset card § Who are the source language producers?"
+    },
+    "annotation": {
+      "value": "[Detailed in the paper](https://arxiv.org/abs/2112.08804/)",
+      "source": "https://huggingface.co/datasets/csebuetnlp/CrossSum/raw/b3fb19e9c135397c65f11fc9cf4ce58bf86aa29b/README.md",
+      "via": "dataset card § Annotations"
+    },
+    "annotations_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/csebuetnlp/CrossSum/raw/b3fb19e9c135397c65f11fc9cf4ce58bf86aa29b/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/csebuetnlp/CrossSum/raw/b3fb19e9c135397c65f11fc9cf4ce58bf86aa29b/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/csebuetnlp/CrossSum/raw/b3fb19e9c135397c65f11fc9cf4ce58bf86aa29b/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "summarization"
+      ],
+      "source": "https://huggingface.co/datasets/csebuetnlp/CrossSum",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{hasan2021crosssum,\n  author    = {Tahmid Hasan and Abhik Bhattacharjee and Wasi Uddin Ahmad and Yuan-Fang Li and Yong-bin Kang and Rifat Shahriyar},\n  title     = {CrossSum: Beyond English-Centric Cross-Lingual Abstractive Text Summarization for 1500+ Language Pairs},\n  journal   = {CoRR},\n  volume    = {abs/2112.08804},\n  year      = {2021},\n  url       = {https://arxiv.org/abs/2112.08804},\n  eprinttype = {arXiv},\n  eprint    = {2112.08804}\n}",
+      "source": "https://huggingface.co/datasets/csebuetnlp/CrossSum/raw/b3fb19e9c135397c65f11fc9cf4ce58bf86aa29b/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/csebuetnlp/CrossSum/raw/b3fb19e9c135397c65f11fc9cf4ce58bf86aa29b/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:42.000Z",
+      "upstream_sha": "b3fb19e9c135397c65f11fc9cf4ce58bf86aa29b"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2112.08804",
+      "title": "CrossSum: Beyond English-Centric Cross-Lingual Summarization for 1,500+ Language Pairs",
+      "year": 2021,
+      "authors": [
+        "Abhik Bhattacharjee",
+        "Tahmid Hasan",
+        "Wasi Uddin Ahmad",
+        "Yuan-Fang Li",
+        "Yong-Bin Kang",
+        "Rifat Shahriyar"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2112.08804",
+      "pdf": "https://arxiv.org/pdf/2112.08804",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/csebuetnlp/CrossSum",
+          "https://huggingface.co/datasets/csebuetnlp/CrossSum/raw/b3fb19e9c135397c65f11fc9cf4ce58bf86aa29b/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

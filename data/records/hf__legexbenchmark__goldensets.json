@@ -1,0 +1,140 @@
+{
+  "id": "hf:legexbenchmark/goldensets",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "LEGEX Goldensets: Expert-Coded Review-Table Annotations",
+  "hf_id": "legexbenchmark/goldensets",
+  "url": "https://huggingface.co/datasets/legexbenchmark/goldensets",
+  "author": "legexbenchmark",
+  "description": "LEGEX Goldensets: Expert-Coded Review-Table Annotations This repository contains the expert-coded gold annotations for the LEGEX benchmark of civil-judgment review-table extraction (paper). 1,542 judgments across 19 jurisdictions have been annotated by hand against a shared schema of ten scored fields plus one free-text field, covering monetary outcomes, cost allocation, party structure, and industry classification. Including independent secondary re-annotations, the release…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 13,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification",
+    "token-classification",
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "mit",
+  "gated": false,
+  "downloads": 211,
+  "likes": 0,
+  "created_at": "2026-05-22T16:58:40.000Z",
+  "last_modified": "2026-12-13T16:32:49.000Z",
+  "upstream_sha": "4489a12de36167d58cd355233094caa40cf07beb",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/legexbenchmark/goldensets",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "4489a12de36167d58cd355233094caa40cf07beb",
+    "upstream_last_modified": "2026-12-13T16:32:49.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 8a0e662)",
+        "run_url": null
+      },
+      {
+        "at": "2026-12-13T17:47:49.433Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 8a0e662 → 4489a12",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49142602529"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/legexbenchmark/goldensets",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "legexbenchmark"
+      ],
+      "source": "https://huggingface.co/datasets/legexbenchmark/goldensets",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "`# judgments` counts unique expert-coded cases, `# rows` additionally counts\nindependent secondary re-annotations of the same cases and six rows without\na legal subject (France 5, Spain 1).\n\n| Jurisdiction | Data source | Time span | # judgments | # rows | Annotators |\n|-----|-----|-----|-----|-----|-----|\n| Armenia | [cassationcourt.am](https://www.cassationcourt.am) | 2024 – 2026 | 58 | 58 | 1 |\n| Australia | [HF isaacus/high-court-of-australia-cases](https://huggingface.co/datasets/isaacus/high-court-of-australia-cases) | 2015 – 2025 | 30 | 30 | 1 |\n| Belgium | [juportal.be](https://juportal.be) | 2015 – 2025 | 55 | 55 | 1 |\n| Brazil | [scon.stj.jus.br](https://scon.stj.jus.br) | 2002 – 2026 | 130 | 179 | 3 |\n| France | [Judilibre (PISTE) API](https://api.piste.gouv.fr/cassation/judilibre) | 2015 – 2025 | 25 | 30 | 1 |\n| Georgia | [supremecourt.ge](https://www.supremecourt.ge) | 2026 only | 112 | 161 | 3 |\n| Germany | [HF openlegaldata/court-decisions-germany](https://huggingface.co/datasets/openlegaldata/court-decisions-germany) | 2015 – 2022 | 130 | 180 | 3 |\n| Hong Kong | [legalref.judiciary.hk](https://legalref.judiciary.hk) | 2015 – 2026 | 10 | 10 | 1 |\n| India | [AWS Open Data Indian Supreme Court](https://registry.opendata.aws/indian-supreme-court-judgments) | 2017 – 2023 | 24 | 24 | 1 |\n| Nepal | [nkp.gov.np](https://nkp.gov.np) | 2021 – 2025 | 130 | 130 | 1 |\n| New Zealand | [justice.govt.nz JDO API](https://www.justice.govt.nz/jdo-search-api) | 2015 – 2025 | 29 …",
+      "source": "https://huggingface.co/datasets/legexbenchmark/goldensets/raw/4489a12de36167d58cd355233094caa40cf07beb/README.md",
+      "via": "dataset card § Data sources, judgment counts and annotation rows"
+    },
+    "source_producers": null,
+    "annotation": {
+      "value": "This repository contains the expert-coded gold annotations for the LEGEX\nbenchmark of civil-judgment review-table extraction\n([paper](https://proceedings.mlr.press/v356/konig26a.html)). 1,542 judgments across\n19 jurisdictions have been annotated by hand against a shared schema of ten\nscored fields plus one free-text field, covering monetary outcomes, cost\nallocation, party structure, and industry\nclassification. Including independent secondary re-annotations, the release\nholds 1,974 annotation rows.",
+      "source": "https://huggingface.co/datasets/legexbenchmark/goldensets/raw/4489a12de36167d58cd355233094caa40cf07beb/README.md",
+      "via": "dataset card § LEGEX Goldensets: Expert-Coded Review-Table Annotations"
+    },
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification",
+        "token-classification",
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/legexbenchmark/goldensets",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- Sample sizes: Nine of the nineteen jurisdictions have fewer than 100\n  expert-coded judgments; Nepal and Spain reach 100+ cases but are\n  single-annotated. These eleven are marked as preview and intended for\n  schema-portability checks rather than per-jurisdiction performance claims.\n- Time coverage: Source databases vary considerably (Georgia and Taiwan are\n  2026-only because earlier years were not freely available).\n- Schema portability: the 14 fields were designed against civil judgments\n  in common-law and Western European civil-law systems. Some fields\n  (e.g. `plaintiff_loosing_share`, ISIC categorisation) may not be a natural\n  fit for every jurisdiction.\n- Court selection: For Brazil, there are judgements that are not from the\n  highest possible court. This can be inferred with the case id. The Spain\n  goldenset draws mainly on the Tribunal Constitucional and the Tribunal\n  Económico-Administrativo Central rather than the Tribunal Supremo (Sala de\n  lo Civil); the court can likewise be inferred from the case_id.\n- Full-text quality: Text was extracted from heterogeneous sources (HTML,\n  PDF, API JSON). Layout artefacts and OCR errors are possible.",
+      "source": "https://huggingface.co/datasets/legexbenchmark/goldensets/raw/4489a12de36167d58cd355233094caa40cf07beb/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@InProceedings{pmlr-v356-konig26a,\n  title = \t {{LEGEX}: An Eight-Jurisdiction Benchmark for Legal Review-Table Extraction},\n  author =       {K\\\"{o}nig, Adrian and Tscheraghsepehr, Daniel and Pawlowsky, Philip and Holicki, Arne and Hauser, Maximilian Louis and Xavier, Thiago and Zemp, Raphael and Hess, Aram Antoine and Wenger, Luc and Chen, Li-Cheng and Berkowitsch, Benjamin and Marjanidze, Vakhtang and Jhanwar, Shruti and Garcia Moran, Nerea and Nuener, Enzo and Begeyn, Jelle and Mitrakovic, Andjelija and Vermeulen, Antoine and Danai, Sapana and Catalan, Caleb and Wixinger, Roman},\n  booktitle = \t {Proceedings of the AI for Law Workshop at ICML 2026},\n  pages = \t {242--257},\n  year = \t {2026},\n  editor = \t {Fan, Yu and Nyarko, Julian and Tian, Yang and Ash, Elliott and Chen, Benjamin and Fehr, Fabio J. and Feng, Yansong and Tamò-Larrieux, Aurelia},\n  volume = \t {356},\n  series = \t {Proceedings of Machine Learning Research},\n  month = \t {10 Jul},\n  publisher =    {PMLR},\n  pdf = \t {https://raw.githubusercontent.com/mlresearch/v356/main/assets/konig26a/konig26a.pdf},\n  url = \t {https://proceedings.mlr.press/v356/konig26a.html},\n  abstract = \t {Legal review-table systems convert documents into structured records, but their extraction quality is difficult to assess without expert-labeled test data. We introduce LEGEX, an expert-coded benchmark for information extraction from civil judgments. Eight core jurisdictions contribute at least 100 annotated judgments each, together with independently reannotated subsets. The release includes 1,542 judgments and a shared schema with ten scored structured fields plus one free-text metadata field. To establish baselines, we evaluate Harvey Review Tables, Legora Tabular Review, and two schema-constrained LLM pipelines using recall, precision, F1, and false-fill rate. The systems recover at most two-thirds of expert-filled values, while false-fill rates range from 8.7% to 41.8%. Inter-annotator agreement varies substantially by field, showing that the benchmark also captures meaningful label uncertainty. LEGEX contributes expert labels, coding rules, and a reproducible evaluation harness for measuring and optimizing future systems. The code and datasets are available at huggingface.co/legexbenchmark.}\n}",
+      "source": "https://huggingface.co/datasets/legexbenchmark/goldensets/raw/4489a12de36167d58cd355233094caa40cf07beb/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/legexbenchmark/goldensets/raw/4489a12de36167d58cd355233094caa40cf07beb/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-13T17:48:19.692Z",
+      "upstream_sha": "4489a12de36167d58cd355233094caa40cf07beb"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "uses"
+    ]
+  }
+}

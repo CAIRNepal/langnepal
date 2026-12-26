@@ -1,0 +1,57 @@
+{
+  "id": "paper:doi:10.48550/arxiv.2612.05772",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "CommonsWire: A Maintained, Rights-Checked Corpus of Openly Licensed News in 50 Languages",
+  "url": "https://arxiv.org/abs/2612.05772",
+  "author": "Obada Kraishan",
+  "description": "Research on news text often rests on articles that cannot be shared, because most publishers keep the copyright in their work. Some newsrooms release their articles under Creative Commons licenses or into the public domain, but collecting them at scale raises questions that a license tag does not answer: which license applies on a given date, which articles a publisher republished from others, whose name the credit must carry, and what happens when an article is corrected or removed after it was collected. CommonsWire is a full-text corpus of openly licensed news built around those questions. Version 0.3.0 holds 297,287 articles (141.8 million words) in 50 languages from nine publishers and 62 sources, published from 2001 to 2026. Each row carries its own license and the credit line its publisher asks for. A source enters only after its publisher's own pages are read against a four-point",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [],
+  "year": 2026,
+  "license": null,
+  "paper": {
+    "id": "doi:10.48550/arxiv.2612.05772",
+    "status": "resolved",
+    "resolved_via": "https://doi.org/10.48550/arxiv.2612.05772",
+    "title": "CommonsWire: A Maintained, Rights-Checked Corpus of Openly Licensed News in 50 Languages",
+    "authors": [
+      "Obada Kraishan"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "abstract": "Research on news text often rests on articles that cannot be shared, because most publishers keep the copyright in their work. Some newsrooms release their articles under Creative Commons licenses or into the public domain, but collecting them at scale raises questions that a license tag does not answer: which license applies on a given date, which articles a publisher republished from others, whose name the credit must carry, and what happens when an article is corrected or removed after it was collected. CommonsWire is a full-text corpus of openly licensed news built around those questions. Version 0.3.0 holds 297,287 articles (141.8 million words) in 50 languages from nine publishers and 62 sources, published from 2001 to 2026. Each row carries its own license and the credit line its publisher asks for. A source enters only after its publisher's own pages are read against a four-point rule, and a registry of 151 publishers and language editions keeps the page, the date and the exact words behind every verdict. Rules applied by code hold back 44,206 articles and have left out 3,827 third-party items, and every hold and drop is counted. The corpus is maintained: weekly versions add new articles, replace corrected ones and drop removed ones, and a changes file records the history of each article. A dated comparison with two other lists of openly licensed news shows how a publisher's current pages can differ from a list's tag. The data, the code and the registry are public.",
+    "url": "https://arxiv.org/abs/2612.05772",
+    "doi": "10.48550/arxiv.2612.05772",
+    "type": "article",
+    "fetched_at": "2026-12-08T14:30:29.073Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:obadakr/commonswire",
+      "f": "hf__obadakr__commonswire",
+      "title": "CommonsWire",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://doi.org/10.48550/arxiv.2612.05772",
+    "resolved_via": "https://doi.org/10.48550/arxiv.2612.05772",
+    "fetched_at": "2026-12-08T14:30:29.073Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-12-08T14:30:29.073Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from doi.org",
+        "ref": "https://doi.org/10.48550/arxiv.2612.05772"
+      }
+    ]
+  }
+}

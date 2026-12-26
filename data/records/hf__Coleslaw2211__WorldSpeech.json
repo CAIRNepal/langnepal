@@ -1,0 +1,168 @@
+{
+  "id": "hf:Coleslaw2211/WorldSpeech",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "WorldSpeech",
+  "hf_id": "Coleslaw2211/WorldSpeech",
+  "url": "https://huggingface.co/datasets/Coleslaw2211/WorldSpeech",
+  "author": "Coleslaw2211",
+  "description": "WorldSpeech 🎉 WorldSpeech has been accepted to NeurIPS 2026! 🎉See the paper on arXiv. A multilingual ASR dataset containing over 65k hours of human transcribed speech across 127 language-region variants, drawn from national parliaments, public broadcasters, public-domain audiobooks, and international institutions. Rows consist of 24 kHz speech utterances paired with a human-provided transcript, an aligned ASR transcript, character error rate (CER) between the two, a WADA-SNR…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 79,
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition",
+    "text-to-speech",
+    "audio-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "10M<n<100M",
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 130,
+  "likes": 0,
+  "created_at": "2026-12-07T23:42:17.000Z",
+  "last_modified": "2026-12-07T23:42:18.000Z",
+  "upstream_sha": "5bd6941b1868dd806402b26171b9a299c1d8b351",
+  "arxiv": [
+    "2605.09167"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Coleslaw2211/WorldSpeech",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-08T14:29:43.157Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "5bd6941b1868dd806402b26171b9a299c1d8b351",
+    "upstream_last_modified": "2026-12-07T23:42:18.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-08T14:29:43.157Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 5bd6941)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48081896085"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/datasets/Coleslaw2211/WorldSpeech",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "| Config | Country / Language | License | Notes |\n|---|---|---|---|\n| `af_za` | South Africa / Afrikaans | [Parliamentary Proceedings](https://www.parliament.gov.za/legal) |  |\n| `am_et` | Ethiopia / Amharic | [Public Domain (17 USC §105)](https://www.law.cornell.edu/uscode/text/17/105) | US federal agency content (VOA). |\n| `ar_bh` | Bahrain / Arabic | [Parliamentary Proceedings](https://www.nuwab.bh/) |  |\n| `ar_dz` | Algeria / Arabic | [Parliamentary Proceedings](https://www.apn.dz/) |  |\n| `ar_eg` | Egypt / Arabic | [Parliamentary Proceedings](https://www.parliament.gov.eg/) |  |\n| `ar_iq` | Iraq / Arabic | [Parliamentary Proceedings](https://parliament.iq/) |  |\n| `ar_kw` | Kuwait / Arabic | [Parliamentary Proceedings](https://www.kna.kw/) |  |\n| `ar_ma` | Morocco / Arabic | [Parliamentary Proceedings](https://www.parlement.ma/) |  |\n| `ar_sa` | Saudi Arabia / Arabic | [Government Archive (Public Record)](https://www.gph.gov.sa/) |  |\n| `ar_tn` | Tunisia / Arabic | [Parliamentary Proceedings](https://www.parliament.tn/) |  |\n| `ar_un` | United Nations / Arabic | [UN Official Records](https://www.un.org/en/about-us/copyright) | UN official records; non-commercial/research use per UN terms. Contact permissions@un.org for commercial use. |\n| `as_in` | India / Assamese | [All India Radio Archive (Prasar Bharati)](https://newsonair.gov.in/) | Prasar Bharati public broadcaster archive. |\n| `az_az` | Azerbaijan / Azerbaijani | [Public Domain (17 USC §105)](https://www.law.corn…",
+      "source": "https://huggingface.co/datasets/Coleslaw2211/WorldSpeech/raw/5bd6941b1868dd806402b26171b9a299c1d8b351/README.md",
+      "via": "dataset card § Licenses"
+    },
+    "curators": {
+      "value": [
+        "Coleslaw2211"
+      ],
+      "source": "https://huggingface.co/datasets/Coleslaw2211/WorldSpeech",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition",
+        "text-to-speech",
+        "audio-classification"
+      ],
+      "source": "https://huggingface.co/datasets/Coleslaw2211/WorldSpeech",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{asonitis2026worldspeechmultilingualspeechcorpus,\n      title={WorldSpeech: A Multilingual Speech Corpus from Around the World}, \n      author={Antonis Asonitis and Luca A. Lanzendörfer and Frédéric Berdoz and Roger Wattenhofer},\n      year={2026},\n      eprint={2605.09167},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2605.09167}, \n}",
+      "source": "https://huggingface.co/datasets/Coleslaw2211/WorldSpeech/raw/5bd6941b1868dd806402b26171b9a299c1d8b351/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Coleslaw2211/WorldSpeech/raw/5bd6941b1868dd806402b26171b9a299c1d8b351/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-08T14:30:11.515Z",
+      "upstream_sha": "5bd6941b1868dd806402b26171b9a299c1d8b351"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2605.09167",
+      "title": "WorldSpeech: A Multilingual Speech Corpus from Around the World",
+      "year": 2026,
+      "authors": [
+        "Antonis Asonitis",
+        "Luca A. Lanzendörfer",
+        "Frédéric Berdoz",
+        "Roger Wattenhofer"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2605.09167",
+      "pdf": "https://arxiv.org/pdf/2605.09167",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/Coleslaw2211/WorldSpeech",
+          "https://huggingface.co/datasets/Coleslaw2211/WorldSpeech/raw/5bd6941b1868dd806402b26171b9a299c1d8b351/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

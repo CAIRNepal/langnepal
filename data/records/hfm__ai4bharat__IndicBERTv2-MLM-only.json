@@ -1,0 +1,110 @@
+{
+  "id": "hfm:ai4bharat/IndicBERTv2-MLM-only",
+  "type": "model",
+  "source": "huggingface",
+  "title": "IndicBERTv2-MLM-only",
+  "hf_id": "ai4bharat/IndicBERTv2-MLM-only",
+  "url": "https://huggingface.co/ai4bharat/IndicBERTv2-MLM-only",
+  "author": "ai4bharat",
+  "description": "",
+  "languages": [
+    "npi",
+    "mai",
+    "sat"
+  ],
+  "language_count": 26,
+  "scope": "multilingual",
+  "tasks": [
+    "fill-mask"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [],
+  "datasets_used": [],
+  "license": "mit",
+  "gated": false,
+  "downloads": 30065,
+  "likes": 11,
+  "created_at": "2022-11-13T15:32:45.000Z",
+  "last_modified": "2024-09-05T06:43:18.000Z",
+  "upstream_sha": "8598f13fe52443bc3fc054fcd665944560145b5c",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/ai4bharat/IndicBERTv2-MLM-only",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:mai",
+      "model-tag:ne",
+      "model-tag:sat"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "8598f13fe52443bc3fc054fcd665944560145b5c",
+    "upstream_last_modified": "2024-09-05T06:43:18.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 8598f13)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/ai4bharat/IndicBERTv2-MLM-only",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ai4bharat"
+      ],
+      "source": "https://huggingface.co/ai4bharat/IndicBERTv2-MLM-only",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "fill-mask"
+      ],
+      "source": "https://huggingface.co/ai4bharat/IndicBERTv2-MLM-only",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

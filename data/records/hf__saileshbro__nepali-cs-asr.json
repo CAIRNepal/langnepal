@@ -1,0 +1,130 @@
+{
+  "id": "hf:saileshbro/nepali-cs-asr",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali-English Code-Switched ASR",
+  "hf_id": "saileshbro/nepali-cs-asr",
+  "url": "https://huggingface.co/datasets/saileshbro/nepali-cs-asr",
+  "author": "saileshbro",
+  "description": "Nepali-English code-switched ASR A ~59-hour corpus of spontaneous Nepali-English code-switched speech clipped from publicly available STEM and CS lecture videos on YouTube. The dataset targets ASR model training and evaluation for code-switched (CS) Nepali-English speech, a variety commonly used in Nepali higher education and online tutoring, where teachers fluidly mix Nepali grammar with English technical vocabulary. v2 (2026-07), the current revision. Splits are…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 2364,
+  "likes": 1,
+  "created_at": "2026-06-25T07:26:54.000Z",
+  "last_modified": "2026-11-01T10:14:13.000Z",
+  "upstream_sha": "079f83b086ee77312890be553de3c88a7670044b",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/saileshbro/nepali-cs-asr",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "079f83b086ee77312890be553de3c88a7670044b",
+    "upstream_last_modified": "2026-11-01T10:14:13.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 079f83b)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/datasets/saileshbro/nepali-cs-asr",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Released under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (v1 was CC BY 4.0; v2 tightens to non-commercial). The clips are short excerpts of publicly available educational YouTube videos, redistributed for **non-commercial speech-recognition research** in a low-resource language variety, in the spirit of research fair use established by corpora built from public web video. The `video` column preserves source-clip provenance. If you are a channel owner and want your material removed, open a discussion on this repo and it will be taken down promptly. Users are responsible for verifying compliance with the terms of service of the original channels for any further redistribution.",
+      "source": "https://huggingface.co/datasets/saileshbro/nepali-cs-asr/raw/079f83b086ee77312890be553de3c88a7670044b/README.md",
+      "via": "dataset card § License and provenance"
+    },
+    "curators": {
+      "value": [
+        "saileshbro"
+      ],
+      "source": "https://huggingface.co/datasets/saileshbro/nepali-cs-asr",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "Source videos are public STEM and CS lectures from Nepali YouTube channels covering topics including algorithms, data structures, electronics, physics, and mathematics. Clips were segmented using voice-activity detection, intro music zones (first 90 seconds per video) were excluded, and audio was loudness-normalised.",
+      "source": "https://huggingface.co/datasets/saileshbro/nepali-cs-asr/raw/079f83b086ee77312890be553de3c88a7670044b/README.md",
+      "via": "dataset card § Data collection"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/datasets/saileshbro/nepali-cs-asr",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{dahal2026nepali,\n  author    = {Dahal, Sailesh},\n  title     = {Nepali--English Code-Switched ASR},\n  year      = {2026},\n  publisher = {HuggingFace},\n  url       = {https://huggingface.co/datasets/saileshbro/nepali-cs-asr},\n  note      = {v2, channel-disjoint splits}\n}",
+      "source": "https://huggingface.co/datasets/saileshbro/nepali-cs-asr/raw/079f83b086ee77312890be553de3c88a7670044b/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": {
+      "value": 59,
+      "source": "https://huggingface.co/datasets/saileshbro/nepali-cs-asr/raw/079f83b086ee77312890be553de3c88a7670044b/README.md",
+      "via": "dataset card text: “# Nepali-English code-switched ASR A ~59-hour corpus of spontaneous Nepali-English **code-switched** speech clipped from publ”"
+    },
+    "card": {
+      "url": "https://huggingface.co/datasets/saileshbro/nepali-cs-asr/raw/079f83b086ee77312890be553de3c88a7670044b/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:03.856Z",
+      "upstream_sha": "079f83b086ee77312890be553de3c88a7670044b"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "uses"
+    ]
+  }
+}

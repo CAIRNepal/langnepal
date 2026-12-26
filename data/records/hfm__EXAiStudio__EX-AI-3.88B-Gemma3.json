@@ -1,0 +1,129 @@
+{
+  "id": "hfm:EXAiStudio/EX-AI-3.88B-Gemma3",
+  "type": "model",
+  "source": "huggingface",
+  "title": "EX-AI-3.88B-Gemma3",
+  "hf_id": "EXAiStudio/EX-AI-3.88B-Gemma3",
+  "url": "https://huggingface.co/EXAiStudio/EX-AI-3.88B-Gemma3",
+  "author": "EXAiStudio",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 74,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": null,
+  "base_model": [
+    "google/gemma-3-4b-it"
+  ],
+  "datasets_used": [],
+  "license": "gemma",
+  "gated": false,
+  "downloads": 1392,
+  "likes": 1,
+  "created_at": "2026-10-22T10:03:32.000Z",
+  "last_modified": "2026-12-25T01:35:26.000Z",
+  "upstream_sha": "428bb639813e2242d9c9433f1dd52dd0646112c8",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/EXAiStudio/EX-AI-3.88B-Gemma3",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-12-13T17:47:49.433Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "428bb639813e2242d9c9433f1dd52dd0646112c8",
+    "upstream_last_modified": "2026-12-25T01:35:26.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-12-13T17:47:49.433Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 86fc45f)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49142602529"
+      },
+      {
+        "at": "2026-12-23T10:04:09.311Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 86fc45f → 604fc6b",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51304642896"
+      },
+      {
+        "at": "2026-12-24T10:26:07.011Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 604fc6b → eb0b16f",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51565167111"
+      },
+      {
+        "at": "2026-12-25T10:36:41.804Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha eb0b16f → 428bb63",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51771461777"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "gemma",
+      "source": "https://huggingface.co/EXAiStudio/EX-AI-3.88B-Gemma3",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "EXAiStudio"
+      ],
+      "source": "https://huggingface.co/EXAiStudio/EX-AI-3.88B-Gemma3",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/EXAiStudio/EX-AI-3.88B-Gemma3",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

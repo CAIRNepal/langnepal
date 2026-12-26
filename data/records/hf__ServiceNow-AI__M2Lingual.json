@@ -1,0 +1,163 @@
+{
+  "id": "hf:ServiceNow-AI/M2Lingual",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "M2Lingual",
+  "hf_id": "ServiceNow-AI/M2Lingual",
+  "url": "https://huggingface.co/datasets/ServiceNow-AI/M2Lingual",
+  "author": "ServiceNow-AI",
+  "description": "M2Lingual A Multi-turn Multilingual dataset for Instruction Fine-tuning LLMs - Link Dataset Summary The M2Lingual dataset is a comprehensive multi-turn multilingual resource designed to facilitate research and development in conversational AI. It encompasses a wide range of conversation scenarios across multiple languages, making it an invaluable asset for training, evaluating, and benchmarking conversational models. The dataset includes diverse tasks such as…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 58,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 289781,
+      "bytes": 0
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100K<n<1M",
+  "license": "cc-by-nc-sa-4.0",
+  "gated": false,
+  "downloads": 579,
+  "likes": 42,
+  "created_at": "2024-06-13T00:47:39.000Z",
+  "last_modified": "2024-08-13T19:01:43.000Z",
+  "upstream_sha": "e02c0901ccabb711e3dc27ccebaf001e23ee92a4",
+  "arxiv": [
+    "2406.16783"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/ServiceNow-AI/M2Lingual",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "e02c0901ccabb711e3dc27ccebaf001e23ee92a4",
+    "upstream_last_modified": "2024-08-13T19:01:43.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha e02c090)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-sa-4.0",
+      "source": "https://huggingface.co/datasets/ServiceNow-AI/M2Lingual",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ServiceNow-AI"
+      ],
+      "source": "https://huggingface.co/datasets/ServiceNow-AI/M2Lingual",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "Our dataset is licensed through CC-by-NC-SA-4.0 license. More details on the license terms can be found here: [CC BY-NC-SA 4.0 Deed](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en)\n\nThe dataset is intended to be used to improve model performance towards multilingual natural language understanding. \n\nPortions of the dataset pertaining to seeds from the Aya collection are licensed under the Apache License, Version 2.0. You may obtain a copy of the License at [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0.html). This portion contains some files that have been modified. You may not use this file except in compliance with the License.",
+      "source": "https://huggingface.co/datasets/ServiceNow-AI/M2Lingual/raw/e02c0901ccabb711e3dc27ccebaf001e23ee92a4/README.md",
+      "via": "dataset card § Intended use and License"
+    },
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{maheshwary2024m2lingual, \n\n      title={M2Lingual: Enhancing Multilingual, Multi-Turn Instruction Alignment in Large Language Models},  \n\n      author={Rishabh Maheshwary and Vikas Yadav and Hoang Nguyen and Khyati Mahajan and Sathwik Tejaswi Madhusudhan}, \n\n      year={2024}, \n\n      eprint={2406.16783}, \n\n      archivePrefix={arXiv}, \n\n}",
+      "source": "https://huggingface.co/datasets/ServiceNow-AI/M2Lingual/raw/e02c0901ccabb711e3dc27ccebaf001e23ee92a4/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/ServiceNow-AI/M2Lingual/raw/e02c0901ccabb711e3dc27ccebaf001e23ee92a4/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:19.951Z",
+      "upstream_sha": "e02c0901ccabb711e3dc27ccebaf001e23ee92a4"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2406.16783",
+      "title": "M2Lingual: Enhancing Multilingual, Multi-Turn Instruction Alignment in Large Language Models",
+      "year": 2024,
+      "authors": [
+        "Rishabh Maheshwary",
+        "Vikas Yadav",
+        "Hoang Nguyen",
+        "Khyati Mahajan",
+        "Sathwik Tejaswi Madhusudhan"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2406.16783",
+      "pdf": "https://arxiv.org/pdf/2406.16783",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/ServiceNow-AI/M2Lingual",
+          "https://huggingface.co/datasets/ServiceNow-AI/M2Lingual/raw/e02c0901ccabb711e3dc27ccebaf001e23ee92a4/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "id": "hf:jangedoo/NanoBEIR-ne",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "NanoBEIR Nepali",
+  "hf_id": "jangedoo/NanoBEIR-ne",
+  "url": "https://huggingface.co/datasets/jangedoo/NanoBEIR-ne",
+  "author": "jangedoo",
+  "description": "NanoBEIR Nepali This dataset is a Nepali translation of sentence-transformers/NanoBEIR-en. The goal of this dataset is to provide a lightweight Nepali version of NanoBEIR for evaluating retrieval and embedding models on diverse retrieval tasks. It can be used as a quick benchmark for Nepali, multilingual, or cross-lingual embedding models before running larger and more expensive evaluations. NanoBEIR contains small subsets of multiple BEIR-style retrieval datasets, covering…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "sentence-similarity",
+    "feature-extraction"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 63584,
+      "bytes": 114411571
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10K<n<100K",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 78,
+  "likes": 0,
+  "created_at": "2026-06-19T14:45:02.000Z",
+  "last_modified": "2026-06-19T14:59:36.000Z",
+  "upstream_sha": "dbe0a6befdfce448982392bd461ac5d16485e99e",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/jangedoo/NanoBEIR-ne",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "dbe0a6befdfce448982392bd461ac5d16485e99e",
+    "upstream_last_modified": "2026-06-19T14:59:36.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha dbe0a6b)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/jangedoo/NanoBEIR-ne",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "jangedoo"
+      ],
+      "source": "https://huggingface.co/datasets/jangedoo/NanoBEIR-ne",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "sentence-transformers/NanoBEIR-en"
+      ],
+      "source": "https://huggingface.co/datasets/jangedoo/NanoBEIR-ne/raw/dbe0a6befdfce448982392bd461ac5d16485e99e/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": {
+      "value": "This dataset is intended for:\n\n- Evaluating Nepali embedding models\n- Evaluating multilingual retrieval models on Nepali queries and documents\n- Comparing retrieval quality across different task types\n- Quick smoke testing before larger BEIR/MTEB-style evaluation\n- Research on low-resource language retrieval\n\n| Subset | Measures |\n|---|---|\n| `NanoMSMARCO` | General web/RAG-style passage retrieval. |\n| `NanoNQ` | Open-domain QA retrieval from Wikipedia-like text. |\n| `NanoHotpotQA` | Multi-hop QA evidence retrieval. |\n| `NanoFEVER` | Evidence retrieval for fact-checking claims. |\n| `NanoClimateFEVER` | Climate-domain claim evidence retrieval. |\n| `NanoSciFact` | Scientific claim verification retrieval. |\n| `NanoNFCorpus` | Biomedical/health/nutrition domain retrieval. |\n| `NanoFiQA2018` | Financial question-answer retrieval. |\n| `NanoDBPedia` | Entity-centric retrieval and entity descriptions. |\n| `NanoQuoraRetrieval` | Duplicate/paraphrase question retrieval. |\n| `NanoSCIDOCS` | Related scientific paper/document retrieval. |\n| `NanoArguAna` | Counter-argument retrieval. |\n| `NanoTouche2020` | Argument retrieval for controversial/debate topics. |",
+      "source": "https://huggingface.co/datasets/jangedoo/NanoBEIR-ne/raw/dbe0a6befdfce448982392bd461ac5d16485e99e/README.md",
+      "via": "dataset card § Intended Use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "sentence-similarity",
+        "feature-extraction"
+      ],
+      "source": "https://huggingface.co/datasets/jangedoo/NanoBEIR-ne",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{subedi_nepali_nanobeir_ne_dataset,\n  author = {Subedi, Sanjaya},\n  title = {NanoBEIR Nepali Dataset},\n  year = {2026},\n  publisher = {Hugging Face},\n  url = {https://huggingface.co/datasets/jangedoo/NanoBEIR-ne}\n}",
+      "source": "https://huggingface.co/datasets/jangedoo/NanoBEIR-ne/raw/dbe0a6befdfce448982392bd461ac5d16485e99e/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/jangedoo/NanoBEIR-ne/raw/dbe0a6befdfce448982392bd461ac5d16485e99e/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:52.047Z",
+      "upstream_sha": "dbe0a6befdfce448982392bd461ac5d16485e99e"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  }
+}

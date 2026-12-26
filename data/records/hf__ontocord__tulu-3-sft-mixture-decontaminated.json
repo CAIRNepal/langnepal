@@ -1,0 +1,121 @@
+{
+  "id": "hf:ontocord/tulu-3-sft-mixture-decontaminated",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "tulu-3-sft-mixture-decontaminated",
+  "hf_id": "ontocord/tulu-3-sft-mixture-decontaminated",
+  "url": "https://huggingface.co/datasets/ontocord/tulu-3-sft-mixture-decontaminated",
+  "author": "ontocord",
+  "description": "Tulu 3 SFT Mixture Note that this collection is licensed under ODC-BY-1.0 license; different licenses apply to subsets of the data. Some portions of the dataset are non-commercial. We present the mixture as a research artifact. The Tulu 3 SFT mixture was used to train the Tulu 3 series of models. It contains 939,344 samples from the following sets: CoCoNot (ODC-BY-1.0), 10,983 prompts (Brahman et al., 2024) FLAN v2 via ai2-adapt-dev/flan_v2_converted, 89,982 prompts (Longpre…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 70,
+  "scope": "multilingual",
+  "tasks": [
+    "other"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 939343,
+      "bytes": 2914250826.5647593
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100K<n<1M",
+  "license": "odc-by",
+  "gated": true,
+  "downloads": 51,
+  "likes": 0,
+  "created_at": "2026-01-13T01:25:46.000Z",
+  "last_modified": "2026-01-13T01:26:06.000Z",
+  "upstream_sha": "c88950cf7919b32e751baf0336c65bdc0363aa8f",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/ontocord/tulu-3-sft-mixture-decontaminated",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:nep"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "c88950cf7919b32e751baf0336c65bdc0363aa8f",
+    "upstream_last_modified": "2026-01-13T01:26:06.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha c88950c)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "odc-by",
+      "source": "https://huggingface.co/datasets/ontocord/tulu-3-sft-mixture-decontaminated",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ontocord"
+      ],
+      "source": "https://huggingface.co/datasets/ontocord/tulu-3-sft-mixture-decontaminated",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "other"
+      ],
+      "source": "https://huggingface.co/datasets/ontocord/tulu-3-sft-mixture-decontaminated",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/ontocord/tulu-3-sft-mixture-decontaminated/raw/c88950cf7919b32e751baf0336c65bdc0363aa8f/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:39.676Z",
+      "upstream_sha": "c88950cf7919b32e751baf0336c65bdc0363aa8f"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

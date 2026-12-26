@@ -1,0 +1,159 @@
+{
+  "id": "hf:juanhm04/tulu-3-sft-mixture",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "tulu-3-sft-mixture",
+  "hf_id": "juanhm04/tulu-3-sft-mixture",
+  "url": "https://huggingface.co/datasets/juanhm04/tulu-3-sft-mixture",
+  "author": "juanhm04",
+  "description": "Tulu 3 SFT Mixture Note that this collection is licensed under ODC-BY-1.0 license; different licenses apply to subsets of the data. Some portions of the dataset are non-commercial. We present the mixture as a research artifact. The Tulu 3 SFT mixture was used to train the Tulu 3 series of models. It contains 939,344 samples from the following sets: CoCoNot (ODC-BY-1.0), 10,983 prompts (Brahman et al., 2024) FLAN v2 via ai2-adapt-dev/flan_v2_converted, 89,982 prompts (Longpre…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 70,
+  "scope": "multilingual",
+  "tasks": [
+    "other"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 939343,
+      "bytes": 2914250826.5647593
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100K<n<1M",
+  "license": "odc-by",
+  "gated": false,
+  "downloads": 83,
+  "likes": 0,
+  "created_at": "2026-01-28T13:18:41.000Z",
+  "last_modified": "2026-01-28T13:18:42.000Z",
+  "upstream_sha": "7f379e4cedd32c8222e54fc389664367f25b8200",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/juanhm04/tulu-3-sft-mixture",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:nep"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "7f379e4cedd32c8222e54fc389664367f25b8200",
+    "upstream_last_modified": "2026-01-28T13:18:42.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 7f379e4)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "odc-by",
+      "source": "https://huggingface.co/datasets/juanhm04/tulu-3-sft-mixture",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This dataset is licensed under ODC-BY-1.0. It is intended for research and educational use in accordance with Ai2's [Responsible Use Guidelines](https://allenai.org/responsible-use). This dataset includes output data generated from third party models that are subject to separate terms governing their use. For more information on license and terms, consult each subset linked above.",
+      "source": "https://huggingface.co/datasets/juanhm04/tulu-3-sft-mixture/raw/7f379e4cedd32c8222e54fc389664367f25b8200/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "juanhm04"
+      ],
+      "source": "https://huggingface.co/datasets/juanhm04/tulu-3-sft-mixture",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "crowdsourced",
+        "expert-generated",
+        "machine-generated"
+      ],
+      "source": "https://huggingface.co/datasets/juanhm04/tulu-3-sft-mixture/raw/7f379e4cedd32c8222e54fc389664367f25b8200/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "allenai/coconot",
+        "ai2-adapt-dev/flan_v2_converted",
+        "HuggingFaceH4/no_robots",
+        "OpenAssistant/oasst1",
+        "allenai/tulu-3-personas-math",
+        "allenai/tulu-3-sft-personas-math-grade",
+        "allenai/tulu-3-sft-personas-code",
+        "allenai/tulu-3-personas-algebra",
+        "allenai/tulu-3-sft-personas-instruction-following",
+        "AI-MO/NuminaMath-TIR",
+        "allenai/wildguardmix",
+        "allenai/wildjailbreak",
+        "allenai/tulu-3-hard-coded",
+        "CohereForAI/aya_dataset",
+        "allenai/WildChat-1M",
+        "LipengCS/Table-GPT",
+        "allenai/SciRIFF",
+        "theblackcat102/evol-codealpaca-v1"
+      ],
+      "source": "https://huggingface.co/datasets/juanhm04/tulu-3-sft-mixture/raw/7f379e4cedd32c8222e54fc389664367f25b8200/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "other"
+      ],
+      "source": "https://huggingface.co/datasets/juanhm04/tulu-3-sft-mixture",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{lambert2024tulu3,\n  title = {Tülu 3: Pushing Frontiers in Open Language Model Post-Training},\n  author = {\n    Nathan Lambert and \n    Jacob Morrison and \n    Valentina Pyatkin and \n    Shengyi Huang and \n    Hamish Ivison and \n    Faeze Brahman and \n    Lester James V. Miranda and \n    Alisa Liu and \n    Nouha Dziri and \n    Shane Lyu and \n    Yuling Gu and \n    Saumya Malik and \n    Victoria Graf and \n    Jena D. Hwang and \n    Jiangjiang Yang and\n    Ronan Le Bras and\n    Oyvind Tafjord and\n    Chris Wilhelm and\n    Luca Soldaini and \n    Noah A. Smith and \n    Yizhong Wang and \n    Pradeep Dasigi and \n    Hannaneh Hajishirzi\n  },\n  year = {2024},\n  email = {tulu@allenai.org}\n}",
+      "source": "https://huggingface.co/datasets/juanhm04/tulu-3-sft-mixture/raw/7f379e4cedd32c8222e54fc389664367f25b8200/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/juanhm04/tulu-3-sft-mixture/raw/7f379e4cedd32c8222e54fc389664367f25b8200/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:36.762Z",
+      "upstream_sha": "7f379e4cedd32c8222e54fc389664367f25b8200"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

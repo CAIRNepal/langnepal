@@ -1,0 +1,342 @@
+{
+  "id": "hfm:Maxthemacaque/onnx-gte-multilingual-base",
+  "type": "model",
+  "source": "huggingface",
+  "title": "onnx-gte-multilingual-base",
+  "hf_id": "Maxthemacaque/onnx-gte-multilingual-base",
+  "url": "https://huggingface.co/Maxthemacaque/onnx-gte-multilingual-base",
+  "author": "Maxthemacaque",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 75,
+  "scope": "multilingual",
+  "tasks": [
+    "sentence-similarity"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "sentence-transformers",
+  "base_model": [],
+  "datasets_used": [],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 0,
+  "likes": 1,
+  "created_at": "2024-12-22T10:14:40.000Z",
+  "last_modified": "2024-12-22T10:19:11.000Z",
+  "upstream_sha": "c90b53c9bd132cfcb0ac19b19a9336de32a467b1",
+  "arxiv": [
+    "2407.19669",
+    "2210.09984",
+    "2402.03216",
+    "2007.15207",
+    "2104.08663",
+    "2402.07440"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/Maxthemacaque/onnx-gte-multilingual-base",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "c90b53c9bd132cfcb0ac19b19a9336de32a467b1",
+    "upstream_last_modified": "2024-12-22T10:19:11.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha c90b53c)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/Maxthemacaque/onnx-gte-multilingual-base",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Maxthemacaque"
+      ],
+      "source": "https://huggingface.co/Maxthemacaque/onnx-gte-multilingual-base",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "sentence-similarity"
+      ],
+      "source": "https://huggingface.co/Maxthemacaque/onnx-gte-multilingual-base",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2007.15207",
+      "title": "MKQA: A Linguistically Diverse Benchmark for Multilingual Open Domain Question Answering",
+      "year": 2020,
+      "authors": [
+        "Shayne Longpre",
+        "Yi Lu",
+        "Joachim Daiber"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2007.15207",
+      "pdf": "https://arxiv.org/pdf/2007.15207",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.993Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/Maxthemacaque/onnx-gte-multilingual-base"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2104.08663",
+      "title": "BEIR: A Heterogenous Benchmark for Zero-shot Evaluation of Information Retrieval Models",
+      "year": 2021,
+      "authors": [
+        "Nandan Thakur",
+        "Nils Reimers",
+        "Andreas Rücklé",
+        "Abhishek Srivastava",
+        "Iryna Gurevych"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2104.08663",
+      "pdf": "https://arxiv.org/pdf/2104.08663",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.993Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/Maxthemacaque/onnx-gte-multilingual-base"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2210.09984",
+      "title": "Making a MIRACL: Multilingual Information Retrieval Across a Continuum of Languages",
+      "year": 2022,
+      "authors": [
+        "Xinyu Zhang",
+        "Nandan Thakur",
+        "Odunayo Ogundepo",
+        "Ehsan Kamalloo",
+        "David Alfonso-Hermelo",
+        "Xiaoguang Li",
+        "Qun Liu",
+        "Mehdi Rezagholizadeh"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2210.09984",
+      "pdf": "https://arxiv.org/pdf/2210.09984",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.993Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/Maxthemacaque/onnx-gte-multilingual-base"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2402.03216",
+      "title": "M3-Embedding: Multi-Linguality, Multi-Functionality, Multi-Granularity Text Embeddings Through Self-Knowledge Distillation",
+      "year": 2024,
+      "authors": [
+        "Jianlv Chen",
+        "Shitao Xiao",
+        "Peitian Zhang",
+        "Kun Luo",
+        "Defu Lian",
+        "Zheng Liu"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2402.03216",
+      "pdf": "https://arxiv.org/pdf/2402.03216",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.993Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/Maxthemacaque/onnx-gte-multilingual-base"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2402.07440",
+      "title": "Benchmarking and Building Long-Context Retrieval Models with LoCo and M2-BERT",
+      "year": 2024,
+      "authors": [
+        "Jon Saad-Falcon",
+        "Daniel Y. Fu",
+        "Simran Arora",
+        "Neel Guha",
+        "Christopher Ré"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2402.07440",
+      "pdf": "https://arxiv.org/pdf/2402.07440",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.993Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/Maxthemacaque/onnx-gte-multilingual-base"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2407.19669",
+      "title": "mGTE: Generalized Long-Context Text Representation and Reranking Models for Multilingual Text Retrieval",
+      "year": 2024,
+      "authors": [
+        "Xin Zhang",
+        "Yanzhao Zhang",
+        "Dingkun Long",
+        "Wen Xie",
+        "Ziqi Dai",
+        "Jialong Tang",
+        "Huan Lin",
+        "Baosong Yang"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2407.19669",
+      "pdf": "https://arxiv.org/pdf/2407.19669",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.993Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/Maxthemacaque/onnx-gte-multilingual-base"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "id": "paper:arxiv:2509.15969",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "VoXtream: Full-Stream Text-to-Speech with Extremely Low Latency",
+  "url": "https://arxiv.org/abs/2509.15969",
+  "author": "Nikita Torgashov, Gustav Eje Henter, Gabriel Skantze",
+  "description": "We present VoXtream, a fully autoregressive, zero-shot streaming text-to-speech (TTS) system for real-time use that begins speaking from the first word. VoXtream directly maps incoming phonemes to audio tokens using a monotonic alignment scheme and a limited look-ahead that does not delay onset. Built around an incremental phoneme transformer, a temporal transformer predicting semantic and duration tokens, and a depth transformer producing acoustic tokens, VoXtream achieves, to our knowledge, the lowest initial delay among publicly available streaming TTS: 102 ms on GPU. Despite being trained on a mid-scale 9k-hour corpus, it matches or surpasses larger baselines on several metrics, while delivering competitive quality in both output- and full-streaming settings. Demo and code are available at https://herimor.github.io/voxtream.",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "text-to-speech"
+  ],
+  "year": 2025,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2509.15969",
+    "arxiv": "2509.15969",
+    "title": "VoXtream: Full-Stream Text-to-Speech with Extremely Low Latency",
+    "abstract": "We present VoXtream, a fully autoregressive, zero-shot streaming text-to-speech (TTS) system for real-time use that begins speaking from the first word. VoXtream directly maps incoming phonemes to audio tokens using a monotonic alignment scheme and a limited look-ahead that does not delay onset. Built around an incremental phoneme transformer, a temporal transformer predicting semantic and duration tokens, and a depth transformer producing acoustic tokens, VoXtream achieves, to our knowledge, the lowest initial delay among publicly available streaming TTS: 102 ms on GPU. Despite being trained on a mid-scale 9k-hour corpus, it matches or surpasses larger baselines on several metrics, while delivering competitive quality in both output- and full-streaming settings. Demo and code are available at https://herimor.github.io/voxtream.",
+    "authors": [
+      "Nikita Torgashov",
+      "Gustav Eje Henter",
+      "Gabriel Skantze"
+    ],
+    "published": "2025-09-19T13:26:46Z",
+    "year": 2025,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "eess.AS",
+      "cs.CL",
+      "cs.HC",
+      "cs.LG",
+      "cs.SD"
+    ],
+    "url": "https://arxiv.org/abs/2509.15969",
+    "pdf": "https://arxiv.org/pdf/2509.15969",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2612.07804,2603.13518,2509.15969,2503.23108&max_results=4",
+    "status": "resolved",
+    "fetched_at": "2026-12-07T13:31:07.219Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:anbufff2/voxtream3",
+      "f": "hfm__anbufff2__voxtream3",
+      "title": "voxtream3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:herimor/voxtream3",
+      "f": "hfm__herimor__voxtream3",
+      "title": "voxtream3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2612.07804,2603.13518,2509.15969,2503.23108&max_results=4",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2612.07804,2603.13518,2509.15969,2503.23108&max_results=4",
+    "fetched_at": "2026-12-07T13:31:07.219Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-12-07T13:31:07.219Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2612.07804,2603.13518,2509.15969,2503.23108&max_results=4"
+      }
+    ]
+  }
+}

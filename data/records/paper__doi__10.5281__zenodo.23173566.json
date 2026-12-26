@@ -1,0 +1,59 @@
+{
+  "id": "paper:doi:10.5281/zenodo.23173566",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Music Theory Terminology in 100 Languages: 60,200 Terms with Verifiable Sources",
+  "url": "https://zenodo.org/doi/10.5281/zenodo.23173566",
+  "author": "Leonard Goldberg",
+  "description": "Most music-theory vocabulary exists online in English, German, French, Spanish and Italian. For the other ninety or so languages in this dataset, a learner asking what a minor third is called in their own language usually finds nothing. This dataset publishes 60,200 terms for 602 music-theory concepts in 100 languages — every concept in every language, with no gaps — and gives each row the public page the term appears on, so the data can be checked rather than believed.\nTen families are covered: chords (244 concepts), scales (145), a music dictionary of tempo, dynamics and articulation terms (89), chord progressions (42), keys (24), notation symbols (21), intervals (13), time signatures (11), fingering charts (9) and clefs (4). The 100 languages span 24 writing systems: 61 Latin, 11 Cyrillic, 4 Arabic, 3 Devanagari, 2 CJK, and one each of Greek, Hebrew, Armenian, Georgian, Ethiopic, Beng",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "year": 2026,
+  "license": null,
+  "paper": {
+    "id": "doi:10.5281/zenodo.23173566",
+    "status": "resolved",
+    "resolved_via": "https://doi.org/10.5281/zenodo.23173566",
+    "title": "Music Theory Terminology in 100 Languages: 60,200 Terms with Verifiable Sources",
+    "authors": [
+      "Leonard Goldberg"
+    ],
+    "year": 2026,
+    "venue": "Zenodo",
+    "abstract": "Most music-theory vocabulary exists online in English, German, French, Spanish and Italian. For the other ninety or so languages in this dataset, a learner asking what a minor third is called in their own language usually finds nothing. This dataset publishes 60,200 terms for 602 music-theory concepts in 100 languages — every concept in every language, with no gaps — and gives each row the public page the term appears on, so the data can be checked rather than believed.\nTen families are covered: chords (244 concepts), scales (145), a music dictionary of tempo, dynamics and articulation terms (89), chord progressions (42), keys (24), notation symbols (21), intervals (13), time signatures (11), fingering charts (9) and clefs (4). The 100 languages span 24 writing systems: 61 Latin, 11 Cyrillic, 4 Arabic, 3 Devanagari, 2 CJK, and one each of Greek, Hebrew, Armenian, Georgian, Ethiopic, Bengali, Gujarati, Gurmukhi, Kannada, Khmer, Lao, Malayalam, Myanmar, Sinhala, Tamil, Telugu, Thai, Hangul and Katakana.\nCoverage against Wikipedia. All thirteen interval concepts were mapped by hand to their English Wikipedia articles and compared with the titles of every other language edition. Of 1,300 pairs, 1,076 (82.8 percent) have no Wikipedia article in that language at all. Of the 224 that can be compared, 175 (78.1 percent) use the same word family; the 49 that differ cluster on two concepts where Wikipedia carries the acoustic term (semitone, unisono) and this dataset the interval name (minor second, perfect unison). Both are correct and belong to different registers.\nFinding: the Italian vocabulary travels, the structural vocabulary does not. Comparing each English term with its counterpart in the 60 Latin-script languages, the share of languages that keep the English stem runs from 0.62 for scale names and 0.51 for tempo and dynamics terms down to 0.21 for intervals, 0.12 for chords and 0.00 for time signatures. Adopted everywhere: tritone, tremolo, a tempo, accelerando, adagio. Localised everywhere: pickup measure, tuplets, 3/4 time, 4/4 time, 6/8 time.\nHow it was made. The terms were composed in an assisted editorial process: a language model drafted them under written rules, rule-based checks and per-family self-tests ran against every field, and the result was published as the live site. They are not the work of professional translators, and no native speaker has reviewed every language. That is the honest limitation of this release, and the reason the Wikipedia comparison is part of it. Corrections are welcome: every row names the page to correct.\nThe dataset is the terminology layer of Anotona, a music reference site that publishes these concepts with notation, keyboard diagrams and audio in all 100 languages. The three scripts that produced the files, each with a self-test, ship with the site. Full documentation is in the included README.",
+    "url": "https://zenodo.org/doi/10.5281/zenodo.23173566",
+    "doi": "10.5281/zenodo.23173566",
+    "type": "dataset",
+    "fetched_at": "2026-11-27T06:21:44.521Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:anotona-music/music-theory-terms-100-languages",
+      "f": "hf__anotona-music__music-theory-terms-100-languages",
+      "title": "Music Theory Terminology in 100 Languages",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://doi.org/10.5281/zenodo.23173566",
+    "resolved_via": "https://doi.org/10.5281/zenodo.23173566",
+    "fetched_at": "2026-11-27T06:21:44.521Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:44.521Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from doi.org",
+        "ref": "https://doi.org/10.5281/zenodo.23173566"
+      }
+    ]
+  }
+}

@@ -1,0 +1,141 @@
+{
+  "id": "hf:koiralasmn/askdafa-nepal-tax-law",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "AskDafa Nepali Tax Law Library and Public Test",
+  "hf_id": "koiralasmn/askdafa-nepal-tax-law",
+  "url": "https://huggingface.co/datasets/koiralasmn/askdafa-nepal-tax-law",
+  "author": "koiralasmn",
+  "description": "AskDafa: Nepali tax law library and public test This dataset holds the cleaned Nepali tax law that AskDafa searches, and a 200-question public test. AskDafa pairs an open model (Gemma 4 26B) with search over this library to answer everyday questions about Nepal's income tax, TDS, salary tax and VAT, and it names the section of law behind each answer. Code: github.com/koiralasumann/askdafa Earlier trained add-on (for Qwen3-8B): huggingface.co/koiralasmn/askdafa-qwen3-8b-lora…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "question-answering",
+    "text-retrieval"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 231,
+  "likes": 1,
+  "created_at": "2026-12-11T07:41:30.000Z",
+  "last_modified": "2026-12-20T15:07:44.000Z",
+  "upstream_sha": "a7c33ae9e4e60c186bd395334eea7c2d31b14db4",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/koiralasmn/askdafa-nepal-tax-law",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-11T19:38:03.761Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "a7c33ae9e4e60c186bd395334eea7c2d31b14db4",
+    "upstream_last_modified": "2026-12-20T15:07:44.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-11T19:38:03.761Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha e1c325c)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48860087093"
+      },
+      {
+        "at": "2026-12-13T17:47:49.433Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha e1c325c → 4934159",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49142602529"
+      },
+      {
+        "at": "2026-12-21T10:38:40.525Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 4934159 → a7c33ae",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50782055557"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/koiralasmn/askdafa-nepal-tax-law",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Our work (the cleaning, structure, fields and checks) and the public test: CC BY 4.0. The law texts are documents of the Government of Nepal, published by the Inland Revenue Department. We claim no rights in them and don't license them.",
+      "source": "https://huggingface.co/datasets/koiralasmn/askdafa-nepal-tax-law/raw/a7c33ae9e4e60c186bd395334eea7c2d31b14db4/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "koiralasmn"
+      ],
+      "source": "https://huggingface.co/datasets/koiralasmn/askdafa-nepal-tax-law",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "Research on legal search and question answering for Nepali tax law, a search corpus for retrieval-augmented generation, and a small public benchmark anyone can rerun. Don't use it to make real tax decisions or file returns without a qualified professional checking the result.",
+      "source": "https://huggingface.co/datasets/koiralasmn/askdafa-nepal-tax-law/raw/a7c33ae9e4e60c186bd395334eea7c2d31b14db4/README.md",
+      "via": "dataset card § Intended use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering",
+        "text-retrieval"
+      ],
+      "source": "https://huggingface.co/datasets/koiralasmn/askdafa-nepal-tax-law",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{askdafa2026,\n  title  = {AskDafa: Nepali Tax Law Library and Public Test},\n  author = {Koirala, Suman},\n  note   = {AskDafa, askdafa.com},\n  year   = {2026},\n  url    = {https://huggingface.co/datasets/koiralasmn/askdafa-nepal-tax-law}\n}",
+      "source": "https://huggingface.co/datasets/koiralasmn/askdafa-nepal-tax-law/raw/a7c33ae9e4e60c186bd395334eea7c2d31b14db4/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/koiralasmn/askdafa-nepal-tax-law/raw/a7c33ae9e4e60c186bd395334eea7c2d31b14db4/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-21T10:39:08.646Z",
+      "upstream_sha": "a7c33ae9e4e60c186bd395334eea7c2d31b14db4"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  }
+}

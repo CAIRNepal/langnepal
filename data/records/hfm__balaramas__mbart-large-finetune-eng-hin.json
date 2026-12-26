@@ -1,0 +1,139 @@
+{
+  "id": "hfm:balaramas/mbart-large-finetune-eng-hin",
+  "type": "model",
+  "source": "huggingface",
+  "title": "mbart-large-finetune-eng-hin",
+  "hf_id": "balaramas/mbart-large-finetune-eng-hin",
+  "url": "https://huggingface.co/balaramas/mbart-large-finetune-eng-hin",
+  "author": "balaramas",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 53,
+  "scope": "multilingual",
+  "tasks": [],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [],
+  "datasets_used": [],
+  "license": null,
+  "gated": false,
+  "downloads": 61,
+  "likes": 2,
+  "created_at": "2024-01-30T10:17:13.000Z",
+  "last_modified": "2024-05-13T06:00:08.000Z",
+  "upstream_sha": "873c35c9391740571d60ae8513941b3a11021606",
+  "arxiv": [
+    "2008.00401"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/balaramas/mbart-large-finetune-eng-hin",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "873c35c9391740571d60ae8513941b3a11021606",
+    "upstream_last_modified": "2024-05-13T06:00:08.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 873c35c)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "balaramas"
+      ],
+      "source": "https://huggingface.co/balaramas/mbart-large-finetune-eng-hin",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 0,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2008.00401",
+      "title": "Multilingual Translation with Extensible Multilingual Pretraining and Finetuning",
+      "year": 2020,
+      "authors": [
+        "Yuqing Tang",
+        "Chau Tran",
+        "Xian Li",
+        "Peng-Jen Chen",
+        "Naman Goyal",
+        "Vishrav Chaudhary",
+        "Jiatao Gu",
+        "Angela Fan"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2008.00401",
+      "pdf": "https://arxiv.org/pdf/2008.00401",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.996Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/balaramas/mbart-large-finetune-eng-hin"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

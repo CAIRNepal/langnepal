@@ -1,0 +1,214 @@
+{
+  "id": "hf:danish-foundation-models/multi-ifeval",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "multi-ifeval",
+  "hf_id": "danish-foundation-models/multi-ifeval",
+  "url": "https://huggingface.co/datasets/danish-foundation-models/multi-ifeval",
+  "author": "danish-foundation-models",
+  "description": "MultiIFEval This dataset is an instruction-following dataset for 300+ languages, translated and localised from the English IFEval dataset. Dataset Details Dataset Description All samples come from the English IFEval dataset, and we translate and localise with Gemini-3-flash-preview. When translating and localising samples, we also include a random Wikipedia article in the target language, both to give some context for localisation, but also to…",
+  "languages": [
+    "awa",
+    "dty",
+    "mai",
+    "npi",
+    "new",
+    "sat"
+  ],
+  "language_count": 301,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 157624,
+      "bytes": 103198644
+    },
+    "per_language": {
+      "awa": {
+        "rows": 524,
+        "bytes": 462935,
+        "configs": [
+          "awa"
+        ]
+      },
+      "dty": {
+        "rows": 522,
+        "bytes": 480994,
+        "configs": [
+          "dty"
+        ]
+      },
+      "mai": {
+        "rows": 524,
+        "bytes": 475170,
+        "configs": [
+          "mai"
+        ]
+      },
+      "npi": {
+        "rows": 522,
+        "bytes": 515654,
+        "configs": [
+          "ne"
+        ]
+      },
+      "new": {
+        "rows": 524,
+        "bytes": 479594,
+        "configs": [
+          "new"
+        ]
+      },
+      "sat": {
+        "rows": 524,
+        "bytes": 524708,
+        "configs": [
+          "sat"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100K<n<1M",
+  "license": "cc-by-nc-sa-4.0",
+  "gated": false,
+  "downloads": 5192,
+  "likes": 2,
+  "created_at": "2026-02-22T10:55:05.000Z",
+  "last_modified": "2026-07-19T14:14:58.000Z",
+  "upstream_sha": "1c1bc2ba1b2f300711e8922908e115da503d7043",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/danish-foundation-models/multi-ifeval",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:dty",
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:new",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "1c1bc2ba1b2f300711e8922908e115da503d7043",
+    "upstream_last_modified": "2026-07-19T14:14:58.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 1c1bc2b)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-sa-4.0",
+      "source": "https://huggingface.co/datasets/danish-foundation-models/multi-ifeval",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "danish-foundation-models"
+      ],
+      "source": "https://huggingface.co/datasets/danish-foundation-models/multi-ifeval",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "This dataset is designed to be used for evaluating models on the instruction-following task.",
+      "source": "https://huggingface.co/datasets/danish-foundation-models/multi-ifeval/raw/1c1bc2ba1b2f300711e8922908e115da503d7043/README.md",
+      "via": "dataset card § Uses"
+    },
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{smart2026multiifeval,\n  title={MultiIFEval: An Instruction Following Benchmark in 300+ Languages},\n  author={Smart, Dan Saattrup},\n  journal={arXiv preprint arXiv:XXXX.XXXXX},\n  url={https://arxiv.org/abs/XXXX.XXXXX},\n  year={2026}\n}",
+      "source": "https://huggingface.co/datasets/danish-foundation-models/multi-ifeval/raw/1c1bc2ba1b2f300711e8922908e115da503d7043/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/danish-foundation-models/multi-ifeval/raw/1c1bc2ba1b2f300711e8922908e115da503d7043/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:59.535Z",
+      "upstream_sha": "1c1bc2ba1b2f300711e8922908e115da503d7043"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.48550/arxiv.2311.07911",
+      "title": "Instruction-Following Evaluation for Large Language Models",
+      "year": 2023,
+      "authors": [
+        "Jeffrey Zhou",
+        "Tianjian Lu",
+        "Swaroop Mishra",
+        "Siddhartha Brahma",
+        "Sujoy Basu",
+        "Yi Luan",
+        "Denny Zhou",
+        "Le Hou"
+      ],
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2311.07911",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/danish-foundation-models/multi-ifeval/raw/1c1bc2ba1b2f300711e8922908e115da503d7043/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

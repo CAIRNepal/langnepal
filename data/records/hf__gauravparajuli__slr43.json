@@ -1,0 +1,126 @@
+{
+  "id": "hf:gauravparajuli/slr43",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "slr43",
+  "hf_id": "gauravparajuli/slr43",
+  "url": "https://huggingface.co/datasets/gauravparajuli/slr43",
+  "author": "gauravparajuli",
+  "description": "OpenSLR43 Dataset Description This dataset contains audio files and their corresponding transcripts from OpenSLR43. Data Audio Files: WAV format. Transcripts: Text files with the transcription of each audio file. License Specify the license information here. Citation Provide citation information if available.",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": {
+    "total": {
+      "rows": 2064,
+      "bytes": 1033492095.224
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1K<n<10K",
+  "license": null,
+  "gated": false,
+  "downloads": 78,
+  "likes": 0,
+  "created_at": "2024-07-24T10:27:23.000Z",
+  "last_modified": "2024-07-24T10:29:31.000Z",
+  "upstream_sha": "7886eac09210b0dc417938c7db2791093ff34857",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/gauravparajuli/slr43",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "7886eac09210b0dc417938c7db2791093ff34857",
+    "upstream_last_modified": "2024-07-24T10:29:31.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 7886eac)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": {
+      "value": "Specify the license information here.",
+      "source": "https://huggingface.co/datasets/gauravparajuli/slr43/raw/7886eac09210b0dc417938c7db2791093ff34857/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "gauravparajuli"
+      ],
+      "source": "https://huggingface.co/datasets/gauravparajuli/slr43",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/datasets/gauravparajuli/slr43",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "Provide citation information if available.",
+      "source": "https://huggingface.co/datasets/gauravparajuli/slr43/raw/7886eac09210b0dc417938c7db2791093ff34857/README.md",
+      "via": "dataset card § Citation"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/gauravparajuli/slr43/raw/7886eac09210b0dc417938c7db2791093ff34857/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:24.301Z",
+      "upstream_sha": "7886eac09210b0dc417938c7db2791093ff34857"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

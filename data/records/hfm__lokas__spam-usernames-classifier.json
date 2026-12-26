@@ -1,0 +1,143 @@
+{
+  "id": "hfm:lokas/spam-usernames-classifier",
+  "type": "model",
+  "source": "huggingface",
+  "title": "spam-usernames-classifier",
+  "hf_id": "lokas/spam-usernames-classifier",
+  "url": "https://huggingface.co/lokas/spam-usernames-classifier",
+  "author": "lokas",
+  "description": "",
+  "languages": [
+    "npi",
+    "new"
+  ],
+  "language_count": 104,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [],
+  "datasets_used": [],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 19166,
+  "likes": 6,
+  "created_at": "2023-03-23T13:40:31.000Z",
+  "last_modified": "2025-05-16T08:03:53.000Z",
+  "upstream_sha": "6888d7fa4ff59b60c1acc7d4e53d6365dd64be48",
+  "arxiv": [],
+  "doi": "10.57967/hf/0475",
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/lokas/spam-usernames-classifier",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne",
+      "model-tag:new"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "6888d7fa4ff59b60c1acc7d4e53d6365dd64be48",
+    "upstream_last_modified": "2025-05-16T08:03:53.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 6888d7f)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/lokas/spam-usernames-classifier",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "lokas"
+      ],
+      "source": "https://huggingface.co/lokas/spam-usernames-classifier",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/lokas/spam-usernames-classifier",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.57967/hf/0475",
+      "title": "spam-usernames-classifier",
+      "year": 2023,
+      "authors": [
+        "loka shafeek"
+      ],
+      "venue": "Hugging Face",
+      "url": "https://huggingface.co/lokas/spam-usernames-classifier",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.000Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/lokas/spam-usernames-classifier"
+        ],
+        "method": [
+          "hf-tag:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

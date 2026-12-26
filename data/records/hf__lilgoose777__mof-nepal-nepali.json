@@ -1,0 +1,120 @@
+{
+  "id": "hf:lilgoose777/mof-nepal-nepali",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Ministry of Finance Nepal Nepali Corpus",
+  "hf_id": "lilgoose777/mof-nepal-nepali",
+  "url": "https://huggingface.co/datasets/lilgoose777/mof-nepal-nepali",
+  "author": "lilgoose777",
+  "description": "💰 Ministry of Finance Nepal — Nepali Government Finance Corpus Dataset Summary A cleaned Nepali-language text corpus extracted from official Ministry of Finance (MoF), Nepal ministry-wise progress reports published on mof.gov.np. The corpus spans fiscal years 2072/73 – 2080/81 (approximately 2015–2024), covering budget implementation, ministry-level expenditure, program progress, and financial reporting across all government ministries of Nepal. Each row is a…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation",
+    "fill-mask"
+  ],
+  "task_ids": [
+    "language-modeling"
+  ],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "other",
+  "gated": true,
+  "downloads": 24,
+  "likes": 0,
+  "created_at": "2026-04-26T08:03:09.000Z",
+  "last_modified": "2026-04-26T08:04:36.000Z",
+  "upstream_sha": "65481f84be4d0c006fa1f02941cd7179d716efab",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/lilgoose777/mof-nepal-nepali",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "65481f84be4d0c006fa1f02941cd7179d716efab",
+    "upstream_last_modified": "2026-04-26T08:04:36.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 65481f8)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/lilgoose777/mof-nepal-nepali",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "lilgoose777"
+      ],
+      "source": "https://huggingface.co/datasets/lilgoose777/mof-nepal-nepali",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "fill-mask"
+      ],
+      "source": "https://huggingface.co/datasets/lilgoose777/mof-nepal-nepali",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/lilgoose777/mof-nepal-nepali/raw/65481f84be4d0c006fa1f02941cd7179d716efab/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:17:21.526Z",
+      "upstream_sha": "65481f84be4d0c006fa1f02941cd7179d716efab"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "id": "hfm:Adit2K/NOESIS-Qwen3-Forced-Aligner-0.6B-112LANG-gguf",
+  "type": "model",
+  "source": "huggingface",
+  "title": "NOESIS-Qwen3-Forced-Aligner-0.6B-112LANG-gguf",
+  "hf_id": "Adit2K/NOESIS-Qwen3-Forced-Aligner-0.6B-112LANG-gguf",
+  "url": "https://huggingface.co/Adit2K/NOESIS-Qwen3-Forced-Aligner-0.6B-112LANG-gguf",
+  "author": "Adit2K",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 112,
+  "scope": "multilingual",
+  "tasks": [],
+  "modalities": [],
+  "media": "text",
+  "library": null,
+  "base_model": [
+    "AMAImedia/NOESIS-Qwen3-Forced-Aligner-0.6B-112LANG-BF16"
+  ],
+  "datasets_used": [],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 250,
+  "likes": 0,
+  "created_at": "2026-10-02T14:10:42.000Z",
+  "last_modified": "2026-10-02T14:16:02.000Z",
+  "upstream_sha": "0be3d6f946238b7a15f1747d19f83289813eb393",
+  "arxiv": [
+    "2601.21337"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/Adit2K/NOESIS-Qwen3-Forced-Aligner-0.6B-112LANG-gguf",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "0be3d6f946238b7a15f1747d19f83289813eb393",
+    "upstream_last_modified": "2026-10-02T14:16:02.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 0be3d6f)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/Adit2K/NOESIS-Qwen3-Forced-Aligner-0.6B-112LANG-gguf",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Adit2K"
+      ],
+      "source": "https://huggingface.co/Adit2K/NOESIS-Qwen3-Forced-Aligner-0.6B-112LANG-gguf",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2601.21337",
+      "title": "Qwen3-ASR Technical Report",
+      "year": 2026,
+      "authors": [
+        "Xian Shi",
+        "Xiong Wang",
+        "Zhifang Guo",
+        "Yongqi Wang",
+        "Pei Zhang",
+        "Xinyu Zhang",
+        "Zishan Guo",
+        "Hongkun Hao"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2601.21337",
+      "pdf": "https://arxiv.org/pdf/2601.21337",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.991Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/Adit2K/NOESIS-Qwen3-Forced-Aligner-0.6B-112LANG-gguf"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "id": "hf:Somtharu181coder/SFT_Dataset_domain_social",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali Social SFT Dataset",
+  "hf_id": "Somtharu181coder/SFT_Dataset_domain_social",
+  "url": "https://huggingface.co/datasets/Somtharu181coder/SFT_Dataset_domain_social",
+  "author": "Somtharu181coder",
+  "description": "Nepali Social Studies MCQ — SFT Dataset A cleaned, deduplicated, bias-corrected instruction-tuning dataset of Nepali-language multiple-choice questions on social studies topics, derived from the Aya Dataset. Dataset Summary Rows 27,891 Language Nepali (ne / npi), Devanagari script Task type Instruction-following (single-turn MCQ Q&A) Domain Social studies (सामाजिक) — MCQ only License Apache-2.0 (permissive) Source CohereLabs/aya_dataset…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "question-answering",
+    "text-generation",
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 32,
+  "likes": 0,
+  "created_at": "2026-08-12T13:09:17.000Z",
+  "last_modified": "2026-08-12T13:16:06.000Z",
+  "upstream_sha": "58579cc3ca06d6d36fbe29e7c5a6674ba443861f",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Somtharu181coder/SFT_Dataset_domain_social",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "58579cc3ca06d6d36fbe29e7c5a6674ba443861f",
+    "upstream_last_modified": "2026-08-12T13:16:06.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 58579cc)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/Somtharu181coder/SFT_Dataset_domain_social",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Apache-2.0, inherited from the upstream `CohereLabs/aya_dataset`. Verify\nthis still applies to your specific use case and jurisdiction — Apache-2.0\ncovers the dataset structure/text; check upstream terms for any additional\nconditions CohereLabs may have attached to the Aya Dataset specifically.\n\n---",
+      "source": "https://huggingface.co/datasets/Somtharu181coder/SFT_Dataset_domain_social/raw/58579cc3ca06d6d36fbe29e7c5a6674ba443861f/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "Somtharu181coder"
+      ],
+      "source": "https://huggingface.co/datasets/Somtharu181coder/SFT_Dataset_domain_social",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering",
+        "text-generation",
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/Somtharu181coder/SFT_Dataset_domain_social",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "If publishing or citing this dataset, credit the upstream source:\n\n```\nSource: CohereLabs/aya_dataset (config: default, split: train)\nRevision: f9ea04583f02a8f86404ff6c58bf75fe637df8a2\nSubset: aya_human_nepali\n```\n\n---",
+      "source": "https://huggingface.co/datasets/Somtharu181coder/SFT_Dataset_domain_social/raw/58579cc3ca06d6d36fbe29e7c5a6674ba443861f/README.md",
+      "via": "dataset card § Citation / Provenance"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Somtharu181coder/SFT_Dataset_domain_social/raw/58579cc3ca06d6d36fbe29e7c5a6674ba443861f/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:33.476Z",
+      "upstream_sha": "58579cc3ca06d6d36fbe29e7c5a6674ba443861f"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

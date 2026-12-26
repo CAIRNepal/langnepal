@@ -1,0 +1,124 @@
+{
+  "id": "hf:chhatramani/nepal_legal_5_task_sft_5k",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepal_legal_5_task_sft_5k",
+  "hf_id": "chhatramani/nepal_legal_5_task_sft_5k",
+  "url": "https://huggingface.co/datasets/chhatramani/nepal_legal_5_task_sft_5k",
+  "author": "chhatramani",
+  "description": "🇳🇵 Nepal Legal SFT Dataset — NyayaLM SFT (5,000 items) Bilingual (Nepali–English) supervised fine-tuning data for Nepal legal language models, built for NyayaLM, a 200M small bilingual legal model built from scratch. It teaches statutory knowledge, grounded reading, citizen procedures and legal vocabulary in the same 19-field instruction format as the held-out benchmark chhatramani/nepal-legal-benchmark, so the same training pipeline can consume both files. This is training…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "question-answering",
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 130,
+  "likes": 0,
+  "created_at": "2026-12-08T16:56:09.000Z",
+  "last_modified": "2026-12-10T14:02:12.000Z",
+  "upstream_sha": "458f867b529ccf6f8962262e6e435ec229d835e8",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/nepal_legal_5_task_sft_5k",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-10T18:15:43.939Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "458f867b529ccf6f8962262e6e435ec229d835e8",
+    "upstream_last_modified": "2026-12-10T14:02:12.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-10T18:15:43.939Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 458f867)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48613873335"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal_legal_5_task_sft_5k",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "CC-BY-4.0 for the dataset compilation. Statute text itself is public law\ntext; the compilation, templates and curated explanations are released\nunder CC-BY-4.0 with attribution to the NyayaLM project.",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal_legal_5_task_sft_5k/raw/458f867b529ccf6f8962262e6e435ec229d835e8/README.md",
+      "via": "dataset card § Licence"
+    },
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepal_legal_5_task_sft_5k",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering",
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepal_legal_5_task_sft_5k",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Templated answers.** Corpus-derived answers follow a fixed structure\n  (lead + key points + citation). They teach knowledge and citation\n  discipline, not free-form legal reasoning. Mix with other SFT data if\n  you need varied response styles.\n- **Not legal advice.** Procedure and definition answers are general\n  legal information. A Nepal advocate should review the procedure bank\n  before it is used in a citizen-facing product.\n- **Currency.** Statute text comes from the corpus snapshot; amendments\n  after that snapshot, including 2082 BS changes, are not reflected.\n  Regulation \"rules\" are cited as sections, following the corpus\n  `section_number` field.\n- **Fees and time limits** in procedure answers are deliberately\n  unasserted; confirm current values at the office.",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal_legal_5_task_sft_5k/raw/458f867b529ccf6f8962262e6e435ec229d835e8/README.md",
+      "via": "dataset card § Limitations — read before use"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/nepal_legal_5_task_sft_5k/raw/458f867b529ccf6f8962262e6e435ec229d835e8/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-10T18:16:17.297Z",
+      "upstream_sha": "458f867b529ccf6f8962262e6e435ec229d835e8"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

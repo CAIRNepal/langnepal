@@ -1,0 +1,119 @@
+{
+  "id": "hf:agentlans/multilingual-sentences",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "multilingual-sentences",
+  "hf_id": "agentlans/multilingual-sentences",
+  "url": "https://huggingface.co/datasets/agentlans/multilingual-sentences",
+  "author": "agentlans",
+  "description": "Multilingual Sentences Dataset contains sentences from 50 languages, grouped by their two-letter ISO 639-1 codes. The \"all\" configuration includes sentences from all languages. Dataset Overview Multilingual Sentence Dataset is a comprehensive collection of high-quality, linguistically diverse sentences. Dataset is designed to support a wide range of natural language processing tasks, including but not limited to language modeling, machine translation, and…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 51,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "text-classification",
+    "text-retrieval"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10M<n<100M",
+  "license": null,
+  "gated": false,
+  "downloads": 517,
+  "likes": 6,
+  "created_at": "2025-01-30T07:32:37.000Z",
+  "last_modified": "2025-03-11T00:18:59.000Z",
+  "upstream_sha": "3a267e60011c5705dd3493b711c2e6d55f077588",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/agentlans/multilingual-sentences",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "3a267e60011c5705dd3493b711c2e6d55f077588",
+    "upstream_last_modified": "2025-03-11T00:18:59.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 3a267e6)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "agentlans"
+      ],
+      "source": "https://huggingface.co/datasets/agentlans/multilingual-sentences",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "text-classification",
+        "text-retrieval"
+      ],
+      "source": "https://huggingface.co/datasets/agentlans/multilingual-sentences",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "While extensive efforts were made to ensure dataset quality, users should be aware of potential limitations:\n\n- Language detection accuracy may vary for very short texts or closely related languages\n- Dataset may not fully represent all dialects or regional variations within each language\n- Potential biases in the original LinguaNova dataset could be carried over",
+      "source": "https://huggingface.co/datasets/agentlans/multilingual-sentences/raw/3a267e60011c5705dd3493b711c2e6d55f077588/README.md",
+      "via": "dataset card § Limitations and Biases"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/agentlans/multilingual-sentences/raw/3a267e60011c5705dd3493b711c2e6d55f077588/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:39.344Z",
+      "upstream_sha": "3a267e60011c5705dd3493b711c2e6d55f077588"
+    },
+    "landing_page": null,
+    "score": 0,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

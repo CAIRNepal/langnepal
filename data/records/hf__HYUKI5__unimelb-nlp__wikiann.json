@@ -1,0 +1,222 @@
+{
+  "id": "hf:HYUKI5/unimelb-nlp__wikiann",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "unimelb-nlp/wikiann (mirror)",
+  "hf_id": "HYUKI5/unimelb-nlp__wikiann",
+  "url": "https://huggingface.co/datasets/HYUKI5/unimelb-nlp__wikiann",
+  "author": "HYUKI5",
+  "description": "unimelb-nlp/wikiann（複製） データの内容 176 言語の Wikipedia の記事に、人名（PER）・組織名（ORG）・場所（LOC）のタグを付けた固有表現認識のデータ。1 行が 1 件の文で、tokens に単語の列、ner_tags に IOB2 形式のタグの列が入る。元は Pan ら（2018）のデータで、本版は Rahimi ら（2019）のバランスの取れた分割に従い、元の 282 言語のうち 176 言語を収録している。 データの概要 項目 値 行数 2,003,000（176 構成・528 分割の合計） 列数 4 容量 142.93 MB（ファイル 530 本） ファイルの形式 parquet 198 言語 ace, af, als, am, an, ang, ar, arc, arz, as, ast, ay, az, ba, bar, be, bg, bh, bn, bo, br, bs, ca, cbk, cdo…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 173,
+  "scope": "multilingual",
+  "tasks": [
+    "token-classification"
+  ],
+  "task_ids": [
+    "named-entity-recognition"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 2003000,
+      "bytes": 568660182
+    },
+    "per_language": {
+      "npi": {
+        "rows": 300,
+        "bytes": 103248,
+        "configs": [
+          "ne"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1M<n<10M",
+  "license": "unknown",
+  "gated": false,
+  "downloads": 267,
+  "likes": 0,
+  "created_at": "2026-11-16T06:29:59.000Z",
+  "last_modified": "2026-11-16T06:30:03.000Z",
+  "upstream_sha": "8ba9d216da373cface6ab79d5e1d165685e291a8",
+  "arxiv": [
+    "1902.00193"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/HYUKI5/unimelb-nlp__wikiann",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "8ba9d216da373cface6ab79d5e1d165685e291a8",
+    "upstream_last_modified": "2026-11-16T06:30:03.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 8ba9d21)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "unknown",
+      "source": "https://huggingface.co/datasets/HYUKI5/unimelb-nlp__wikiann",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "HYUKI5"
+      ],
+      "source": "https://huggingface.co/datasets/HYUKI5/unimelb-nlp__wikiann",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "unimelb-nlp/wikiann"
+      ],
+      "source": "https://huggingface.co/datasets/HYUKI5/unimelb-nlp__wikiann/raw/8ba9d216da373cface6ab79d5e1d165685e291a8/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": {
+      "value": "- `named-entity-recognition`: The dataset can be used to train a model for named entity recognition in many languages, or evaluate the zero-shot cross-lingual capabilities of multilingual models.",
+      "source": "https://huggingface.co/datasets/HYUKI5/unimelb-nlp__wikiann/raw/8ba9d216da373cface6ab79d5e1d165685e291a8/README.md",
+      "via": "dataset card § Supported Tasks and Leaderboards"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "token-classification"
+      ],
+      "source": "https://huggingface.co/datasets/HYUKI5/unimelb-nlp__wikiann",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{pan-etal-2017-cross,\n    title = \"Cross-lingual Name Tagging and Linking for 282 Languages\",\n    author = \"Pan, Xiaoman  and\n      Zhang, Boliang  and\n      May, Jonathan  and\n      Nothman, Joel  and\n      Knight, Kevin  and\n      Ji, Heng\",\n    booktitle = \"Proceedings of the 55th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)\",\n    month = jul,\n    year = \"2017\",\n    address = \"Vancouver, Canada\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://www.aclweb.org/anthology/P17-1178\",\n    doi = \"10.18653/v1/P17-1178\",\n    pages = \"1946--1958\",\n    abstract = \"The ambitious goal of this work is to develop a cross-lingual name tagging and linking framework for 282 languages that exist in Wikipedia. Given a document in any of these languages, our framework is able to identify name mentions, assign a coarse-grained or fine-grained type to each mention, and link it to an English Knowledge Base (KB) if it is linkable. We achieve this goal by performing a series of new KB mining methods: generating {``}silver-standard{''} annotations by transferring annotations from English to other languages through cross-lingual links and KB properties, refining annotations through self-training and topic selection, deriving language-specific morphology features from anchor links, and mining word translation pairs from cross-lingual links. Both name tagging and linking results for 282 languages are promising on Wikipedia data and on-Wikipedia data.\",\n}",
+      "source": "https://huggingface.co/datasets/HYUKI5/unimelb-nlp__wikiann/raw/8ba9d216da373cface6ab79d5e1d165685e291a8/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/HYUKI5/unimelb-nlp__wikiann/raw/8ba9d216da373cface6ab79d5e1d165685e291a8/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:53.026Z",
+      "upstream_sha": "8ba9d216da373cface6ab79d5e1d165685e291a8"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:1902.00193",
+      "title": "Massively Multilingual Transfer for NER",
+      "year": 2019,
+      "authors": [
+        "Afshin Rahimi",
+        "Yuan Li",
+        "Trevor Cohn"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1902.00193",
+      "pdf": "https://arxiv.org/pdf/1902.00193",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/HYUKI5/unimelb-nlp__wikiann",
+          "https://huggingface.co/datasets/HYUKI5/unimelb-nlp__wikiann/raw/8ba9d216da373cface6ab79d5e1d165685e291a8/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.18653/v1/p17-1178",
+      "title": "Cross-lingual Name Tagging and Linking for 282 Languages",
+      "year": 2017,
+      "authors": [
+        "Xiaoman Pan",
+        "Boliang Zhang",
+        "Jonathan May",
+        "Joel Nothman",
+        "Kevin Knight",
+        "Heng Ji"
+      ],
+      "venue": "Proceedings of the 55th Annual Meeting of the Association for\n          Computational Linguistics (Volume 1: Long Papers)",
+      "url": "http://dx.doi.org/10.18653/v1/p17-1178",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/HYUKI5/unimelb-nlp__wikiann/raw/8ba9d216da373cface6ab79d5e1d165685e291a8/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

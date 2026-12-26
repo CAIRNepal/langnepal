@@ -1,0 +1,130 @@
+{
+  "id": "hf:nvidia/Nemotron-Pretraining-Indic-Specialized-v1",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nemotron-Pretraining-Indic-Specialized-v1",
+  "hf_id": "nvidia/Nemotron-Pretraining-Indic-Specialized-v1",
+  "url": "https://huggingface.co/datasets/nvidia/Nemotron-Pretraining-Indic-Specialized-v1",
+  "author": "nvidia",
+  "description": "Nemotron-Pretraining-Indic-Specialized-v1 Dataset Description: Nemotron-Pretraining-Indic-Specialized-v1 is the Specialized portion of the Nemotron-Pretraining-Indic corpus. It keeps only the records whose _source_repo is nvidia/Nemotron-Pretraining-Specialized-v1 or nvidia/Nemotron-Pretraining-Specialized-v1.1; the other source datasets are released separately as Nemotron-Pretraining-Indic-CC-v1. The two datasets do not overlap and together make up the full…",
+  "languages": [
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 22,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100M<n<1B",
+  "license": "other",
+  "gated": false,
+  "downloads": 26203,
+  "likes": 9,
+  "created_at": "2026-10-26T09:47:34.000Z",
+  "last_modified": "2026-10-29T07:01:56.000Z",
+  "upstream_sha": "72d7d77ab56569cf0a09069542df42d0a39c6185",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/nvidia/Nemotron-Pretraining-Indic-Specialized-v1",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "72d7d77ab56569cf0a09069542df42d0a39c6185",
+    "upstream_last_modified": "2026-10-29T07:01:56.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 72d7d77)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/nvidia/Nemotron-Pretraining-Indic-Specialized-v1",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "The applicable terms vary by source-derived component. The source-specific terms are reproduced below, including their applicable hyperlinks.",
+      "source": "https://huggingface.co/datasets/nvidia/Nemotron-Pretraining-Indic-Specialized-v1/raw/72d7d77ab56569cf0a09069542df42d0a39c6185/README.md",
+      "via": "dataset card § License/Terms of Use:"
+    },
+    "curators": {
+      "value": [
+        "nvidia"
+      ],
+      "source": "https://huggingface.co/datasets/nvidia/Nemotron-Pretraining-Indic-Specialized-v1",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "The 34 configurations are organized by language and script, not by source dataset.\n\nThe two sources are listed below. Source membership and proportions vary by configuration; the source of each record is preserved in `_source_repo` and `_source_config`.\n\n| English-language seed dataset |\n| --- |\n| [`nvidia/Nemotron-Pretraining-Specialized-v1`](https://huggingface.co/datasets/nvidia/Nemotron-Pretraining-Specialized-v1) |\n| [`nvidia/Nemotron-Pretraining-Specialized-v1.1`](https://huggingface.co/datasets/nvidia/Nemotron-Pretraining-Specialized-v1.1) |\n\nThe twelve-language group uses a common translation, automated evaluation, rewriting, and filtering workflow across its sources. The additional ten languages use the separate lower-resource routes described below; the common rewrite policy does not apply to them.\n\nNo specific revision or snapshot is pinned for each source.",
+      "source": "https://huggingface.co/datasets/nvidia/Nemotron-Pretraining-Indic-Specialized-v1/raw/72d7d77ab56569cf0a09069542df42d0a39c6185/README.md",
+      "via": "dataset card § Configurations and source datasets"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/nvidia/Nemotron-Pretraining-Indic-Specialized-v1",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- Automated translation can introduce omissions, additions, mistranslations, unnatural phrasing, or formatting errors.\n- Quality may vary by language, script, domain, source dataset, text length, and technical terminology.\n- The corpus may contain translationese and may underrepresent regional varieties, code-mixing, colloquial language, and culturally specific usage.\n- An LLM-based evaluator or remaker can share blind spots with the translation model. Automated scoring, rewriting, and filtering are not equivalent to native-speaker review.\n- Coverage is asymmetric: twelve languages have native-script and romanized data, while the additional ten have native-script data only. The 22 languages may be unevenly distributed; aggregate size alone does not establish language-level quality or coverage.\n- The lower-resource group uses a different translator, language-specific processing, and no document-level rewrite stage. Its automated quality scores are not calibrated against native-speaker judgments and should not be treated as directly comparable quality guarantees across languages.\n- Manipuri's deterministic Bengali-to-Meitei-Mayek mapping is many-to-one, and the pipeline can preserve proper nouns in Latin script. Native-speaker validation of the mapping is not documented. Windowing and section assembly for Santali can introduce additional document-boundary and structure errors.\n- Risks, biases, inaccuracies, personal information, or license constraints present in the source dat…",
+      "source": "https://huggingface.co/datasets/nvidia/Nemotron-Pretraining-Indic-Specialized-v1/raw/72d7d77ab56569cf0a09069542df42d0a39c6185/README.md",
+      "via": "dataset card § Quality, Risks, and Limitations:"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/nvidia/Nemotron-Pretraining-Indic-Specialized-v1/raw/72d7d77ab56569cf0a09069542df42d0a39c6185/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:19.312Z",
+      "upstream_sha": "72d7d77ab56569cf0a09069542df42d0a39c6185"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "uses",
+      "citation"
+    ]
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "id": "hf:kiranpantha/dataset-for-peft-cv-nepds",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "CV17 + NepDS Custom Dataset for PEFT",
+  "hf_id": "kiranpantha/dataset-for-peft-cv-nepds",
+  "url": "https://huggingface.co/datasets/kiranpantha/dataset-for-peft-cv-nepds",
+  "author": "kiranpantha",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": {
+    "total": {
+      "rows": 892,
+      "bytes": 62916152.35990952
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "n<1K",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 42,
+  "likes": 0,
+  "created_at": "2025-02-07T22:31:39.000Z",
+  "last_modified": "2025-02-23T20:08:57.000Z",
+  "upstream_sha": "3bfa30756fed7b58f5191877dd04f9d61a2a2847",
+  "arxiv": [],
+  "doi": "10.57967/hf/4610",
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/kiranpantha/dataset-for-peft-cv-nepds",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "3bfa30756fed7b58f5191877dd04f9d61a2a2847",
+    "upstream_last_modified": "2025-02-23T20:08:57.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 3bfa307)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/kiranpantha/dataset-for-peft-cv-nepds",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "kiranpantha"
+      ],
+      "source": "https://huggingface.co/datasets/kiranpantha/dataset-for-peft-cv-nepds",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/kiranpantha/dataset-for-peft-cv-nepds/raw/3bfa30756fed7b58f5191877dd04f9d61a2a2847/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:35.720Z",
+      "upstream_sha": "3bfa30756fed7b58f5191877dd04f9d61a2a2847"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.57967/hf/4610",
+      "title": "dataset-for-peft-cv-nepds",
+      "year": 2025,
+      "authors": [
+        "Kiran Pantha"
+      ],
+      "venue": "Hugging Face",
+      "url": "https://huggingface.co/datasets/kiranpantha/dataset-for-peft-cv-nepds",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/kiranpantha/dataset-for-peft-cv-nepds"
+        ],
+        "method": [
+          "hf-tag:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

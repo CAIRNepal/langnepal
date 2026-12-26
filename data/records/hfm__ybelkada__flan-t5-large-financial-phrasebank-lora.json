@@ -1,0 +1,110 @@
+{
+  "id": "hfm:ybelkada/flan-t5-large-financial-phrasebank-lora",
+  "type": "model",
+  "source": "huggingface",
+  "title": "flan-t5-large-financial-phrasebank-lora",
+  "hf_id": "ybelkada/flan-t5-large-financial-phrasebank-lora",
+  "url": "https://huggingface.co/ybelkada/flan-t5-large-financial-phrasebank-lora",
+  "author": "ybelkada",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 60,
+  "scope": "multilingual",
+  "tasks": [],
+  "modalities": [],
+  "media": "text",
+  "library": null,
+  "base_model": [],
+  "datasets_used": [
+    "svakulenk0/qrecc",
+    "taskmaster2",
+    "djaym7/wiki_dialog",
+    "deepmind/code_contests",
+    "lambada",
+    "gsm8k",
+    "aqua_rat",
+    "esnli",
+    "quasc",
+    "qed",
+    "financial_phrasebank"
+  ],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 0,
+  "likes": 4,
+  "created_at": "2023-02-14T13:39:05.000Z",
+  "last_modified": "2023-02-14T13:47:51.000Z",
+  "upstream_sha": "e3628c15bea54515d366e058cfc9f59d96dc09c8",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/ybelkada/flan-t5-large-financial-phrasebank-lora",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "e3628c15bea54515d366e058cfc9f59d96dc09c8",
+    "upstream_last_modified": "2023-02-14T13:47:51.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha e3628c1)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/ybelkada/flan-t5-large-financial-phrasebank-lora",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ybelkada"
+      ],
+      "source": "https://huggingface.co/ybelkada/flan-t5-large-financial-phrasebank-lora",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

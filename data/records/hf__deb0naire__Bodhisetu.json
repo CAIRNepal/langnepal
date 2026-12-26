@@ -1,0 +1,134 @@
+{
+  "id": "hf:deb0naire/Bodhisetu",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Bodhisetu",
+  "hf_id": "deb0naire/Bodhisetu",
+  "url": "https://huggingface.co/datasets/deb0naire/Bodhisetu",
+  "author": "deb0naire",
+  "description": "Bodhisetu A multimodal cultural-heritage dataset from India, collected via the SMRITI field-data-collection platform. Overview Bodhisetu documents 3,000+ heritage entities across 6 Indian languages (Tamil, Kannada, Assamese, Maithili, Bodo, Nepali) and 14 taluks spanning 5 states. Each entity is captured as one or more images and short-form videos, accompanied by field descriptions. This release contains 5,753 resources (4,461 images + 1,292 videos, ~91 GB)…",
+  "languages": [
+    "mai",
+    "npi"
+  ],
+  "language_count": 6,
+  "scope": "focused",
+  "tasks": [
+    "image-classification",
+    "video-classification",
+    "visual-question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "image",
+    "tabular",
+    "text",
+    "video"
+  ],
+  "media": "image",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 1098,
+  "likes": 0,
+  "created_at": "2026-05-04T18:54:56.000Z",
+  "last_modified": "2026-05-07T11:16:24.000Z",
+  "upstream_sha": "dca88518242b8eb92e97e7a4ac48e970589af970",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/deb0naire/Bodhisetu",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "dca88518242b8eb92e97e7a4ac48e970589af970",
+    "upstream_last_modified": "2026-05-07T11:16:24.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha dca8851)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/deb0naire/Bodhisetu",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Released under **CC BY 4.0**.",
+      "source": "https://huggingface.co/datasets/deb0naire/Bodhisetu/raw/dca88518242b8eb92e97e7a4ac48e970589af970/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "deb0naire"
+      ],
+      "source": "https://huggingface.co/datasets/deb0naire/Bodhisetu",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "image-classification",
+        "video-classification",
+        "visual-question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/deb0naire/Bodhisetu",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": {
+      "value": "All faces in images and videos have been automatically blurred using SCRFD face detection with feathered elliptical Gaussian blur, prior to release. Voice memos are released as transcriptions only (no raw audio). EXIF metadata has been stripped.",
+      "source": "https://huggingface.co/datasets/deb0naire/Bodhisetu/raw/dca88518242b8eb92e97e7a4ac48e970589af970/README.md",
+      "via": "dataset card § Privacy"
+    },
+    "citation": {
+      "value": "@misc{bodhisetu2026,\n  title  = {Bodhisetu: A Multimodal Multilingual Cultural-Heritage Dataset from India},\n  year   = {2026},\n  note   = {Available at https://huggingface.co/datasets/51Hypers/Bodhisetu},\n}",
+      "source": "https://huggingface.co/datasets/deb0naire/Bodhisetu/raw/dca88518242b8eb92e97e7a4ac48e970589af970/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/deb0naire/Bodhisetu/raw/dca88518242b8eb92e97e7a4ac48e970589af970/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:31.373Z",
+      "upstream_sha": "dca88518242b8eb92e97e7a4ac48e970589af970"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

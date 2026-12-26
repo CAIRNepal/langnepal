@@ -1,0 +1,122 @@
+{
+  "id": "hf:chhatramani/nyayalm-pretraining-corpus-2b",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nyayalm-pretraining-corpus-2b",
+  "hf_id": "chhatramani/nyayalm-pretraining-corpus-2b",
+  "url": "https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-2b",
+  "author": "chhatramani",
+  "description": "NyayaLM Pretraining Corpus 2B — General + Legal (Nepali & English) 2000.4M estimated training tokens seen (1763.2M unique) for pretraining NyayaLM, a ~200M-parameter Nepali-first legal language model. Two configs: general (Nepali Devanagari + Romanized Nepali + English educational) and legal (Nepal legal + legal dictionary + English legal). Cleaned, deduplicated (exact + MinHash near-dedup), benchmark-contamination-checked, shuffled in training order with epoch/phase columns —…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "other",
+  "gated": false,
+  "downloads": 308,
+  "likes": 0,
+  "created_at": "2026-12-16T17:13:53.000Z",
+  "last_modified": "2026-12-16T17:49:12.000Z",
+  "upstream_sha": "2cfc8a3816dda49c83fac9863ca928d247de7902",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-2b",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-17T09:53:46.690Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "2cfc8a3816dda49c83fac9863ca928d247de7902",
+    "upstream_last_modified": "2026-12-16T17:49:12.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-17T09:53:46.690Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 2cfc8a3)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50025189087"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-2b",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-2b",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-2b",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- Estimated token counts; recount with your final tokenizer.\n- Web Nepali (FineWeb-2/Sangraha) retains residual noise and news dominance despite filtering; Indian SC text is OCR (1950–1997).\n- Some sources have no explicit license (public court text, law articles) or permission-by-mail terms (Law Commission of India, inside foreign flagship); Indian central Acts carry no repo licence (Copyright Act 1957 s.52(1)(q)(ii) permits Act reproduction only with commentary/original matter — rows ship with original metadata, cite India Code, no licence claimed); Canadian decisions are unofficial reproductions under SI/97-5. All flagged per row — legal review before commercial redistribution. Wikipedia/dictionary portions are CC-BY-SA (share-alike notice applies to those rows).\n- AI-assembled corpus, automated audit only, no human validation. Not legal advice.",
+      "source": "https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-2b/raw/2cfc8a3816dda49c83fac9863ca928d247de7902/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{yadav2026nyayalm2b,\n  author = {Chhatramani Yadav},\n  title = {NyayaLM Pretraining Corpus 2B: General + Legal Nepali and English},\n  year = {2026},\n  publisher = {Hugging Face},\n  howpublished = {\\url{https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-2b}}\n}",
+      "source": "https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-2b/raw/2cfc8a3816dda49c83fac9863ca928d247de7902/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/nyayalm-pretraining-corpus-2b/raw/2cfc8a3816dda49c83fac9863ca928d247de7902/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-17T09:54:14.446Z",
+      "upstream_sha": "2cfc8a3816dda49c83fac9863ca928d247de7902"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

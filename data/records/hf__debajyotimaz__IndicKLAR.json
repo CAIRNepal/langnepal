@@ -1,0 +1,172 @@
+{
+  "id": "hf:debajyotimaz/IndicKLAR",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "IndicKLAR",
+  "hf_id": "debajyotimaz/IndicKLAR",
+  "url": "https://huggingface.co/datasets/debajyotimaz/IndicKLAR",
+  "author": "debajyotimaz",
+  "description": "IndicKLAR IndicKLAR (Indic Knowledge and Language-consistency Assessment Resource) is a factual question-answering dataset for evaluating cross-lingual consistency of LLMs across 18 Indic languages and English, plus romanized/code-mixed variants. Paper preprint: arXiv:2605.29637 · Code: IndicKLAR_EMNLP_2026 Summary 78,570 samples — 2,619 samples × 30 language/script variants 20 relations (e.g. capital, place_of_birth, official_language, occupation) 19…",
+  "languages": [
+    "mai",
+    "npi"
+  ],
+  "language_count": 19,
+  "scope": "multilingual",
+  "tasks": [
+    "question-answering",
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 373,
+  "likes": 0,
+  "created_at": "2026-08-29T11:46:08.000Z",
+  "last_modified": "2026-08-29T12:17:56.000Z",
+  "upstream_sha": "7b9d61c8e3dc83a61e8400c916dd4b35737eed7c",
+  "arxiv": [
+    "2605.29637"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/debajyotimaz/IndicKLAR",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "7b9d61c8e3dc83a61e8400c916dd4b35737eed7c",
+    "upstream_last_modified": "2026-08-29T12:17:56.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 7b9d61c)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/debajyotimaz/IndicKLAR",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Evaluation code is released\nseparately under MIT at\n[IndicKLAR_EMNLP_2026](https://github.com/debajyotimaz/IndicKLAR_EMNLP_2026).",
+      "source": "https://huggingface.co/datasets/debajyotimaz/IndicKLAR/raw/7b9d61c8e3dc83a61e8400c916dd4b35737eed7c/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "debajyotimaz"
+      ],
+      "source": "https://huggingface.co/datasets/debajyotimaz/IndicKLAR",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "Evaluating factual accuracy and cross-lingual consistency of multilingual LLMs; studying\nprompting strategy (direct, code-mixed, transliterated, translated, latent reasoning)\neffects on Indic-language factual QA; benchmarking low-resource language understanding.",
+      "source": "https://huggingface.co/datasets/debajyotimaz/IndicKLAR/raw/7b9d61c8e3dc83a61e8400c916dd4b35737eed7c/README.md",
+      "via": "dataset card § Intended Uses"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering",
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/debajyotimaz/IndicKLAR",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{mazumder2026evaluating,\n  title={Evaluating Cross-lingual Knowledge Consistency in Code-Mixed vis-a-vis Indian Languages using IndicKLAR},\n  author={Mazumder, Debajyoti and Pathak, Divyansh and Kodali, Prashant and Joshi, Aditya and Agarwal, Akshay and Patro, Jasabanta},\n  journal={arXiv preprint arXiv:2605.29637},\n  year={2026}\n}",
+      "source": "https://huggingface.co/datasets/debajyotimaz/IndicKLAR/raw/7b9d61c8e3dc83a61e8400c916dd4b35737eed7c/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/debajyotimaz/IndicKLAR/raw/7b9d61c8e3dc83a61e8400c916dd4b35737eed7c/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:46.116Z",
+      "upstream_sha": "7b9d61c8e3dc83a61e8400c916dd4b35737eed7c"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2605.29637",
+      "title": "Evaluating Cross-lingual Knowledge Consistency in Code-Mixed vis-a-vis Indian Languages using IndicKLAR",
+      "year": 2026,
+      "authors": [
+        "Debajyoti Mazumder",
+        "Divyansh Pathak",
+        "Prashant Kodali",
+        "Aditya Joshi",
+        "Akshay Agarwal",
+        "Jasabanta Patro"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2605.29637",
+      "pdf": "https://arxiv.org/pdf/2605.29637",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/debajyotimaz/IndicKLAR",
+          "https://huggingface.co/datasets/debajyotimaz/IndicKLAR/raw/7b9d61c8e3dc83a61e8400c916dd4b35737eed7c/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

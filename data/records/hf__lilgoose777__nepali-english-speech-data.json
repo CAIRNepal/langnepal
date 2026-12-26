@@ -1,0 +1,116 @@
+{
+  "id": "hf:lilgoose777/nepali-english-speech-data",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepali-english-speech-data",
+  "hf_id": "lilgoose777/nepali-english-speech-data",
+  "url": "https://huggingface.co/datasets/lilgoose777/nepali-english-speech-data",
+  "author": "lilgoose777",
+  "description": "Nepali Speech Dataset for Whisper Nepali audio recordings with English translations. Dataset Info Total samples: 93 Audio format: WAV, 16kHz Source language: Nepali (ne) Target language: English (en) Usage from datasets import load_dataset # Load dataset dataset = load_dataset(\"lilgoose777/nepali-english-speech-data\") # Access data sample = dataset['train'][0] print(sample['sentence']) # English translation print(sample['audio']) # Audio data…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 75,
+  "likes": 1,
+  "created_at": "2026-01-28T15:43:42.000Z",
+  "last_modified": "2026-01-28T15:45:00.000Z",
+  "upstream_sha": "6bdb929e27d8e2a34d208e66ddb4901862a92eb8",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/lilgoose777/nepali-english-speech-data",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "6bdb929e27d8e2a34d208e66ddb4901862a92eb8",
+    "upstream_last_modified": "2026-01-28T15:45:00.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 6bdb929)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/lilgoose777/nepali-english-speech-data",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "lilgoose777"
+      ],
+      "source": "https://huggingface.co/datasets/lilgoose777/nepali-english-speech-data",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/datasets/lilgoose777/nepali-english-speech-data",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/lilgoose777/nepali-english-speech-data/raw/6bdb929e27d8e2a34d208e66ddb4901862a92eb8/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:25.987Z",
+      "upstream_sha": "6bdb929e27d8e2a34d208e66ddb4901862a92eb8"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

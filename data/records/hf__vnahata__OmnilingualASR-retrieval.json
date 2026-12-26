@@ -1,0 +1,121 @@
+{
+  "id": "hf:vnahata/OmnilingualASR-retrieval",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "OmnilingualASR-retrieval",
+  "hf_id": "vnahata/OmnilingualASR-retrieval",
+  "url": "https://huggingface.co/datasets/vnahata/OmnilingualASR-retrieval",
+  "author": "vnahata",
+  "description": "Omnilingual ASR speech-text retrieval (MTEB) Read speech paired with its human transcription, for languages that no existing MTEB audio task covers. Source: facebook/omnilingual-asr-corpus at revision 8648ba8, cc-by-4.0, official test split. Recordings are re-encoded from FLAC to Opus at 16 kHz. Repeated transcripts are dropped, since one would otherwise be relevant to several recordings while only one is marked correct. Built by…",
+  "languages": [
+    "bho",
+    "dty",
+    "thl"
+  ],
+  "language_count": 50,
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 962,
+  "likes": 0,
+  "created_at": "2026-09-01T23:54:22.000Z",
+  "last_modified": "2026-09-02T00:11:29.000Z",
+  "upstream_sha": "20df6efe1bdc72736c12faf99c5e6d365c176f35",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/vnahata/OmnilingualASR-retrieval",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:bho",
+      "tag:language:dty",
+      "tag:language:the",
+      "tag:language:thq",
+      "tag:language:tkt"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "20df6efe1bdc72736c12faf99c5e6d365c176f35",
+    "upstream_last_modified": "2026-09-02T00:11:29.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 20df6ef)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/vnahata/OmnilingualASR-retrieval",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "vnahata"
+      ],
+      "source": "https://huggingface.co/datasets/vnahata/OmnilingualASR-retrieval",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/datasets/vnahata/OmnilingualASR-retrieval",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/vnahata/OmnilingualASR-retrieval/raw/20df6efe1bdc72736c12faf99c5e6d365c176f35/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:59.471Z",
+      "upstream_sha": "20df6efe1bdc72736c12faf99c5e6d365c176f35"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

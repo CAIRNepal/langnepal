@@ -1,0 +1,142 @@
+{
+  "id": "hf:viai957/indicvoices-emotion-translation",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "IndicVoices Emotion and English Translation Annotations",
+  "hf_id": "viai957/indicvoices-emotion-translation",
+  "url": "https://huggingface.co/datasets/viai957/indicvoices-emotion-translation",
+  "author": "viai957",
+  "description": "IndicVoices: Emotion and English Translation Annotations This dataset adds machine-generated speech-emotion labels, with full 7-class probability vectors, and machine English translations to the utterances of ai4bharat/IndicVoices. It covers 12 Indic languages. It contains no audio and no source transcripts: each row is keyed by audio_filepath, and you join it back to IndicVoices yourself. Every number in this card was computed from the parquet files at repo revision…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 13,
+  "scope": "multilingual",
+  "tasks": [
+    "audio-classification",
+    "translation"
+  ],
+  "task_ids": [
+    "audio-emotion-recognition"
+  ],
+  "modalities": [
+    "tabular",
+    "text",
+    "audio"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 400,
+  "likes": 0,
+  "created_at": "2026-10-04T17:26:18.000Z",
+  "last_modified": "2026-11-04T05:01:53.000Z",
+  "upstream_sha": "2410c09faee48da9e815489bc4315c82313f05a1",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/viai957/indicvoices-emotion-translation",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "2410c09faee48da9e815489bc4315c82313f05a1",
+    "upstream_last_modified": "2026-11-04T05:01:53.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 2410c09)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/viai957/indicvoices-emotion-translation",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "viai957"
+      ],
+      "source": "https://huggingface.co/datasets/viai957/indicvoices-emotion-translation",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": {
+      "value": "This dataset adds machine-generated speech-emotion labels, with full 7-class probability vectors, and machine English translations to the utterances of [ai4bharat/IndicVoices](https://huggingface.co/datasets/ai4bharat/IndicVoices). It covers 12 Indic languages. It contains no audio and no source transcripts: each row is keyed by `audio_filepath`, and you join it back to IndicVoices yourself.\n\nEvery number in this card was computed from the parquet files at repo revision `ae95dcf0060e072b032c24e7255752dc3c798f8c` or taken from a cited local log. The file-and-field mapping is in `evidence.json`.",
+      "source": "https://huggingface.co/datasets/viai957/indicvoices-emotion-translation/raw/2410c09faee48da9e815489bc4315c82313f05a1/README.md",
+      "via": "dataset card § IndicVoices: Emotion and English Translation Annotations"
+    },
+    "annotations_creators": {
+      "value": [
+        "machine-generated"
+      ],
+      "source": "https://huggingface.co/datasets/viai957/indicvoices-emotion-translation/raw/2410c09faee48da9e815489bc4315c82313f05a1/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "ai4bharat/IndicVoices"
+      ],
+      "source": "https://huggingface.co/datasets/viai957/indicvoices-emotion-translation/raw/2410c09faee48da9e815489bc4315c82313f05a1/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": {
+      "value": "**Suitable for:** weak supervision or pre-filtering for speech-emotion research on Indic languages, with confidence thresholds; exploratory analysis; English glosses for browsing IndicVoices; auxiliary or noisy targets in multitask speech models, provided they are validated downstream.\n\n**Not suitable for:** a ground-truth emotion benchmark; reference translations; any decision about an individual speaker (emotion inference on real people's speech can enable profiling); claims about the emotional state of speakers or regions.\n\n**Limitations:**\n- Both annotation layers are unverified machine output, and per-language quality is unknown.\n- The classifier and MT system are unidentified, so their licences and training data can't be audited.\n- The defects in §6.3 remain in the data files.\n- No speaker or demographic fields are included. To audit bias you must join with IndicVoices metadata.\n\n**Licence obligations:** the source is CC-BY-4.0, and attribution to AI4Bharat/IndicVoices is required.",
+      "source": "https://huggingface.co/datasets/viai957/indicvoices-emotion-translation/raw/2410c09faee48da9e815489bc4315c82313f05a1/README.md",
+      "via": "dataset card § 8. Intended use, limitations and risks"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "audio-classification",
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/viai957/indicvoices-emotion-translation",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{viai957_indicvoices_emotion_translation_2026,\n  title        = {IndicVoices Emotion and English Translation Annotations},\n  author       = {{viai957}},\n  year         = {2026},\n  publisher    = {Hugging Face},\n  howpublished = {\\url{https://huggingface.co/datasets/viai957/indicvoices-emotion-translation}},\n  note         = {Machine-generated annotation layer over ai4bharat/IndicVoices}\n}\n\n@inproceedings{indicvoices2024,\n  title     = {IndicVoices: Towards building an Inclusive Multilingual Speech Dataset for Indian Languages},\n  author    = {Javed, Tahir and others},\n  booktitle = {Findings of ACL},\n  year      = {2024}\n}",
+      "source": "https://huggingface.co/datasets/viai957/indicvoices-emotion-translation/raw/2410c09faee48da9e815489bc4315c82313f05a1/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/viai957/indicvoices-emotion-translation/raw/2410c09faee48da9e815489bc4315c82313f05a1/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:25:06.504Z",
+      "upstream_sha": "2410c09faee48da9e815489bc4315c82313f05a1"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "id": "hf:cyanic-selkie/wikianc",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "WikiAnc",
+  "hf_id": "cyanic-selkie/wikianc",
+  "url": "https://huggingface.co/datasets/cyanic-selkie/wikianc",
+  "author": "cyanic-selkie",
+  "description": "Dataset Card for WikiAnc Dataset Summary The WikiAnc dataset is an automatically generated dataset from Wikipedia (all languages) and Wikidata dumps (August, 2023). The code for generating the dataset can be found here. Supported Tasks wikificiation: The dataset can be used to train a model for Wikification. named-entity-linking: The dataset can be used to train a model for Named Entity Linking. Languages The text in the dataset is…",
+  "languages": [
+    "new",
+    "npi",
+    "mai",
+    "sat",
+    "dty",
+    "awa"
+  ],
+  "language_count": 309,
+  "scope": "multilingual",
+  "tasks": [
+    "token-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100M<n<1B",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 7196,
+  "likes": 5,
+  "created_at": "2023-09-05T14:22:32.000Z",
+  "last_modified": "2023-09-05T14:22:32.000Z",
+  "upstream_sha": "afb42306115c36afbaab9b13fc4545b724ae66c4",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/cyanic-selkie/wikianc",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:dty",
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:new",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "afb42306115c36afbaab9b13fc4545b724ae66c4",
+    "upstream_last_modified": "2023-09-05T14:22:32.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha afb4230)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/cyanic-selkie/wikianc",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "The WikiAnc dataset is given under the [Creative Commons Attribution ShareAlike 4.0 International](https://creativecommons.org/licenses/by-sa/4.0/) license.",
+      "source": "https://huggingface.co/datasets/cyanic-selkie/wikianc/raw/afb42306115c36afbaab9b13fc4545b724ae66c4/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "cyanic-selkie"
+      ],
+      "source": "https://huggingface.co/datasets/cyanic-selkie/wikianc",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "machine-generated",
+        "crowdsourced"
+      ],
+      "source": "https://huggingface.co/datasets/cyanic-selkie/wikianc/raw/afb42306115c36afbaab9b13fc4545b724ae66c4/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "machine-generated",
+        "crowdsourced"
+      ],
+      "source": "https://huggingface.co/datasets/cyanic-selkie/wikianc/raw/afb42306115c36afbaab9b13fc4545b724ae66c4/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": null,
+    "uses": {
+      "value": "- `wikificiation`: The dataset can be used to train a model for Wikification.\n- `named-entity-linking`: The dataset can be used to train a model for Named Entity Linking.",
+      "source": "https://huggingface.co/datasets/cyanic-selkie/wikianc/raw/afb42306115c36afbaab9b13fc4545b724ae66c4/README.md",
+      "via": "dataset card § Supported Tasks"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "token-classification"
+      ],
+      "source": "https://huggingface.co/datasets/cyanic-selkie/wikianc",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/cyanic-selkie/wikianc/raw/afb42306115c36afbaab9b13fc4545b724ae66c4/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:55.837Z",
+      "upstream_sha": "afb42306115c36afbaab9b13fc4545b724ae66c4"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "citation"
+    ]
+  }
+}

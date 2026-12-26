@@ -1,0 +1,118 @@
+{
+  "id": "hf:Somtharu181coder/som_hermes_singleturn_nepali_v2",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Som Hermes Single-Turn Function Calling (Nepali) v2",
+  "hf_id": "Somtharu181coder/som_hermes_singleturn_nepali_v2",
+  "url": "https://huggingface.co/datasets/Somtharu181coder/som_hermes_singleturn_nepali_v2",
+  "author": "Somtharu181coder",
+  "description": "som_hermes_singleturn_nepali_v2 --> A Nepali-language, single-turn function-calling dataset for supervised fine-tuning (SFT). It is derived from Somtharu181coder/som1_Hermes_function_calling_V1 through a translate → evaluate → filter pipeline. Only records that passed every automated check are published as the accepted set. Every rejected or failed record is accounted for in the audit summary below. Dataset at a Glance Item Value Dataset name…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 37,
+  "likes": 0,
+  "created_at": "2026-10-07T03:28:12.000Z",
+  "last_modified": "2026-10-19T15:07:14.000Z",
+  "upstream_sha": "e1abc93ba68ee6014d417eb54ebd1f8785fc7b43",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Somtharu181coder/som_hermes_singleturn_nepali_v2",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "e1abc93ba68ee6014d417eb54ebd1f8785fc7b43",
+    "upstream_last_modified": "2026-10-19T15:07:14.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha e1abc93)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/Somtharu181coder/som_hermes_singleturn_nepali_v2",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Somtharu181coder"
+      ],
+      "source": "https://huggingface.co/datasets/Somtharu181coder/som_hermes_singleturn_nepali_v2",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/Somtharu181coder/som_hermes_singleturn_nepali_v2",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{tharu_som_hermes_singleturn_nepali_v2,\n  author    = {Tharu, Som Narayan},\n  title     = {som\\_hermes\\_singleturn\\_nepali\\_v2: A Nepali Single-Turn Function-Calling Dataset},\n  year      = {2026},\n  publisher = {Hugging Face},\n  url       = {https://huggingface.co/datasets/Somtharu181coder/som_hermes_singleturn_nepali_v2}\n}",
+      "source": "https://huggingface.co/datasets/Somtharu181coder/som_hermes_singleturn_nepali_v2/raw/e1abc93ba68ee6014d417eb54ebd1f8785fc7b43/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Somtharu181coder/som_hermes_singleturn_nepali_v2/raw/e1abc93ba68ee6014d417eb54ebd1f8785fc7b43/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:42.202Z",
+      "upstream_sha": "e1abc93ba68ee6014d417eb54ebd1f8785fc7b43"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

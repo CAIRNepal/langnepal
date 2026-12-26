@@ -1,0 +1,156 @@
+{
+  "id": "hf:inclusionAI/NSFA_Benchmarks",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "NSFA_Benchmarks",
+  "hf_id": "inclusionAI/NSFA_Benchmarks",
+  "url": "https://huggingface.co/datasets/inclusionAI/NSFA_Benchmarks",
+  "author": "inclusionAI",
+  "description": "Dataset Card for NSFA Benchmarks NSFA Benchmarks are three multilingual evaluation benchmarks for assessing guardrail models that secure agentic AI systems against operational threats. They are grounded in the NSFA (Not-Secure-For-Agents) taxonomy, a CIA-triad-grounded hierarchical classification of 185 risk variants. For full details on the taxonomy, data construction, and evaluation methodology, please refer to the accompanying paper (arXiv link coming soon).…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 133,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 1542,
+  "likes": 5,
+  "created_at": "2026-07-13T03:10:51.000Z",
+  "last_modified": "2026-07-22T07:30:58.000Z",
+  "upstream_sha": "54b390c5b9c26ec40ce7f660e278d909f4dad8dc",
+  "arxiv": [
+    "2607.13081"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/inclusionAI/NSFA_Benchmarks",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "54b390c5b9c26ec40ce7f660e278d909f4dad8dc",
+    "upstream_last_modified": "2026-07-22T07:30:58.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 54b390c)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/inclusionAI/NSFA_Benchmarks",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "inclusionAI"
+      ],
+      "source": "https://huggingface.co/datasets/inclusionAI/NSFA_Benchmarks",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/inclusionAI/NSFA_Benchmarks",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{singguard2026nsfa,\n  title     = {SingGuard-NSFA: Extensible Guardrails for Agentic AI via Generative Reasoning and Real-Time Classification},\n  author    = {Li, Hongcheng and Yi, Sibo and Liao, Bingyan and Fu, Kaiwen and Xiong, Run and Wu, Chen and Yin, Shenglin and Li, Zongyi and Bai, Yichen and He, Liangbo and Lan, Jun and Cui, Shiwen and Meng, Changhua and Wang, Weiqiang},\n  year      = {2026}\n}",
+      "source": "https://huggingface.co/datasets/inclusionAI/NSFA_Benchmarks/raw/54b390c5b9c26ec40ce7f660e278d909f4dad8dc/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/inclusionAI/NSFA_Benchmarks/raw/54b390c5b9c26ec40ce7f660e278d909f4dad8dc/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:46.528Z",
+      "upstream_sha": "54b390c5b9c26ec40ce7f660e278d909f4dad8dc"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2607.13081",
+      "title": "SingGuard-NSFA: Extensible Guardrails for Agentic AI via Generative Reasoning and Real-Time Classification",
+      "year": 2026,
+      "authors": [
+        "SingGuard Team"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2607.13081",
+      "pdf": "https://arxiv.org/pdf/2607.13081",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/inclusionAI/NSFA_Benchmarks",
+          "https://huggingface.co/datasets/inclusionAI/NSFA_Benchmarks/raw/54b390c5b9c26ec40ce7f660e278d909f4dad8dc/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

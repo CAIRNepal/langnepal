@@ -1,0 +1,154 @@
+{
+  "id": "hfm:NiuTrans/LMT-60-4B-Base",
+  "type": "model",
+  "source": "huggingface",
+  "title": "LMT-60-4B-Base",
+  "hf_id": "NiuTrans/LMT-60-4B-Base",
+  "url": "https://huggingface.co/NiuTrans/LMT-60-4B-Base",
+  "author": "NiuTrans",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 60,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [
+    "Qwen/Qwen3-4B-Base"
+  ],
+  "datasets_used": [
+    "NiuTrans/LMT-60-sft-data"
+  ],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 35,
+  "likes": 6,
+  "created_at": "2025-11-09T16:57:43.000Z",
+  "last_modified": "2026-05-07T03:33:15.000Z",
+  "upstream_sha": "4fc4013c966bf99e751971ad092ce25c86dc25a8",
+  "arxiv": [
+    "2511.07003"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/NiuTrans/LMT-60-4B-Base",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "4fc4013c966bf99e751971ad092ce25c86dc25a8",
+    "upstream_last_modified": "2026-05-07T03:33:15.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 4fc4013)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/NiuTrans/LMT-60-4B-Base",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "NiuTrans"
+      ],
+      "source": "https://huggingface.co/NiuTrans/LMT-60-4B-Base",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/NiuTrans/LMT-60-4B-Base",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2511.07003",
+      "title": "NiuTrans.LMT: Toward Inclusive and Scalable Multilingual Machine Translation with LLMs",
+      "year": 2025,
+      "authors": [
+        "Yingfeng Luo",
+        "Ziqiang Xu",
+        "Yuxuan Ouyang",
+        "Murun Yang",
+        "Dingyang Lin",
+        "Kaiyan Chang",
+        "Tong Zheng",
+        "Bei Li"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2511.07003",
+      "pdf": "https://arxiv.org/pdf/2511.07003",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.994Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/NiuTrans/LMT-60-4B-Base"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

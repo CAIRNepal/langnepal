@@ -1,0 +1,136 @@
+{
+  "id": "hf:rabindra-dahal/english-nepali-romanized-word-csv-compact-20k",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "English-Nepali-Romanized Parallel Corpus (20k)",
+  "hf_id": "rabindra-dahal/english-nepali-romanized-word-csv-compact-20k",
+  "url": "https://huggingface.co/datasets/rabindra-dahal/english-nepali-romanized-word-csv-compact-20k",
+  "author": "rabindra-dahal",
+  "description": "Dataset Card for English-Nepali-Romanized Parallel Corpus (20K) Dataset Summary The English-Nepali-Romanized Parallel Corpus is a large-scale, high-quality dataset containing 20k unique parallel sentences across three formats: English, Nepali (Devanagari script), and Romanized Nepali (Phonetic Latin script). This dataset is designed to bridge the gap in low-resource machine translation and transliteration systems for the Nepali language. It spans multiple…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "translation",
+    "text-generation"
+  ],
+  "task_ids": [
+    "language-modeling"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 20000,
+      "bytes": 11359522
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10K<n<100K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 39,
+  "likes": 0,
+  "created_at": "2026-11-06T10:11:52.000Z",
+  "last_modified": "2026-11-07T19:41:52.000Z",
+  "upstream_sha": "dbca7429b6e17d032472b3c1c8d056d9a9fffd22",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/rabindra-dahal/english-nepali-romanized-word-csv-compact-20k",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "dbca7429b6e17d032472b3c1c8d056d9a9fffd22",
+    "upstream_last_modified": "2026-11-07T19:41:52.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha dbca742)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/rabindra-dahal/english-nepali-romanized-word-csv-compact-20k",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This dataset is released under the **Creative Commons Attribution 4.0 International License ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))**. You are free to share, adapt, and build upon this dataset for both commercial and non-commercial purposes.",
+      "source": "https://huggingface.co/datasets/rabindra-dahal/english-nepali-romanized-word-csv-compact-20k/raw/dbca7429b6e17d032472b3c1c8d056d9a9fffd22/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "rabindra-dahal"
+      ],
+      "source": "https://huggingface.co/datasets/rabindra-dahal/english-nepali-romanized-word-csv-compact-20k",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "- `translation` / `machine-translation`: Training sequence-to-sequence models (e.g., NMT models, MarianMT, T5, LLaMA fine-tuning) for English  Nepali and English  Romanized Nepali.\n- `transliteration`: Phonetic conversion between Devanagari Nepali and Romanized Nepali.\n- `text-generation`: Multi-task learning for regional low-resource language processing.\n\n---",
+      "source": "https://huggingface.co/datasets/rabindra-dahal/english-nepali-romanized-word-csv-compact-20k/raw/dbca7429b6e17d032472b3c1c8d056d9a9fffd22/README.md",
+      "via": "dataset card § Supported Tasks"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation",
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/rabindra-dahal/english-nepali-romanized-word-csv-compact-20k",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{english_nepali_romanized_20k_2026,\n  author = {Rabindra Dahal},\n  title = {English-Nepali-Romanized 20K Parallel Corpus},\n  year = {2026},\n  publisher = {Hugging Face},\n  journal = {Hugging Face Datasets},\n  howpublished = {\\url{https://huggingface.co/datasets/rabindra-dahal/english-nepali-romanized-word-csv-compact-20k}}\n}",
+      "source": "https://huggingface.co/datasets/rabindra-dahal/english-nepali-romanized-word-csv-compact-20k/raw/dbca7429b6e17d032472b3c1c8d056d9a9fffd22/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/rabindra-dahal/english-nepali-romanized-word-csv-compact-20k/raw/dbca7429b6e17d032472b3c1c8d056d9a9fffd22/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:42.609Z",
+      "upstream_sha": "dbca7429b6e17d032472b3c1c8d056d9a9fffd22"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  }
+}

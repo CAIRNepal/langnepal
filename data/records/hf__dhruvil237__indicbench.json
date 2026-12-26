@@ -1,0 +1,128 @@
+{
+  "id": "hf:dhruvil237/indicbench",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "indicbench",
+  "hf_id": "dhruvil237/indicbench",
+  "url": "https://huggingface.co/datasets/dhruvil237/indicbench",
+  "author": "dhruvil237",
+  "description": "indicbench A balanced evaluation suite for LLMs and VLMs across 25 languages — all 22 scheduled Indian languages, plus Bhoti, Sinhala and English. Run it with github.com/dhruvil237/indicbench. uv run indicbench download --split main --out data/indicbench uv run indicbench run --data data/indicbench \\ --backend vllm --base-url http://localhost:8000/v1 --model <your-model> This is a personal, non-commercial research release by an individual, not an organization's publication.…",
+  "languages": [
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 25,
+  "scope": "multilingual",
+  "tasks": [
+    "question-answering",
+    "visual-question-answering",
+    "image-to-text",
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "image",
+    "text"
+  ],
+  "media": "image",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "other",
+  "gated": false,
+  "downloads": 449,
+  "likes": 1,
+  "created_at": "2026-08-06T17:48:09.000Z",
+  "last_modified": "2026-08-06T17:58:22.000Z",
+  "upstream_sha": "0f723027e336fd884bbd4e276e3805b9d9a63cac",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/dhruvil237/indicbench",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "0f723027e336fd884bbd4e276e3805b9d9a63cac",
+    "upstream_last_modified": "2026-08-06T17:58:22.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 0f72302)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/dhruvil237/indicbench",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "dhruvil237"
+      ],
+      "source": "https://huggingface.co/datasets/dhruvil237/indicbench",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering",
+        "visual-question-answering",
+        "image-to-text",
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/dhruvil237/indicbench",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "Cite indicbench **and** the upstream datasets — bibtex for all of them is in\n[DATA.md](https://github.com/dhruvil237/indicbench/blob/main/DATA.md).\n\nData in `vqa` is derived from IndicVisionBench by **Krutrim AI Labs**, used\nunder the Krutrim Community License Agreement 1.0.",
+      "source": "https://huggingface.co/datasets/dhruvil237/indicbench/raw/0f723027e336fd884bbd4e276e3805b9d9a63cac/README.md",
+      "via": "dataset card § Citation"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/dhruvil237/indicbench/raw/0f723027e336fd884bbd4e276e3805b9d9a63cac/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:02.392Z",
+      "upstream_sha": "0f723027e336fd884bbd4e276e3805b9d9a63cac"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

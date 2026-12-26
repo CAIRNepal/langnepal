@@ -1,0 +1,114 @@
+{
+  "id": "hf:Aarjan/swar-neptts-bench",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Swar outputs on NepTTS-Bench",
+  "hf_id": "Aarjan/swar-neptts-bench",
+  "url": "https://huggingface.co/datasets/Aarjan/swar-neptts-bench",
+  "author": "Aarjan",
+  "description": "Swar on NepTTS-Bench Audio from Swar (Naamche Labs) for the 205 scored NepTTS-Bench sentences, named sent_XXX.wav as the benchmark expects. One take per sentence, no selection. swar_studio/: studio voice prompt (AI4Bharat Rasa female news speaker, CC BY 4.0). swar_maya/: Maya, Swar's female demo voice. neptts-eval 0.2 results: SCOREQ 4.30 (studio) / 4.57 (Maya); Whisper-small CER 0.329 / 0.506; NepaliMOS (public checkpoint) 2.96 / 2.88. MMS CER and our pronunciation CER are in…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-to-speech"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 151,
+  "likes": 0,
+  "created_at": "2026-10-24T18:19:14.000Z",
+  "last_modified": "2026-10-24T18:19:57.000Z",
+  "upstream_sha": "e9886e75629d08189a4b8b5e30d47b4a0ceb5822",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Aarjan/swar-neptts-bench",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "e9886e75629d08189a4b8b5e30d47b4a0ceb5822",
+    "upstream_last_modified": "2026-10-24T18:19:57.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha e9886e7)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/Aarjan/swar-neptts-bench",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Aarjan"
+      ],
+      "source": "https://huggingface.co/datasets/Aarjan/swar-neptts-bench",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-to-speech"
+      ],
+      "source": "https://huggingface.co/datasets/Aarjan/swar-neptts-bench",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Aarjan/swar-neptts-bench/raw/e9886e75629d08189a4b8b5e30d47b4a0ceb5822/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:06.713Z",
+      "upstream_sha": "e9886e75629d08189a4b8b5e30d47b4a0ceb5822"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

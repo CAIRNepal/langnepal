@@ -1,0 +1,126 @@
+{
+  "id": "hfm:ememdev/emem-indic-ocr-v1-split",
+  "type": "model",
+  "source": "huggingface",
+  "title": "emem-indic-ocr-v1-split",
+  "hf_id": "ememdev/emem-indic-ocr-v1-split",
+  "url": "https://huggingface.co/ememdev/emem-indic-ocr-v1-split",
+  "author": "ememdev",
+  "description": "",
+  "languages": [
+    "npi",
+    "mai",
+    "sat"
+  ],
+  "language_count": 23,
+  "scope": "multilingual",
+  "tasks": [
+    "image-text-to-text"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [
+    "ememdev/emem-indic-ocr-v1"
+  ],
+  "datasets_used": [],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 31,
+  "likes": 4,
+  "created_at": "2026-12-04T23:00:28.000Z",
+  "last_modified": "2026-12-24T00:43:51.000Z",
+  "upstream_sha": "5c331133912987c4d468463c57b688813e3a3e2f",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/ememdev/emem-indic-ocr-v1-split",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:mai",
+      "model-tag:ne",
+      "model-tag:sat"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-12-05T11:59:46.756Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "5c331133912987c4d468463c57b688813e3a3e2f",
+    "upstream_last_modified": "2026-12-24T00:43:51.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-12-05T11:59:46.756Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 880c64d)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47517207492"
+      },
+      {
+        "at": "2026-12-06T11:58:11.952Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 880c64d → 0bc3487",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47646525554"
+      },
+      {
+        "at": "2026-12-24T10:26:07.011Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 0bc3487 → 5c33113",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51565167111"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/ememdev/emem-indic-ocr-v1-split",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ememdev"
+      ],
+      "source": "https://huggingface.co/ememdev/emem-indic-ocr-v1-split",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "image-text-to-text"
+      ],
+      "source": "https://huggingface.co/ememdev/emem-indic-ocr-v1-split",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

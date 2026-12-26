@@ -1,0 +1,123 @@
+{
+  "id": "hf:data-silence/sumnews",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "sum-any-news-dataset",
+  "hf_id": "data-silence/sumnews",
+  "url": "https://huggingface.co/datasets/data-silence/sumnews",
+  "author": "data-silence",
+  "description": "Dataset Card for \"Sum-any-news\" Dataset Description This dataset is a set for fine-tuning the summarization task on the “google/mt5-base” model and its derivatives. The set is based on the well-known dataset “csebuetnlp/xlsum”, but is a limited 20,000 examples of news articles from it. In addition, about 20 thousand news articles in Russian for the period from 2019-01-01 to 2024-08-01 have been added to the model (multiple sources).",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 43,
+  "scope": "multilingual",
+  "tasks": [
+    "summarization",
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 321697,
+      "bytes": 1419831990
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100K<n<1M",
+  "license": "cc-by-nc-sa-4.0",
+  "gated": false,
+  "downloads": 102,
+  "likes": 2,
+  "created_at": "2024-08-15T20:12:12.000Z",
+  "last_modified": "2024-08-21T17:45:16.000Z",
+  "upstream_sha": "227315d6d07ec1288598fc3e49122d83fc9eb099",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/data-silence/sumnews",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "227315d6d07ec1288598fc3e49122d83fc9eb099",
+    "upstream_last_modified": "2024-08-21T17:45:16.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 227315d)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-sa-4.0",
+      "source": "https://huggingface.co/datasets/data-silence/sumnews",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "data-silence"
+      ],
+      "source": "https://huggingface.co/datasets/data-silence/sumnews",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "summarization",
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/data-silence/sumnews",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/data-silence/sumnews/raw/227315d6d07ec1288598fc3e49122d83fc9eb099/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:18.466Z",
+      "upstream_sha": "227315d6d07ec1288598fc3e49122d83fc9eb099"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

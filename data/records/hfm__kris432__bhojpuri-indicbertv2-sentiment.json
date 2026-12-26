@@ -1,0 +1,108 @@
+{
+  "id": "hfm:kris432/bhojpuri-indicbertv2-sentiment",
+  "type": "model",
+  "source": "huggingface",
+  "title": "bhojpuri-indicbertv2-sentiment",
+  "hf_id": "kris432/bhojpuri-indicbertv2-sentiment",
+  "url": "https://huggingface.co/kris432/bhojpuri-indicbertv2-sentiment",
+  "author": "kris432",
+  "description": "",
+  "languages": [
+    "bho"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-classification"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": null,
+  "base_model": [
+    "ai4bharat/IndicBERTv2-MLM-only"
+  ],
+  "datasets_used": [],
+  "license": "cc-by-nc-sa-4.0",
+  "gated": false,
+  "downloads": 29,
+  "likes": 0,
+  "created_at": "2026-12-21T09:52:28.000Z",
+  "last_modified": "2026-12-21T10:05:00.000Z",
+  "upstream_sha": "35d1066e86df72f70bf107f184a4bc3078bfdab7",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/kris432/bhojpuri-indicbertv2-sentiment",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:bho"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-12-21T10:38:40.525Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "35d1066e86df72f70bf107f184a4bc3078bfdab7",
+    "upstream_last_modified": "2026-12-21T10:05:00.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-12-21T10:38:40.525Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 35d1066)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50782055557"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-sa-4.0",
+      "source": "https://huggingface.co/kris432/bhojpuri-indicbertv2-sentiment",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "kris432"
+      ],
+      "source": "https://huggingface.co/kris432/bhojpuri-indicbertv2-sentiment",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/kris432/bhojpuri-indicbertv2-sentiment",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

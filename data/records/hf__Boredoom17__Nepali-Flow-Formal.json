@@ -1,0 +1,126 @@
+{
+  "id": "hf:Boredoom17/Nepali-Flow-Formal",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali-Flow-Formal",
+  "hf_id": "Boredoom17/Nepali-Flow-Formal",
+  "url": "https://huggingface.co/datasets/Boredoom17/Nepali-Flow-Formal",
+  "author": "Boredoom17",
+  "description": "Nepali-Flow-Formal What's This? This dataset has formal Nepali writing—the kind you'd find in news articles, encyclopedias, and research papers. Good for training language models on clear, well-written Nepali. What's Inside 6,735,808 rows from three places: IRIISNEPAL dataset (MIT license) Nepali Wikipedia Nepali news outlets (Kantipur, Setopati, etc.) Mostly in Devanagari script. Formal writing—no slang or memes. Schema text…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation",
+    "text-classification",
+    "other"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "other",
+  "gated": false,
+  "downloads": 80,
+  "likes": 1,
+  "created_at": "2026-03-30T18:03:13.000Z",
+  "last_modified": "2026-04-02T07:43:40.000Z",
+  "upstream_sha": "a3e151aea18a3aabbafe850e0d6356493d9594b3",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Boredoom17/Nepali-Flow-Formal",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "a3e151aea18a3aabbafe850e0d6356493d9594b3",
+    "upstream_last_modified": "2026-04-02T07:43:40.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha a3e151a)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/Boredoom17/Nepali-Flow-Formal",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Mixed-source formal aggregate:\n- MIT (IRIISNEPAL)\n- CC BY-SA 4.0 (Wikipedia)\n- source-dependent (scraped news)",
+      "source": "https://huggingface.co/datasets/Boredoom17/Nepali-Flow-Formal/raw/a3e151aea18a3aabbafe850e0d6356493d9594b3/README.md",
+      "via": "dataset card § License Statement"
+    },
+    "curators": {
+      "value": [
+        "Boredoom17"
+      ],
+      "source": "https://huggingface.co/datasets/Boredoom17/Nepali-Flow-Formal",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "text-classification",
+        "other"
+      ],
+      "source": "https://huggingface.co/datasets/Boredoom17/Nepali-Flow-Formal",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{aadarsha2026formal,\n  author = {Aadarsha Chhetri},\n  title = {Nepali-Flow-Formal},\n  year = {2026},\n  url = {https://huggingface.co/datasets/Boredoom17/Nepali-Flow-Formal}\n}",
+      "source": "https://huggingface.co/datasets/Boredoom17/Nepali-Flow-Formal/raw/a3e151aea18a3aabbafe850e0d6356493d9594b3/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Boredoom17/Nepali-Flow-Formal/raw/a3e151aea18a3aabbafe850e0d6356493d9594b3/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:38.569Z",
+      "upstream_sha": "a3e151aea18a3aabbafe850e0d6356493d9594b3"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "id": "hf:visheratin/laion-coco-nllb",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "LAION-COCO translated to 200 languages",
+  "hf_id": "visheratin/laion-coco-nllb",
+  "url": "https://huggingface.co/datasets/visheratin/laion-coco-nllb",
+  "author": "visheratin",
+  "description": "LAION COCO translated into 200 languages This dataset contains the samples of the LAION-COCO dataset translated to 200 languages using the largest NLLB-200 model (3.3B parameters). Fields description id - unique ID of the image. url - original URL of the image from the LAION-COCO dataset. eng_caption - original English caption from the LAION-COCO dataset. captions - a list of captions translated to the languages from the Flores 200 dataset. Every item in the…",
+  "languages": [
+    "awa",
+    "bho",
+    "mag",
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 196,
+  "scope": "multilingual",
+  "tasks": [
+    "image-to-text",
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "image",
+    "text"
+  ],
+  "media": "image",
+  "volume": {
+    "total": {
+      "rows": 893884,
+      "bytes": 16258291421
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100K<n<1M",
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 3285,
+  "likes": 46,
+  "created_at": "2023-06-18T06:58:28.000Z",
+  "last_modified": "2024-04-11T16:36:31.000Z",
+  "upstream_sha": "759c44439e15d2137720c1b897c3f51444775536",
+  "arxiv": [
+    "2309.01859"
+  ],
+  "doi": "10.57967/hf/1006",
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/visheratin/laion-coco-nllb",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bho",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:npi",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "759c44439e15d2137720c1b897c3f51444775536",
+    "upstream_last_modified": "2024-04-11T16:36:31.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 759c444)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/datasets/visheratin/laion-coco-nllb",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "visheratin"
+      ],
+      "source": "https://huggingface.co/datasets/visheratin/laion-coco-nllb",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "image-to-text",
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/visheratin/laion-coco-nllb",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/visheratin/laion-coco-nllb/raw/759c44439e15d2137720c1b897c3f51444775536/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:48.236Z",
+      "upstream_sha": "759c44439e15d2137720c1b897c3f51444775536"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2309.01859",
+      "title": "NLLB-CLIP -- train performant multilingual image retrieval model on a budget",
+      "year": 2023,
+      "authors": [
+        "Alexander Visheratin"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2309.01859",
+      "pdf": "https://arxiv.org/pdf/2309.01859",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.991Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/visheratin/laion-coco-nllb",
+          "https://huggingface.co/datasets/visheratin/laion-coco-nllb/raw/759c44439e15d2137720c1b897c3f51444775536/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.57967/hf/1006",
+      "title": "laion-coco-nllb",
+      "year": 2023,
+      "authors": [
+        "Alexander Visheratin"
+      ],
+      "venue": "Hugging Face",
+      "url": "https://huggingface.co/datasets/visheratin/laion-coco-nllb",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.991Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/visheratin/laion-coco-nllb"
+        ],
+        "method": [
+          "hf-tag:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

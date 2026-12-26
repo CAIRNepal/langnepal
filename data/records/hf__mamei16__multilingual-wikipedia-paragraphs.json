@@ -1,0 +1,136 @@
+{
+  "id": "hf:mamei16/multilingual-wikipedia-paragraphs",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "multilingual-wikipedia-paragraphs",
+  "hf_id": "mamei16/multilingual-wikipedia-paragraphs",
+  "url": "https://huggingface.co/datasets/mamei16/multilingual-wikipedia-paragraphs",
+  "author": "mamei16",
+  "description": "",
+  "languages": [
+    "npi",
+    "new"
+  ],
+  "language_count": 104,
+  "scope": "multilingual",
+  "tasks": [
+    "token-classification"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 35489763,
+      "bytes": 60032574539
+    },
+    "per_language": {
+      "npi": {
+        "rows": 3555,
+        "bytes": 6444820,
+        "configs": [
+          "ne"
+        ]
+      },
+      "new": {
+        "rows": 7144,
+        "bytes": 7888004,
+        "configs": [
+          "new"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10M<n<100M",
+  "license": "cc-by-2.0",
+  "gated": false,
+  "downloads": 2397,
+  "likes": 0,
+  "created_at": "2025-11-09T18:59:05.000Z",
+  "last_modified": "2025-11-14T11:27:56.000Z",
+  "upstream_sha": "680c52f69bbcd0e2ccb06a2442a3d12ead21d5af",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/mamei16/multilingual-wikipedia-paragraphs",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne",
+      "tag:language:new"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "680c52f69bbcd0e2ccb06a2442a3d12ead21d5af",
+    "upstream_last_modified": "2025-11-14T11:27:56.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 680c52f)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-2.0",
+      "source": "https://huggingface.co/datasets/mamei16/multilingual-wikipedia-paragraphs",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "mamei16"
+      ],
+      "source": "https://huggingface.co/datasets/mamei16/multilingual-wikipedia-paragraphs",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "token-classification"
+      ],
+      "source": "https://huggingface.co/datasets/mamei16/multilingual-wikipedia-paragraphs",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/mamei16/multilingual-wikipedia-paragraphs/raw/680c52f69bbcd0e2ccb06a2442a3d12ead21d5af/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:03.209Z",
+      "upstream_sha": "680c52f69bbcd0e2ccb06a2442a3d12ead21d5af"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

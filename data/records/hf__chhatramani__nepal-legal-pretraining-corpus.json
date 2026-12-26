@@ -1,0 +1,122 @@
+{
+  "id": "hf:chhatramani/nepal-legal-pretraining-corpus",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepal-legal-pretraining-corpus",
+  "hf_id": "chhatramani/nepal-legal-pretraining-corpus",
+  "url": "https://huggingface.co/datasets/chhatramani/nepal-legal-pretraining-corpus",
+  "author": "chhatramani",
+  "description": "Nepal Legal Pretraining Corpus (NyayaLM) — 31.5M Tokens of Nepal Law, Legal Scholarship, History and Formats A Nepal-only legal-language pretraining corpus compiled by Chhatramani Yadav for NyayaLM, a small (~200M-parameter) legal language model. It contains 23,528 chunks / 31,481,690 estimated tokens of real Nepal legal text — law journals and theses, Law Commission and constitutional-commission reports, parliamentary bills and committee reports, provincial and local (palika)…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "other",
+  "gated": false,
+  "downloads": 90,
+  "likes": 0,
+  "created_at": "2026-12-16T05:17:58.000Z",
+  "last_modified": "2026-12-16T05:33:12.000Z",
+  "upstream_sha": "fcb24ccc59882143c81fdc76b3a1b6e630d3f0df",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/nepal-legal-pretraining-corpus",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-16T14:26:22.782Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "fcb24ccc59882143c81fdc76b3a1b6e630d3f0df",
+    "upstream_last_modified": "2026-12-16T05:33:12.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-16T14:26:22.782Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha fcb24cc)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49819322498"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-legal-pretraining-corpus",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-legal-pretraining-corpus",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-legal-pretraining-corpus",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "Dataset license is `other` (mixed). Every row carries a `license` field and source attribution (`source_name`, `source_url`, `author` where known); `license_url` is present where the source publishes one. Bases include CC BY/BY-SA open-access journals, public-domain historical texts, and official government/institutional/university-repository publications — some of the latter have no explicit open license. **Get legal review/permissions before commercial redistribution.** This corpus is for research and model pretraining; it is **not legal advice**, and historical texts may not reflect current law. Quality review was automated/AI-based only, with measured audits — there has been no human legal validation of the full corpus.\n\nKnown gaps: federal Rajpatra (gazette) archive OCR (site unreachable during collection), ~286 provincial scanned PDFs still awaiting OCR, and official writ/rajinama/sapath-patra formats (not found on official sources).",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-legal-pretraining-corpus/raw/fcb24ccc59882143c81fdc76b3a1b6e630d3f0df/README.md",
+      "via": "dataset card § Licensing and limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{yadav2026nepallegal,\n  author = {Chhatramani Yadav},\n  title  = {Nepal Legal Pretraining Corpus (NyayaLM) — 31.5M Tokens of Nepal Law, Legal Scholarship, History and Formats},\n  year   = {2026},\n  url    = {https://huggingface.co/datasets/chhatramani/nepal-legal-pretraining-corpus}\n}",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-legal-pretraining-corpus/raw/fcb24ccc59882143c81fdc76b3a1b6e630d3f0df/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/nepal-legal-pretraining-corpus/raw/fcb24ccc59882143c81fdc76b3a1b6e630d3f0df/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-16T14:26:55.105Z",
+      "upstream_sha": "fcb24ccc59882143c81fdc76b3a1b6e630d3f0df"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

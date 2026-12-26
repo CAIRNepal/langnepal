@@ -1,0 +1,165 @@
+{
+  "id": "hf:VarunGumma/IGB_XSum",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "IGB_XSum",
+  "hf_id": "VarunGumma/IGB_XSum",
+  "url": "https://huggingface.co/datasets/VarunGumma/IGB_XSum",
+  "author": "VarunGumma",
+  "description": "",
+  "languages": [
+    "bho",
+    "npi",
+    "awa",
+    "mai",
+    "sat"
+  ],
+  "language_count": 29,
+  "scope": "multilingual",
+  "tasks": [
+    "summarization"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 19194,
+      "bytes": 87865783
+    },
+    "per_language": {
+      "awa": {
+        "rows": 700,
+        "bytes": 3228767,
+        "configs": [
+          "awa"
+        ]
+      },
+      "bho": {
+        "rows": 700,
+        "bytes": 3219495,
+        "configs": [
+          "bho"
+        ]
+      },
+      "mai": {
+        "rows": 699,
+        "bytes": 3223004,
+        "configs": [
+          "mai"
+        ]
+      },
+      "npi": {
+        "rows": 428,
+        "bytes": 1886961,
+        "configs": [
+          "ne"
+        ]
+      },
+      "sat": {
+        "rows": 700,
+        "bytes": 3247607,
+        "configs": [
+          "sat"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10K<n<100K",
+  "license": "cc-by-nc-sa-4.0",
+  "gated": false,
+  "downloads": 476,
+  "likes": 0,
+  "created_at": "2025-04-28T11:31:17.000Z",
+  "last_modified": "2025-04-30T05:36:44.000Z",
+  "upstream_sha": "7a1b52f37343c7239ace9638463b77467cfcd93d",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/VarunGumma/IGB_XSum",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bho",
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "7a1b52f37343c7239ace9638463b77467cfcd93d",
+    "upstream_last_modified": "2025-04-30T05:36:44.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 7a1b52f)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-sa-4.0",
+      "source": "https://huggingface.co/datasets/VarunGumma/IGB_XSum",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "VarunGumma"
+      ],
+      "source": "https://huggingface.co/datasets/VarunGumma/IGB_XSum",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "summarization"
+      ],
+      "source": "https://huggingface.co/datasets/VarunGumma/IGB_XSum",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/VarunGumma/IGB_XSum/raw/7a1b52f37343c7239ace9638463b77467cfcd93d/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:31.449Z",
+      "upstream_sha": "7a1b52f37343c7239ace9638463b77467cfcd93d"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

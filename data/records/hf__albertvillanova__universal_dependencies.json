@@ -1,0 +1,147 @@
+{
+  "id": "hf:albertvillanova/universal_dependencies",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Universal Dependencies Treebank",
+  "hf_id": "albertvillanova/universal_dependencies",
+  "url": "https://huggingface.co/datasets/albertvillanova/universal_dependencies",
+  "author": "albertvillanova",
+  "description": "Universal Dependencies is a project that seeks to develop cross-linguistically consistent treebank annotation for many languages, with the goal of facilitating multilingual parser development, cross-lingual learning, and parsing research from a language typology perspective. The annotation scheme is based on (universal) Stanford dependencies (de Marneffe et al., 2006, 2008, 2014), Google universal part-of-speech tags (Petrov et al., 2012), and the Interset interlingua for morphosyntactic tagsets (Zeman, 2008).",
+  "languages": [
+    "bho"
+  ],
+  "language_count": 102,
+  "scope": "multilingual",
+  "tasks": [
+    "token-classification"
+  ],
+  "task_ids": [
+    "parsing"
+  ],
+  "modalities": [],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 1480391,
+      "bytes": 3507592089
+    },
+    "per_language": {
+      "bho": {
+        "rows": 357,
+        "bytes": 947740,
+        "configs": [
+          "bho_bhtb"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1K<n<10K",
+  "license": "unknown",
+  "gated": false,
+  "downloads": 326,
+  "likes": 6,
+  "created_at": "2022-12-14T17:34:02.000Z",
+  "last_modified": "2023-11-24T13:31:54.000Z",
+  "upstream_sha": "86176eaf110c34c7f362265da2bbaa11af01125d",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/albertvillanova/universal_dependencies",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:bho"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "86176eaf110c34c7f362265da2bbaa11af01125d",
+    "upstream_last_modified": "2023-11-24T13:31:54.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 86176ea)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "unknown",
+      "source": "https://huggingface.co/datasets/albertvillanova/universal_dependencies",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "albertvillanova"
+      ],
+      "source": "https://huggingface.co/datasets/albertvillanova/universal_dependencies",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "expert-generated"
+      ],
+      "source": "https://huggingface.co/datasets/albertvillanova/universal_dependencies/raw/86176eaf110c34c7f362265da2bbaa11af01125d/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "crowdsourced"
+      ],
+      "source": "https://huggingface.co/datasets/albertvillanova/universal_dependencies/raw/86176eaf110c34c7f362265da2bbaa11af01125d/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/albertvillanova/universal_dependencies/raw/86176eaf110c34c7f362265da2bbaa11af01125d/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "token-classification"
+      ],
+      "source": "https://huggingface.co/datasets/albertvillanova/universal_dependencies",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/albertvillanova/universal_dependencies/raw/86176eaf110c34c7f362265da2bbaa11af01125d/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:25.263Z",
+      "upstream_sha": "86176eaf110c34c7f362265da2bbaa11af01125d"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

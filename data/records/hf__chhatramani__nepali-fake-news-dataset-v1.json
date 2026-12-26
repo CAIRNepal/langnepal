@@ -1,0 +1,128 @@
+{
+  "id": "hf:chhatramani/nepali-fake-news-dataset-v1",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepali-fake-news-dataset-v1",
+  "hf_id": "chhatramani/nepali-fake-news-dataset-v1",
+  "url": "https://huggingface.co/datasets/chhatramani/nepali-fake-news-dataset-v1",
+  "author": "chhatramani",
+  "description": "📊 Nepali Fake News Dataset (Synthetic & Balanced) 📌 Overview This dataset contains 8,838 labeled Nepali news samples designed for Fake News Detection tasks.Due to the scarcity of labeled Nepali fake news datasets, this corpus was synthetically generated using Large Language Models (OpenAI GPT & Google Gemini).It covers diverse topics relevant to Nepal, including politics, entertainment, infrastructure, health, economy, agriculture, and technology. The dataset is…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 8838,
+      "bytes": 9684744
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1K<n<10K",
+  "license": null,
+  "gated": false,
+  "downloads": 34,
+  "likes": 0,
+  "created_at": "2026-01-20T11:45:24.000Z",
+  "last_modified": "2026-01-20T12:05:35.000Z",
+  "upstream_sha": "c4cf0c4edae250b56fc26ea2e62acc021ab477ca",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/nepali-fake-news-dataset-v1",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "c4cf0c4edae250b56fc26ea2e62acc021ab477ca",
+    "upstream_last_modified": "2026-01-20T12:05:35.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha c4cf0c4)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepali-fake-news-dataset-v1",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "The dataset was created using a **synthetic pipeline**:\n- **OpenAI GPT models:** Generated context-aware, high-quality text.  \n- **Google Gemini models:** Produced diverse, topic-specific content in Nepali.  \n- **Prompt Engineering:** Controlled stylistic differences (formal vs. sensational).  \n\n---",
+      "source": "https://huggingface.co/datasets/chhatramani/nepali-fake-news-dataset-v1/raw/c4cf0c4edae250b56fc26ea2e62acc021ab477ca/README.md",
+      "via": "dataset card § 🤖 Data Generation Methodology"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "This dataset is ideal for:\n- **Fine-tuning Transformer Models:** Train models like **XLM-RoBERTa**, **mBERT**, or **DistilBERT** for Nepali fake news detection.  \n- **Text Classification Benchmarks:** Evaluate algorithms on a low-resource language with complex morphology.  \n- **Stylistic Analysis:** Study linguistic differences between formal journalism and sensationalist rumor-mongering.  \n- **Cross-lingual Transfer Learning:** Use Nepali as a case study for transferring knowledge from high-resource languages.  \n- **Explainable AI (XAI):** Apply interpretability methods (e.g., SHAP, LIME) to understand features driving fake vs. real classification.  \n\n---",
+      "source": "https://huggingface.co/datasets/chhatramani/nepali-fake-news-dataset-v1/raw/c4cf0c4edae250b56fc26ea2e62acc021ab477ca/README.md",
+      "via": "dataset card § 💡 Use Cases"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepali-fake-news-dataset-v1",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "If you use this dataset in your research, please cite:\n\n```bibtex\n@dataset{yadav_nepali_fake_news_2026,\n  title     = {Nepali Fake News Dataset V1},\n  author    = {Chhatramani Yadav},\n  year      = {2026},\n  publisher = {Hugging Face Datasets},\n  url       = {https://huggingface.co/datasets/chhatramani/nepali-fake-news-dataset-v1/}\n}",
+      "source": "https://huggingface.co/datasets/chhatramani/nepali-fake-news-dataset-v1/raw/c4cf0c4edae250b56fc26ea2e62acc021ab477ca/README.md",
+      "via": "dataset card § 📝 Citation"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/nepali-fake-news-dataset-v1/raw/c4cf0c4edae250b56fc26ea2e62acc021ab477ca/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:16:14.318Z",
+      "upstream_sha": "c4cf0c4edae250b56fc26ea2e62acc021ab477ca"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "license",
+      "curators"
+    ]
+  }
+}

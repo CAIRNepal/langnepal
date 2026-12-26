@@ -1,0 +1,119 @@
+{
+  "id": "hf:gaurab01/tourism-analysis-dataset",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepal Tourism Reviews with ABSA Predictions",
+  "hf_id": "gaurab01/tourism-analysis-dataset",
+  "url": "https://huggingface.co/datasets/gaurab01/tourism-analysis-dataset",
+  "author": "gaurab01",
+  "description": "Nepal Tourism Reviews with ABSA Predictions This dataset contains 51,008 tourism-related review and discussion records, with source metadata and outputs from a multilingual preprocessing and aspect-based sentiment analysis (ABSA) pipeline. The release contains one file: final_dataset_anonymized.csv. Dataset contents Each row represents one review or discussion record. The CSV has 31 columns: Fields Description platform, record_type, location_name…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": null,
+  "gated": false,
+  "downloads": 55,
+  "likes": 0,
+  "created_at": "2026-12-04T06:48:41.000Z",
+  "last_modified": "2026-12-04T06:51:07.000Z",
+  "upstream_sha": "a5224093fd2f17f1f94c8151ee146f3fa344b5b8",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/gaurab01/tourism-analysis-dataset",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-05T11:59:46.756Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "a5224093fd2f17f1f94c8151ee146f3fa344b5b8",
+    "upstream_last_modified": "2026-12-04T06:51:07.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-05T11:59:46.756Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha a522409)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47517207492"
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "gaurab01"
+      ],
+      "source": "https://huggingface.co/datasets/gaurab01/tourism-analysis-dataset",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "This dataset is intended for research and analysis of tourism-related topics, aspects, and sentiment. It is not representative of all tourists, platforms, locations, or languages, and should not be used to make consequential decisions about individuals or businesses without independent validation.",
+      "source": "https://huggingface.co/datasets/gaurab01/tourism-analysis-dataset/raw/a5224093fd2f17f1f94c8151ee146f3fa344b5b8/README.md",
+      "via": "dataset card § Intended use and limitations"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/gaurab01/tourism-analysis-dataset",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": {
+      "value": "The released CSV does not include author-name, author-address, URL, or record-ID columns from the project's earlier unified schema. However, the free-text fields, titles, dates, and location metadata may still contain identifying or sensitive details. The filename's anonymization label is not a guarantee that every row is free of such information. Review and handle the data accordingly.\n\nThe records originate from third-party platforms and may remain subject to their terms and the rights of their authors. No license or reuse permission is asserted here. Obtain any permissions required for your intended use.",
+      "source": "https://huggingface.co/datasets/gaurab01/tourism-analysis-dataset/raw/a5224093fd2f17f1f94c8151ee146f3fa344b5b8/README.md",
+      "via": "dataset card § Privacy and source terms"
+    },
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/gaurab01/tourism-analysis-dataset/raw/a5224093fd2f17f1f94c8151ee146f3fa344b5b8/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-05T12:00:13.344Z",
+      "upstream_sha": "a5224093fd2f17f1f94c8151ee146f3fa344b5b8"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "citation"
+    ]
+  }
+}

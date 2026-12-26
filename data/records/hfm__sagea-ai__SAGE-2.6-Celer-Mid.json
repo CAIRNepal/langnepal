@@ -1,0 +1,139 @@
+{
+  "id": "hfm:sagea-ai/SAGE-2.6-Celer-Mid",
+  "type": "model",
+  "source": "huggingface",
+  "title": "SAGE-2.6-Celer-Mid",
+  "hf_id": "sagea-ai/SAGE-2.6-Celer-Mid",
+  "url": "https://huggingface.co/sagea-ai/SAGE-2.6-Celer-Mid",
+  "author": "sagea-ai",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [],
+  "modalities": [],
+  "media": "text",
+  "library": null,
+  "base_model": [],
+  "datasets_used": [],
+  "license": null,
+  "gated": true,
+  "downloads": 8,
+  "likes": 1,
+  "created_at": "2026-03-22T17:43:53.000Z",
+  "last_modified": "2026-11-02T20:00:35.000Z",
+  "upstream_sha": "dc0eafff6c4765b249d4f6db7f231f9b56611a83",
+  "arxiv": [
+    "2604.14168"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/sagea-ai/SAGE-2.6-Celer-Mid",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "dc0eafff6c4765b249d4f6db7f231f9b56611a83",
+    "upstream_last_modified": "2026-11-02T20:00:35.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha dc0eaff)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "sagea-ai"
+      ],
+      "source": "https://huggingface.co/sagea-ai/SAGE-2.6-Celer-Mid",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 0,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2604.14168",
+      "title": "SAGE Celer 2.6 Technical Card",
+      "year": 2026,
+      "authors": [
+        "SAGEA Research Team",
+        "Basab Jha",
+        "Firoj Paudel",
+        "Ujjwal Puri",
+        "Adrian Liu",
+        "Ethan Henkel",
+        "Zhang Yuting",
+        "Mateusz Kowalczyk"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2604.14168",
+      "pdf": "https://arxiv.org/pdf/2604.14168",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.002Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/sagea-ai/SAGE-2.6-Celer-Mid"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

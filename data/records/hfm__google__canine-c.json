@@ -1,0 +1,151 @@
+{
+  "id": "hfm:google/canine-c",
+  "type": "model",
+  "source": "huggingface",
+  "title": "canine-c",
+  "hf_id": "google/canine-c",
+  "url": "https://huggingface.co/google/canine-c",
+  "author": "google",
+  "description": "",
+  "languages": [
+    "npi",
+    "new"
+  ],
+  "language_count": 104,
+  "scope": "multilingual",
+  "tasks": [
+    "feature-extraction"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [],
+  "datasets_used": [
+    "bookcorpus",
+    "wikipedia"
+  ],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 59911,
+  "likes": 37,
+  "created_at": "2022-03-02T23:29:05.000Z",
+  "last_modified": "2024-04-29T10:16:15.000Z",
+  "upstream_sha": "dc0eaffdff3fa9161613311c7096eeb3e133ee19",
+  "arxiv": [
+    "2103.06874"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/google/canine-c",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne",
+      "model-tag:new"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "dc0eaffdff3fa9161613311c7096eeb3e133ee19",
+    "upstream_last_modified": "2024-04-29T10:16:15.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha dc0eaff)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/google/canine-c",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "google"
+      ],
+      "source": "https://huggingface.co/google/canine-c",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "feature-extraction"
+      ],
+      "source": "https://huggingface.co/google/canine-c",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2103.06874",
+      "title": "CANINE: Pre-training an Efficient Tokenization-Free Encoder for Language Representation",
+      "year": 2021,
+      "authors": [
+        "Jonathan H. Clark",
+        "Dan Garrette",
+        "Iulia Turc",
+        "John Wieting"
+      ],
+      "venue": "Transactions of the Association for Computational Linguistics (2022) 10: 73--91",
+      "url": "https://arxiv.org/abs/2103.06874",
+      "pdf": "https://arxiv.org/pdf/2103.06874",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.998Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/google/canine-c"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

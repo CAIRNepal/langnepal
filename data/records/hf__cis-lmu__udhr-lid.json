@@ -1,0 +1,269 @@
+{
+  "id": "hf:cis-lmu/udhr-lid",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "UDHR-LID",
+  "hf_id": "cis-lmu/udhr-lid",
+  "url": "https://huggingface.co/datasets/cis-lmu/udhr-lid",
+  "author": "cis-lmu",
+  "description": "UDHR-LID UDHR-LID is a language identification test set: cleaned UDHR paragraphs, one language label per row. For the full collection (every translation, parallel with English, with sources and corrections), see UDHR+ (Hugging Face, browse and compare). Why UDHR-LID? You can access UDHR (Universal Declaration of Human Rights) here, but when a verse is missing, they have texts such as \"missing\" or \"?\". Also, about 1/3 of the sentences consist only of \"articles 1-30\" in different…",
+  "languages": [
+    "taj",
+    "bho",
+    "npi",
+    "mag",
+    "mai",
+    "awa",
+    "bap",
+    "cdm",
+    "dhi",
+    "dhw",
+    "dry",
+    "kgg",
+    "kra",
+    "kru",
+    "lep",
+    "mgp",
+    "new",
+    "rab",
+    "rji",
+    "rjs",
+    "scp",
+    "suz",
+    "thl",
+    "xsr",
+    "ybh"
+  ],
+  "language_count": 568,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc0-1.0",
+  "gated": false,
+  "downloads": 943,
+  "likes": 8,
+  "created_at": "2023-10-22T18:49:59.000Z",
+  "last_modified": "2026-12-12T14:55:44.000Z",
+  "upstream_sha": "797b5d6fb28b5139fb3579cd2b90d5ae67b46b21",
+  "arxiv": [
+    "2309.13320",
+    "2310.16248"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/cis-lmu/udhr-lid",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bap",
+      "tag:language:bho",
+      "tag:language:cdm",
+      "tag:language:dhi",
+      "tag:language:dhw",
+      "tag:language:dry",
+      "tag:language:kgg",
+      "tag:language:kra",
+      "tag:language:kru",
+      "tag:language:lep",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:mgp",
+      "tag:language:new",
+      "tag:language:npi",
+      "tag:language:rab",
+      "tag:language:rji",
+      "tag:language:rjs",
+      "tag:language:scp",
+      "tag:language:suz",
+      "tag:language:taj",
+      "tag:language:thl",
+      "tag:language:xsr",
+      "tag:language:ybh"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "797b5d6fb28b5139fb3579cd2b90d5ae67b46b21",
+    "upstream_last_modified": "2026-12-12T14:55:44.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 8106075)",
+        "run_url": null
+      },
+      {
+        "at": "2026-12-07T13:30:34.309Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 8106075 → 6e8d572",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47831154684"
+      },
+      {
+        "at": "2026-12-09T16:48:11.208Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 6e8d572 → 194e2db",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48353458412"
+      },
+      {
+        "at": "2026-12-11T19:38:03.761Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 194e2db → eab11b4",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48860087093"
+      },
+      {
+        "at": "2026-12-12T18:17:23.607Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha eab11b4 → 797b5d6",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49008890092"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc0-1.0",
+      "source": "https://huggingface.co/datasets/cis-lmu/udhr-lid",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "UDHR is the most translated copyright-free document in the world.\nWe license the actual packaging, the metadata and the annotations of these data under the cc0-1.0 (waiving all of the rights under copyright law).",
+      "source": "https://huggingface.co/datasets/cis-lmu/udhr-lid/raw/797b5d6fb28b5139fb3579cd2b90d5ae67b46b21/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "cis-lmu"
+      ],
+      "source": "https://huggingface.co/datasets/cis-lmu/udhr-lid",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{\n  kargaran2023glotlid,\n  title={{GlotLID}: Language Identification for Low-Resource Languages},\n  author={Kargaran, Amir Hossein and Imani, Ayyoob and Yvon, Fran{\\c{c}}ois and Sch{\\\"u}tze, Hinrich},\n  booktitle={The 2023 Conference on Empirical Methods in Natural Language Processing},\n  year={2023},\n  url={https://openreview.net/forum?id=dl4e3EBz5j}\n}",
+      "source": "https://huggingface.co/datasets/cis-lmu/udhr-lid/raw/797b5d6fb28b5139fb3579cd2b90d5ae67b46b21/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/cis-lmu/udhr-lid/raw/797b5d6fb28b5139fb3579cd2b90d5ae67b46b21/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-12T18:17:49.997Z",
+      "upstream_sha": "797b5d6fb28b5139fb3579cd2b90d5ae67b46b21"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2309.13320",
+      "title": "GlotScript: A Resource and Tool for Low Resource Writing System Identification",
+      "year": 2023,
+      "authors": [
+        "Amir Hossein Kargaran",
+        "François Yvon",
+        "Hinrich Schütze"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2309.13320",
+      "pdf": "https://arxiv.org/pdf/2309.13320",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/cis-lmu/udhr-lid",
+          "https://huggingface.co/datasets/cis-lmu/udhr-lid/raw/797b5d6fb28b5139fb3579cd2b90d5ae67b46b21/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2310.16248",
+      "title": "GlotLID: Language Identification for Low-Resource Languages",
+      "year": 2023,
+      "authors": [
+        "Amir Hossein Kargaran",
+        "Ayyoob Imani",
+        "François Yvon",
+        "Hinrich Schütze"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2310.16248",
+      "pdf": "https://arxiv.org/pdf/2310.16248",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/cis-lmu/udhr-lid",
+          "https://huggingface.co/datasets/cis-lmu/udhr-lid/raw/797b5d6fb28b5139fb3579cd2b90d5ae67b46b21/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

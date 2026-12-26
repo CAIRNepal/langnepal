@@ -1,0 +1,145 @@
+{
+  "id": "hfm:classla/xlm-roberta-base-multilingual-text-genre-classifier",
+  "type": "model",
+  "source": "huggingface",
+  "title": "xlm-roberta-base-multilingual-text-genre-classifier",
+  "hf_id": "classla/xlm-roberta-base-multilingual-text-genre-classifier",
+  "url": "https://huggingface.co/classla/xlm-roberta-base-multilingual-text-genre-classifier",
+  "author": "classla",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 94,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [
+    "FacebookAI/xlm-roberta-base"
+  ],
+  "datasets_used": [
+    "TajaKuzman/X-GENRE-text-genre-dataset"
+  ],
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 278,
+  "likes": 31,
+  "created_at": "2022-11-11T09:33:55.000Z",
+  "last_modified": "2025-11-19T07:36:47.000Z",
+  "upstream_sha": "ebe54ca322f6fd4dc95700705b99f23e3437c8d0",
+  "arxiv": [],
+  "doi": "10.57967/hf/0927",
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/classla/xlm-roberta-base-multilingual-text-genre-classifier",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "ebe54ca322f6fd4dc95700705b99f23e3437c8d0",
+    "upstream_last_modified": "2025-11-19T07:36:47.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha ebe54ca)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/classla/xlm-roberta-base-multilingual-text-genre-classifier",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "classla"
+      ],
+      "source": "https://huggingface.co/classla/xlm-roberta-base-multilingual-text-genre-classifier",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/classla/xlm-roberta-base-multilingual-text-genre-classifier",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.57967/hf/0927",
+      "title": "xlm-roberta-base-multilingual-text-genre-classifier",
+      "year": 2023,
+      "authors": [
+        "CLASSLA - CLARIN Knowledge Centre for South-Slavic Languages"
+      ],
+      "venue": "Hugging Face",
+      "url": "https://huggingface.co/classla/xlm-roberta-base-multilingual-text-genre-classifier",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.997Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/classla/xlm-roberta-base-multilingual-text-genre-classifier"
+        ],
+        "method": [
+          "hf-tag:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

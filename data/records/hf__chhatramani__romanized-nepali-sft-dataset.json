@@ -1,0 +1,142 @@
+{
+  "id": "hf:chhatramani/romanized-nepali-sft-dataset",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Romanized Nepali SFT Dataset",
+  "hf_id": "chhatramani/romanized-nepali-sft-dataset",
+  "url": "https://huggingface.co/datasets/chhatramani/romanized-nepali-sft-dataset",
+  "author": "chhatramani",
+  "description": "Romanized Nepali SFT Dataset Author: Chhatramani Yadav Size: 5,000 examples · 10 task types · train 4,750 / validation 250 Format: Alpaca-style (id, instruction, input, output, task + metadata) Companion datasets: GNLB Benchmark (Devanagari) · Nepali SFT — 20 Tasks (Devanagari) Overview A supervised fine-tuning dataset that teaches a pretrained model to understand Romanized Nepali (Nepali written in Latin script, as typed in messages and social media), to…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation",
+    "translation",
+    "question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 95,
+  "likes": 0,
+  "created_at": "2026-12-08T18:37:32.000Z",
+  "last_modified": "2026-12-08T18:37:46.000Z",
+  "upstream_sha": "48123897b972e20f9d73f8f234f1a560d895279b",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/romanized-nepali-sft-dataset",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-09T16:48:11.208Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "48123897b972e20f9d73f8f234f1a560d895279b",
+    "upstream_last_modified": "2026-12-08T18:37:46.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-09T16:48:11.208Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 4812389)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48353458412"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/chhatramani/romanized-nepali-sft-dataset",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "**CC BY-SA 4.0**",
+      "source": "https://huggingface.co/datasets/chhatramani/romanized-nepali-sft-dataset/raw/48123897b972e20f9d73f8f234f1a560d895279b/README.md",
+      "via": "dataset card § Licence"
+    },
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/romanized-nepali-sft-dataset",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "machine-generated"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/romanized-nepali-sft-dataset/raw/48123897b972e20f9d73f8f234f1a560d895279b/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "machine-generated"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/romanized-nepali-sft-dataset/raw/48123897b972e20f9d73f8f234f1a560d895279b/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "translation",
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/romanized-nepali-sft-dataset",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **No human validation yet.** Construction and review were AI-assisted with automated checks; native-speaker review is pending, and a residual semantic error rate in unreviewed items is likely (the reviewed sample had a 7% pre-fix defect rate).\n- Romanization has **no official standard** — output spellings follow a documented \"most common typing\" convention, not a rule. Reasonable people spell differently.\n- Template families remain in chat and some translation tasks (lexically varied, not duplicated), so surface diversity is lower than fully hand-written data.\n- Register is mainly mainstream urban Nepali; regional dialect romanization (e.g. far-western, eastern varieties) is thin.",
+      "source": "https://huggingface.co/datasets/chhatramani/romanized-nepali-sft-dataset/raw/48123897b972e20f9d73f8f234f1a560d895279b/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{yadav2026romanized_nepali_sft,\n  author       = {Chhatramani Yadav},\n  title        = {Romanized Nepali SFT Dataset},\n  year         = {2026},\n  howpublished = {Hugging Face Datasets}\n}",
+      "source": "https://huggingface.co/datasets/chhatramani/romanized-nepali-sft-dataset/raw/48123897b972e20f9d73f8f234f1a560d895279b/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/romanized-nepali-sft-dataset/raw/48123897b972e20f9d73f8f234f1a560d895279b/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-09T16:48:40.411Z",
+      "upstream_sha": "48123897b972e20f9d73f8f234f1a560d895279b"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

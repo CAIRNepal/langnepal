@@ -1,0 +1,190 @@
+{
+  "id": "paper:doi:10.48550/arxiv.2210.07316",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "MTEB: Massive Text Embedding Benchmark",
+  "url": "https://arxiv.org/abs/2210.07316",
+  "author": "Niklas Muennighoff, Nouamane Tazi, Loïc Magne et al.",
+  "description": "Text embeddings are commonly evaluated on a small set of datasets from a single task not covering their possible applications to other tasks. It is unclear whether state-of-the-art embeddings on semantic textual similarity (STS) can be equally well applied to other tasks like clustering or reranking. This makes progress in the field difficult to track, as various models are constantly being proposed without proper evaluation. To solve this problem, we introduce the Massive Text Embedding Benchmark (MTEB). MTEB spans 8 embedding tasks covering a total of 58 datasets and 112 languages. Through the benchmarking of 33 models on MTEB, we establish the most comprehensive benchmark of text embeddings to date. We find that no particular text embedding method dominates across all tasks. This suggests that the field has yet to converge on a universal text embedding method and scale it up sufficien",
+  "languages": [
+    "awa",
+    "bho",
+    "mag",
+    "mai",
+    "npi",
+    "sat",
+    "lif",
+    "suz",
+    "taj"
+  ],
+  "scope": "focused",
+  "tasks": [
+    "text-classification",
+    "translation"
+  ],
+  "year": 2022,
+  "license": null,
+  "paper": {
+    "id": "doi:10.48550/arxiv.2210.07316",
+    "status": "resolved",
+    "resolved_via": "https://doi.org/10.48550/arxiv.2210.07316",
+    "title": "MTEB: Massive Text Embedding Benchmark",
+    "authors": [
+      "Niklas Muennighoff",
+      "Nouamane Tazi",
+      "Loïc Magne",
+      "Nils Reimers"
+    ],
+    "year": 2022,
+    "venue": "arXiv",
+    "abstract": "Text embeddings are commonly evaluated on a small set of datasets from a single task not covering their possible applications to other tasks. It is unclear whether state-of-the-art embeddings on semantic textual similarity (STS) can be equally well applied to other tasks like clustering or reranking. This makes progress in the field difficult to track, as various models are constantly being proposed without proper evaluation. To solve this problem, we introduce the Massive Text Embedding Benchmark (MTEB). MTEB spans 8 embedding tasks covering a total of 58 datasets and 112 languages. Through the benchmarking of 33 models on MTEB, we establish the most comprehensive benchmark of text embeddings to date. We find that no particular text embedding method dominates across all tasks. This suggests that the field has yet to converge on a universal text embedding method and scale it up sufficiently to provide state-of-the-art results on all embedding tasks. MTEB comes with open-source code and a public leaderboard at https://github.com/embeddings-benchmark/mteb.",
+    "url": "https://arxiv.org/abs/2210.07316",
+    "doi": "10.48550/arxiv.2210.07316",
+    "type": "article",
+    "fetched_at": "2026-11-27T06:21:19.753Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:HYUKI5/mteb__HinDialectClassification",
+      "f": "hf__HYUKI5__mteb__HinDialectClassification",
+      "title": "mteb/HinDialectClassification (mirror)",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:Sahas7/IndicLangClassification",
+      "f": "hf__Sahas7__IndicLangClassification",
+      "title": "IndicLangClassification",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:mteb/FloresBitextMining",
+      "f": "hf__mteb__FloresBitextMining",
+      "title": "FloresBitextMining",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:mteb/HinDialectClassification",
+      "f": "hf__mteb__HinDialectClassification",
+      "title": "HinDialectClassification",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:mteb/IN22-Conv",
+      "f": "hf__mteb__IN22-Conv",
+      "title": "in22-conv",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:mteb/IN22-Gen",
+      "f": "hf__mteb__IN22-Gen",
+      "title": "in22-gen",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:mteb/IN22ConvBitextMining",
+      "f": "hf__mteb__IN22ConvBitextMining",
+      "title": "IN22ConvBitextMining",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:mteb/IN22GenBitextMining",
+      "f": "hf__mteb__IN22GenBitextMining",
+      "title": "IN22GenBitextMining",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:mteb/IndicGenBenchFloresBitextMining",
+      "f": "hf__mteb__IndicGenBenchFloresBitextMining",
+      "title": "IndicGenBenchFloresBitextMining",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:mteb/IndicLangClassification",
+      "f": "hf__mteb__IndicLangClassification",
+      "title": "IndicLangClassification",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:mteb/NTREXBitextMining",
+      "f": "hf__mteb__NTREXBitextMining",
+      "title": "NTREXBitextMining",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:mteb/NTREX",
+      "f": "hf__mteb__NTREX",
+      "title": "NTREX",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:mteb/NepaliNewsClassification",
+      "f": "hf__mteb__NepaliNewsClassification",
+      "title": "NepaliNewsClassification",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:mteb/XNLIV2",
+      "f": "hf__mteb__XNLIV2",
+      "title": "XNLIV2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:mteb/biblenlp-corpus-mmteb",
+      "f": "hf__mteb__biblenlp-corpus-mmteb",
+      "title": "biblenlp-corpus-mmteb",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:mteb/flores",
+      "f": "hf__mteb__flores",
+      "title": "flores",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:mteb/sib200",
+      "f": "hf__mteb__sib200",
+      "title": "sib200",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:mteb/tatoeba-bitext-mining",
+      "f": "hf__mteb__tatoeba-bitext-mining",
+      "title": "tatoeba-bitext-mining",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://doi.org/10.48550/arxiv.2210.07316",
+    "resolved_via": "https://doi.org/10.48550/arxiv.2210.07316",
+    "fetched_at": "2026-11-27T06:21:19.753Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:19.753Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from doi.org",
+        "ref": "https://doi.org/10.48550/arxiv.2210.07316"
+      }
+    ]
+  }
+}

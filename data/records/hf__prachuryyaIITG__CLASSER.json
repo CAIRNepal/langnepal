@@ -1,0 +1,197 @@
+{
+  "id": "hf:prachuryyaIITG/CLASSER",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "CLASSER",
+  "hf_id": "prachuryyaIITG/CLASSER",
+  "url": "https://huggingface.co/datasets/prachuryyaIITG/CLASSER",
+  "author": "prachuryyaIITG",
+  "description": "CLASSER: Cross-lingual Annotation Projection enhancement through Script Similarity for Fine-grained Named Entity Recognition CLASSER is a framework for cross-lingual annotation projection with script-similarity-based refinement to create high-quality fine-grained named entity recognition datasets. Utilizing CLASSER, fine-grained named entity recognition dataset is created in five languages: Assamese (as), Bodo (brx), Marathi (mr), Nepali (ne) and Sanskrit (sa). It is part of the…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 5,
+  "scope": "focused",
+  "tasks": [
+    "token-classification",
+    "other"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10M<n<100M",
+  "license": "mit",
+  "gated": false,
+  "downloads": 377,
+  "likes": 0,
+  "created_at": "2025-10-30T07:08:03.000Z",
+  "last_modified": "2026-08-18T11:48:53.000Z",
+  "upstream_sha": "c499a593831218c6da9f72316189d4d4997f8e99",
+  "arxiv": [
+    "2601.10161"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/prachuryyaIITG/CLASSER",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "c499a593831218c6da9f72316189d4d4997f8e99",
+    "upstream_last_modified": "2026-08-18T11:48:53.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha c499a59)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/prachuryyaIITG/CLASSER",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "prachuryyaIITG"
+      ],
+      "source": "https://huggingface.co/datasets/prachuryyaIITG/CLASSER",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": {
+      "value": "**CLASSER** is a framework for cross-lingual annotation projection with script-similarity-based refinement to create high-quality fine-grained named entity recognition datasets.\n\nUtilizing CLASSER, fine-grained named entity recognition dataset is created in five languages: Assamese (as), Bodo (brx), Marathi (mr), Nepali (ne) and Sanskrit (sa).\n\nIt is part of the [AWED-PIPER](https://github.com/PrachuryyaKaushik/AWED-PIPER) ecosystem: [**Paper**](https://huggingface.co/papers/2601.10161) | [**Agent for FgNER**](https://github.com/PrachuryyaKaushik/AWED-FiNER) | [**Web App for FgNER**](https://huggingface.co/spaces/prachuryyaIITG/AWED-FiNER) | [**Agent for PII Protection**](https://github.com/PrachuryyaKaushik/AWED-PIPER) | [**Web App for PII Protection**](https://huggingface.co/spaces/prachuryyaIITG/AWED_PII_Protector)",
+      "source": "https://huggingface.co/datasets/prachuryyaIITG/CLASSER/raw/c499a593831218c6da9f72316189d4d4997f8e99/README.md",
+      "via": "dataset card § CLASSER: Cross-lingual Annotation Projection enhancement through Script Similarity for Fine-grained Named Entity Recognition"
+    },
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "token-classification",
+        "other"
+      ],
+      "source": "https://huggingface.co/datasets/prachuryyaIITG/CLASSER",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{kaushik2025classer,\n  title     = {{CLASSER}: Cross-lingual Annotation Projection enhancement through Script Similarity for Fine-grained Named Entity Recognition},\n  author    = {Kaushik, Prachuryya and Anand, Ashish},\n  booktitle = {Proceedings of the 14th International Joint Conference on Natural Language Processing and the 4th Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics},\n  year      = {2025},\n  publisher = {Association for Computational Linguistics},\n  note      = {Main conference paper}\n}\n\n@inproceedings{kaushik2026sampurner,\n      title={SampurNER: Fine-Grained Named Entity Recognition Dataset for 22 Indian Languages},\n      volume={40},\n      url={https://ojs.aaai.org/index.php/AAAI/article/view/40405},\n      DOI={10.1609/aaai.v40i37.40405},\n      number={37},\n      journal={Proceedings of the AAAI Conference on Artificial Intelligence},\n      author={Kaushik, Prachuryya and Anand, Ashish},\n      year={2026},\n      month={Mar.},\n      pages={31410-31418}\n}\n\n@misc{kaushik2026awedpiperagentswebapplications,\n      title={AWED-PIPER: Agents, Web Applications & Expert Detectors for Personally Identifiable Information Protection & Fine-grained Named Entity Recognition across 36 languages for 6.6 Billion Speakers}, \n      author={Prachuryya Kaushik and Ashish Anand},\n      year={2026},\n      eprint={2601.10161},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2601.10161}, \n}",
+      "source": "https://huggingface.co/datasets/prachuryyaIITG/CLASSER/raw/c499a593831218c6da9f72316189d4d4997f8e99/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/prachuryyaIITG/CLASSER/raw/c499a593831218c6da9f72316189d4d4997f8e99/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:34.723Z",
+      "upstream_sha": "c499a593831218c6da9f72316189d4d4997f8e99"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2601.10161",
+      "title": "AWED-PIPER: Agents, Web Applications &amp; Expert Detectors for Personally Identifiable Information Protection &amp; Fine-grained Named Entity Recognition across 36 languages for 6.6 Billion Speakers",
+      "year": 2026,
+      "authors": [
+        "Prachuryya Kaushik",
+        "Ashish Anand"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2601.10161",
+      "pdf": "https://arxiv.org/pdf/2601.10161",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/prachuryyaIITG/CLASSER",
+          "https://huggingface.co/datasets/prachuryyaIITG/CLASSER/raw/c499a593831218c6da9f72316189d4d4997f8e99/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.1609/aaai.v40i37.40405",
+      "title": "SampurNER: Fine-Grained Named Entity Recognition Dataset for 22 Indian Languages",
+      "year": 2026,
+      "authors": [
+        "Prachuryya Kaushik",
+        "Ashish Anand"
+      ],
+      "venue": "Proceedings of the AAAI Conference on Artificial Intelligence",
+      "url": "http://dx.doi.org/10.1609/aaai.v40i37.40405",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/prachuryyaIITG/CLASSER/raw/c499a593831218c6da9f72316189d4d4997f8e99/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

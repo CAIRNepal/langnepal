@@ -1,0 +1,75 @@
+{
+  "id": "paper:doi:10.14618/ids-pub-9021",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Asynchronous pipelines for processing huge corpora on medium to low resource infrastructures",
+  "url": "https://ids-pub.bsz-bw.de/9021",
+  "author": "Pedro Javier Ortiz Suárez, Benoît Sagot, Laurent Romary",
+  "description": "Common Crawl is a considerably large, heterogeneous multilingual corpus comprised of crawled documents from the internet, surpassing 20TB of data and distributed as a set of more than 50 thousand plain text files where each contains many documents written in a wide variety of languages. Even though each document has a metadata block associated to it, this data lacks any information about the language in which each document is written, making it extremely difficult to use Common Crawl for monolingual applications. We propose a general, highly parallel, multithreaded pipeline to clean and classify Common Crawl by language; we specifically design it so that it runs efficiently on medium to low resource infrastructures where I/O speeds are the main constraint. We develop the pipeline so that it can be easily reapplied to any kind of heterogeneous corpus and so that it can be parameterised to",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "year": 2019,
+  "license": null,
+  "paper": {
+    "id": "doi:10.14618/ids-pub-9021",
+    "status": "resolved",
+    "resolved_via": "https://doi.org/10.14618/ids-pub-9021",
+    "title": "Asynchronous pipelines for processing huge corpora on medium to low resource infrastructures",
+    "authors": [
+      "Pedro Javier Ortiz Suárez",
+      "Benoît Sagot",
+      "Laurent Romary"
+    ],
+    "year": 2019,
+    "venue": "Leibniz-Institut für Deutsche Sprache",
+    "abstract": "Common Crawl is a considerably large, heterogeneous multilingual corpus comprised of crawled documents from the internet, surpassing 20TB of data and distributed as a set of more than 50 thousand plain text files where each contains many documents written in a wide variety of languages. Even though each document has a metadata block associated to it, this data lacks any information about the language in which each document is written, making it extremely difficult to use Common Crawl for monolingual applications. We propose a general, highly parallel, multithreaded pipeline to clean and classify Common Crawl by language; we specifically design it so that it runs efficiently on medium to low resource infrastructures where I/O speeds are the main constraint. We develop the pipeline so that it can be easily reapplied to any kind of heterogeneous corpus and so that it can be parameterised to a wide range of infrastructures. We also distribute a 6.3TB version of Common Crawl, filtered, classified by language, shuffled at line level in order to avoid copyright issues, and ready to be used for NLP applications.",
+    "url": "https://ids-pub.bsz-bw.de/9021",
+    "doi": "10.14618/ids-pub-9021",
+    "type": "article-journal",
+    "fetched_at": "2026-11-27T06:21:15.794Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:djstrong/oscar-small",
+      "f": "hf__djstrong__oscar-small",
+      "title": "OSCAR",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:nthngdy/oscar-mini",
+      "f": "hf__nthngdy__oscar-mini",
+      "title": "OSCAR",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:nthngdy/oscar-small",
+      "f": "hf__nthngdy__oscar-small",
+      "title": "OSCAR",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://doi.org/10.14618/ids-pub-9021",
+    "resolved_via": "https://doi.org/10.14618/ids-pub-9021",
+    "fetched_at": "2026-11-27T06:21:15.794Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:15.794Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from doi.org",
+        "ref": "https://doi.org/10.14618/ids-pub-9021"
+      }
+    ]
+  }
+}

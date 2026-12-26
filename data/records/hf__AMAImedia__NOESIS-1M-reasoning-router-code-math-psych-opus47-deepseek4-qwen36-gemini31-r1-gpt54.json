@@ -1,0 +1,123 @@
+{
+  "id": "hf:AMAImedia/NOESIS-1M-reasoning-router-code-math-psych-opus47-deepseek4-qwen36-gemini31-r1-gpt54",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "NOESIS-1M-reasoning-router-code-math-psych-opus47-deepseek4-qwen36-gemini31-r1-gpt54",
+  "hf_id": "AMAImedia/NOESIS-1M-reasoning-router-code-math-psych-opus47-deepseek4-qwen36-gemini31-r1-gpt54",
+  "url": "https://huggingface.co/datasets/AMAImedia/NOESIS-1M-reasoning-router-code-math-psych-opus47-deepseek4-qwen36-gemini31-r1-gpt54",
+  "author": "AMAImedia",
+  "description": "⚡ Each donation funds the next large quant. I host free GGUF or MoE quants as independent research. Local hardware: Mechrevo Kuangshi GM7AG0M — RTX 3060 Laptop 6GB GDDR6, 64GB DDR5, i7-12700H (14C/20T, 4.7GHz), Windows 11, Samsung 990 Pro. Good for imatrix and 0.6–35B-class work in RAM. 9B+ and searches need rented H200/Blackwell, typically $100 per quant. 🎉 Boosty🦄 &nbsp;|&nbsp; ☕ Buy Me a Coffee🦄 &nbsp;|&nbsp; ⭐ DonationAlerts🦄 💚 Thanks to Hugging Face for extra storage.🦄…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 112,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 342,
+  "likes": 2,
+  "created_at": "2026-04-27T06:42:30.000Z",
+  "last_modified": "2026-12-06T04:29:31.000Z",
+  "upstream_sha": "6cd81cb17c3c04a7129db6b99af42236cc446655",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/AMAImedia/NOESIS-1M-reasoning-router-code-math-psych-opus47-deepseek4-qwen36-gemini31-r1-gpt54",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "6cd81cb17c3c04a7129db6b99af42236cc446655",
+    "upstream_last_modified": "2026-12-06T04:29:31.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha eebfa6b)",
+        "run_url": null
+      },
+      {
+        "at": "2026-12-06T11:58:11.952Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha eebfa6b → 6cd81cb",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47646525554"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/AMAImedia/NOESIS-1M-reasoning-router-code-math-psych-opus47-deepseek4-qwen36-gemini31-r1-gpt54",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Apache License 2.0.\n\nDataset composition includes records derived from:\n- [Aya dataset](https://huggingface.co/datasets/CohereForAI/aya_dataset) — Apache 2.0, Cohere  \n- Original NOESIS synthetic data — Apache 2.0, AMAImedia.com 2026  \n\nSee `LICENSE` file for full terms.",
+      "source": "https://huggingface.co/datasets/AMAImedia/NOESIS-1M-reasoning-router-code-math-psych-opus47-deepseek4-qwen36-gemini31-r1-gpt54/raw/6cd81cb17c3c04a7129db6b99af42236cc446655/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "AMAImedia"
+      ],
+      "source": "https://huggingface.co/datasets/AMAImedia/NOESIS-1M-reasoning-router-code-math-psych-opus47-deepseek4-qwen36-gemini31-r1-gpt54",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "This dataset is designed for:\n- DoRA SFT fine-tuning of Qwen3-based MoE models\n- Router fine-tuning (gate.weight training) for CMoE architectures\n- Multilingual instruction tuning with reasoning trace distillation\n\nPrimary target: NOESIS-QwQ-R1 pipeline (QwQ-32B + DeepSeek-R1-32B TIES merge → CMoE 16E).\n\n---",
+      "source": "https://huggingface.co/datasets/AMAImedia/NOESIS-1M-reasoning-router-code-math-psych-opus47-deepseek4-qwen36-gemini31-r1-gpt54/raw/6cd81cb17c3c04a7129db6b99af42236cc446655/README.md",
+      "via": "dataset card § Intended use"
+    },
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{noesis_dora_dataset_2026,\n  title  = {NOESIS DORA SFT Dataset — 1M multilingual instruction-tuning records},\n  author = {Bolotnikov, Ilia},\n  year   = {2026},\n  publisher = {AMAImedia},\n  url    = {https://amaimedia.com}\n}",
+      "source": "https://huggingface.co/datasets/AMAImedia/NOESIS-1M-reasoning-router-code-math-psych-opus47-deepseek4-qwen36-gemini31-r1-gpt54/raw/6cd81cb17c3c04a7129db6b99af42236cc446655/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/AMAImedia/NOESIS-1M-reasoning-router-code-math-psych-opus47-deepseek4-qwen36-gemini31-r1-gpt54/raw/6cd81cb17c3c04a7129db6b99af42236cc446655/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-06T11:58:44.792Z",
+      "upstream_sha": "6cd81cb17c3c04a7129db6b99af42236cc446655"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  }
+}

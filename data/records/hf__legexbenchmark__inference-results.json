@@ -1,0 +1,120 @@
+{
+  "id": "hf:legexbenchmark/inference-results",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "LEGEX Inference Results: 4 Systems, 6 Runs on 19 Jurisdictions",
+  "hf_id": "legexbenchmark/inference-results",
+  "url": "https://huggingface.co/datasets/legexbenchmark/inference-results",
+  "author": "legexbenchmark",
+  "description": "LEGEX Inference Results System outputs for the LEGEX benchmark, six review-table extraction runs (four systems; Harvey and Legora twice each) on the case packets of all 19 jurisdictions: am, au, be, br, ch, de, es, fr, ge, hk, in, np, nz, ph, rs, sg, tw, uk, us The systems Abbreviation model field value Notes harvey harvey Harvey Vault Review, a commercial review-table product. Outputs exported from the production system on 2026-05-18 and 2026-06-30…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 13,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification",
+    "token-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "mit",
+  "gated": false,
+  "downloads": 358,
+  "likes": 0,
+  "created_at": "2026-05-22T17:29:52.000Z",
+  "last_modified": "2026-08-07T14:58:29.000Z",
+  "upstream_sha": "5143a8b63d4e82f8cca97a484345ee2f973145c0",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/legexbenchmark/inference-results",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "5143a8b63d4e82f8cca97a484345ee2f973145c0",
+    "upstream_last_modified": "2026-08-07T14:58:29.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 5143a8b)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/legexbenchmark/inference-results",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "legexbenchmark"
+      ],
+      "source": "https://huggingface.co/datasets/legexbenchmark/inference-results",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification",
+        "token-classification"
+      ],
+      "source": "https://huggingface.co/datasets/legexbenchmark/inference-results",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- Only 15 of Spain's 129 annotated judgments have Harvey output (the ingest of\n  the remaining case packets failed before the 2026-06-30 export and was not\n  re-run); evaluation counts each system only on the judgments it actually\n  produced output for, and reports per-system denominators.\n- Hong Kong `case_id`s that were shared by two different documents (one CFA\n  case number covering e.g. a substantive judgment and a costs ruling) are\n  disambiguated with the source document id, e.g. `FACV12/2022-DIS154422`,\n  matching the goldensets release.\n\n- Inference ran on the full sampled case packets (up to 130 cases per\n  jurisdiction), so files can contain more cases than the goldenset has\n  expert-reviewed rows. Evaluation joins on `case_id` against the goldenset.\n- Some Harvey exports are partial: `es` has 15 rows, `np` 108, `ph` 115,\n  `hk` 116, `rs` 126, `au` 128, `de` 129, all other files have 130. The\n  `harvey_2` run shares most of these gaps: `es` 15, `hk` 102, `ph` 115,\n  `rs` 126, `de` 129, all other files 130.\n- Legora returned empty review tables for Armenia (`am`), Georgia (`ge`), and\n  most Nepalese (`np`) judgments — the rows exist but their fields are empty\n  (Legora appears not to support non-Latin scripts). Evaluation counts each\n  system only on the judgments it actually answered. Legora `hk` files have\n  116 rows.\n- For Switzerland, `gemini` and `gpt` emit `case_id`s with different\n  separators than the goldenset (e.g. `4A_426/2024` vs `4A-426-2024`), join\n  …",
+      "source": "https://huggingface.co/datasets/legexbenchmark/inference-results/raw/5143a8b63d4e82f8cca97a484345ee2f973145c0/README.md",
+      "via": "dataset card § Coverage and known limitations"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/legexbenchmark/inference-results/raw/5143a8b63d4e82f8cca97a484345ee2f973145c0/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:26.401Z",
+      "upstream_sha": "5143a8b63d4e82f8cca97a484345ee2f973145c0"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

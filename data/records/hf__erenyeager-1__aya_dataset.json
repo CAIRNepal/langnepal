@@ -1,0 +1,204 @@
+{
+  "id": "hf:erenyeager-1/aya_dataset",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Aya Dataset",
+  "hf_id": "erenyeager-1/aya_dataset",
+  "url": "https://huggingface.co/datasets/erenyeager-1/aya_dataset",
+  "author": "erenyeager-1",
+  "description": "Dataset Summary The Aya Dataset is a multilingual instruction fine-tuning dataset curated by an open-science community via Aya Annotation Platform from Cohere Labs. The dataset contains a total of 204k human-annotated prompt-completion pairs along with the demographics data of the annotators. This dataset can be used to train, finetune, and evaluate multilingual LLMs. Curated by: Contributors of Aya Open Science Intiative. Language(s): 65 languages (71 including dialects &…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 70,
+  "scope": "multilingual",
+  "tasks": [
+    "other"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 205568,
+      "bytes": 256576186
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100K<n<1M",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 43,
+  "likes": 0,
+  "created_at": "2026-10-15T22:55:35.000Z",
+  "last_modified": "2026-10-15T22:55:36.000Z",
+  "upstream_sha": "539f7d70a59762fb812e0ad6b85477d1fdce75d0",
+  "arxiv": [
+    "2402.06619"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/erenyeager-1/aya_dataset",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:nep"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "539f7d70a59762fb812e0ad6b85477d1fdce75d0",
+    "upstream_last_modified": "2026-10-15T22:55:36.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 539f7d7)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/erenyeager-1/aya_dataset",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This dataset can be used for any purpose, whether academic or commercial, under the terms of the [Apache 2.0](https://opensource.org/license/apache-2-0) License.",
+      "source": "https://huggingface.co/datasets/erenyeager-1/aya_dataset/raw/539f7d70a59762fb812e0ad6b85477d1fdce75d0/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "erenyeager-1"
+      ],
+      "source": "https://huggingface.co/datasets/erenyeager-1/aya_dataset",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": {
+      "value": "- **Curation Rationale:** The curation effort employed an open-science approach to create a diverse instruction-style dataset through annotators across the globe that ensures comprehensive representation across all languages. The success of the curation effort, led by volunteers across diverse backgrounds, was significantly influenced by their hope to meaningfully bring NLP advancements to their languages.",
+      "source": "https://huggingface.co/datasets/erenyeager-1/aya_dataset/raw/539f7d70a59762fb812e0ad6b85477d1fdce75d0/README.md",
+      "via": "dataset card § Motivations & Intentions"
+    },
+    "collection": null,
+    "source_producers": null,
+    "annotation": {
+      "value": "aya_dataset = load_dataset(\"CohereLabs/aya_dataset\")",
+      "source": "https://huggingface.co/datasets/erenyeager-1/aya_dataset/raw/539f7d70a59762fb812e0ad6b85477d1fdce75d0/README.md",
+      "via": "dataset card § Load the annotations dataset"
+    },
+    "annotations_creators": {
+      "value": [
+        "crowdsourced",
+        "expert-generated"
+      ],
+      "source": "https://huggingface.co/datasets/erenyeager-1/aya_dataset/raw/539f7d70a59762fb812e0ad6b85477d1fdce75d0/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "crowdsourced",
+        "expert-generated"
+      ],
+      "source": "https://huggingface.co/datasets/erenyeager-1/aya_dataset/raw/539f7d70a59762fb812e0ad6b85477d1fdce75d0/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/erenyeager-1/aya_dataset/raw/539f7d70a59762fb812e0ad6b85477d1fdce75d0/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "other"
+      ],
+      "source": "https://huggingface.co/datasets/erenyeager-1/aya_dataset",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Language and dialect coverage:** The dataset covers a limited fraction of the world's linguistic diversity, with 93% of languages not represented, facing challenges in distinguishing between languages and dialects, lacking coverage for many regional dialects, and excluding programming languages.\n- **Uneven distribution of contributions:** The dataset contains contributions in annotation activities, with a 'long tail' of annotators making only one or two contributions, leading to potential dataset imbalances across languages and a lack of diversity within certain language annotations.\n- **Cultural and Personal Bias:** In the dataset, certain languages have limited representation due to a few dominant annotators, potentially leading to a narrow viewpoint and skewed distribution of content, particularly towards certain domains like news.\n- **Gendered Pronouns:** Many of the languages in the Aya Dataset only contain pronouns that are explicitly gendered (e.g., Arabic) or that lack gender-neutral third-person pronouns for gender-neutral reference (e.g. Estonian).\n- **Formality Distinctions:** The dataset encompasses languages with diverse formality distinctions, involving honorifics and situational choices in pronoun use, reflecting varying levels of standardization influenced by regional, cultural, and identity factors.\n- **Toxic or Offensive Speech:** The Aya Annotation Platform lacked specific flags for toxic speech, relying on human verification and peer review to mitigat…",
+      "source": "https://huggingface.co/datasets/erenyeager-1/aya_dataset/raw/539f7d70a59762fb812e0ad6b85477d1fdce75d0/README.md",
+      "via": "dataset card § Known Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{singh2024aya,\n      title={Aya Dataset: An Open-Access Collection for Multilingual Instruction Tuning}, \n      author={Shivalika Singh and Freddie Vargus and Daniel Dsouza and Börje F. Karlsson and Abinaya Mahendiran and Wei-Yin Ko and Herumb Shandilya and Jay Patel and Deividas Mataciunas and Laura OMahony and Mike Zhang and Ramith Hettiarachchi and Joseph Wilson and Marina Machado and Luisa Souza Moura and Dominik Krzemiński and Hakimeh Fadaei and Irem Ergün and Ifeoma Okoh and Aisha Alaagib and Oshan Mudannayake and Zaid Alyafeai and Vu Minh Chien and Sebastian Ruder and Surya Guthikonda and Emad A. Alghamdi and Sebastian Gehrmann and Niklas Muennighoff and Max Bartolo and Julia Kreutzer and Ahmet Üstün and Marzieh Fadaee and Sara Hooker},\n      year={2024},\n      eprint={2402.06619},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL}\n}",
+      "source": "https://huggingface.co/datasets/erenyeager-1/aya_dataset/raw/539f7d70a59762fb812e0ad6b85477d1fdce75d0/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/erenyeager-1/aya_dataset/raw/539f7d70a59762fb812e0ad6b85477d1fdce75d0/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:37.546Z",
+      "upstream_sha": "539f7d70a59762fb812e0ad6b85477d1fdce75d0"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2402.06619",
+      "title": "Aya Dataset: An Open-Access Collection for Multilingual Instruction Tuning",
+      "year": 2024,
+      "authors": [
+        "Shivalika Singh",
+        "Freddie Vargus",
+        "Daniel Dsouza",
+        "Börje F. Karlsson",
+        "Abinaya Mahendiran",
+        "Wei-Yin Ko",
+        "Herumb Shandilya",
+        "Jay Patel"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2402.06619",
+      "pdf": "https://arxiv.org/pdf/2402.06619",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/erenyeager-1/aya_dataset"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

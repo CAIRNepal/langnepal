@@ -1,0 +1,137 @@
+{
+  "id": "hf:Helsinki-NLP/multi_para_crawl",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "MultiParaCrawl",
+  "hf_id": "Helsinki-NLP/multi_para_crawl",
+  "url": "https://huggingface.co/datasets/Helsinki-NLP/multi_para_crawl",
+  "author": "Helsinki-NLP",
+  "description": "Parallel corpora from Web Crawls collected in the ParaCrawl project and further processed for making it a multi-parallel corpus by pivoting via English. Here we only provide the additional language pairs that came out of pivoting. The bitexts for English are available from the ParaCrawl release. 40 languages, 669 bitexts total number of files: 40 total number of tokens: 10.14G total number of sentence fragments: 505.48M Please, acknowledge the ParaCrawl project at http://paracrawl.eu. This version is derived from the original release at their website adjusted for redistribution via the OPUS corpus collection. Please, acknowledge OPUS as well for this service.",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 40,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 2042699,
+      "bytes": 506084449
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100K<n<1M",
+  "license": "cc0-1.0",
+  "gated": false,
+  "downloads": 213,
+  "likes": 1,
+  "created_at": "2022-03-02T23:29:22.000Z",
+  "last_modified": "2024-01-18T11:09:47.000Z",
+  "upstream_sha": "d5c4579a946efc94daa84eba37a1bd27ad3875b0",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Helsinki-NLP/multi_para_crawl",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "d5c4579a946efc94daa84eba37a1bd27ad3875b0",
+    "upstream_last_modified": "2024-01-18T11:09:47.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha d5c4579)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc0-1.0",
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/multi_para_crawl",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Helsinki-NLP"
+      ],
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/multi_para_crawl",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/multi_para_crawl/raw/d5c4579a946efc94daa84eba37a1bd27ad3875b0/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/multi_para_crawl/raw/d5c4579a946efc94daa84eba37a1bd27ad3875b0/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/multi_para_crawl/raw/d5c4579a946efc94daa84eba37a1bd27ad3875b0/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/multi_para_crawl",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Helsinki-NLP/multi_para_crawl/raw/d5c4579a946efc94daa84eba37a1bd27ad3875b0/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:42.480Z",
+      "upstream_sha": "d5c4579a946efc94daa84eba37a1bd27ad3875b0"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

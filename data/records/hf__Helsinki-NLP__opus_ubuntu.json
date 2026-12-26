@@ -1,0 +1,151 @@
+{
+  "id": "hf:Helsinki-NLP/opus_ubuntu",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Opus Ubuntu",
+  "hf_id": "Helsinki-NLP/opus_ubuntu",
+  "url": "https://huggingface.co/datasets/Helsinki-NLP/opus_ubuntu",
+  "author": "Helsinki-NLP",
+  "description": "Dataset Card for Opus Ubuntu Dataset Summary These are translations of the Ubuntu software package messages, donated by the Ubuntu community. To load a language pair which isn't part of the config, all you need to do is specify the language code as pairs. You can find the valid pairs in Homepage section of Dataset Description: http://opus.nlpl.eu/Ubuntu.php E.g. dataset = load_dataset(\"opus_ubuntu\", lang1=\"it\", lang2=\"pl\") Supported Tasks and…",
+  "languages": [
+    "bho",
+    "mai",
+    "npi"
+  ],
+  "language_count": 206,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 37448,
+      "bytes": 3330293
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10K<n<100K",
+  "license": "bsd-3-clause",
+  "gated": false,
+  "downloads": 527,
+  "likes": 4,
+  "created_at": "2022-03-02T23:29:22.000Z",
+  "last_modified": "2024-02-22T15:45:27.000Z",
+  "upstream_sha": "4dc07f768ea537e979b48b824c1fe254918d1f76",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Helsinki-NLP/opus_ubuntu",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:bho",
+      "tag:language:mai",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "4dc07f768ea537e979b48b824c1fe254918d1f76",
+    "upstream_last_modified": "2024-02-22T15:45:27.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 4dc07f7)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "bsd-3-clause",
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/opus_ubuntu",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "BSD \"Revised\" license (see (https://help.launchpad.net/Legal#Translations_copyright)[https://help.launchpad.net/Legal#Translations_copyright])",
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/opus_ubuntu/raw/4dc07f768ea537e979b48b824c1fe254918d1f76/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "Helsinki-NLP"
+      ],
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/opus_ubuntu",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "crowdsourced",
+        "expert-generated"
+      ],
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/opus_ubuntu/raw/4dc07f768ea537e979b48b824c1fe254918d1f76/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/opus_ubuntu/raw/4dc07f768ea537e979b48b824c1fe254918d1f76/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/opus_ubuntu/raw/4dc07f768ea537e979b48b824c1fe254918d1f76/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/opus_ubuntu",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "```bibtex\n@InProceedings{TIEDEMANN12.463,\n  author = {J{\\\"o}rg Tiedemann},\n  title = {Parallel Data, Tools and Interfaces in OPUS},\n  booktitle = {Proceedings of the Eight International Conference on Language Resources and Evaluation (LREC'12)},\n  year = {2012},\n  month = {may},\n  date = {23-25},\n  address = {Istanbul, Turkey},\n  editor = {Nicoletta Calzolari (Conference Chair) and Khalid Choukri and Thierry Declerck and Mehmet Ugur Dogan and Bente Maegaard and Joseph Mariani and Jan Odijk and Stelios Piperidis},\n  publisher = {European Language Resources Association (ELRA)},\n  isbn = {978-2-9517408-7-7},\n  language = {english}\n }\n```",
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/opus_ubuntu/raw/4dc07f768ea537e979b48b824c1fe254918d1f76/README.md",
+      "via": "dataset card § Citation Information"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Helsinki-NLP/opus_ubuntu/raw/4dc07f768ea537e979b48b824c1fe254918d1f76/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:23.249Z",
+      "upstream_sha": "4dc07f768ea537e979b48b824c1fe254918d1f76"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "id": "hf:microsoft/Updesh_beta",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Updesh_beta",
+  "hf_id": "microsoft/Updesh_beta",
+  "url": "https://huggingface.co/datasets/microsoft/Updesh_beta",
+  "author": "microsoft",
+  "description": "📢 Updesh: Synthetic Multilingual Instruction Tuning Dataset for 13 Indic Languages NOTE: This is an initial $\\beta$-release. We plan to release subsequent versions of Updesh with expanded coverage and enhanced quality control. Future iterations will include larger datasets, improved filtering pipelines. Updesh is a large-scale synthetic dataset designed to advance post-training of LLMs for Indic languages. It integrates translated reasoning data and synthesized open-domain…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 14,
+  "scope": "multilingual",
+  "tasks": [
+    "question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "other",
+  "gated": false,
+  "downloads": 12175,
+  "likes": 18,
+  "created_at": "2025-06-24T10:17:45.000Z",
+  "last_modified": "2026-01-25T13:33:38.000Z",
+  "upstream_sha": "73ed1f8e0850656150a3d97261eeab749cc6a7b2",
+  "arxiv": [
+    "2509.21294"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/microsoft/Updesh_beta",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "73ed1f8e0850656150a3d97261eeab749cc6a7b2",
+    "upstream_last_modified": "2026-01-25T13:33:38.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 73ed1f8)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/microsoft/Updesh_beta",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "microsoft"
+      ],
+      "source": "https://huggingface.co/datasets/microsoft/Updesh_beta",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "- **Primary:**  \n  - Research in multilingual reasoning adaptation and Instruction-tuning LLMs for Indic languages.\n\n- **Not Recommended For:**  \n  - Non-Indic languages or high-risk domains  \n  - Commercial deployment without further validation \n  - Use in educational, health, or legal systems without rigorous downstream testing.\n\n---",
+      "source": "https://huggingface.co/datasets/microsoft/Updesh_beta/raw/73ed1f8e0850656150a3d97261eeab749cc6a7b2/README.md",
+      "via": "dataset card § 🎯 Intended Use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/microsoft/Updesh_beta",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Translation Quality:** Potential minor errors in automated translation with LLMs.\n- **Coverage:** Limited to Orca / Wikipedia-derived content, which is general-purpose and not domain-specific. Our data curation methodology is extensible to other domains.  \n- **Bias:** Not systematically audited for sociocultural/demographic biases  \n- **Scope:** 13 Indic languages only  \n- **Synthetic Nature**: As this data is fully synthetic, it may not fully reflect real-world distributions or generalize to all real-world cases.\n\n---",
+      "source": "https://huggingface.co/datasets/microsoft/Updesh_beta/raw/73ed1f8e0850656150a3d97261eeab749cc6a7b2/README.md",
+      "via": "dataset card § ⚠️ Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{chitale2026updeshsynthesizinggroundedinstruction,\n      title={UPDESH: Synthesizing Grounded Instruction Tuning Data for 13 Indic}, \n      author={Pranjal A. Chitale and Varun Gumma and Sanchit Ahuja and Prashant Kodali and Manan Uppadhyay and Deepthi Sudharsan and Sunayana Sitaram},\n      year={2026},\n      eprint={2509.21294},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2509.21294}, \n}",
+      "source": "https://huggingface.co/datasets/microsoft/Updesh_beta/raw/73ed1f8e0850656150a3d97261eeab749cc6a7b2/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/microsoft/Updesh_beta/raw/73ed1f8e0850656150a3d97261eeab749cc6a7b2/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:32.835Z",
+      "upstream_sha": "73ed1f8e0850656150a3d97261eeab749cc6a7b2"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2509.21294",
+      "title": "UPDESH: Synthesizing Grounded Instruction Tuning Data for 13 Indic Languages",
+      "year": 2025,
+      "authors": [
+        "Pranjal A. Chitale",
+        "Varun Gumma",
+        "Sanchit Ahuja",
+        "Prashant Kodali",
+        "Manan Uppadhyay",
+        "Deepthi Sudharsan",
+        "Sunayana Sitaram"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2509.21294",
+      "pdf": "https://arxiv.org/pdf/2509.21294",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/microsoft/Updesh_beta",
+          "https://huggingface.co/datasets/microsoft/Updesh_beta/raw/73ed1f8e0850656150a3d97261eeab749cc6a7b2/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

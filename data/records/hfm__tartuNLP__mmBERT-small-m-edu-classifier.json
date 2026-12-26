@@ -1,0 +1,114 @@
+{
+  "id": "hfm:tartuNLP/mmBERT-small-m-edu-classifier",
+  "type": "model",
+  "source": "huggingface",
+  "title": "mmBERT-small-m-edu-classifier",
+  "hf_id": "tartuNLP/mmBERT-small-m-edu-classifier",
+  "url": "https://huggingface.co/tartuNLP/mmBERT-small-m-edu-classifier",
+  "author": "tartuNLP",
+  "description": "",
+  "languages": [
+    "npi",
+    "bho"
+  ],
+  "language_count": 93,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [
+    "jhu-clsp/mmBERT-small"
+  ],
+  "datasets_used": [
+    "data-is-better-together/fineweb-c",
+    "HuggingFaceFW/fineweb-edu-llama3-annotations",
+    "tartuNLP/fineweb-c-combined-resample"
+  ],
+  "license": "mit",
+  "gated": false,
+  "downloads": 65,
+  "likes": 2,
+  "created_at": "2025-09-15T18:45:15.000Z",
+  "last_modified": "2025-09-15T19:13:37.000Z",
+  "upstream_sha": "4e800b73e24b49aa2b1783fae8cf417149fe807a",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/tartuNLP/mmBERT-small-m-edu-classifier",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:bho",
+      "model-tag:npi"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "4e800b73e24b49aa2b1783fae8cf417149fe807a",
+    "upstream_last_modified": "2025-09-15T19:13:37.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 4e800b7)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/tartuNLP/mmBERT-small-m-edu-classifier",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "tartuNLP"
+      ],
+      "source": "https://huggingface.co/tartuNLP/mmBERT-small-m-edu-classifier",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/tartuNLP/mmBERT-small-m-edu-classifier",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

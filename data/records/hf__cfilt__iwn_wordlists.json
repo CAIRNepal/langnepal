@@ -1,0 +1,135 @@
+{
+  "id": "hf:cfilt/iwn_wordlists",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "PLOD: An Abbreviation Detection Dataset",
+  "hf_id": "cfilt/iwn_wordlists",
+  "url": "https://huggingface.co/datasets/cfilt/iwn_wordlists",
+  "author": "cfilt",
+  "description": "We provide the unique word list form the IndoWordnet (IWN) knowledge base.",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 17,
+  "scope": "multilingual",
+  "tasks": [
+    "token-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "cc-by-nc-sa-4.0",
+  "gated": false,
+  "downloads": 719,
+  "likes": 2,
+  "created_at": "2022-03-18T11:56:41.000Z",
+  "last_modified": "2022-11-23T12:06:02.000Z",
+  "upstream_sha": "6dfbbdc8bf9da9500f8eaa2eeb13f150186941d0",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/cfilt/iwn_wordlists",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "6dfbbdc8bf9da9500f8eaa2eeb13f150186941d0",
+    "upstream_last_modified": "2022-11-23T12:06:02.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 6dfbbdc)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-sa-4.0",
+      "source": "https://huggingface.co/datasets/cfilt/iwn_wordlists",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "cfilt"
+      ],
+      "source": "https://huggingface.co/datasets/cfilt/iwn_wordlists",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "Shivam Mhaskar, Diptesh Kanojia"
+      ],
+      "source": "https://huggingface.co/datasets/cfilt/iwn_wordlists/raw/6dfbbdc8bf9da9500f8eaa2eeb13f150186941d0/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/cfilt/iwn_wordlists/raw/6dfbbdc8bf9da9500f8eaa2eeb13f150186941d0/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/cfilt/iwn_wordlists/raw/6dfbbdc8bf9da9500f8eaa2eeb13f150186941d0/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "token-classification"
+      ],
+      "source": "https://huggingface.co/datasets/cfilt/iwn_wordlists",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "```latex\n@inproceedings{bhattacharyya2010indowordnet,\n  title={IndoWordNet},\n  author={Bhattacharyya, Pushpak},\n  booktitle={Proceedings of the Seventh International Conference on Language Resources and Evaluation (LREC'10)},\n  year={2010}\n}\n```",
+      "source": "https://huggingface.co/datasets/cfilt/iwn_wordlists/raw/6dfbbdc8bf9da9500f8eaa2eeb13f150186941d0/README.md",
+      "via": "dataset card § Citation"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/cfilt/iwn_wordlists/raw/6dfbbdc8bf9da9500f8eaa2eeb13f150186941d0/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:05.538Z",
+      "upstream_sha": "6dfbbdc8bf9da9500f8eaa2eeb13f150186941d0"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

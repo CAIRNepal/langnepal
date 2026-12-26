@@ -1,0 +1,228 @@
+{
+  "id": "hf:WueNLP/belebele-fleurs",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Belebele-Fleurs",
+  "hf_id": "WueNLP/belebele-fleurs",
+  "url": "https://huggingface.co/datasets/WueNLP/belebele-fleurs",
+  "author": "WueNLP",
+  "description": "Belebele-Fleurs Belebele-Fleurs is a dataset suitable to evaluate two core tasks: Multilingual Spoken Language Understanding (Listening Comprehension): For each spoken paragraph, the task is to answer a multiple-choice question. The question and four answer choices are provided in text form. Multilingual Long-Form Automatic Speech Recognition (ASR) with Diverse Speakers: By concatenating sentence-level utterances, long-form audio clips (ranging from 30 seconds to 1 minute 30…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 97,
+  "scope": "multilingual",
+  "tasks": [
+    "audio-classification",
+    "automatic-speech-recognition",
+    "audio-text-to-text",
+    "text-to-speech",
+    "question-answering",
+    "document-question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": {
+    "total": {
+      "rows": 65232,
+      "bytes": 404063868698
+    },
+    "per_language": {
+      "npi": {
+        "rows": 876,
+        "bytes": 5523444178,
+        "configs": [
+          "npi_Deva"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10K<n<100K",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 1308,
+  "likes": 10,
+  "created_at": "2024-11-25T19:44:15.000Z",
+  "last_modified": "2024-12-12T14:26:00.000Z",
+  "upstream_sha": "a867e3661564379f78fdb8d4386b9d1e1223fb48",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/WueNLP/belebele-fleurs",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "a867e3661564379f78fdb8d4386b9d1e1223fb48",
+    "upstream_last_modified": "2024-12-12T14:26:00.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha a867e36)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/WueNLP/belebele-fleurs",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "WueNLP"
+      ],
+      "source": "https://huggingface.co/datasets/WueNLP/belebele-fleurs",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/WueNLP/belebele-fleurs/raw/a867e3661564379f78fdb8d4386b9d1e1223fb48/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "expert-generated"
+      ],
+      "source": "https://huggingface.co/datasets/WueNLP/belebele-fleurs/raw/a867e3661564379f78fdb8d4386b9d1e1223fb48/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "audio-classification",
+        "automatic-speech-recognition",
+        "audio-text-to-text",
+        "text-to-speech",
+        "question-answering",
+        "document-question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/WueNLP/belebele-fleurs",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{bandarkar-etal-2024-belebele,\n    title = \"The Belebele Benchmark: a Parallel Reading Comprehension Dataset in 122 Language Variants\",\n    author = \"Bandarkar, Lucas  and\n      Liang, Davis  and\n      Muller, Benjamin  and\n      Artetxe, Mikel  and\n      Shukla, Satya Narayan  and\n      Husa, Donald  and\n      Goyal, Naman  and\n      Krishnan, Abhinandan  and\n      Zettlemoyer, Luke  and\n      Khabsa, Madian\",\n    editor = \"Ku, Lun-Wei  and\n      Martins, Andre  and\n      Srikumar, Vivek\",\n    booktitle = \"Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)\",\n    month = aug,\n    year = \"2024\",\n    address = \"Bangkok, Thailand\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2024.acl-long.44\",\n    doi = \"10.18653/v1/2024.acl-long.44\",\n    pages = \"749--775\",\n    abstract = \"We present Belebele, a multiple-choice machine reading comprehension (MRC) dataset spanning 122 language variants. Significantly expanding the language coverage of natural language understanding (NLU) benchmarks, this dataset enables the evaluation of text models in high-, medium-, and low-resource languages. Each question is based on a short passage from the FLORES-200 dataset and has four multiple-choice answers. The questions were carefully curated to discriminate between models with different levels of general language comprehension. The English dataset on its own proves difficult enough to challenge state-of-the-art language models. Being fully parallel, this dataset enables direct comparison of model performance across all languages. We use this dataset to evaluate the capabilities of multilingual masked language models (MLMs) and large language models (LLMs). We present extensive results and findings, notably that despite significant cross-lingual transfer in English-centric LLMs, much smaller MLMs pretrained on balanced multilingual data still understand far more languages. Overall, Belebele opens up new avenues for evaluating and analyzing the multilingual capabilities of NLP systems.\",\n}",
+      "source": "https://huggingface.co/datasets/WueNLP/belebele-fleurs/raw/a867e3661564379f78fdb8d4386b9d1e1223fb48/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/WueNLP/belebele-fleurs/raw/a867e3661564379f78fdb8d4386b9d1e1223fb48/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:57.712Z",
+      "upstream_sha": "a867e3661564379f78fdb8d4386b9d1e1223fb48"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "acl:2024.acl-long.44",
+      "title": "acl:2024.acl-long.44",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/2024.acl-long.44",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/WueNLP/belebele-fleurs/raw/a867e3661564379f78fdb8d4386b9d1e1223fb48/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.18653/v1/2024.acl-long.44",
+      "title": "The Belebele Benchmark: a Parallel Reading Comprehension Dataset in 122 Language Variants",
+      "year": 2024,
+      "authors": [
+        "Lucas Bandarkar",
+        "Davis Liang",
+        "Benjamin Muller",
+        "Mikel Artetxe",
+        "Satya Narayan Shukla",
+        "Donald Husa",
+        "Naman Goyal",
+        "Abhinandan Krishnan"
+      ],
+      "venue": "Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)",
+      "url": "http://dx.doi.org/10.18653/v1/2024.acl-long.44",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/WueNLP/belebele-fleurs/raw/a867e3661564379f78fdb8d4386b9d1e1223fb48/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

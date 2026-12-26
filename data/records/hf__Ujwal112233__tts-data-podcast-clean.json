@@ -1,0 +1,142 @@
+{
+  "id": "hf:Ujwal112233/tts-data-podcast-clean",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "tts-data-podcast-clean",
+  "hf_id": "Ujwal112233/tts-data-podcast-clean",
+  "url": "https://huggingface.co/datasets/Ujwal112233/tts-data-podcast-clean",
+  "author": "Ujwal112233",
+  "description": "Nepali podcast speech for TTS (TTS-05) 115,650 clips, 214 hours, 455 speaker labels. 16 kHz mono WAV. Contents final/shard_*.tar: the audio training_clips.csv: path, source video ID, duration, quality measures, status, speaker Processing Source: segments from Nepali YouTube podcasts Filtered by duration, clipping and noise; speakers clustered with ECAPA embeddings Only speaker labels with at least 6 minutes are included 75,642 clips unchanged; 40…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-to-speech"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text",
+    "audio"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "unknown",
+  "gated": false,
+  "downloads": 213,
+  "likes": 0,
+  "created_at": "2026-12-23T05:49:34.000Z",
+  "last_modified": "2026-12-26T04:41:56.000Z",
+  "upstream_sha": "f7080c0ea39b7615416d8c9fae81cf0deed8c0f8",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Ujwal112233/tts-data-podcast-clean",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-24T10:26:07.011Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "f7080c0ea39b7615416d8c9fae81cf0deed8c0f8",
+    "upstream_last_modified": "2026-12-26T04:41:56.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-24T10:26:07.011Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 8e27b9e)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51565167111"
+      },
+      {
+        "at": "2026-12-25T10:36:41.804Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 8e27b9e → 5db7bc5",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51771461777"
+      },
+      {
+        "at": "2026-12-26T10:02:26.516Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 5db7bc5 → f7080c0",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "unknown",
+      "source": "https://huggingface.co/datasets/Ujwal112233/tts-data-podcast-clean",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Licences of the source videos have not been checked. Not cleared for redistribution,\ncommercial use or voice cloning. For internal project use only.",
+      "source": "https://huggingface.co/datasets/Ujwal112233/tts-data-podcast-clean/raw/f7080c0ea39b7615416d8c9fae81cf0deed8c0f8/README.md",
+      "via": "dataset card § Licence and use"
+    },
+    "curators": {
+      "value": [
+        "Ujwal112233"
+      ],
+      "source": "https://huggingface.co/datasets/Ujwal112233/tts-data-podcast-clean",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-to-speech"
+      ],
+      "source": "https://huggingface.co/datasets/Ujwal112233/tts-data-podcast-clean",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- No transcripts yet\n- Speaker labels are automatic and may contain errors\n- 16 kHz limits voice quality\n- One source shard was truncated",
+      "source": "https://huggingface.co/datasets/Ujwal112233/tts-data-podcast-clean/raw/f7080c0ea39b7615416d8c9fae81cf0deed8c0f8/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": {
+      "value": 214,
+      "source": "https://huggingface.co/datasets/Ujwal112233/tts-data-podcast-clean/raw/f7080c0ea39b7615416d8c9fae81cf0deed8c0f8/README.md",
+      "via": "dataset card text: “# Nepali podcast speech for TTS (TTS-05) 115,650 clips, 214 hours, 455 speaker labels. 16 kHz mono WAV. ## Contents - `final/shard_*.tar`: the a”"
+    },
+    "card": {
+      "url": "https://huggingface.co/datasets/Ujwal112233/tts-data-podcast-clean/raw/f7080c0ea39b7615416d8c9fae81cf0deed8c0f8/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-26T10:02:53.445Z",
+      "upstream_sha": "f7080c0ea39b7615416d8c9fae81cf0deed8c0f8"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

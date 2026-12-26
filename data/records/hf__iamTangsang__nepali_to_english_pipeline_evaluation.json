@@ -1,0 +1,133 @@
+{
+  "id": "hf:iamTangsang/nepali_to_english_pipeline_evaluation",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepali_to_english_pipeline_evaluation",
+  "hf_id": "iamTangsang/nepali_to_english_pipeline_evaluation",
+  "url": "https://huggingface.co/datasets/iamTangsang/nepali_to_english_pipeline_evaluation",
+  "author": "iamTangsang",
+  "description": "Nepali-English Speech-to-Text Translation Evaluation Dataset Dataset Description This dataset is designed for evaluating Nepali→English speech-to-text translation pipelines. It contains audio recordings of 300 Nepali sentences, spoken by three speakers, covering a range of sentence types (statements, questions, commands, complex sentences, and named entities/numbers). Each sentence is paired with: Source text (Nepali) transcription Reference English translation…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": {
+    "total": {
+      "rows": 900,
+      "bytes": 78855806
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "n<1K",
+  "license": "mit",
+  "gated": false,
+  "downloads": 55,
+  "likes": 0,
+  "created_at": "2025-09-02T07:27:55.000Z",
+  "last_modified": "2025-09-02T09:57:47.000Z",
+  "upstream_sha": "30267ed04104a7ead0c013d1f34a0138bae5ac44",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/iamTangsang/nepali_to_english_pipeline_evaluation",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "30267ed04104a7ead0c013d1f34a0138bae5ac44",
+    "upstream_last_modified": "2025-09-02T09:57:47.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 30267ed)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/iamTangsang/nepali_to_english_pipeline_evaluation",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "iamTangsang"
+      ],
+      "source": "https://huggingface.co/datasets/iamTangsang/nepali_to_english_pipeline_evaluation",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": {
+      "value": "The dataset is intended for **system evaluation** only (not model training). It can be used to assess:\n- Automatic Speech Recognition (ASR) accuracy (WER, CER)\n- Machine Translation (BLEU, COMET, etc.)\n- Punctuation restoration performance\n- Speaker robustness in end-to-end pipelines",
+      "source": "https://huggingface.co/datasets/iamTangsang/nepali_to_english_pipeline_evaluation/raw/30267ed04104a7ead0c013d1f34a0138bae5ac44/README.md",
+      "via": "dataset card § Motivation"
+    },
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "- Evaluate ASR models for Nepali\n- Benchmark translation systems Nepali → English\n- Study speaker variability in speech-to-text translation\n- Provide testbed for end-to-end speech translation pipelines\n\n**Not intended for training models — only for evaluation.**",
+      "source": "https://huggingface.co/datasets/iamTangsang/nepali_to_english_pipeline_evaluation/raw/30267ed04104a7ead0c013d1f34a0138bae5ac44/README.md",
+      "via": "dataset card § Intended Uses"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/iamTangsang/nepali_to_english_pipeline_evaluation",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "If you use this dataset, please cite:\n\n```ruby@dataset{your_username_2025_nepali_english_eval,\n  title     = {Nepali-English Speech Translation Evaluation Dataset},\n  author    = {iamTangsang, praneshp1org},\n  year      = {2025},\n  publisher = {Hugging Face Datasets},\n  url       = {https://huggingface.co/datasets/your-username/pipeline_evaluation}\n}\n```",
+      "source": "https://huggingface.co/datasets/iamTangsang/nepali_to_english_pipeline_evaluation/raw/30267ed04104a7ead0c013d1f34a0138bae5ac44/README.md",
+      "via": "dataset card § Citation"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/iamTangsang/nepali_to_english_pipeline_evaluation/raw/30267ed04104a7ead0c013d1f34a0138bae5ac44/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:25.779Z",
+      "upstream_sha": "30267ed04104a7ead0c013d1f34a0138bae5ac44"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "id": "hf:PoetryMTEB/MultilingualPoetryThemeClassification",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Multilingual Poetry Theme Classification",
+  "hf_id": "PoetryMTEB/MultilingualPoetryThemeClassification",
+  "url": "https://huggingface.co/datasets/PoetryMTEB/MultilingualPoetryThemeClassification",
+  "author": "PoetryMTEB",
+  "description": "Multilingual Poetry Theme Classification Multilingual, single-label poetic theme classification for PoetryMTEB / MTEB-style embedding evaluation, using a six-way theme taxonomy (T1–T6). Train, silver, and gold are packaged as three parallel peer collections (separate Hub configs). Poem texts are pairwise disjoint across train/gold and silver/gold (content soft-hash decontamination). Dataset Card Item Description Dataset version (PoetryMTEB) 1.3.0 Hub…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 83,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [
+    "multi-class-classification"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 15689,
+      "bytes": 0
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10K<n<100K",
+  "license": "other",
+  "gated": false,
+  "downloads": 183,
+  "likes": 0,
+  "created_at": "2025-11-10T09:01:40.000Z",
+  "last_modified": "2026-08-12T11:22:03.000Z",
+  "upstream_sha": "8e085538bbbc2052be12e82471c5cb8f33535575",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/PoetryMTEB/MultilingualPoetryThemeClassification",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "8e085538bbbc2052be12e82471c5cb8f33535575",
+    "upstream_last_modified": "2026-08-12T11:22:03.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 8e08553)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/PoetryMTEB/MultilingualPoetryThemeClassification",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "**License tag:** `other` · **Name:** `poetrymteb-mixed-copyright-research-use`\r\n\r\nThis dataset is a **mixed-rights** packaging for PoetryMTEB research and embedding evaluation:\r\n\r\n1. **Poem texts** — A non-trivial subset of poems is still within the **copyright term** (or otherwise rights-restricted) under applicable law. Redistribution of this packaging **does not transfer** copyright in those texts to users. Rights remain with the original authors / rights holders / upstream sources. Users must comply with local copyright law and any upstream source terms (including when following `url`).\r\n2. **Annotation layer** — Theme labels (consensus and per-model columns), taxonomy definitions, Dataset Card, and supporting scripts are provided by PoetryMTEB for **non-commercial research and evaluation** with attribution to `PoetryMTEB/MultilingualPoetryThemeClassification`.\r\n3. **No CC grant over protected texts** — Because of (1), the full dataset is **not** released under CC BY / CC BY-NC-SA or similar. Do not treat poem bodies as freely reusable open content.\r\n4. **Takedown** — Rights holders may request removal of specific poems via the Hub repo discussion / contact channels used by PoetryMTEB.\r\n\r\nSee `LICENSE` for the same terms.\r\n\r\nHub packaging: `PoetryMTEB/MultilingualPoetryThemeClassification` (version 1.3.0)",
+      "source": "https://huggingface.co/datasets/PoetryMTEB/MultilingualPoetryThemeClassification/raw/8e085538bbbc2052be12e82471c5cb8f33535575/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "PoetryMTEB"
+      ],
+      "source": "https://huggingface.co/datasets/PoetryMTEB/MultilingualPoetryThemeClassification",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "- PoetryMTEB single-label theme probing under a shared T1–T6 taxonomy.\r\n- Cross-lingual analysis of poetic thematic distributions.\r\n- Comparison of individual LLM labels vs consensus / gold.",
+      "source": "https://huggingface.co/datasets/PoetryMTEB/MultilingualPoetryThemeClassification/raw/8e085538bbbc2052be12e82471c5cb8f33535575/README.md",
+      "via": "dataset card § Intended use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/PoetryMTEB/MultilingualPoetryThemeClassification",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- Train and silver consensus labels are model-majority (silver standard), not human gold.\r\n- Gold is small (n=90) but multilingual and human/expert curated.\r\n- Some poems have empty `url` when the upstream deduplicated `link` is missing.\r\n- **Some poem texts remain under copyright** in one or more jurisdictions; this packaging does **not** place those texts under an open Creative Commons license.",
+      "source": "https://huggingface.co/datasets/PoetryMTEB/MultilingualPoetryThemeClassification/raw/8e085538bbbc2052be12e82471c5cb8f33535575/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{multilingualpoetrythemeclassification,\r\n  title     = {Multilingual Poetry Theme Classification},\r\n  author    = {PoetryMTEB Contributors},\r\n  year      = {2026},\r\n  version   = {1.3.0},\r\n  url       = {https://huggingface.co/datasets/PoetryMTEB/MultilingualPoetryThemeClassification},\r\n  note      = {PoetryMTEB packaging; T1-T6 theme taxonomy; mixed copyright}\r\n}",
+      "source": "https://huggingface.co/datasets/PoetryMTEB/MultilingualPoetryThemeClassification/raw/8e085538bbbc2052be12e82471c5cb8f33535575/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/PoetryMTEB/MultilingualPoetryThemeClassification/raw/8e085538bbbc2052be12e82471c5cb8f33535575/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:59.282Z",
+      "upstream_sha": "8e085538bbbc2052be12e82471c5cb8f33535575"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  }
+}

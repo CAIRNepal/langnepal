@@ -1,0 +1,126 @@
+{
+  "id": "hf:sorika-labs/All-in-One-Speech",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "All-in-One-Speech",
+  "hf_id": "sorika-labs/All-in-One-Speech",
+  "url": "https://huggingface.co/datasets/sorika-labs/All-in-One-Speech",
+  "author": "sorika-labs",
+  "description": "All-in-One-Speech (Sorika Labs) All-in-One-Speech is a curated, unified 16 kHz mono FLAC multilingual speech recognition (ASR) dataset covering 22 Indian languages + English (88,000 utterances across 23 language splits, 11.44 GB total Parquet storage). All audio clips are standardized to 16,000 Hz mono FLAC with durations strictly verified in [0.3s, 30.0s] and consistent columns (audio, text, language, source, duration) so you can load any language split directly or combine…",
+  "languages": [
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 23,
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": {
+    "total": {
+      "rows": 88000,
+      "bytes": 11438378010
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10K<n<100K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 268,
+  "likes": 1,
+  "created_at": "2026-11-25T10:38:27.000Z",
+  "last_modified": "2026-11-25T14:39:59.000Z",
+  "upstream_sha": "a0ac3a28e7cb1399d778c8e178d786a69dc10e3b",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/sorika-labs/All-in-One-Speech",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "a0ac3a28e7cb1399d778c8e178d786a69dc10e3b",
+    "upstream_last_modified": "2026-11-25T14:39:59.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha a0ac3a2)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/sorika-labs/All-in-One-Speech",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "sorika-labs"
+      ],
+      "source": "https://huggingface.co/datasets/sorika-labs/All-in-One-Speech",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/datasets/sorika-labs/All-in-One-Speech",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/sorika-labs/All-in-One-Speech/raw/a0ac3a28e7cb1399d778c8e178d786a69dc10e3b/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:25:13.659Z",
+      "upstream_sha": "a0ac3a28e7cb1399d778c8e178d786a69dc10e3b"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

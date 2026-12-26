@@ -1,0 +1,108 @@
+{
+  "id": "hfm:cstr/VibeVoice-7B-GGUF",
+  "type": "model",
+  "source": "huggingface",
+  "title": "VibeVoice-7B-GGUF",
+  "hf_id": "cstr/VibeVoice-7B-GGUF",
+  "url": "https://huggingface.co/cstr/VibeVoice-7B-GGUF",
+  "author": "cstr",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 59,
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "modalities": [],
+  "media": "audio",
+  "library": "vibevoice",
+  "base_model": [
+    "microsoft/VibeVoice-7B"
+  ],
+  "datasets_used": [],
+  "license": "mit",
+  "gated": false,
+  "downloads": 4508,
+  "likes": 3,
+  "created_at": "2026-04-25T20:11:15.000Z",
+  "last_modified": "2026-08-02T15:17:53.000Z",
+  "upstream_sha": "b4d938c37ca1b5cc91e2474acf8f8c8399aaceca",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/cstr/VibeVoice-7B-GGUF",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "b4d938c37ca1b5cc91e2474acf8f8c8399aaceca",
+    "upstream_last_modified": "2026-08-02T15:17:53.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha b4d938c)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/cstr/VibeVoice-7B-GGUF",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "cstr"
+      ],
+      "source": "https://huggingface.co/cstr/VibeVoice-7B-GGUF",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/cstr/VibeVoice-7B-GGUF",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

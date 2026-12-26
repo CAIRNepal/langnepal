@@ -1,0 +1,120 @@
+{
+  "id": "hf:chhatramani/nepal-write-grounded-8k",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepal-write-grounded-8k",
+  "hf_id": "chhatramani/nepal-write-grounded-8k",
+  "url": "https://huggingface.co/datasets/chhatramani/nepal-write-grounded-8k",
+  "author": "chhatramani",
+  "description": "NepalWrite-Grounded — 8,000 Long-Form, Summarisation and Grounded-QA Rows Long-form writing, summarisation with diverse instructions, and grounded question-answering for small language models — in the language forms Nepali users actually use: Devanagari, Romanized, and Nepali–English mixed. Every summary and grounded answer is tied to a supplied source passage, and every long-form row carries an explicit target length and audience, so the set teaches structure, length control…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 70,
+  "likes": 0,
+  "created_at": "2026-12-10T19:56:24.000Z",
+  "last_modified": "2026-12-10T19:56:34.000Z",
+  "upstream_sha": "0cbc3de9f6675a80a5aa749de2e47c43b79f7b1f",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/nepal-write-grounded-8k",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-11T19:38:03.761Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "0cbc3de9f6675a80a5aa749de2e47c43b79f7b1f",
+    "upstream_last_modified": "2026-12-10T19:56:34.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-11T19:38:03.761Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 0cbc3de)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48860087093"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-write-grounded-8k",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-write-grounded-8k",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "Use it to fine-tune a Nepali small model (200M–3B) for writing to a brief: summarising a passage to a requested length, style and audience; writing structured essays, letters, notices and reports to a target length; and answering only from a supplied source, including refusing to invent an answer the source does not contain. Train on `instruction` + `input` → `output`, masking to the output; use `rubric` as a training-time criteria list, not as a score.\n\nLimits, stated plainly:\n\n- **No human review or human rubric scoring has been done.** Every row is `template_authored_unreviewed`. Human rubric scoring on a reviewed subset — checking summary faithfulness and paraphrase quality, long-form coherence, and grounded-answer correctness — is still needed before this is treated as a verified set, and before any citizen-facing deployment.\n- Summaries are extractive compositions from passage sentences, so they teach length/style control and faithfulness, not fluent paraphrase. A model trained only on this set will tend to copy source phrasing when summarising.\n- Long-form elaboration sentences are generic by design and repeat across rows; the set teaches structure and length control, not original argument or local knowledge. Letters, notices and reports must have their placeholders (names, dates, places) replaced with real, checked details before any real use — nothing in them is a real fee, deadline, office name or personal detail.\n- Numbers, dates and amounts in source passages are…",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-write-grounded-8k/raw/0cbc3de9f6675a80a5aa749de2e47c43b79f7b1f/README.md",
+      "via": "dataset card § Intended use and limits"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-write-grounded-8k",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{nyayalm_write_2026,\n  title     = {NepalWrite-Grounded: Long-Form Writing, Summarisation and Grounded QA for Nepali},\n  author    = {NyayaLM team},\n  year      = {2026},\n  publisher = {Hugging Face},\n  url       = {https://huggingface.co/datasets/chhatramani/nepal-write-grounded-8k},\n  note      = {8,000 rows (2,700 summaries, 2,650 long-form, 2,650 grounded QA); train 7,200 / validation 800; scenario-bank generation with authored source passages and programmatic faithfulness/length checks; template_authored_unreviewed; no human rubric scoring done}\n}",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-write-grounded-8k/raw/0cbc3de9f6675a80a5aa749de2e47c43b79f7b1f/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/nepal-write-grounded-8k/raw/0cbc3de9f6675a80a5aa749de2e47c43b79f7b1f/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-11T19:38:36.445Z",
+      "upstream_sha": "0cbc3de9f6675a80a5aa749de2e47c43b79f7b1f"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  }
+}

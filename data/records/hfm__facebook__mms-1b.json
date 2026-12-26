@@ -1,0 +1,144 @@
+{
+  "id": "hfm:facebook/mms-1b",
+  "type": "model",
+  "source": "huggingface",
+  "title": "mms-1b",
+  "hf_id": "facebook/mms-1b",
+  "url": "https://huggingface.co/facebook/mms-1b",
+  "author": "facebook",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 158,
+  "scope": "multilingual",
+  "tasks": [],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [],
+  "datasets_used": [
+    "google/fleurs"
+  ],
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 3786,
+  "likes": 57,
+  "created_at": "2023-05-22T19:39:11.000Z",
+  "last_modified": "2023-06-05T10:23:40.000Z",
+  "upstream_sha": "0d2f7adb9903d98894d70ae11f7fbdfc8cb71a69",
+  "arxiv": [
+    "2305.13516"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/facebook/mms-1b",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "0d2f7adb9903d98894d70ae11f7fbdfc8cb71a69",
+    "upstream_last_modified": "2023-06-05T10:23:40.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 0d2f7ad)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/facebook/mms-1b",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "facebook"
+      ],
+      "source": "https://huggingface.co/facebook/mms-1b",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2305.13516",
+      "title": "Scaling Speech Technology to 1,000+ Languages",
+      "year": 2023,
+      "authors": [
+        "Vineel Pratap",
+        "Andros Tjandra",
+        "Bowen Shi",
+        "Paden Tomasello",
+        "Arun Babu",
+        "Sayani Kundu",
+        "Ali Elkahky",
+        "Zhaoheng Ni"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2305.13516",
+      "pdf": "https://arxiv.org/pdf/2305.13516",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.998Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/facebook/mms-1b"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "hf:Cis-Labs/ML-ListenBench",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "ML-ListenBench",
+  "hf_id": "Cis-Labs/ML-ListenBench",
+  "url": "https://huggingface.co/datasets/Cis-Labs/ML-ListenBench",
+  "author": "Cis-Labs",
+  "description": "ML-ListenBench Per-model, per-language and per-condition results of nine speech-capable language models answering Belebele reading-comprehension questions in 30 languages, with the passage (and in S2 the question) given as text or as the human recordings of 2M-Belebele, and through cascades of the model's own and three external ASR systems' transcripts. Code, method, the pre-registered analysis, the findings and their limits: github.com/Cis-Labs-Hub/ml-listenbench. The…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 30,
+  "scope": "multilingual",
+  "tasks": [
+    "audio-text-to-text",
+    "automatic-speech-recognition"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text",
+    "audio"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 234,
+  "likes": 0,
+  "created_at": "2026-12-02T08:25:27.000Z",
+  "last_modified": "2026-12-02T08:25:38.000Z",
+  "upstream_sha": "021609dd21729d0f36fc7797cbd86bfec2dc03e9",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Cis-Labs/ML-ListenBench",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-03T02:21:14.076Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "021609dd21729d0f36fc7797cbd86bfec2dc03e9",
+    "upstream_last_modified": "2026-12-02T08:25:38.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-03T02:21:14.076Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 021609d)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47018902133"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/Cis-Labs/ML-ListenBench",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Cis-Labs"
+      ],
+      "source": "https://huggingface.co/datasets/Cis-Labs/ML-ListenBench",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "```python\nfrom datasets import load_dataset\n\nmodels = load_dataset(\"Cis-Labs/ML-ListenBench\", \"models\", split=\"train\").to_pandas()\nper_language = load_dataset(\"Cis-Labs/ML-ListenBench\", \"per_language\", split=\"train\").to_pandas()\nic = load_dataset(\"Cis-Labs/ML-ListenBench\", \"item_correctness\", split=\"train\").to_pandas()\nitems = load_dataset(\"Cis-Labs/ML-ListenBench\", \"items\", split=\"train\").to_pandas()",
+      "source": "https://huggingface.co/datasets/Cis-Labs/ML-ListenBench/raw/021609dd21729d0f36fc7797cbd86bfec2dc03e9/README.md",
+      "via": "dataset card § Use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "audio-text-to-text",
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/datasets/Cis-Labs/ML-ListenBench",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{cislabs2026mllistenbench,\n  title  = {{ML-ListenBench}: Spoken-Passage Comprehension Across 30 Languages},\n  author = {{Cis Labs}},\n  year   = {2026},\n  url    = {https://huggingface.co/datasets/Cis-Labs/ML-ListenBench}\n}",
+      "source": "https://huggingface.co/datasets/Cis-Labs/ML-ListenBench/raw/021609dd21729d0f36fc7797cbd86bfec2dc03e9/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Cis-Labs/ML-ListenBench/raw/021609dd21729d0f36fc7797cbd86bfec2dc03e9/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-03T02:21:40.631Z",
+      "upstream_sha": "021609dd21729d0f36fc7797cbd86bfec2dc03e9"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "id": "hf:aiana94/polynews",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "PolyNews",
+  "hf_id": "aiana94/polynews",
+  "url": "https://huggingface.co/datasets/aiana94/polynews",
+  "author": "aiana94",
+  "description": "Dataset Card for PolyNews Dataset Summary PolyNews is a multilingual dataset containing news titles in 77 languages and 19 scripts. Uses This dataset can be used for domain adaptation of language models, language modeling or text generation. Languages There are 77 languages available: Code Language Script #Articles (K) amh_Ethi Amharic Ethiopic 0.551 arb_Arab Modern Standard Arabic Arabic 10.882 ayr_Latn Central Aymara…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 77,
+  "scope": "multilingual",
+  "tasks": [
+    "fill-mask",
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 672,
+  "likes": 6,
+  "created_at": "2024-05-17T07:39:20.000Z",
+  "last_modified": "2024-06-21T08:37:54.000Z",
+  "upstream_sha": "effaaf00db128feefaf0c83b79a5e0f29d4d0d04",
+  "arxiv": [
+    "2406.12634"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/aiana94/polynews",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "effaaf00db128feefaf0c83b79a5e0f29d4d0d04",
+    "upstream_last_modified": "2024-06-21T08:37:54.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha effaaf0)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/datasets/aiana94/polynews",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "The dataset is released under the [CC BY-NC Attribution-NonCommercial 4.0 International license](https://creativecommons.org/licenses/by-nc/4.0/).",
+      "source": "https://huggingface.co/datasets/aiana94/polynews/raw/effaaf00db128feefaf0c83b79a5e0f29d4d0d04/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "aiana94"
+      ],
+      "source": "https://huggingface.co/datasets/aiana94/polynews",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": {
+      "value": "Multiple multilingual, human-translated, datasets containing news texts have been released in recent years. \nHowever, these datasets are stored in different formats and various websites, and many contain numerous near duplicates. \nWith PolyNews, we aim to provide an easily-accessible, unified and deduplicated dataset that combines these disparate data sources. \nIt can be used for domain adaptation of language models, language modeling or text generation in both high-resource and low-resource languages.",
+      "source": "https://huggingface.co/datasets/aiana94/polynews/raw/effaaf00db128feefaf0c83b79a5e0f29d4d0d04/README.md",
+      "via": "dataset card § Curation Rationale"
+    },
+    "collection": {
+      "value": "The source data consists of five multilingual news datasets.\n\n- [Wikinews](https://www.wikinews.org/) (latest dump available in May 2024)\n- [GlobalVoices](https://opus.nlpl.eu/GlobalVoices/corpus/version/GlobalVoices) (v2018q4)\n- [WMT-News](https://opus.nlpl.eu/WMT-News/corpus/version/WMT-News) (v2019)\n- [MasakhaNews](https://huggingface.co/datasets/masakhane/masakhanews) (`train` split)\n- [MAFAND](https://huggingface.co/datasets/masakhane/mafand) (`train` split)",
+      "source": "https://huggingface.co/datasets/aiana94/polynews/raw/effaaf00db128feefaf0c83b79a5e0f29d4d0d04/README.md",
+      "via": "dataset card § Source Data"
+    },
+    "source_producers": null,
+    "annotation": {
+      "value": "We augment the original samples with the `provenance` annotation which specifies the original data source from which a particular examples stems.",
+      "source": "https://huggingface.co/datasets/aiana94/polynews/raw/effaaf00db128feefaf0c83b79a5e0f29d4d0d04/README.md",
+      "via": "dataset card § Annotations"
+    },
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "masakhanews",
+        "mafand",
+        "wikinews",
+        "wmt-news",
+        "globalvoices"
+      ],
+      "source": "https://huggingface.co/datasets/aiana94/polynews/raw/effaaf00db128feefaf0c83b79a5e0f29d4d0d04/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": {
+      "value": "This dataset can be used for domain adaptation of language models, language modeling or text generation.",
+      "source": "https://huggingface.co/datasets/aiana94/polynews/raw/effaaf00db128feefaf0c83b79a5e0f29d4d0d04/README.md",
+      "via": "dataset card § Uses"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "fill-mask",
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/aiana94/polynews",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "Users should keep in mind that the dataset contains short news texts (e.g., mostly titles), which might limit the applicability of the developed systems to other domains.",
+      "source": "https://huggingface.co/datasets/aiana94/polynews/raw/effaaf00db128feefaf0c83b79a5e0f29d4d0d04/README.md",
+      "via": "dataset card § Other Known Limitations"
+    },
+    "personal_info": {
+      "value": "The data is sourced from newspaper sources and contains mentions of public figures and individuals.",
+      "source": "https://huggingface.co/datasets/aiana94/polynews/raw/effaaf00db128feefaf0c83b79a5e0f29d4d0d04/README.md",
+      "via": "dataset card § Personal and Sensitive Information"
+    },
+    "citation": {
+      "value": "@misc{iana2024news,\n      title={News Without Borders: Domain Adaptation of Multilingual Sentence Embeddings for Cross-lingual News Recommendation}, \n      author={Andreea Iana and Fabian David Schmidt and Goran Glavaš and Heiko Paulheim},\n      year={2024},\n      eprint={2406.12634},\n      archivePrefix={arXiv},\n      url={https://arxiv.org/abs/2406.12634}\n}",
+      "source": "https://huggingface.co/datasets/aiana94/polynews/raw/effaaf00db128feefaf0c83b79a5e0f29d4d0d04/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/aiana94/polynews/raw/effaaf00db128feefaf0c83b79a5e0f29d4d0d04/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:07.849Z",
+      "upstream_sha": "effaaf00db128feefaf0c83b79a5e0f29d4d0d04"
+    },
+    "landing_page": null,
+    "score": 4,
+    "missing": [
+      "curators"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2406.12634",
+      "title": "News Without Borders: Domain Adaptation of Multilingual Sentence Embeddings for Cross-lingual News Recommendation",
+      "year": 2024,
+      "authors": [
+        "Andreea Iana",
+        "Fabian David Schmidt",
+        "Goran Glavaš",
+        "Heiko Paulheim"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2406.12634",
+      "pdf": "https://arxiv.org/pdf/2406.12634",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/aiana94/polynews",
+          "https://huggingface.co/datasets/aiana94/polynews/raw/effaaf00db128feefaf0c83b79a5e0f29d4d0d04/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

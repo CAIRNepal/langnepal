@@ -1,0 +1,159 @@
+{
+  "id": "hf:rahular/varta-urls",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "varta",
+  "hf_id": "rahular/varta-urls",
+  "url": "https://huggingface.co/datasets/rahular/varta-urls",
+  "author": "rahular",
+  "description": "Dataset Summary Varta is a diverse, challenging, large-scale, multilingual, and high-quality headline-generation dataset containing 41.8 million news articles in 14 Indic languages and English. The data is crawled from DailyHunt, a popular news aggregator in India that pulls high-quality articles from multiple trusted and reputed news publishers. Languages Assamese, Bhojpuri, Bengali, English, Gujarati, Hindi, Kannada, Malayalam, Marathi, Nepali, Oriya, Punjabi…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 15,
+  "scope": "multilingual",
+  "tasks": [
+    "summarization",
+    "feature-extraction"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": "1B<n<10B",
+  "license": "cc",
+  "gated": false,
+  "downloads": 164,
+  "likes": 3,
+  "created_at": "2023-05-24T16:32:57.000Z",
+  "last_modified": "2023-05-26T18:54:35.000Z",
+  "upstream_sha": "fd4abbe5bc6245c21a9f3018e97ff5f57c43db7d",
+  "arxiv": [
+    "2305.05858"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/rahular/varta-urls",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "fd4abbe5bc6245c21a9f3018e97ff5f57c43db7d",
+    "upstream_last_modified": "2023-05-26T18:54:35.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha fd4abbe)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc",
+      "source": "https://huggingface.co/datasets/rahular/varta-urls",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "rahular"
+      ],
+      "source": "https://huggingface.co/datasets/rahular/varta-urls",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "summarization",
+        "feature-extraction"
+      ],
+      "source": "https://huggingface.co/datasets/rahular/varta-urls",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{aralikatte2023varta,\n      title={V\\=arta: A Large-Scale Headline-Generation Dataset for Indic Languages}, \n      author={Rahul Aralikatte and Ziling Cheng and Sumanth Doddapaneni and Jackie Chi Kit Cheung},\n      year={2023},\n      eprint={2305.05858},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL}\n}",
+      "source": "https://huggingface.co/datasets/rahular/varta-urls/raw/fd4abbe5bc6245c21a9f3018e97ff5f57c43db7d/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/rahular/varta-urls/raw/fd4abbe5bc6245c21a9f3018e97ff5f57c43db7d/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:33.347Z",
+      "upstream_sha": "fd4abbe5bc6245c21a9f3018e97ff5f57c43db7d"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2305.05858",
+      "title": "Vārta: A Large-Scale Headline-Generation Dataset for Indic Languages",
+      "year": 2023,
+      "authors": [
+        "Rahul Aralikatte",
+        "Ziling Cheng",
+        "Sumanth Doddapaneni",
+        "Jackie Chi Kit Cheung"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2305.05858",
+      "pdf": "https://arxiv.org/pdf/2305.05858",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/rahular/varta-urls",
+          "https://huggingface.co/datasets/rahular/varta-urls/raw/fd4abbe5bc6245c21a9f3018e97ff5f57c43db7d/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

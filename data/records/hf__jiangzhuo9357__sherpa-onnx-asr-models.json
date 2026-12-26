@@ -1,0 +1,113 @@
+{
+  "id": "hf:jiangzhuo9357/sherpa-onnx-asr-models",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Sokuji sherpa-onnx ASR packages",
+  "hf_id": "jiangzhuo9357/sherpa-onnx-asr-models",
+  "url": "https://huggingface.co/datasets/jiangzhuo9357/sherpa-onnx-asr-models",
+  "author": "jiangzhuo9357",
+  "description": "Sokuji sherpa-onnx ASR packages Browser-ready WebAssembly packages of speech recognition models, downloaded by the Local (Offline) mode of Sokuji. Each folder is one package: the sherpa-onnx WebAssembly runtime and an Emscripten .data file holding the model files. Licenses None of these models were made by Sokuji. Each was published by its own author under its own license, and each package keeps that license. The model files are the ones in the sherpa-onnx release…",
+  "languages": [
+    "xsr"
+  ],
+  "language_count": 0,
+  "scope": "focused",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "audio"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "other",
+  "gated": false,
+  "downloads": 1330,
+  "likes": 0,
+  "created_at": "2026-03-02T01:58:21.000Z",
+  "last_modified": "2026-10-02T17:15:40.000Z",
+  "upstream_sha": "394ea0a39f0267e9ec5e66bf56e68a5248be707f",
+  "arxiv": [],
+  "doi": null,
+  "inferred_languages": [
+    "xsr"
+  ],
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/jiangzhuo9357/sherpa-onnx-asr-models",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:sherpa=>xsr"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "394ea0a39f0267e9ec5e66bf56e68a5248be707f",
+    "upstream_last_modified": "2026-10-02T17:15:40.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 394ea0a)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/jiangzhuo9357/sherpa-onnx-asr-models",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "None of these models were made by Sokuji. Each was published by its own author under its own license, and each package keeps that license. The model files are the ones in the sherpa-onnx release archive named in the table, packed unchanged into the package's `.data` file by [`model-packs/asr/pack.py`](https://github.com/kizuna-ai-lab/sokuji/blob/main/model-packs/asr/pack.py); the conversion to ONNX, and any quantization, was done by the sherpa-onnx project.\n\nSome packages are licensed for non-commercial use only, and some upstreams state no license at all. They are listed as published, with what their terms restrict. Using a package means following its upstream terms. The same information, for every model Sokuji offers, is at https://sokuji.kizuna.ai/docs/local-models.\n\nEvery offline package (not the streaming ones) also contains [Silero VAD](https://github.com/snakers4/silero-vad/tree/v4.0) `v4.0` ([MIT](https://github.com/snakers4/silero-vad/blob/v4.0/LICENSE)), which detects speech.\n\n33 packages: 15 open, 14 non-commercial, 2 conditions apply, 2 no license stated.\n\n| Folder | Model | Upstream | Built from | License | Terms |\n|---|---|---|---|---|---|\n| `wasm-sensevoice-int8` | SenseVoice (int8) | [ASLP-lab/WSYue-ASR](https://huggingface.co/ASLP-lab/WSYue-ASR/tree/main/sensevoice_small_yue) `4a74a91` | [sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2025-09-09](https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-202…",
+      "source": "https://huggingface.co/datasets/jiangzhuo9357/sherpa-onnx-asr-models/raw/394ea0a39f0267e9ec5e66bf56e68a5248be707f/README.md",
+      "via": "dataset card § Licenses"
+    },
+    "curators": {
+      "value": [
+        "jiangzhuo9357"
+      ],
+      "source": "https://huggingface.co/datasets/jiangzhuo9357/sherpa-onnx-asr-models",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/jiangzhuo9357/sherpa-onnx-asr-models/raw/394ea0a39f0267e9ec5e66bf56e68a5248be707f/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:04.069Z",
+      "upstream_sha": "394ea0a39f0267e9ec5e66bf56e68a5248be707f"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "id": "hfm:WTForbes/VibeVoice-ckpt",
+  "type": "model",
+  "source": "huggingface",
+  "title": "VibeVoice-ckpt",
+  "hf_id": "WTForbes/VibeVoice-ckpt",
+  "url": "https://huggingface.co/WTForbes/VibeVoice-ckpt",
+  "author": "WTForbes",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 51,
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "modalities": [],
+  "media": "audio",
+  "library": "transformers",
+  "base_model": [],
+  "datasets_used": [],
+  "license": "mit",
+  "gated": true,
+  "downloads": 0,
+  "likes": 0,
+  "created_at": "2026-05-12T15:44:19.000Z",
+  "last_modified": "2026-05-12T15:55:02.000Z",
+  "upstream_sha": "eb8c10ac7ee0f53812535ed05749afc8d0182c9b",
+  "arxiv": [
+    "2601.18184"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/WTForbes/VibeVoice-ckpt",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "eb8c10ac7ee0f53812535ed05749afc8d0182c9b",
+    "upstream_last_modified": "2026-05-12T15:55:02.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha eb8c10a)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/WTForbes/VibeVoice-ckpt",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "WTForbes"
+      ],
+      "source": "https://huggingface.co/WTForbes/VibeVoice-ckpt",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/WTForbes/VibeVoice-ckpt",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2601.18184",
+      "title": "VIBEVOICE-ASR Technical Report",
+      "year": 2026,
+      "authors": [
+        "Zhiliang Peng",
+        "Jianwei Yu",
+        "Yaoyao Chang",
+        "Zilong Wang",
+        "Li Dong",
+        "Yingbo Hao",
+        "Yujie Tu",
+        "Chenyu Yang"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2601.18184",
+      "pdf": "https://arxiv.org/pdf/2601.18184",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.995Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/WTForbes/VibeVoice-ckpt"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

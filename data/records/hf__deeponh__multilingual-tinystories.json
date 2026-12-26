@@ -1,0 +1,170 @@
+{
+  "id": "hf:deeponh/multilingual-tinystories",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Multilingual TinyStories",
+  "hf_id": "deeponh/multilingual-tinystories",
+  "url": "https://huggingface.co/datasets/deeponh/multilingual-tinystories",
+  "author": "deeponh",
+  "description": "Multilingual TinyStories Dataset A collection of children's stories in multiple Indian languages, generated for language model training. Dataset Details Currently Available Languages This dataset currently contains stories in 17 Indic languages: Assamese (as): 4,829 stories, 3,083,984 tokens Dogri (doi): 4,874 stories, 2,552,223 tokens GOM (gom): 4,831 stories, 2,434,006 tokens Gujarati (gu): 12,852 stories, 9,845,781 tokens Kannada (kn): 11,643…",
+  "languages": [
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 20,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "fill-mask"
+  ],
+  "task_ids": [
+    "language-modeling"
+  ],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 188,
+  "likes": 2,
+  "created_at": "2026-03-17T05:01:12.000Z",
+  "last_modified": "2026-03-17T05:20:35.000Z",
+  "upstream_sha": "350e000ea2799974fad7fbe6a7fb227cee133310",
+  "arxiv": [
+    "2603.14563"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/deeponh/multilingual-tinystories",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "350e000ea2799974fad7fbe6a7fb227cee133310",
+    "upstream_last_modified": "2026-03-17T05:20:35.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 350e000)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/deeponh/multilingual-tinystories",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "deeponh"
+      ],
+      "source": "https://huggingface.co/datasets/deeponh/multilingual-tinystories",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "- Training small language models for Indian languages\n- Multilingual language model research\n- Cross-lingual transfer learning\n- Educational applications\n- Low-resource language modeling",
+      "source": "https://huggingface.co/datasets/deeponh/multilingual-tinystories/raw/350e000ea2799974fad7fbe6a7fb227cee133310/README.md",
+      "via": "dataset card § Use Cases"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "fill-mask"
+      ],
+      "source": "https://huggingface.co/datasets/deeponh/multilingual-tinystories",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- Stories are generated, not human-written\n- May contain cultural or linguistic inaccuracies\n- Not reviewed by native speakers\n- Limited to simple children's story vocabulary",
+      "source": "https://huggingface.co/datasets/deeponh/multilingual-tinystories/raw/350e000ea2799974fad7fbe6a7fb227cee133310/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{multilingual_tinystories_2026,\n  title={Multilingual TinyStories: A Synthetic Combinatorial Corpus of Indic Children's Stories for Training Small Language Models},\n  author={Deepon Halder, Angira Mukherjee},\n  year={2026},\n  howpublished={\\url{https://huggingface.co/datasets/deeponh/multilingual-tinystories}}\n}",
+      "source": "https://huggingface.co/datasets/deeponh/multilingual-tinystories/raw/350e000ea2799974fad7fbe6a7fb227cee133310/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/deeponh/multilingual-tinystories/raw/350e000ea2799974fad7fbe6a7fb227cee133310/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:07.445Z",
+      "upstream_sha": "350e000ea2799974fad7fbe6a7fb227cee133310"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2603.14563",
+      "title": "Multilingual TinyStories: A Synthetic Combinatorial Corpus of Indic Children's Stories for Training Small Language Models",
+      "year": 2026,
+      "authors": [
+        "Deepon Halder",
+        "Angira Mukherjee"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2603.14563",
+      "pdf": "https://arxiv.org/pdf/2603.14563",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/deeponh/multilingual-tinystories",
+          "https://huggingface.co/datasets/deeponh/multilingual-tinystories/raw/350e000ea2799974fad7fbe6a7fb227cee133310/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

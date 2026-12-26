@@ -1,0 +1,108 @@
+{
+  "id": "hfm:ampixa/deva-ocr-75m-research",
+  "type": "model",
+  "source": "huggingface",
+  "title": "deva-ocr-75m-research",
+  "hf_id": "ampixa/deva-ocr-75m-research",
+  "url": "https://huggingface.co/ampixa/deva-ocr-75m-research",
+  "author": "ampixa",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 3,
+  "scope": "focused",
+  "tasks": [
+    "image-to-text"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": null,
+  "base_model": [
+    "microsoft/trocr-small-handwritten"
+  ],
+  "datasets_used": [],
+  "license": "other",
+  "gated": false,
+  "downloads": 0,
+  "likes": 0,
+  "created_at": "2026-10-24T17:33:20.000Z",
+  "last_modified": "2026-10-25T02:04:59.000Z",
+  "upstream_sha": "a73a515ee2b24699e58df63f741ab7d7c05e70e2",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/ampixa/deva-ocr-75m-research",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "a73a515ee2b24699e58df63f741ab7d7c05e70e2",
+    "upstream_last_modified": "2026-10-25T02:04:59.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha a73a515)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/ampixa/deva-ocr-75m-research",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ampixa"
+      ],
+      "source": "https://huggingface.co/ampixa/deva-ocr-75m-research",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "image-to-text"
+      ],
+      "source": "https://huggingface.co/ampixa/deva-ocr-75m-research",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

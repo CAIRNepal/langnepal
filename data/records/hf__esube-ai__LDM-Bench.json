@@ -1,0 +1,184 @@
+{
+  "id": "hf:esube-ai/LDM-Bench",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "LDM-Bench",
+  "hf_id": "esube-ai/LDM-Bench",
+  "url": "https://huggingface.co/datasets/esube-ai/LDM-Bench",
+  "author": "esube-ai",
+  "description": "LDM-Bench A benchmark for Large Decision Models: 236k checkable decisions from real work, on text, pictures, sound, video and documents. Version 2.2.1 (2026-12-25), corpus ldm-bench-v2 · leaderboard · code · Esube Bekele (IQT, ORCID 0000-0002-3306-4583) Summary Each row shows evidence from real work (text, tables, pictures, sound, video or a PDF) and asks for one decision, or for a chain of up to ten. The right answer comes from the source's own label, a…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 84,
+  "scope": "multilingual",
+  "tasks": [
+    "multiple-choice",
+    "text-classification",
+    "visual-question-answering",
+    "question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "image",
+    "text"
+  ],
+  "media": "image",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "other",
+  "gated": true,
+  "downloads": 15790,
+  "likes": 1,
+  "created_at": "2026-10-11T19:10:03.000Z",
+  "last_modified": "2026-12-25T06:52:51.000Z",
+  "upstream_sha": "c0e34dd9fe74c3748c7e87b415cbdb7defffee78",
+  "arxiv": [],
+  "doi": "10.57967/hf/10860",
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/esube-ai/LDM-Bench",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-17T09:53:46.690Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "c0e34dd9fe74c3748c7e87b415cbdb7defffee78",
+    "upstream_last_modified": "2026-12-25T06:52:51.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-17T09:53:46.690Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 911e4f0)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50025189087"
+      },
+      {
+        "at": "2026-12-19T09:16:01.014Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 911e4f0 → 01523de",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50469582805"
+      },
+      {
+        "at": "2026-12-21T10:38:40.525Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 01523de → 9299697",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50782055557"
+      },
+      {
+        "at": "2026-12-24T10:26:07.011Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 9299697 → 52fd4c6",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51565167111"
+      },
+      {
+        "at": "2026-12-25T10:36:41.804Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 52fd4c6 → c0e34dd",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51771461777"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/esube-ai/LDM-Bench",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "esube-ai"
+      ],
+      "source": "https://huggingface.co/datasets/esube-ai/LDM-Bench",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "multiple-choice",
+        "text-classification",
+        "visual-question-answering",
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/esube-ai/LDM-Bench",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/esube-ai/LDM-Bench/raw/c0e34dd9fe74c3748c7e87b415cbdb7defffee78/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-12-25T10:37:12.418Z",
+      "upstream_sha": "c0e34dd9fe74c3748c7e87b415cbdb7defffee78"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.57967/hf/10860",
+      "title": "LDM-Bench",
+      "year": 2026,
+      "authors": [
+        "AE"
+      ],
+      "venue": "Hugging Face",
+      "url": "https://huggingface.co/datasets/esube-ai/LDM-Bench",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/esube-ai/LDM-Bench"
+        ],
+        "method": [
+          "hf-tag:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

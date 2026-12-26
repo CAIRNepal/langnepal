@@ -1,0 +1,108 @@
+{
+  "id": "hfm:tensorblock/bloom-560m-GGUF",
+  "type": "model",
+  "source": "huggingface",
+  "title": "bloom-560m-GGUF",
+  "hf_id": "tensorblock/bloom-560m-GGUF",
+  "url": "https://huggingface.co/tensorblock/bloom-560m-GGUF",
+  "author": "tensorblock",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 48,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": null,
+  "base_model": [
+    "bigscience/bloom-560m"
+  ],
+  "datasets_used": [],
+  "license": "bigscience-bloom-rail-1.0",
+  "gated": false,
+  "downloads": 459,
+  "likes": 0,
+  "created_at": "2024-11-08T12:30:55.000Z",
+  "last_modified": "2026-01-27T21:14:54.000Z",
+  "upstream_sha": "94bc25402b1d0a2c291f4a8a3196eec1113e14fa",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/tensorblock/bloom-560m-GGUF",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "94bc25402b1d0a2c291f4a8a3196eec1113e14fa",
+    "upstream_last_modified": "2026-01-27T21:14:54.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 94bc254)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "bigscience-bloom-rail-1.0",
+      "source": "https://huggingface.co/tensorblock/bloom-560m-GGUF",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "tensorblock"
+      ],
+      "source": "https://huggingface.co/tensorblock/bloom-560m-GGUF",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/tensorblock/bloom-560m-GGUF",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

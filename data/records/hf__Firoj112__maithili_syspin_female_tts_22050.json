@@ -1,0 +1,129 @@
+{
+  "id": "hf:Firoj112/maithili_syspin_female_tts_22050",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "maithili_syspin_female_tts_22050",
+  "hf_id": "Firoj112/maithili_syspin_female_tts_22050",
+  "url": "https://huggingface.co/datasets/Firoj112/maithili_syspin_female_tts_22050",
+  "author": "Firoj112",
+  "description": "Maithili TTS Dataset (IISc SYSPIN Female) This is a Maithili female TTS dataset from the IISc SYSPIN project. It has been converted to 22050 Hz (mono) for seamless use in TTS fine-tuning, following the same schema as Firoj112/nepali_openslr43_tts_22050. Dataset Summary Language: Maithili (mai) Speaker: Spk0001 (Female) Total Duration: ~59 hours 40 mins Total Utterances: 34,412 Sampling Rate: 22050 Hz (Resampled from 48kHz) Format: Mono channel, float32 PCM…",
+  "languages": [
+    "mai"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-to-speech",
+    "text-to-audio"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 104,
+  "likes": 0,
+  "created_at": "2026-04-11T16:11:25.000Z",
+  "last_modified": "2026-04-11T16:26:35.000Z",
+  "upstream_sha": "615048185368fe3158ac2848781dd4bf42bb5f1d",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Firoj112/maithili_syspin_female_tts_22050",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:maithili=>mai",
+      "tag:language:mai"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "615048185368fe3158ac2848781dd4bf42bb5f1d",
+    "upstream_last_modified": "2026-04-11T16:26:35.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 6150481)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/Firoj112/maithili_syspin_female_tts_22050",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)\n\n**Prepared by:** Firoj112",
+      "source": "https://huggingface.co/datasets/Firoj112/maithili_syspin_female_tts_22050/raw/615048185368fe3158ac2848781dd4bf42bb5f1d/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "Firoj112"
+      ],
+      "source": "https://huggingface.co/datasets/Firoj112/maithili_syspin_female_tts_22050",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-to-speech",
+        "text-to-audio"
+      ],
+      "source": "https://huggingface.co/datasets/Firoj112/maithili_syspin_female_tts_22050",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{SYSPIN_S1.0_Corpus,\n    Title = {SYSPIN_S1.0 Corpus - A TTS Corpus of 900+ hours in nine Indian Languages},\n    Authors = {Abhayjeet Et al.},\n    Year = {2025}\n}",
+      "source": "https://huggingface.co/datasets/Firoj112/maithili_syspin_female_tts_22050/raw/615048185368fe3158ac2848781dd4bf42bb5f1d/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": {
+      "value": 900,
+      "source": "https://huggingface.co/datasets/Firoj112/maithili_syspin_female_tts_22050/raw/615048185368fe3158ac2848781dd4bf42bb5f1d/README.md",
+      "via": "dataset card text: “tex @misc{SYSPIN_S1.0_Corpus, Title = {SYSPIN_S1.0 Corpus - A TTS Corpus of 900+ hours in nine Indian Languages}, Authors = {Abhayjeet Et al.}, Year = {2025}”"
+    },
+    "card": {
+      "url": "https://huggingface.co/datasets/Firoj112/maithili_syspin_female_tts_22050/raw/615048185368fe3158ac2848781dd4bf42bb5f1d/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:08.319Z",
+      "upstream_sha": "615048185368fe3158ac2848781dd4bf42bb5f1d"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

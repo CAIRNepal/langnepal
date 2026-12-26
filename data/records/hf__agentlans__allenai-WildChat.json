@@ -1,0 +1,156 @@
+{
+  "id": "hf:agentlans/allenai-WildChat",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "allenai-WildChat",
+  "hf_id": "agentlans/allenai-WildChat",
+  "url": "https://huggingface.co/datasets/agentlans/allenai-WildChat",
+  "author": "agentlans",
+  "description": "AllenAI WildChat Combined Dataset This unofficial repository provides the AllenAI WildChat Combined Dataset, which merges the WildChat-4.8M and WildChat-1M collections of human–ChatGPT conversations. WildChat-1M contains 1 million chats, of which 25.53% are from GPT‑4 and the remainder from GPT‑3.5. These conversations cover a wide range of complex interactions, including code-switching, ambiguity, and political topics. WildChat-4.8M originally comprised 4.8 million…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 124,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "odc-by",
+  "gated": false,
+  "downloads": 749,
+  "likes": 4,
+  "created_at": "2025-12-14T09:29:05.000Z",
+  "last_modified": "2025-12-14T16:32:50.000Z",
+  "upstream_sha": "2183f6ba24301e706c109ed62dd5390d1660e414",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/agentlans/allenai-WildChat",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "2183f6ba24301e706c109ed62dd5390d1660e414",
+    "upstream_last_modified": "2025-12-14T16:32:50.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 2183f6b)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "odc-by",
+      "source": "https://huggingface.co/datasets/agentlans/allenai-WildChat",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "agentlans"
+      ],
+      "source": "https://huggingface.co/datasets/agentlans/allenai-WildChat",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/agentlans/allenai-WildChat",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Language imbalance.** Some languages (notably English) are heavily overrepresented, while many languages have fewer than 100 conversations.\n- **Imperfect redaction.** Automated redaction occasionally misclassifies math expressions or serial-like strings as phone or credit card numbers, leading to over-redaction.\n- **Quality variation.** Among conversations sharing the same initial prompt, the retained conversation is not necessarily the highest-quality one.\n- **Length variability.** The dataset includes both very short and very long conversations.\n- **Modalities and tools.** The dataset does not include multimodal inputs or tool-calling traces.\n- **Model biases.** All assistant messages inherit the limitations and biases of ChatGPT (GPT‑3.5 and GPT‑4).",
+      "source": "https://huggingface.co/datasets/agentlans/allenai-WildChat/raw/2183f6ba24301e706c109ed62dd5390d1660e414/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{\n  zhao2024wildchat,\n  title={WildChat: 1M Chat{GPT} Interaction Logs in the Wild},\n  author={Wenting Zhao and Xiang Ren and Jack Hessel and Claire Cardie and Yejin Choi and Yuntian Deng},\n  booktitle={The Twelfth International Conference on Learning Representations},\n  year={2024},\n  url={https://openreview.net/forum?id=Bl8u7ZRlbM}\n}",
+      "source": "https://huggingface.co/datasets/agentlans/allenai-WildChat/raw/2183f6ba24301e706c109ed62dd5390d1660e414/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/agentlans/allenai-WildChat/raw/2183f6ba24301e706c109ed62dd5390d1660e414/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:01.651Z",
+      "upstream_sha": "2183f6ba24301e706c109ed62dd5390d1660e414"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "acl:2024.emnlp-demo.50",
+      "title": "acl:2024.emnlp-demo.50",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/2024.emnlp-demo.50",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/agentlans/allenai-WildChat/raw/2183f6ba24301e706c109ed62dd5390d1660e414/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

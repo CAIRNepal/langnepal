@@ -1,0 +1,248 @@
+{
+  "id": "hf:WueNLP/sib-fleurs",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "SIB-Fleurs",
+  "hf_id": "WueNLP/sib-fleurs",
+  "url": "https://huggingface.co/datasets/WueNLP/sib-fleurs",
+  "author": "WueNLP",
+  "description": "SIB-Fleurs SIB-Fleurs is a dataset suitable to evaluate Multilingual Spoken Language Understanding. For each utterance in Fleurs, the task is to determine the topic the utterance belongs to. The topics are: Science/Technology Travel Politics Sports Health Entertainment Geography Preliminary evaluations can be found at the bottom of the README. The preliminary results in full detail are available in ./results.csv*. Dataset creation This dataset processes and…",
+  "languages": [
+    "awa",
+    "bho",
+    "mag",
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 198,
+  "scope": "multilingual",
+  "tasks": [
+    "audio-classification",
+    "automatic-speech-recognition",
+    "audio-text-to-text",
+    "text-to-speech",
+    "question-answering",
+    "document-question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": {
+    "total": {
+      "rows": 94449,
+      "bytes": 159399976117
+    },
+    "per_language": {
+      "npi": {
+        "rows": 999,
+        "bytes": 1666396380,
+        "configs": [
+          "npi_Deva"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10K<n<100K",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 3617,
+  "likes": 17,
+  "created_at": "2024-12-03T20:29:29.000Z",
+  "last_modified": "2025-05-07T20:40:33.000Z",
+  "upstream_sha": "cca3194c3b179faec8b67a05d1a8d4ab47390e7a",
+  "arxiv": [
+    "2501.06117",
+    "2309.07445"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/WueNLP/sib-fleurs",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bho",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:npi",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "cca3194c3b179faec8b67a05d1a8d4ab47390e7a",
+    "upstream_last_modified": "2025-05-07T20:40:33.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha cca3194)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/WueNLP/sib-fleurs",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "WueNLP"
+      ],
+      "source": "https://huggingface.co/datasets/WueNLP/sib-fleurs",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/WueNLP/sib-fleurs/raw/cca3194c3b179faec8b67a05d1a8d4ab47390e7a/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "expert-generated"
+      ],
+      "source": "https://huggingface.co/datasets/WueNLP/sib-fleurs/raw/cca3194c3b179faec8b67a05d1a8d4ab47390e7a/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "audio-classification",
+        "automatic-speech-recognition",
+        "audio-text-to-text",
+        "text-to-speech",
+        "question-answering",
+        "document-question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/WueNLP/sib-fleurs",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{schmidt2025fleursslumassivelymultilingualbenchmark,\n      title={Fleurs-SLU: A Massively Multilingual Benchmark for Spoken Language Understanding}, \n      author={Fabian David Schmidt and Ivan Vulić and Goran Glavaš and David Ifeoluwa Adelani},\n      year={2025},\n      eprint={2501.06117},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2501.06117}, \n}",
+      "source": "https://huggingface.co/datasets/WueNLP/sib-fleurs/raw/cca3194c3b179faec8b67a05d1a8d4ab47390e7a/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/WueNLP/sib-fleurs/raw/cca3194c3b179faec8b67a05d1a8d4ab47390e7a/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:56.854Z",
+      "upstream_sha": "cca3194c3b179faec8b67a05d1a8d4ab47390e7a"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2309.07445",
+      "title": "SIB-200: A Simple, Inclusive, and Big Evaluation Dataset for Topic Classification in 200+ Languages and Dialects",
+      "year": 2023,
+      "authors": [
+        "David Ifeoluwa Adelani",
+        "Hannah Liu",
+        "Xiaoyu Shen",
+        "Nikita Vassilyev",
+        "Jesujoba O. Alabi",
+        "Yanke Mao",
+        "Haonan Gao",
+        "Annie En-Shiun Lee"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2309.07445",
+      "pdf": "https://arxiv.org/pdf/2309.07445",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/WueNLP/sib-fleurs"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2501.06117",
+      "title": "Fleurs-SLU: A Massively Multilingual Benchmark for Spoken Language Understanding",
+      "year": 2025,
+      "authors": [
+        "Fabian David Schmidt",
+        "Ivan Vulić",
+        "Goran Glavaš",
+        "David Ifeoluwa Adelani"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2501.06117",
+      "pdf": "https://arxiv.org/pdf/2501.06117",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/WueNLP/sib-fleurs",
+          "https://huggingface.co/datasets/WueNLP/sib-fleurs/raw/cca3194c3b179faec8b67a05d1a8d4ab47390e7a/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

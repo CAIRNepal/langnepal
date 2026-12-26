@@ -1,0 +1,145 @@
+{
+  "id": "hf:jhu-clsp/bernice-pretrain-data",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Bernice Pretrain Data",
+  "hf_id": "jhu-clsp/bernice-pretrain-data",
+  "url": "https://huggingface.co/datasets/jhu-clsp/bernice-pretrain-data",
+  "author": "jhu-clsp",
+  "description": "Tweet IDs for the 2.5 billion multilingual tweets used to train Bernice, a Twitter encoder. The tweets are from the public 1% Twitter API stream from January 2016 to December 2021. Twitter-provided language metadata is provided with the tweet ID. The data contains 66 unique languages, as identified by ISO 639 language codes, including `und` for undefined languages. Tweets need to be re-gathered via the Twitter API.",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 65,
+  "scope": "multilingual",
+  "tasks": [
+    "other"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": "1B<n<10B",
+  "license": "mit",
+  "gated": false,
+  "downloads": 195,
+  "likes": 5,
+  "created_at": "2023-01-03T01:48:26.000Z",
+  "last_modified": "2023-01-03T21:28:00.000Z",
+  "upstream_sha": "1e8b886a454125e7c7488630971e012264d8fb9d",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/jhu-clsp/bernice-pretrain-data",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "1e8b886a454125e7c7488630971e012264d8fb9d",
+    "upstream_last_modified": "2023-01-03T21:28:00.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 1e8b886)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/jhu-clsp/bernice-pretrain-data",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": "Dataset gathered and processed by Mark Dredze, Alexandra DeLucia, Shijie Wu, Aaron Mueller, Carlos Aguirre, and Philip Resnik.",
+      "source": "https://huggingface.co/datasets/jhu-clsp/bernice-pretrain-data/raw/1e8b886a454125e7c7488630971e012264d8fb9d/README.md",
+      "via": "dataset card § Dataset Curators"
+    },
+    "curation_rationale": {
+      "value": "Data was gathered to support the training of Bernice, a multilingual pre-trained Twitter encoder.",
+      "source": "https://huggingface.co/datasets/jhu-clsp/bernice-pretrain-data/raw/1e8b886a454125e7c7488630971e012264d8fb9d/README.md",
+      "via": "dataset card § Curation Rationale"
+    },
+    "collection": {
+      "value": "Data was gathered via the Twitter API public 1% stream from January 2016 through December 2021. \nTweets with less than three non-username or URL space-delimited words were removed.\nAll usernames and URLs were replaced with `@USER` and `HTTPURL`, respectively.",
+      "source": "https://huggingface.co/datasets/jhu-clsp/bernice-pretrain-data/raw/1e8b886a454125e7c7488630971e012264d8fb9d/README.md",
+      "via": "dataset card § Initial Data Collection and Normalization"
+    },
+    "source_producers": {
+      "value": "Data was produced by users on Twitter.",
+      "source": "https://huggingface.co/datasets/jhu-clsp/bernice-pretrain-data/raw/1e8b886a454125e7c7488630971e012264d8fb9d/README.md",
+      "via": "dataset card § Who are the source language producers?"
+    },
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "no-annotation"
+      ],
+      "source": "https://huggingface.co/datasets/jhu-clsp/bernice-pretrain-data/raw/1e8b886a454125e7c7488630971e012264d8fb9d/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/jhu-clsp/bernice-pretrain-data/raw/1e8b886a454125e7c7488630971e012264d8fb9d/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/jhu-clsp/bernice-pretrain-data/raw/1e8b886a454125e7c7488630971e012264d8fb9d/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "other"
+      ],
+      "source": "https://huggingface.co/datasets/jhu-clsp/bernice-pretrain-data",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": {
+      "value": "As per Twitter guidelines, only tweet IDs and not full tweets are shared.\nTweets will only be accessible if user has not removed their account (or been banned), tweets were deleted or removed, or a user changed their account access to private.",
+      "source": "https://huggingface.co/datasets/jhu-clsp/bernice-pretrain-data/raw/1e8b886a454125e7c7488630971e012264d8fb9d/README.md",
+      "via": "dataset card § Personal and Sensitive Information"
+    },
+    "citation": {
+      "value": "Please cite the Bernice paper if you use this dataset:\n\n> Alexandra DeLucia, Shijie Wu, Aaron Mueller, Carlos Aguirre, Philip Resnik, and Mark Dredze. 2022. Bernice: A Multilingual Pre-trained Encoder for Twitter. In Proceedings of the 2022 Conference on Empirical Methods in Natural Language Processing, pages 6191–6205, Abu Dhabi, United Arab Emirates. Association for Computational Linguistics.",
+      "source": "https://huggingface.co/datasets/jhu-clsp/bernice-pretrain-data/raw/1e8b886a454125e7c7488630971e012264d8fb9d/README.md",
+      "via": "dataset card § Citation Information"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/jhu-clsp/bernice-pretrain-data/raw/1e8b886a454125e7c7488630971e012264d8fb9d/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:41.614Z",
+      "upstream_sha": "1e8b886a454125e7c7488630971e012264d8fb9d"
+    },
+    "landing_page": null,
+    "score": 4,
+    "missing": [
+      "uses"
+    ]
+  }
+}

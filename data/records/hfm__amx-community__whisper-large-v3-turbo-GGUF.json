@@ -1,0 +1,108 @@
+{
+  "id": "hfm:amx-community/whisper-large-v3-turbo-GGUF",
+  "type": "model",
+  "source": "huggingface",
+  "title": "whisper-large-v3-turbo-GGUF",
+  "hf_id": "amx-community/whisper-large-v3-turbo-GGUF",
+  "url": "https://huggingface.co/amx-community/whisper-large-v3-turbo-GGUF",
+  "author": "amx-community",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 99,
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "modalities": [],
+  "media": "audio",
+  "library": "audio.cpp",
+  "base_model": [
+    "openai/whisper-large-v3-turbo"
+  ],
+  "datasets_used": [],
+  "license": "mit",
+  "gated": false,
+  "downloads": 18418,
+  "likes": 0,
+  "created_at": "2026-12-03T22:33:44.000Z",
+  "last_modified": "2026-12-03T22:33:54.000Z",
+  "upstream_sha": "f9fa6fb36f38952b8d7fcce6e2272ae7429c78ea",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/amx-community/whisper-large-v3-turbo-GGUF",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-12-04T04:19:32.656Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "f9fa6fb36f38952b8d7fcce6e2272ae7429c78ea",
+    "upstream_last_modified": "2026-12-03T22:33:54.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-12-04T04:19:32.656Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha f9fa6fb)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47265627038"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/amx-community/whisper-large-v3-turbo-GGUF",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "amx-community"
+      ],
+      "source": "https://huggingface.co/amx-community/whisper-large-v3-turbo-GGUF",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/amx-community/whisper-large-v3-turbo-GGUF",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

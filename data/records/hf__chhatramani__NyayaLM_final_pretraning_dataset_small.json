@@ -1,0 +1,119 @@
+{
+  "id": "hf:chhatramani/NyayaLM_final_pretraning_dataset_small",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "NyayaLM Final Pretraining Dataset",
+  "hf_id": "chhatramani/NyayaLM_final_pretraning_dataset_small",
+  "url": "https://huggingface.co/datasets/chhatramani/NyayaLM_final_pretraning_dataset_small",
+  "author": "chhatramani",
+  "description": "NyayaLM Final Pretraining Dataset Cleaned, deduplicated pretraining corpus for NyayaLM, a ~200M-parameter Nepal legal-reasoning language model (Kantipur Engineering College final-year project). It mixes Nepal's primary legal texts (constitution, acts, rules, Supreme Court precedents), general Nepali, English (general + legal) and synthetic Romanized Nepali. 5,151 documents, about 6.2M tokens with the NyayaLM tokenizer (chhatramani/nyayalm-tokenizer-64k_v2; estimate from a…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "other",
+  "gated": false,
+  "downloads": 76,
+  "likes": 0,
+  "created_at": "2026-11-14T09:00:58.000Z",
+  "last_modified": "2026-11-14T09:01:06.000Z",
+  "upstream_sha": "722217b80747793e26470f1d3aec9523a6a339f0",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/NyayaLM_final_pretraning_dataset_small",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-10T18:15:43.939Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "722217b80747793e26470f1d3aec9523a6a339f0",
+    "upstream_last_modified": "2026-11-14T09:01:06.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-10T18:15:43.939Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 722217b)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48613873335"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/chhatramani/NyayaLM_final_pretraning_dataset_small",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/NyayaLM_final_pretraning_dataset_small",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/NyayaLM_final_pretraning_dataset_small",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "* OCR text of PDF-only rules can contain recognition errors; filter on `meta.extraction == \"ocr\"` if needed.\n* Romanized text is synthetic: real user spelling is more varied.\n* Web text can contain errors and bias; legal texts reflect the law as published on the crawl date\n  (amendments after that date are missing). Not legal advice.",
+      "source": "https://huggingface.co/datasets/chhatramani/NyayaLM_final_pretraning_dataset_small/raw/722217b80747793e26470f1d3aec9523a6a339f0/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/NyayaLM_final_pretraning_dataset_small/raw/722217b80747793e26470f1d3aec9523a6a339f0/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-10T18:16:16.794Z",
+      "upstream_sha": "722217b80747793e26470f1d3aec9523a6a339f0"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

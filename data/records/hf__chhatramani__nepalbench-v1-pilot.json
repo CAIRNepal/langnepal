@@ -1,0 +1,150 @@
+{
+  "id": "hf:chhatramani/nepalbench-v1-pilot",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "NepalBench v1 Pilot",
+  "hf_id": "chhatramani/nepalbench-v1-pilot",
+  "url": "https://huggingface.co/datasets/chhatramani/nepalbench-v1-pilot",
+  "author": "chhatramani",
+  "description": "NepalBench v1 Pilot Released pilot. This card describes the released v1 pilot (chhatramani/nepalbench-v1-pilot, Hugging Face only). The pilot audit was reviewed and release was approved on 2026-12-11. The licence is confirmed below (data CC BY 4.0; code MIT). Do not quote any score, baseline, or validation claim from this pilot until the limitations in this card have been addressed: human validation, agreement measurement, human and model baselines, and harness integration are…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "multiple-choice",
+    "question-answering",
+    "text-generation",
+    "summarization",
+    "translation"
+  ],
+  "task_ids": [
+    "multiple-choice-qa",
+    "abstractive-qa"
+  ],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 560,
+      "bytes": 0
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1K<n<10K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 414,
+  "likes": 0,
+  "created_at": "2026-12-11T13:51:03.000Z",
+  "last_modified": "2026-12-11T14:06:32.000Z",
+  "upstream_sha": "24421a5f4b536c541be50a1da739f4e03f24cb8d",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/nepalbench-v1-pilot",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-11T19:38:03.761Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "24421a5f4b536c541be50a1da739f4e03f24cb8d",
+    "upstream_last_modified": "2026-12-11T14:06:32.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-11T19:38:03.761Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 24421a5)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48860087093"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/chhatramani/nepalbench-v1-pilot",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Licence is confirmed for this release as follows. A licence matrix\n(data / code / twin / derivative) is published here, not a single\nlicence line for the whole repository.\n\n| Artefact | Licence | Notes |\n|---|---|---|\n| Data (originally authored items) | **CC BY 4.0** | Permissive, commercial-use-compatible, attribution-only. CC BY-NC-SA and CC BY-ND are avoided for headline data. |\n| Code (harness configs, scorer, normaliser) | **MIT** | Single licence fixed at release. |\n| Private twin | Gated, evaluation-only, all-rights-reserved | Never CC-licensed for training. Never released in v1. No twin exists for the pilot. |\n| SFT / derivative | Separate repo, contamination warning | Never the benchmark artefact. Licence per derivative; the warning is mandatory. |\n| Exam-sourced items | Licence per source, or excluded | No exam-sourced items are in the pilot. If an exam item's underlying rights do not permit CC BY, exclude it, re-author it as an original item citing the topic (not the item), or place it in a separately licensed, clearly marked sub-split excluded from the commercial-use headline. Never launder exam copyright into a CC BY claim. |\n\nAttribution on every artefact: author Chhatramani Yadav; curation described\nas multi-agent. No verbatim third-party text is included. All items are\nnewly authored for this benchmark and source-cited by provenance tag only.",
+      "source": "https://huggingface.co/datasets/chhatramani/nepalbench-v1-pilot/raw/24421a5f4b536c541be50a1da739f4e03f24cb8d/README.md",
+      "via": "dataset card § Licence"
+    },
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepalbench-v1-pilot",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "Items were produced by a multi-agent pipeline in which **no agent both\ngenerated and approved the same item**, under the frozen specification\n`SPEC_v1.md` v1.0 (2026-12-11):\n\n1. **Specification.** One frozen spec covering all 11 families: item\n   templates, allowed grounding, difficulty rubric, distractor error\n   models, language-form rules, skeleton caps, decontamination rules, and\n   quotas. The spec was frozen before generation. Any later change needs a\n   version note, never a silent edit.\n2. **Generation.** Separate generator agents authored items per family and\n   form from the spec and grounding facts. Computable answers (maths, code\n   tests) were computed/executed by code, never hand-typed. Generators never\n   saw the private twin's items (no twin exists for the pilot). All items\n   were newly authored in Nepali first; nothing was translated from MMLU,\n   GSM8K, or any English benchmark, and no textbook, exam paper, or statute\n   text was reproduced. Licence status of CDC/NEB/Lok Sewa/Law Commission\n   texts is unverified; items are syllabus/statute-aligned and newly\n   authored, with `source_pattern` citing the source document or pattern.\n3. **Verification.** Independent verifier agents ran automated gates in\n   three passes: schema and field order, canary, ID uniqueness, MCQ\n   integrity (answer-key consistency, duplicate choices, exactly 4 choices),\n   boxed-answer extractability, independent re-solve of every maths item by\n   a second computation path (42/42, i…",
+      "source": "https://huggingface.co/datasets/chhatramani/nepalbench-v1-pilot/raw/24421a5f4b536c541be50a1da739f4e03f24cb8d/README.md",
+      "via": "dataset card § Methodology — multi-agent curation"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "Evaluation only. Do not train on the `test` split. Do not use pilot scores\nfor high-stakes decisions about people, hiring, admission, or deployment\nreadiness. Health and agriculture items give general information only and\nare not medical or agronomic advice; health explanations carry a\ngeneral-information-only disclaimer, and no health item gives a diagnosis, a\ntreatment plan, a drug name or dose, or a personal recommendation. The\ndataset contains no personal data, no real private names, no phone numbers,\nno account numbers, and no contact details. Fictional names, procedures, and\noffice names in items are fictional. If you find an error, report it with\nthe item id, the claimed error, and evidence, so a future version can\ncorrect it through the generator/verifier pipeline — never by silent edit of\na released split.",
+      "source": "https://huggingface.co/datasets/chhatramani/nepalbench-v1-pilot/raw/24421a5f4b536c541be50a1da739f4e03f24cb8d/README.md",
+      "via": "dataset card § Ethics and intended use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "multiple-choice",
+        "question-answering",
+        "text-generation",
+        "summarization",
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepalbench-v1-pilot",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **No human validation yet.** Agent approval is not a substitute for\n  native-speaker review. No row is `human_validated`. Inter-annotator\n  agreement, human baselines, model baselines, and harness integration have\n  not happened. Expert review (legal/civic content, health content, and the\n  standing 2082 BS amendments caveat — 2082 BS amendments are not reflected\n  and an advocate re-check of curated section numbers is still needed) is\n  still outstanding. Factual items in particular need a human check before\n  scored use.\n- **2 discards.** Concept 00010 was removed entirely (2 rows:\n  `nepalbench-v1-pilot-00010-ne` and `nepalbench-v1-pilot-00010-en`).\n  Both rows carried an explanation/key contradiction: `answer_index` 0\n  (option A, Siddhi Narsingh Malla, Krishna Mandir in Patan) with the\n  explanation's Correct line stating \"the third option is correct\". The\n  factual claim itself is not disputed; the explanation contradicted the\n  row's own answer key, and hand-patching is forbidden, so the rows were\n  discarded. An ordinal-word scan over all 562 source rows found this as\n  the only mismatch. The concept had only these two forms (not a\n  parallel-triple concept), so no triple is broken. Refill requires\n  regeneration under the v1 build plan, not renumbering; no refill was\n  attempted. The 2 discarded rows must not be restored without\n  regeneration and re-verification.\n- **Long-context synthesis weakness (family-level design weakness, 11\n  concepts + 1 dev row).** In l…",
+      "source": "https://huggingface.co/datasets/chhatramani/nepalbench-v1-pilot/raw/24421a5f4b536c541be50a1da739f4e03f24cb8d/README.md",
+      "via": "dataset card § Limitations (read before using)"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{yadav2026nepalbenchv1pilot,\n  title     = {NepalBench v1 Pilot: A General Nepali Language Benchmark},\n  author    = {Chhatramani Yadav},\n  year      = {2026},\n  publisher = {Hugging Face},\n  url       = {https://huggingface.co/datasets/chhatramani/nepalbench-v1-pilot},\n  note      = {Data curated using multi-agents; human validation pending}\n}",
+      "source": "https://huggingface.co/datasets/chhatramani/nepalbench-v1-pilot/raw/24421a5f4b536c541be50a1da739f4e03f24cb8d/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/nepalbench-v1-pilot/raw/24421a5f4b536c541be50a1da739f4e03f24cb8d/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-11T19:38:39.475Z",
+      "upstream_sha": "24421a5f4b536c541be50a1da739f4e03f24cb8d"
+    },
+    "landing_page": null,
+    "score": 4,
+    "missing": [
+      "curators"
+    ]
+  }
+}

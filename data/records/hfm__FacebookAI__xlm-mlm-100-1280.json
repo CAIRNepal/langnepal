@@ -1,0 +1,222 @@
+{
+  "id": "hfm:FacebookAI/xlm-mlm-100-1280",
+  "type": "model",
+  "source": "huggingface",
+  "title": "xlm-mlm-100-1280",
+  "hf_id": "FacebookAI/xlm-mlm-100-1280",
+  "url": "https://huggingface.co/FacebookAI/xlm-mlm-100-1280",
+  "author": "FacebookAI",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 97,
+  "scope": "multilingual",
+  "tasks": [
+    "fill-mask"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [],
+  "datasets_used": [],
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 1082,
+  "likes": 4,
+  "created_at": "2022-03-02T23:29:04.000Z",
+  "last_modified": "2023-01-24T14:49:58.000Z",
+  "upstream_sha": "73d3bed88b06e65b306c6b50e00503f0e8788846",
+  "arxiv": [
+    "1901.07291",
+    "1911.02116",
+    "1910.09700"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/FacebookAI/xlm-mlm-100-1280",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "73d3bed88b06e65b306c6b50e00503f0e8788846",
+    "upstream_last_modified": "2023-01-24T14:49:58.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 73d3bed)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/FacebookAI/xlm-mlm-100-1280",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "FacebookAI"
+      ],
+      "source": "https://huggingface.co/FacebookAI/xlm-mlm-100-1280",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "fill-mask"
+      ],
+      "source": "https://huggingface.co/FacebookAI/xlm-mlm-100-1280",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:1901.07291",
+      "title": "Cross-lingual Language Model Pretraining",
+      "year": 2019,
+      "authors": [
+        "Guillaume Lample",
+        "Alexis Conneau"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1901.07291",
+      "pdf": "https://arxiv.org/pdf/1901.07291",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.992Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/FacebookAI/xlm-mlm-100-1280"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:1910.09700",
+      "title": "Quantifying the Carbon Emissions of Machine Learning",
+      "year": 2019,
+      "authors": [
+        "Alexandre Lacoste",
+        "Alexandra Luccioni",
+        "Victor Schmidt",
+        "Thomas Dandres"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1910.09700",
+      "pdf": "https://arxiv.org/pdf/1910.09700",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.992Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/FacebookAI/xlm-mlm-100-1280"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:1911.02116",
+      "title": "Unsupervised Cross-lingual Representation Learning at Scale",
+      "year": 2019,
+      "authors": [
+        "Alexis Conneau",
+        "Kartikay Khandelwal",
+        "Naman Goyal",
+        "Vishrav Chaudhary",
+        "Guillaume Wenzek",
+        "Francisco Guzmán",
+        "Edouard Grave",
+        "Myle Ott"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1911.02116",
+      "pdf": "https://arxiv.org/pdf/1911.02116",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.992Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/FacebookAI/xlm-mlm-100-1280"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

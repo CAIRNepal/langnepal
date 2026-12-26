@@ -1,0 +1,123 @@
+{
+  "id": "hf:abhiprd2000/Maithili_Sentiment_8K",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Maithili_Sentiment_8K",
+  "hf_id": "abhiprd2000/Maithili_Sentiment_8K",
+  "url": "https://huggingface.co/datasets/abhiprd2000/Maithili_Sentiment_8K",
+  "author": "abhiprd2000",
+  "description": "Maithili 64K Dataset Earlier project (March 2026). Sentences were generated from templates and partly translated, so many rows repeat one pattern and some contain errors in translation and labels. Use it for experiments, not as natural Maithili text. 🌾 Maithili Multi-Dimensional Sentiment Corpus 📌 Executive Summary Standard sentiment analysis in Indian vernaculars relies on flat, one-dimensional classification. The Maithili Multi-Dimensional…",
+  "languages": [
+    "mai"
+  ],
+  "language_count": 3,
+  "scope": "focused",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [
+    "sentiment-classification"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 93,
+  "likes": 2,
+  "created_at": "2026-03-12T15:00:47.000Z",
+  "last_modified": "2026-11-08T09:36:12.000Z",
+  "upstream_sha": "67b337168c7f8a5713b345783f7b0d58b88a808d",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/abhiprd2000/Maithili_Sentiment_8K",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:maithili=>mai",
+      "tag:language:mai"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "67b337168c7f8a5713b345783f7b0d58b88a808d",
+    "upstream_last_modified": "2026-11-08T09:36:12.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 67b3371)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/abhiprd2000/Maithili_Sentiment_8K",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "abhiprd2000"
+      ],
+      "source": "https://huggingface.co/datasets/abhiprd2000/Maithili_Sentiment_8K",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "* **Best For:** Intensity regression tasks, socio-linguistic bias evaluation, and sentiment classification in rural/agricultural domains.\n* **Limitations:** Due to the template-anchored elicitation used to guarantee geographical coverage, the syntactic variance is lower than highly spontaneous conversational data. It is optimal for representation learning rather than open-ended generative chat.",
+      "source": "https://huggingface.co/datasets/abhiprd2000/Maithili_Sentiment_8K/raw/67b337168c7f8a5713b345783f7b0d58b88a808d/README.md",
+      "via": "dataset card § ⚙️ Intended Use & Limitations"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/abhiprd2000/Maithili_Sentiment_8K",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{prasad2026maithili,\n  title={abhiprd2000/Maithili_Sentiment_8K},\n  author={Prasad, Abhimanyu},\n  year={2026},\n  \n}",
+      "source": "https://huggingface.co/datasets/abhiprd2000/Maithili_Sentiment_8K/raw/67b337168c7f8a5713b345783f7b0d58b88a808d/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/abhiprd2000/Maithili_Sentiment_8K/raw/67b337168c7f8a5713b345783f7b0d58b88a808d/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:40.408Z",
+      "upstream_sha": "67b337168c7f8a5713b345783f7b0d58b88a808d"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  }
+}

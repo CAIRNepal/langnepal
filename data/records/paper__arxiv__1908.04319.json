@@ -1,0 +1,82 @@
+{
+  "id": "paper:arxiv:1908.04319",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Neural Text Generation with Unlikelihood Training",
+  "url": "https://arxiv.org/abs/1908.04319",
+  "author": "Sean Welleck, Ilia Kulikov, Stephen Roller et al.",
+  "description": "Neural text generation is a key tool in natural language applications, but it is well known there are major problems at its core. In particular, standard likelihood training and decoding leads to dull and repetitive outputs. While some post-hoc fixes have been proposed, in particular top-$k$ and nucleus sampling, they do not address the fact that the token-level probabilities predicted by the model are poor. In this paper we show that the likelihood objective itself is at fault, resulting in a model that assigns too much probability to sequences containing repeats and frequent words, unlike those from the human training distribution. We propose a new objective, unlikelihood training, which forces unlikely generations to be assigned lower probability by the model. We show that both token and sequence level unlikelihood training give less repetitive, less dull text while maintaining perple",
+  "languages": [
+    "npi",
+    "mai",
+    "bho",
+    "awa",
+    "mag"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "year": 2019,
+  "license": null,
+  "paper": {
+    "id": "arxiv:1908.04319",
+    "arxiv": "1908.04319",
+    "title": "Neural Text Generation with Unlikelihood Training",
+    "abstract": "Neural text generation is a key tool in natural language applications, but it is well known there are major problems at its core. In particular, standard likelihood training and decoding leads to dull and repetitive outputs. While some post-hoc fixes have been proposed, in particular top-$k$ and nucleus sampling, they do not address the fact that the token-level probabilities predicted by the model are poor. In this paper we show that the likelihood objective itself is at fault, resulting in a model that assigns too much probability to sequences containing repeats and frequent words, unlike those from the human training distribution. We propose a new objective, unlikelihood training, which forces unlikely generations to be assigned lower probability by the model. We show that both token and sequence level unlikelihood training give less repetitive, less dull text while maintaining perplexity, giving superior generations using standard greedy or beam search. According to human evaluations, our approach with standard beam search also outperforms the currently popular decoding methods of nucleus sampling or beam blocking, thus providing a strong alternative to existing techniques.",
+    "authors": [
+      "Sean Welleck",
+      "Ilia Kulikov",
+      "Stephen Roller",
+      "Emily Dinan",
+      "Kyunghyun Cho",
+      "Jason Weston"
+    ],
+    "published": "2019-08-12T18:09:04Z",
+    "year": 2019,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.LG",
+      "cs.CL",
+      "stat.ML"
+    ],
+    "url": "https://arxiv.org/abs/1908.04319",
+    "pdf": "https://arxiv.org/pdf/1908.04319",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2509.25149,1908.04319,2602.06053&max_results=3",
+    "status": "resolved",
+    "fetched_at": "2026-12-16T14:27:01.674Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:RetentionLabs/PolyPlex-16B-Base-Dense",
+      "f": "hfm__RetentionLabs__PolyPlex-16B-Base-Dense",
+      "title": "PolyPlex-16B-Base-Dense",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:RetentionLabs/PolyPlex-16B-Dense",
+      "f": "hfm__RetentionLabs__PolyPlex-16B-Dense",
+      "title": "PolyPlex-16B-Dense",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2509.25149,1908.04319,2602.06053&max_results=3",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2509.25149,1908.04319,2602.06053&max_results=3",
+    "fetched_at": "2026-12-16T14:27:01.674Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-12-16T14:27:01.674Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2509.25149,1908.04319,2602.06053&max_results=3"
+      }
+    ]
+  }
+}

@@ -1,0 +1,367 @@
+{
+  "id": "hf:HuggingFaceFW/fineweb-2",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "🥂 FineWeb 2",
+  "hf_id": "HuggingFaceFW/fineweb-2",
+  "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2",
+  "author": "HuggingFaceFW",
+  "description": "🥂 FineWeb2 A sparkling update with 1000s of languages What is it? This is the second iteration of the popular 🍷 FineWeb dataset, bringing high quality pretraining data to over 1000 🗣️ languages. The 🥂 FineWeb2 dataset is fully reproducible, available under the permissive ODC-By 1.0 license and extensively validated through hundreds of ablation experiments. In particular, on the set of 9 diverse languages we used to guide our processing decisions, 🥂…",
+  "languages": [
+    "awa",
+    "bho",
+    "dty",
+    "kle",
+    "kru",
+    "lif",
+    "mag",
+    "mai",
+    "new",
+    "npi",
+    "rjs",
+    "sat",
+    "suz",
+    "taj",
+    "thl",
+    "xsr"
+  ],
+  "language_count": 1813,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1B<n<10B",
+  "license": "odc-by",
+  "gated": false,
+  "downloads": 478123,
+  "likes": 1260,
+  "created_at": "2024-12-05T16:23:59.000Z",
+  "last_modified": "2025-10-27T18:32:07.000Z",
+  "upstream_sha": "af9c13333eb981300149d5ca60a8e9d659b276b9",
+  "arxiv": [
+    "2506.20920",
+    "2109.07445",
+    "2406.17557"
+  ],
+  "doi": "10.57967/hf/3744",
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bho",
+      "tag:language:dty",
+      "tag:language:kle",
+      "tag:language:kru",
+      "tag:language:lif",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:new",
+      "tag:language:npi",
+      "tag:language:rjs",
+      "tag:language:sat",
+      "tag:language:suz",
+      "tag:language:taj",
+      "tag:language:thl",
+      "tag:language:xsr"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "af9c13333eb981300149d5ca60a8e9d659b276b9",
+    "upstream_last_modified": "2025-10-27T18:32:07.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha af9c133)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "odc-by",
+      "source": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "The dataset is released under the **Open Data Commons Attribution License (ODC-By) v1.0** [license](https://opendatacommons.org/licenses/by/1-0/). The use of this dataset is also subject to [CommonCrawl's Terms of Use](https://commoncrawl.org/terms-of-use).",
+      "source": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2/raw/af9c13333eb981300149d5ca60a8e9d659b276b9/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "HuggingFaceFW"
+      ],
+      "source": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": {
+      "value": "While multiple open-weights models have regularly been released in recent months, these releases often do not include the model's training data. With 🥂 FineWeb2 we aim to provide the open source community with a very large clean pretraining dataset that can be used to push the envelope on truly open source models (open source models where data is also released). We also seek to improve the representation of lower resource (and often ignored) languages, and deliberately chose a language classifier that supported a large number of language labels.",
+      "source": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2/raw/af9c13333eb981300149d5ca60a8e9d659b276b9/README.md",
+      "via": "dataset card § Curation Rationale"
+    },
+    "collection": {
+      "value": "The source data consists of webpages crawled by the CommonCrawl foundation over the 2013-2024 time period.\n\nWe then extracted the main page text from the html of each webpage, identified its language, deduplicated the data per language and then filtered with specific thresholds adapted to each language.",
+      "source": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2/raw/af9c13333eb981300149d5ca60a8e9d659b276b9/README.md",
+      "via": "dataset card § Source Data"
+    },
+    "source_producers": null,
+    "annotation": {
+      "value": "We augment the original samples with the `language`, `language_script`, `language_score`, `top_langs` and `minhash_cluster_size` annotations. The language related annotations are automatically generated by our [language filter](https://github.com/huggingface/datatrove/blob/main/src/datatrove/pipeline/filters/language_filter.py). `minhash_cluster_size` is computed during the deduplication process, by saving the size of each duplicate cluster before removing all of its documents except one.",
+      "source": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2/raw/af9c13333eb981300149d5ca60a8e9d659b276b9/README.md",
+      "via": "dataset card § Annotations"
+    },
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "Efforts were made to minimize the amount of NSFW and toxic content present in the dataset by employing filtering on the URL level. However, there are still a significant number of documents present in the final dataset that could be considered toxic or contain harmful content. As 🥂 FineWeb2 was sourced from the web as a whole, any harmful biases typically present in it may be reproduced on our dataset.\n\nSome filters might disproportionately target specific domains. One such example is poetry: we noticed that the punctuation filter removes a lot of poems.\n\nWe deliberately avoided using machine learning filtering methods that define text quality based on the similarity to a “gold” source such as wikipedia or toxicity classifiers as these methods have been known to [disproportionately remove content in specific dialects](https://aclanthology.org/D16-1120/) and [overclassify as toxic text related to specific social identities](https://arxiv.org/pdf/2109.07445.pdf), respectively.",
+      "source": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2/raw/af9c13333eb981300149d5ca60a8e9d659b276b9/README.md",
+      "via": "dataset card § Discussion of Biases"
+    },
+    "personal_info": {
+      "value": "We anonymize email addresses and public IP addresses. \n\nFor emails, we apply a regex pattern and replace any occurrence of an email address with either `email@example.com` or `firstname.lastname@example.org`. For IP addresses, we also employ a regex pattern and then further filter to only anonymize IP addresses [allocated for public networks](https://www.iana.org/assignments/iana-ipv4-special-registry/iana-ipv4-special-registry.xhtml). Matched IP addresses are then replaced with one of the following randomly generated IP addresses, which at the time of dataset creation were not responding to ping requests: `22.214.171.124`, `126.96.36.199`, `188.8.131.52`, `184.108.40.206`, `220.127.116.11`, and `18.104.22.168`. We decided against applying regex patterns for phone numbers due to the high false positive rate.\n\nDespite our efforts, given that 🥂 FineWeb2 is sourced from the internet at large, it is very likely that some personable identifiable information (PII) will be present. If you find your own PII in 🥂 FineWeb2 and would like it removed, please fill out our [PII removal/opt out form](https://forms.gle/VyNT3ZAUPZjPuWp39).\n\nCommonCrawl respects robots.txt at crawl time, but if you are a webmaster and find your website in 🥂 FineWeb2 and would like to have it removed, you may also use the [PII removal/opt out form](https://forms.gle/VyNT3ZAUPZjPuWp39).",
+      "source": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2/raw/af9c13333eb981300149d5ca60a8e9d659b276b9/README.md",
+      "via": "dataset card § Personal and Sensitive Information and opt-out"
+    },
+    "citation": {
+      "value": "@misc{penedo2025fineweb2pipelinescale,\n  title={FineWeb2: One Pipeline to Scale Them All -- Adapting Pre-Training Data Processing to Every Language}, \n  author={Guilherme Penedo and Hynek Kydlíček and Vinko Sabolčec and Bettina Messmer and Negar Foroutan and Amir Hossein Kargaran and Colin Raffel and Martin Jaggi and Leandro Von Werra and Thomas Wolf},\n  year={2025},\n  eprint={2506.20920},\n  archivePrefix={arXiv},\n  primaryClass={cs.CL},\n  url={https://arxiv.org/abs/2506.20920}, \n}",
+      "source": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2/raw/af9c13333eb981300149d5ca60a8e9d659b276b9/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2/raw/af9c13333eb981300149d5ca60a8e9d659b276b9/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:13.913Z",
+      "upstream_sha": "af9c13333eb981300149d5ca60a8e9d659b276b9"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "acl:D16-1120",
+      "title": "acl:D16-1120",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/D16-1120",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2/raw/af9c13333eb981300149d5ca60a8e9d659b276b9/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2109.07445",
+      "title": "Challenges in Detoxifying Language Models",
+      "year": 2021,
+      "authors": [
+        "Johannes Welbl",
+        "Amelia Glaese",
+        "Jonathan Uesato",
+        "Sumanth Dathathri",
+        "John Mellor",
+        "Lisa Anne Hendricks",
+        "Kirsty Anderson",
+        "Pushmeet Kohli"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2109.07445",
+      "pdf": "https://arxiv.org/pdf/2109.07445",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2",
+          "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2/raw/af9c13333eb981300149d5ca60a8e9d659b276b9/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2406.17557",
+      "title": "The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale",
+      "year": 2024,
+      "authors": [
+        "Guilherme Penedo",
+        "Hynek Kydlíček",
+        "Loubna Ben allal",
+        "Anton Lozhkov",
+        "Margaret Mitchell",
+        "Colin Raffel",
+        "Leandro Von Werra",
+        "Thomas Wolf"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2406.17557",
+      "pdf": "https://arxiv.org/pdf/2406.17557",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2",
+          "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2/raw/af9c13333eb981300149d5ca60a8e9d659b276b9/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2506.20920",
+      "title": "FineWeb2: One Pipeline to Scale Them All -- Adapting Pre-Training Data Processing to Every Language",
+      "year": 2025,
+      "authors": [
+        "Guilherme Penedo",
+        "Hynek Kydlíček",
+        "Vinko Sabolčec",
+        "Bettina Messmer",
+        "Negar Foroutan",
+        "Amir Hossein Kargaran",
+        "Colin Raffel",
+        "Martin Jaggi"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2506.20920",
+      "pdf": "https://arxiv.org/pdf/2506.20920",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2",
+          "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2/raw/af9c13333eb981300149d5ca60a8e9d659b276b9/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.57967/hf/3744",
+      "title": "fineweb-2",
+      "year": 2024,
+      "authors": [
+        "HuggingFaceFW"
+      ],
+      "venue": "Hugging Face",
+      "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2"
+        ],
+        "method": [
+          "hf-tag:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

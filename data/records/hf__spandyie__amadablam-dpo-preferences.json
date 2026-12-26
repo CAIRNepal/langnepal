@@ -1,0 +1,126 @@
+{
+  "id": "hf:spandyie/amadablam-dpo-preferences",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Ama Dablam DPO Preference Data",
+  "hf_id": "spandyie/amadablam-dpo-preferences",
+  "url": "https://huggingface.co/datasets/spandyie/amadablam-dpo-preferences",
+  "author": "spandyie",
+  "description": "Ama Dablam DPO Preference Data Preference pairs used to DPO-tune Ama Dablam, a 322M trilingual (Nepali/Maithili/Bhojpuri) language model, across all three languages and three writing systems (Devanagari, IAST, phonetic romanization). See the technical report §9 for full methodology. Splits split rows purpose train 14,152 DPO Stage 2 preference-optimization training validation 744 preference-accuracy / forgetting evaluation warmup 3,203 Stage 1…",
+  "languages": [
+    "npi",
+    "mai",
+    "bho"
+  ],
+  "language_count": 3,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 28,
+  "likes": 0,
+  "created_at": "2026-09-04T17:44:31.000Z",
+  "last_modified": "2026-09-04T17:44:37.000Z",
+  "upstream_sha": "53a6bedcb1f9a47d34b18ce6dec5c609b0a0e581",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/spandyie/amadablam-dpo-preferences",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:bho",
+      "tag:language:mai",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "53a6bedcb1f9a47d34b18ce6dec5c609b0a0e581",
+    "upstream_last_modified": "2026-09-04T17:44:37.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 53a6bed)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/datasets/spandyie/amadablam-dpo-preferences",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "CC-BY-NC-4.0 (non-commercial) — inherited from the Bhojpuri NLLB translation backend and,\nfor the pivoted `length`/`script` pairs, from the same Alpaca/Dolly-family lineage as\nAma Dablam's SFT data.",
+      "source": "https://huggingface.co/datasets/spandyie/amadablam-dpo-preferences/raw/53a6bedcb1f9a47d34b18ce6dec5c609b0a0e581/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "spandyie"
+      ],
+      "source": "https://huggingface.co/datasets/spandyie/amadablam-dpo-preferences",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/spandyie/amadablam-dpo-preferences",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- Translated-pair targets were 10k/language originally; the real measured MT keep rate\n  (~20% of attempted candidates passing the chrF/length/dedup/placeholder-leak gates)\n  made that an ~8-day continuous-GPU undertaking, so targets were revised down:\n  translated_ne 2,484 / translated_mai 2,498 / translated_bho 3,940.\n- Maithili and Bhojpuri have no native instruction-tuning source; their `length`/`script`\n  pairs are pivot-translated (ne→en→target) from the same Nepali SFT prompt pool used\n  elsewhere in this project, reusing the same MT backends as the translated pairs (no\n  new model checkpoints).\n- Two rows found post-build with un-transliterated glued English inside otherwise-Maithili\n  text (a genuine MT failure not caught by the existing placeholder-leak/code-detection\n  filters) were removed before this release; the rest of all three languages' translated\n  files were audited for the same pattern and no further instances were found.\n- Bhojpuri's `kind=translated` pairs route through NLLB (no IndicTrans2 support for\n  Bhojpuri), which is CC-BY-NC-4.0 and is why this dataset is released under the same\n  license, non-commercial.\n- IAST and Bhojpuri are the thinnest/lowest-quality legs of this dataset (see the\n  technical report's §9.5 discussion of the resulting preference-accuracy gap) —\n  treat any downstream model trained on this data as inheriting that imbalance.",
+      "source": "https://huggingface.co/datasets/spandyie/amadablam-dpo-preferences/raw/53a6bedcb1f9a47d34b18ce6dec5c609b0a0e581/README.md",
+      "via": "dataset card § Provenance and known limitations"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/spandyie/amadablam-dpo-preferences/raw/53a6bedcb1f9a47d34b18ce6dec5c609b0a0e581/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:53.282Z",
+      "upstream_sha": "53a6bedcb1f9a47d34b18ce6dec5c609b0a0e581"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

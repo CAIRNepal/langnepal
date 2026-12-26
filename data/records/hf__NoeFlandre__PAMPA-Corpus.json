@@ -1,0 +1,179 @@
+{
+  "id": "hf:NoeFlandre/PAMPA-Corpus",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "PAMPA Corpus",
+  "hf_id": "NoeFlandre/PAMPA-Corpus",
+  "url": "https://huggingface.co/datasets/NoeFlandre/PAMPA-Corpus",
+  "author": "NoeFlandre",
+  "description": "PAMPA Corpus 99,887,086 sentences in 88 languages about 2,603,270 places of OpenStreetMap. Each sentence has its place, its language and two land-use labels. 73,177,968 sentences have an English translation, and 26,031,578 are in English already. The corpus in one picture: Figure: how the corpus is made, from OpenStreetMap polygons to labelled sentences. What is it? PAMPA Corpus links text to places on Earth. Each row is one sentence about one OpenStreetMap…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 88,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text",
+    "geospatial"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100M<n<1B",
+  "license": "odbl",
+  "gated": false,
+  "downloads": 23963,
+  "likes": 0,
+  "created_at": "2026-10-24T03:05:48.000Z",
+  "last_modified": "2026-12-24T08:13:04.000Z",
+  "upstream_sha": "f43b018a5d93b13f1895604f7f89da8d9a621c86",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/NoeFlandre/PAMPA-Corpus",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:npi"
+    ],
+    "first_seen_at": "2026-12-15T23:10:07.609Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "f43b018a5d93b13f1895604f7f89da8d9a621c86",
+    "upstream_last_modified": "2026-12-24T08:13:04.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-15T23:10:07.609Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 5ec32d5)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49670749021"
+      },
+      {
+        "at": "2026-12-17T09:53:46.690Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 5ec32d5 → 396be4d",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50025189087"
+      },
+      {
+        "at": "2026-12-18T09:39:42.074Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 396be4d → 96ceed8",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50268160170"
+      },
+      {
+        "at": "2026-12-19T09:16:01.014Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 96ceed8 → e8da4e5",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50469582805"
+      },
+      {
+        "at": "2026-12-20T09:25:37.504Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha e8da4e5 → 2b84dee",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50607284075"
+      },
+      {
+        "at": "2026-12-21T10:38:40.525Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 2b84dee → cc742ff",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50782055557"
+      },
+      {
+        "at": "2026-12-22T10:17:11.225Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha cc742ff → c6976c2",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51031764282"
+      },
+      {
+        "at": "2026-12-23T10:04:09.311Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha c6976c2 → bd4c622",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51304642896"
+      },
+      {
+        "at": "2026-12-24T10:26:07.011Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha bd4c622 → f43b018",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51565167111"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "odbl",
+      "source": "https://huggingface.co/datasets/NoeFlandre/PAMPA-Corpus",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "* OpenStreetMap data (polygons, tags and `osm_description` text): [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/), © OpenStreetMap contributors.\n* Wikipedia and Wikivoyage text: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). `url` gives the exact revision.\n* Web text (`license = other`): © the owners of each site, for research only. To remove content, open a discussion on this repository.\n* `text_en`: a machine translation, with the license of `text`. The NLLB-200 weights are CC BY-NC 4.0.\n* EUNIS labels (`polygons/eunis`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), from the [EUNIS habitat maps](https://zenodo.org/records/16985100) of Si-moussi et al. (2025).\n* WorldCover labels (`polygons/worldcover`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), © ESA WorldCover project 2021. Contains modified Copernicus Sentinel data (2021) processed by the ESA WorldCover consortium.\n* Wikidata facts in `texts/wikidata/`: [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The rest of `texts/` has the terms above.\n* `benchmarks/`: the terms above, and the licenses of FLORES+, Tatoeba, NTREX and WMT for their text.",
+      "source": "https://huggingface.co/datasets/NoeFlandre/PAMPA-Corpus/raw/f43b018a5d93b13f1895604f7f89da8d9a621c86/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "NoeFlandre"
+      ],
+      "source": "https://huggingface.co/datasets/NoeFlandre/PAMPA-Corpus",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/NoeFlandre/PAMPA-Corpus",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{flandre2026pampacorpus,\n  author       = {Flandre, No{\\'e} Y. and Aniraj, Ananthu and Interdonato, Roberto and Riffaud de Turckheim, Hugo and Beery, Sara and Lobry, Sylvain and Marcos, Diego},\n  title        = {PAMPA Corpus},\n  year         = {2026},\n  publisher    = {Hugging Face},\n  howpublished = {\\url{https://huggingface.co/datasets/NoeFlandre/PAMPA-Corpus}}\n}",
+      "source": "https://huggingface.co/datasets/NoeFlandre/PAMPA-Corpus/raw/f43b018a5d93b13f1895604f7f89da8d9a621c86/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/NoeFlandre/PAMPA-Corpus/raw/f43b018a5d93b13f1895604f7f89da8d9a621c86/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-24T10:26:35.996Z",
+      "upstream_sha": "f43b018a5d93b13f1895604f7f89da8d9a621c86"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

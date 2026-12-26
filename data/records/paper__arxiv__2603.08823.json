@@ -1,0 +1,492 @@
+{
+  "id": "paper:arxiv:2603.08823",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Fish Audio S2 Technical Report",
+  "url": "https://arxiv.org/abs/2603.08823",
+  "author": "Shijia Liao, Yuxuan Wang, Songting Liu et al.",
+  "description": "We introduce Fish Audio S2, an open-sourced text-to-speech system featuring multi-speaker, multi-turn generation, and, most importantly, instruction-following control via natural-language descriptions. To scale training, we develop a multi-stage training recipe together with a staged data pipeline covering video captioning and speech captioning, voice-quality assessment, and reward modeling. To push the frontier of open-source TTS, we release our model weights, fine-tuning code, and an SGLang-based inference engine. The inference engine is production-ready for streaming, achieving an RTF of 0.195 and a time-to-first-audio below 100 ms.Our code and weights are available on GitHub (https://github.com/fishaudio/fish-speech) and Hugging Face (https://huggingface.co/fishaudio/s2-pro). We highly encourage readers to visit https://fish.audio to try custom voices.",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "text-to-speech"
+  ],
+  "year": 2026,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2603.08823",
+    "arxiv": "2603.08823",
+    "title": "Fish Audio S2 Technical Report",
+    "abstract": "We introduce Fish Audio S2, an open-sourced text-to-speech system featuring multi-speaker, multi-turn generation, and, most importantly, instruction-following control via natural-language descriptions. To scale training, we develop a multi-stage training recipe together with a staged data pipeline covering video captioning and speech captioning, voice-quality assessment, and reward modeling. To push the frontier of open-source TTS, we release our model weights, fine-tuning code, and an SGLang-based inference engine. The inference engine is production-ready for streaming, achieving an RTF of 0.195 and a time-to-first-audio below 100 ms.Our code and weights are available on GitHub (https://github.com/fishaudio/fish-speech) and Hugging Face (https://huggingface.co/fishaudio/s2-pro). We highly encourage readers to visit https://fish.audio to try custom voices.",
+    "authors": [
+      "Shijia Liao",
+      "Yuxuan Wang",
+      "Songting Liu",
+      "Yifan Cheng",
+      "Ruoyi Zhang",
+      "Tianyu Li",
+      "Shidong Li",
+      "Yisheng Zheng",
+      "Xingwei Liu",
+      "Qingzheng Wang",
+      "Zhizhuo Zhou",
+      "Jiahua Liu",
+      "Xin Chen",
+      "Dawei Han"
+    ],
+    "published": "2026-03-09T18:34:33Z",
+    "year": 2026,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.SD",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "url": "https://arxiv.org/abs/2603.08823",
+    "pdf": "https://arxiv.org/pdf/2603.08823",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:27:54.542Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:7c8/s2-pro",
+      "f": "hfm__7c8__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Abdussamad5510/fish",
+      "f": "hfm__Abdussamad5510__fish",
+      "title": "fish",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Allinsama/fishaudio__s2-pro",
+      "f": "hfm__Allinsama__fishaudio__s2-pro",
+      "title": "fishaudio__s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Athspi-aitools/s2-pro",
+      "f": "hfm__Athspi-aitools__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:BartNID/s2-pro",
+      "f": "hfm__BartNID__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Benjonson/s2-pro-fp8",
+      "f": "hfm__Benjonson__s2-pro-fp8",
+      "title": "s2-pro-fp8",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Bomjardim/s2-pro",
+      "f": "hfm__Bomjardim__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:DeepakSriram66/s2-pro",
+      "f": "hfm__DeepakSriram66__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:FenomAI/fishaudio-s2-pro",
+      "f": "hfm__FenomAI__fishaudio-s2-pro",
+      "title": "fishaudio-s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:GuxunL/fishaudio-s2-pro-hybrid-int8",
+      "f": "hfm__GuxunL__fishaudio-s2-pro-hybrid-int8",
+      "title": "fishaudio-s2-pro-hybrid-int8",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Hashhasapi/s2-pro",
+      "f": "hfm__Hashhasapi__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Imagilux/fishaudio-s2-pro",
+      "f": "hfm__Imagilux__fishaudio-s2-pro",
+      "title": "fishaudio-s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Infinix-ai/s2-pro",
+      "f": "hfm__Infinix-ai__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Infinix-io/s2-pro-fp8",
+      "f": "hfm__Infinix-io__s2-pro-fp8",
+      "title": "s2-pro-fp8",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:LautaroTT/s2-pro",
+      "f": "hfm__LautaroTT__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Merlin07/s2-pro",
+      "f": "hfm__Merlin07__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:MrZyro74/s2-pro",
+      "f": "hfm__MrZyro74__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:MsCoffeeBeans/s2-pro",
+      "f": "hfm__MsCoffeeBeans__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:NightPrince/s2-pro-Arabic-TTS",
+      "f": "hfm__NightPrince__s2-pro-Arabic-TTS",
+      "title": "s2-pro-Arabic-TTS",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Ramalingamthangamani/s2-pro",
+      "f": "hfm__Ramalingamthangamani__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Salama1429/s2-pro",
+      "f": "hfm__Salama1429__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Soldierantonio/s2-pro",
+      "f": "hfm__Soldierantonio__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Wilson3/s2-pro",
+      "f": "hfm__Wilson3__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:aiseosae/s2-fineturned",
+      "f": "hfm__aiseosae__s2-fineturned",
+      "title": "s2-fineturned",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:al-12/fishaudio-s2-pro",
+      "f": "hfm__al-12__fishaudio-s2-pro",
+      "title": "fishaudio-s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:arwin0727/tts_engine_model_v1",
+      "f": "hfm__arwin0727__tts_engine_model_v1",
+      "title": "tts_engine_model_v1",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:cs2764/fish-audio-s2-pro-8bit-mlx",
+      "f": "hfm__cs2764__fish-audio-s2-pro-8bit-mlx",
+      "title": "fish-audio-s2-pro-8bit-mlx",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ddddddesperados/s2-pro",
+      "f": "hfm__ddddddesperados__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:drbaph/s2-pro-fp8",
+      "f": "hfm__drbaph__s2-pro-fp8",
+      "title": "s2-pro-fp8",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:extraplus/s2-pro",
+      "f": "hfm__extraplus__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:fishaudio/s2-pro",
+      "f": "hfm__fishaudio__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:fwwrsd/drbaph-s2-pro-fp8",
+      "f": "hfm__fwwrsd__drbaph-s2-pro-fp8",
+      "title": "drbaph-s2-pro-fp8",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:groxaxo/s2-pro-BnB-4Bits",
+      "f": "hfm__groxaxo__s2-pro-BnB-4Bits",
+      "title": "s2-pro-BnB-4Bits",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:hiahiaxixi/s2-pro",
+      "f": "hfm__hiahiaxixi__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:hthuatong/s2-pro",
+      "f": "hfm__hthuatong__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ibrahim019/s2-pro",
+      "f": "hfm__ibrahim019__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ieduardj/s2-pro",
+      "f": "hfm__ieduardj__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:jagaliano/s2-pro",
+      "f": "hfm__jagaliano__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:jitendra6371/s2-pro",
+      "f": "hfm__jitendra6371__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:laxylj/s2-pro",
+      "f": "hfm__laxylj__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:lunahr/fishaudio-s2-pro-hybrid-int8",
+      "f": "hfm__lunahr__fishaudio-s2-pro-hybrid-int8",
+      "title": "fishaudio-s2-pro-hybrid-int8",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:maDDogX/s2-pro",
+      "f": "hfm__maDDogX__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:michael-chan-000/s2-pro",
+      "f": "hfm__michael-chan-000__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:mlx-community/fish-audio-s2-pro-8bit",
+      "f": "hfm__mlx-community__fish-audio-s2-pro-8bit",
+      "title": "fish-audio-s2-pro-8bit",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:mlx-community/fish-audio-s2-pro-bf16",
+      "f": "hfm__mlx-community__fish-audio-s2-pro-bf16",
+      "title": "fish-audio-s2-pro-bf16",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:mm125/s2-pro",
+      "f": "hfm__mm125__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:musafa901/Fishaudio_s2-pro",
+      "f": "hfm__musafa901__Fishaudio_s2-pro",
+      "title": "Fishaudio_s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:np-deploys/fishaudio-s2-pro",
+      "f": "hfm__np-deploys__fishaudio-s2-pro",
+      "title": "fishaudio-s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:on1onmangoes/s2-pro",
+      "f": "hfm__on1onmangoes__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:railgun6/s2-pro",
+      "f": "hfm__railgun6__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:robertbschuette/s2-pro",
+      "f": "hfm__robertbschuette__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:russlle2/s2-pro",
+      "f": "hfm__russlle2__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:sunnyyy/s2-pro",
+      "f": "hfm__sunnyyy__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:utsav1922/s2-pro",
+      "f": "hfm__utsav1922__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:vimdhayak/fish-audio-s2-pro-8bit-mlx",
+      "f": "hfm__vimdhayak__fish-audio-s2-pro-8bit-mlx",
+      "title": "fish-audio-s2-pro-8bit-mlx",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:vimdhayak/s2-pro",
+      "f": "hfm__vimdhayak__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:whnuliba/s2-pro",
+      "f": "hfm__whnuliba__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:xenoASHO/s2-pro",
+      "f": "hfm__xenoASHO__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:yuliadewinurjanah/s2-pro",
+      "f": "hfm__yuliadewinurjanah__s2-pro",
+      "title": "s2-pro",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:zcc97/fish-audio-s2-pro-bf16",
+      "f": "hfm__zcc97__fish-audio-s2-pro-bf16",
+      "title": "fish-audio-s2-pro-bf16",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "fetched_at": "2026-11-27T06:27:54.542Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:27:54.542Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50"
+      }
+    ]
+  }
+}

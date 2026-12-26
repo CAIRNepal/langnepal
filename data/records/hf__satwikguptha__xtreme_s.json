@@ -1,0 +1,363 @@
+{
+  "id": "hf:satwikguptha/xtreme_s",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "The Cross-lingual TRansfer Evaluation of Multilingual Encoders for Speech (XTREME-S) benchmark is a benchmark designed to evaluate speech representations across languages, tasks, domains and data regimes. It covers 102 languages from 10+ language families, 3 different domains and 4 task families: speech recognition, translation, classification and retrieval.",
+  "hf_id": "satwikguptha/xtreme_s",
+  "url": "https://huggingface.co/datasets/satwikguptha/xtreme_s",
+  "author": "satwikguptha",
+  "description": "XTREME-S covers four task families: speech recognition, classification, speech-to-text translation and retrieval. Covering 102 languages from 10+ language families, 3 different domains and 4 task families, XTREME-S aims to simplify multilingual speech representation evaluation, as well as catalyze research in “universal” speech representation learning.",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 102,
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 177,
+  "likes": 0,
+  "created_at": "2026-01-23T04:08:23.000Z",
+  "last_modified": "2026-01-23T04:08:25.000Z",
+  "upstream_sha": "9d10ab3c55abc603bb9a7c8d25257b4133f78cef",
+  "arxiv": [
+    "2203.10752",
+    "2205.12446",
+    "2101.00390",
+    "2007.10310",
+    "2104.08524"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/satwikguptha/xtreme_s",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:npi"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "9d10ab3c55abc603bb9a7c8d25257b4133f78cef",
+    "upstream_last_modified": "2026-01-23T04:08:25.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 9d10ab3)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/satwikguptha/xtreme_s",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "satwikguptha"
+      ],
+      "source": "https://huggingface.co/datasets/satwikguptha/xtreme_s",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "expert-generated",
+        "crowdsourced",
+        "machine-generated"
+      ],
+      "source": "https://huggingface.co/datasets/satwikguptha/xtreme_s/raw/9d10ab3c55abc603bb9a7c8d25257b4133f78cef/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "crowdsourced",
+        "expert-generated"
+      ],
+      "source": "https://huggingface.co/datasets/satwikguptha/xtreme_s/raw/9d10ab3c55abc603bb9a7c8d25257b4133f78cef/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "extended|multilingual_librispeech",
+        "extended|covost2"
+      ],
+      "source": "https://huggingface.co/datasets/satwikguptha/xtreme_s/raw/9d10ab3c55abc603bb9a7c8d25257b4133f78cef/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": {
+      "value": "Note that the suppoprted tasks are focused particularly on linguistic aspect of speech,\nwhile nonlinguistic/paralinguistic aspects of speech relevant to e.g. speech synthesis or voice conversion are **not** evaluated.",
+      "source": "https://huggingface.co/datasets/satwikguptha/xtreme_s/raw/9d10ab3c55abc603bb9a7c8d25257b4133f78cef/README.md",
+      "via": "dataset card § Supported Tasks"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/datasets/satwikguptha/xtreme_s",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "Most datasets have a fair distribution of gender utterances (e.g. the newly introduced FLEURS dataset). While many languages are covered from various regions of the world, the benchmark misses many languages that are all equally important. We believe technology built through XTREME-S should generalize to all languages.",
+      "source": "https://huggingface.co/datasets/satwikguptha/xtreme_s/raw/9d10ab3c55abc603bb9a7c8d25257b4133f78cef/README.md",
+      "via": "dataset card § Discussion of Biases"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@article{conneau2022xtreme,\n  title={XTREME-S: Evaluating Cross-lingual Speech Representations},\n  author={Conneau, Alexis and Bapna, Ankur and Zhang, Yu and Ma, Min and von Platen, Patrick and Lozhkov, Anton and Cherry, Colin and Jia, Ye and Rivera, Clara and Kale, Mihir and others},\n  journal={arXiv preprint arXiv:2203.10752},\n  year={2022}\n}",
+      "source": "https://huggingface.co/datasets/satwikguptha/xtreme_s/raw/9d10ab3c55abc603bb9a7c8d25257b4133f78cef/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": {
+      "value": 10,
+      "source": "https://huggingface.co/datasets/satwikguptha/xtreme_s/raw/9d10ab3c55abc603bb9a7c8d25257b4133f78cef/README.md",
+      "via": "dataset card text: “and consists of 8 languages. For this challenge the training data is limited to 10-hours splits. ```py from datasets import load_dataset mls = load_dataset(\"google/xt”"
+    },
+    "card": {
+      "url": "https://huggingface.co/datasets/satwikguptha/xtreme_s/raw/9d10ab3c55abc603bb9a7c8d25257b4133f78cef/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:25:10.724Z",
+      "upstream_sha": "9d10ab3c55abc603bb9a7c8d25257b4133f78cef"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2007.10310",
+      "title": "CoVoST 2 and Massively Multilingual Speech-to-Text Translation",
+      "year": 2020,
+      "authors": [
+        "Changhan Wang",
+        "Anne Wu",
+        "Juan Pino"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2007.10310",
+      "pdf": "https://arxiv.org/pdf/2007.10310",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/satwikguptha/xtreme_s",
+          "https://huggingface.co/datasets/satwikguptha/xtreme_s/raw/9d10ab3c55abc603bb9a7c8d25257b4133f78cef/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2101.00390",
+      "title": "VoxPopuli: A Large-Scale Multilingual Speech Corpus for Representation Learning, Semi-Supervised Learning and Interpretation",
+      "year": 2021,
+      "authors": [
+        "Changhan Wang",
+        "Morgane Rivière",
+        "Ann Lee",
+        "Anne Wu",
+        "Chaitanya Talnikar",
+        "Daniel Haziza",
+        "Mary Williamson",
+        "Juan Pino"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2101.00390",
+      "pdf": "https://arxiv.org/pdf/2101.00390",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/satwikguptha/xtreme_s",
+          "https://huggingface.co/datasets/satwikguptha/xtreme_s/raw/9d10ab3c55abc603bb9a7c8d25257b4133f78cef/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2104.08524",
+      "title": "Multilingual and Cross-Lingual Intent Detection from Spoken Data",
+      "year": 2021,
+      "authors": [
+        "Daniela Gerz",
+        "Pei-Hao Su",
+        "Razvan Kusztos",
+        "Avishek Mondal",
+        "Michał Lis",
+        "Eshan Singhal",
+        "Nikola Mrkšić",
+        "Tsung-Hsien Wen"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2104.08524",
+      "pdf": "https://arxiv.org/pdf/2104.08524",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/satwikguptha/xtreme_s",
+          "https://huggingface.co/datasets/satwikguptha/xtreme_s/raw/9d10ab3c55abc603bb9a7c8d25257b4133f78cef/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2203.10752",
+      "title": "XTREME-S: Evaluating Cross-lingual Speech Representations",
+      "year": 2022,
+      "authors": [
+        "Alexis Conneau",
+        "Ankur Bapna",
+        "Yu Zhang",
+        "Min Ma",
+        "Patrick von Platen",
+        "Anton Lozhkov",
+        "Colin Cherry",
+        "Ye Jia"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2203.10752",
+      "pdf": "https://arxiv.org/pdf/2203.10752",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/satwikguptha/xtreme_s",
+          "https://huggingface.co/datasets/satwikguptha/xtreme_s/raw/9d10ab3c55abc603bb9a7c8d25257b4133f78cef/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2205.12446",
+      "title": "FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech",
+      "year": 2022,
+      "authors": [
+        "Alexis Conneau",
+        "Min Ma",
+        "Simran Khanuja",
+        "Yu Zhang",
+        "Vera Axelrod",
+        "Siddharth Dalmia",
+        "Jason Riesa",
+        "Clara Rivera"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2205.12446",
+      "pdf": "https://arxiv.org/pdf/2205.12446",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/satwikguptha/xtreme_s",
+          "https://huggingface.co/datasets/satwikguptha/xtreme_s/raw/9d10ab3c55abc603bb9a7c8d25257b4133f78cef/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

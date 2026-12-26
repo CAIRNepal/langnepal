@@ -1,0 +1,126 @@
+{
+  "id": "hf:Reubencf/adaption-multilingual-doc-qa",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Multilingual Document Q/A (Adaption)",
+  "hf_id": "Reubencf/adaption-multilingual-doc-qa",
+  "url": "https://huggingface.co/datasets/Reubencf/adaption-multilingual-doc-qa",
+  "author": "Reubencf",
+  "description": "This dataset is a remastered version of Reubencf/magazines-multilingual-vqa prepared using Adaption's Adaptive Data platform. multilingual_doc_qa This dataset contains multilingual question-answer pairs focused on extracting specific factual details from documents (page numbers, names, ages, dates, counts, titles, etc.). Each entry consists of a prompt asking for a specific detail and a completion providing the precise answer grounded in the source page text. Cross-lingual: the…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 45,
+  "scope": "multilingual",
+  "tasks": [
+    "visual-question-answering",
+    "question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "image",
+    "text"
+  ],
+  "media": "image",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 393,
+  "likes": 0,
+  "created_at": "2026-04-22T11:31:10.000Z",
+  "last_modified": "2026-04-24T06:37:32.000Z",
+  "upstream_sha": "8287100dabd2b069f46a7342ff535b1040d3f4ae",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Reubencf/adaption-multilingual-doc-qa",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "8287100dabd2b069f46a7342ff535b1040d3f4ae",
+    "upstream_last_modified": "2026-04-24T06:37:32.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 8287100)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/Reubencf/adaption-multilingual-doc-qa",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Reubencf"
+      ],
+      "source": "https://huggingface.co/datasets/Reubencf/adaption-multilingual-doc-qa",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "extended|https://huggingface.co/datasets/Reubencf/magazines-multilingual-vqa"
+      ],
+      "source": "https://huggingface.co/datasets/Reubencf/adaption-multilingual-doc-qa/raw/8287100dabd2b069f46a7342ff535b1040d3f4ae/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "visual-question-answering",
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/Reubencf/adaption-multilingual-doc-qa",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{adaption_multilingual_doc_qa_2026,\n  author       = {Fernandes, Reuben Chagas},\n  title        = {Adaption Multilingual Document Q/A: Magazine Pages with Cross-Lingual Q/A},\n  year         = {2026},\n  publisher    = {Hugging Face},\n  howpublished = {\\url{https://huggingface.co/datasets/Reubencf/adaption-multilingual-doc-qa}}\n}",
+      "source": "https://huggingface.co/datasets/Reubencf/adaption-multilingual-doc-qa/raw/8287100dabd2b069f46a7342ff535b1040d3f4ae/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Reubencf/adaption-multilingual-doc-qa/raw/8287100dabd2b069f46a7342ff535b1040d3f4ae/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:49.052Z",
+      "upstream_sha": "8287100dabd2b069f46a7342ff535b1040d3f4ae"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

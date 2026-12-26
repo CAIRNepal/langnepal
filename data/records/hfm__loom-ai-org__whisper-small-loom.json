@@ -1,0 +1,115 @@
+{
+  "id": "hfm:loom-ai-org/whisper-small-loom",
+  "type": "model",
+  "source": "huggingface",
+  "title": "whisper-small-loom",
+  "hf_id": "loom-ai-org/whisper-small-loom",
+  "url": "https://huggingface.co/loom-ai-org/whisper-small-loom",
+  "author": "loom-ai-org",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 99,
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "modalities": [],
+  "media": "audio",
+  "library": "loom-py-rt",
+  "base_model": [
+    "openai/whisper-small"
+  ],
+  "datasets_used": [],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 366,
+  "likes": 0,
+  "created_at": "2026-08-10T21:13:17.000Z",
+  "last_modified": "2026-12-01T23:13:42.000Z",
+  "upstream_sha": "b9666ad7237fe32c97674d054739a5897afed3ff",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/loom-ai-org/whisper-small-loom",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "b9666ad7237fe32c97674d054739a5897afed3ff",
+    "upstream_last_modified": "2026-12-01T23:13:42.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 00b38fe)",
+        "run_url": null
+      },
+      {
+        "at": "2026-12-03T02:21:14.076Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 00b38fe → b9666ad",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47018902133"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/loom-ai-org/whisper-small-loom",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "loom-ai-org"
+      ],
+      "source": "https://huggingface.co/loom-ai-org/whisper-small-loom",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/loom-ai-org/whisper-small-loom",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

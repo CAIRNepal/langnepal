@@ -1,0 +1,110 @@
+{
+  "id": "hfm:nepglish-stt/whisper-medium-nepglish-custom-domain",
+  "type": "model",
+  "source": "huggingface",
+  "title": "whisper-medium-nepglish-custom-domain",
+  "hf_id": "nepglish-stt/whisper-medium-nepglish-custom-domain",
+  "url": "https://huggingface.co/nepglish-stt/whisper-medium-nepglish-custom-domain",
+  "author": "nepglish-stt",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "modalities": [],
+  "media": "audio",
+  "library": "transformers",
+  "base_model": [
+    "nepglish-stt/whisper-medium-nepali-nepglish"
+  ],
+  "datasets_used": [
+    "saileshbro/nepali-cs-asr"
+  ],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 45,
+  "likes": 2,
+  "created_at": "2026-11-15T00:56:39.000Z",
+  "last_modified": "2026-12-15T12:39:35.000Z",
+  "upstream_sha": "6ca521ad2012e8a510b0dc60aa7eabbac30f7cfe",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/nepglish-stt/whisper-medium-nepglish-custom-domain",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-12-15T23:10:07.609Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "6ca521ad2012e8a510b0dc60aa7eabbac30f7cfe",
+    "upstream_last_modified": "2026-12-15T12:39:35.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-12-15T23:10:07.609Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 6ca521a)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49670749021"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/nepglish-stt/whisper-medium-nepglish-custom-domain",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "nepglish-stt"
+      ],
+      "source": "https://huggingface.co/nepglish-stt/whisper-medium-nepglish-custom-domain",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/nepglish-stt/whisper-medium-nepglish-custom-domain",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

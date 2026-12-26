@@ -1,0 +1,150 @@
+{
+  "id": "hf:voidash/ocr-lake",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "ocr-lake",
+  "hf_id": "voidash/ocr-lake",
+  "url": "https://huggingface.co/datasets/voidash/ocr-lake",
+  "author": "voidash",
+  "description": "voidash/ocr-lake The Nepal & Himalayan OCR and Document-Understanding Data Lake — a massive, diverse, rigorously structured, continuously growing Parquet (zstd, HF Image-compatible WebP bytes) lakehouse for Nepali and Himalayan scripts & documents. Public, manually gated (gated=\"manual\"). Access is restricted to approved researchers and team members. Design Principles Compact WebP Images + Pixel-Aligned Layout Annotations — Zero Raw PDF Bloat: Every PDF is…",
+  "languages": [
+    "npi",
+    "new",
+    "mai",
+    "bho",
+    "lif",
+    "suz",
+    "bap",
+    "lep",
+    "gvr",
+    "xsr"
+  ],
+  "language_count": 17,
+  "scope": "multilingual",
+  "tasks": [
+    "image-to-text",
+    "document-question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": null,
+  "license": null,
+  "gated": true,
+  "downloads": 6661,
+  "likes": 0,
+  "created_at": "2026-12-22T19:58:21.000Z",
+  "last_modified": "2026-12-26T10:00:59.000Z",
+  "upstream_sha": "6a299550d40cd89f711c8668b683cfcdf127bbc9",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/voidash/ocr-lake",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:bap",
+      "tag:language:bho",
+      "tag:language:gvr",
+      "tag:language:lep",
+      "tag:language:lif",
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:new",
+      "tag:language:suz",
+      "tag:language:xsr"
+    ],
+    "first_seen_at": "2026-12-23T10:04:09.311Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "6a299550d40cd89f711c8668b683cfcdf127bbc9",
+    "upstream_last_modified": "2026-12-26T10:00:59.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-23T10:04:09.311Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha cd47ba1)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51304642896"
+      },
+      {
+        "at": "2026-12-24T10:26:07.011Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha cd47ba1 → 13f1d3b",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51565167111"
+      },
+      {
+        "at": "2026-12-25T10:36:41.804Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 13f1d3b → a4cdce9",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51771461777"
+      },
+      {
+        "at": "2026-12-26T10:02:26.516Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha a4cdce9 → 6a29955",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690"
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "voidash"
+      ],
+      "source": "https://huggingface.co/datasets/voidash/ocr-lake",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "image-to-text",
+        "document-question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/voidash/ocr-lake",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/voidash/ocr-lake/raw/6a299550d40cd89f711c8668b683cfcdf127bbc9/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-12-26T10:02:53.950Z",
+      "upstream_sha": "6a299550d40cd89f711c8668b683cfcdf127bbc9"
+    },
+    "landing_page": null,
+    "score": 0,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

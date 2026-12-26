@@ -1,0 +1,306 @@
+{
+  "id": "hf:amine-khelif/mms_ulab_v2",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "mms_ulab_v2",
+  "hf_id": "amine-khelif/mms_ulab_v2",
+  "url": "https://huggingface.co/datasets/amine-khelif/mms_ulab_v2",
+  "author": "amine-khelif",
+  "description": "MMS ulab v2 is a a massively multilingual speech dataset that contains 8900 hours of unlabeled speech across 4023 languages. In total, it contains 189 language families. It can be used for language identification, spoken language modelling, or speech representation learning. MMS ulab v2 is a reproduced and extended version of the MMS ulab dataset originally proposed in Scaling Speech Technology to 1000+ Languages, covering more languages and containing more data. This dataset includes the raw…",
+  "languages": [
+    "awa",
+    "bap",
+    "bee",
+    "bho",
+    "cdm",
+    "dhi",
+    "dhw",
+    "dry",
+    "dty",
+    "gvr",
+    "jul",
+    "kif",
+    "kle",
+    "klr",
+    "kra",
+    "kru",
+    "lep",
+    "lif",
+    "mag",
+    "mai",
+    "mgp",
+    "mjz",
+    "new",
+    "npi",
+    "rab",
+    "rji",
+    "rjs",
+    "sat",
+    "scp",
+    "suz",
+    "taj",
+    "tdh",
+    "thl",
+    "ths",
+    "wme",
+    "xsr",
+    "ybh"
+  ],
+  "language_count": 4023,
+  "scope": "multilingual",
+  "tasks": [
+    "audio-to-audio",
+    "audio-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": {
+    "total": {
+      "rows": 22169,
+      "bytes": 57261839135.67
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10K<n<100K",
+  "license": "cc-by-nc-sa-4.0",
+  "gated": false,
+  "downloads": 268,
+  "likes": 0,
+  "created_at": "2026-03-17T10:31:07.000Z",
+  "last_modified": "2026-03-17T10:31:08.000Z",
+  "upstream_sha": "05dd3a12c7a38e40eb9ab137a17ce1e51fe5949a",
+  "arxiv": [
+    "2305.13516",
+    "2407.00837"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/amine-khelif/mms_ulab_v2",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bap",
+      "tag:language:bee",
+      "tag:language:bho",
+      "tag:language:cdm",
+      "tag:language:dhi",
+      "tag:language:dhw",
+      "tag:language:dry",
+      "tag:language:dty",
+      "tag:language:ggg",
+      "tag:language:gvr",
+      "tag:language:jul",
+      "tag:language:kgj",
+      "tag:language:kif",
+      "tag:language:kip",
+      "tag:language:kjl",
+      "tag:language:kle",
+      "tag:language:klr",
+      "tag:language:kra",
+      "tag:language:kru",
+      "tag:language:lep",
+      "tag:language:lif",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:mgp",
+      "tag:language:mjz",
+      "tag:language:mrd",
+      "tag:language:new",
+      "tag:language:npi",
+      "tag:language:rab",
+      "tag:language:rji",
+      "tag:language:rjs",
+      "tag:language:sat",
+      "tag:language:scp",
+      "tag:language:suz",
+      "tag:language:taj",
+      "tag:language:tdg",
+      "tag:language:tdh",
+      "tag:language:the",
+      "tag:language:thl",
+      "tag:language:thq",
+      "tag:language:thr",
+      "tag:language:ths",
+      "tag:language:tkt",
+      "tag:language:wme",
+      "tag:language:xsr",
+      "tag:language:ybh"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "05dd3a12c7a38e40eb9ab137a17ce1e51fe5949a",
+    "upstream_last_modified": "2026-03-17T10:31:08.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 05dd3a1)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-sa-4.0",
+      "source": "https://huggingface.co/datasets/amine-khelif/mms_ulab_v2",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "MMS ulab v2 is released under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) license.\n\nIf you use this dataset, we ask that you cite the following papers:\n\n```\n@misc{chen2024robustspeechrepresentationlearning,\n      title={Towards Robust Speech Representation Learning for Thousands of Languages}, \n      author={William Chen and Wangyou Zhang and Yifan Peng and Xinjian Li and Jinchuan Tian and Jiatong Shi and Xuankai Chang and Soumi Maiti and Karen Livescu and Shinji Watanabe},\n      year={2024},\n      eprint={2407.00837},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2407.00837}, \n}\n\n@article{pratap2024scaling,\n  title={Scaling speech technology to 1,000+ languages},\n  author={Pratap, Vineel and Tjandra, Andros and Shi, Bowen and Tomasello, Paden and Babu, Arun and Kundu, Sayani and Elkahky, Ali and Ni, Zhaoheng and Vyas, Apoorv and Fazel-Zarandi, Maryam and others},\n  journal={Journal of Machine Learning Research},\n  volume={25},\n  number={97},\n  pages={1--52},\n  year={2024}\n}\n\n```\n\nAnd also reference [The Global Recordings Network](https://globalrecordings.net/en/copyright), the original source of the data.",
+      "source": "https://huggingface.co/datasets/amine-khelif/mms_ulab_v2/raw/05dd3a12c7a38e40eb9ab137a17ce1e51fe5949a/README.md",
+      "via": "dataset card § License and Acknowledgement"
+    },
+    "curators": {
+      "value": [
+        "amine-khelif"
+      ],
+      "source": "https://huggingface.co/datasets/amine-khelif/mms_ulab_v2",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "audio-to-audio",
+        "audio-classification"
+      ],
+      "source": "https://huggingface.co/datasets/amine-khelif/mms_ulab_v2",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{chen2024robustspeechrepresentationlearning,\n      title={Towards Robust Speech Representation Learning for Thousands of Languages}, \n      author={William Chen and Wangyou Zhang and Yifan Peng and Xinjian Li and Jinchuan Tian and Jiatong Shi and Xuankai Chang and Soumi Maiti and Karen Livescu and Shinji Watanabe},\n      year={2024},\n      eprint={2407.00837},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2407.00837}, \n}\n\n@article{pratap2024scaling,\n  title={Scaling speech technology to 1,000+ languages},\n  author={Pratap, Vineel and Tjandra, Andros and Shi, Bowen and Tomasello, Paden and Babu, Arun and Kundu, Sayani and Elkahky, Ali and Ni, Zhaoheng and Vyas, Apoorv and Fazel-Zarandi, Maryam and others},\n  journal={Journal of Machine Learning Research},\n  volume={25},\n  number={97},\n  pages={1--52},\n  year={2024}\n}",
+      "source": "https://huggingface.co/datasets/amine-khelif/mms_ulab_v2/raw/05dd3a12c7a38e40eb9ab137a17ce1e51fe5949a/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": {
+      "value": 8900,
+      "source": "https://huggingface.co/datasets/amine-khelif/mms_ulab_v2/raw/05dd3a12c7a38e40eb9ab137a17ce1e51fe5949a/README.md",
+      "via": "dataset card text: “MMS ulab v2 is a a massively multilingual speech dataset that contains **8900 hours** of unlabeled speech across **4023 languages**. In total, it contains 189 lang”"
+    },
+    "card": {
+      "url": "https://huggingface.co/datasets/amine-khelif/mms_ulab_v2/raw/05dd3a12c7a38e40eb9ab137a17ce1e51fe5949a/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:25:08.540Z",
+      "upstream_sha": "05dd3a12c7a38e40eb9ab137a17ce1e51fe5949a"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2305.13516",
+      "title": "Scaling Speech Technology to 1,000+ Languages",
+      "year": 2023,
+      "authors": [
+        "Vineel Pratap",
+        "Andros Tjandra",
+        "Bowen Shi",
+        "Paden Tomasello",
+        "Arun Babu",
+        "Sayani Kundu",
+        "Ali Elkahky",
+        "Zhaoheng Ni"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2305.13516",
+      "pdf": "https://arxiv.org/pdf/2305.13516",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/amine-khelif/mms_ulab_v2",
+          "https://huggingface.co/datasets/amine-khelif/mms_ulab_v2/raw/05dd3a12c7a38e40eb9ab137a17ce1e51fe5949a/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2407.00837",
+      "title": "Towards Robust Speech Representation Learning for Thousands of Languages",
+      "year": 2024,
+      "authors": [
+        "William Chen",
+        "Wangyou Zhang",
+        "Yifan Peng",
+        "Xinjian Li",
+        "Jinchuan Tian",
+        "Jiatong Shi",
+        "Xuankai Chang",
+        "Soumi Maiti"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2407.00837",
+      "pdf": "https://arxiv.org/pdf/2407.00837",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/amine-khelif/mms_ulab_v2",
+          "https://huggingface.co/datasets/amine-khelif/mms_ulab_v2/raw/05dd3a12c7a38e40eb9ab137a17ce1e51fe5949a/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

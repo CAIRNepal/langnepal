@@ -1,0 +1,150 @@
+{
+  "id": "hfm:WueNLP/seamless-m4t-v2-large-speech-encoder",
+  "type": "model",
+  "source": "huggingface",
+  "title": "seamless-m4t-v2-large-speech-encoder",
+  "hf_id": "WueNLP/seamless-m4t-v2-large-speech-encoder",
+  "url": "https://huggingface.co/WueNLP/seamless-m4t-v2-large-speech-encoder",
+  "author": "WueNLP",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 96,
+  "scope": "multilingual",
+  "tasks": [
+    "text-to-speech"
+  ],
+  "modalities": [],
+  "media": "audio",
+  "library": "transformers",
+  "base_model": [],
+  "datasets_used": [],
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 24,
+  "likes": 9,
+  "created_at": "2024-11-18T03:02:25.000Z",
+  "last_modified": "2024-12-18T21:52:18.000Z",
+  "upstream_sha": "823f13336bd605b23717893790f2db3c5b60822b",
+  "arxiv": [
+    "2312.05187"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/WueNLP/seamless-m4t-v2-large-speech-encoder",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "823f13336bd605b23717893790f2db3c5b60822b",
+    "upstream_last_modified": "2024-12-18T21:52:18.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 823f133)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/WueNLP/seamless-m4t-v2-large-speech-encoder",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "WueNLP"
+      ],
+      "source": "https://huggingface.co/WueNLP/seamless-m4t-v2-large-speech-encoder",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-to-speech"
+      ],
+      "source": "https://huggingface.co/WueNLP/seamless-m4t-v2-large-speech-encoder",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2312.05187",
+      "title": "Seamless: Multilingual Expressive and Streaming Speech Translation",
+      "year": 2023,
+      "authors": [
+        "Seamless Communication",
+        "Loïc Barrault",
+        "Yu-An Chung",
+        "Mariano Coria Meglioli",
+        "David Dale",
+        "Ning Dong",
+        "Mark Duppenthaler",
+        "Paul-Ambroise Duquenne"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2312.05187",
+      "pdf": "https://arxiv.org/pdf/2312.05187",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.995Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/WueNLP/seamless-m4t-v2-large-speech-encoder"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

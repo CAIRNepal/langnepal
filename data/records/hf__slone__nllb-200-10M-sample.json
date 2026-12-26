@@ -1,0 +1,221 @@
+{
+  "id": "hf:slone/nllb-200-10M-sample",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nllb-200-10M-sample",
+  "hf_id": "slone/nllb-200-10M-sample",
+  "url": "https://huggingface.co/datasets/slone/nllb-200-10M-sample",
+  "author": "slone",
+  "description": "Dataset Card for \"nllb-200-10M-sample\" This is a sample of nearly 10M sentence pairs from the NLLB-200 mined dataset allenai/nllb, scored with the model facebook/blaser-2.0-qe described in the SeamlessM4T paper. The sample is not random; instead, we just took the top n sentence pairs from each translation direction. The number n was computed with the goal of upsamping the directions that contain underrepresented languages. Nevertheless, the 187 languoids (language and script…",
+  "languages": [
+    "awa",
+    "bho",
+    "mag",
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 172,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 9983398,
+      "bytes": 2279333006
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1M<n<10M",
+  "license": "odc-by",
+  "gated": false,
+  "downloads": 209,
+  "likes": 14,
+  "created_at": "2023-10-30T23:43:49.000Z",
+  "last_modified": "2023-11-20T13:15:10.000Z",
+  "upstream_sha": "112cd775b7d7146372f560738eda4fd53c8a563d",
+  "arxiv": [
+    "2207.04672",
+    "2308.11596"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/slone/nllb-200-10M-sample",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bho",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "112cd775b7d7146372f560738eda4fd53c8a563d",
+    "upstream_last_modified": "2023-11-20T13:15:10.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 112cd77)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "odc-by",
+      "source": "https://huggingface.co/datasets/slone/nllb-200-10M-sample",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "slone"
+      ],
+      "source": "https://huggingface.co/datasets/slone/nllb-200-10M-sample",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/slone/nllb-200-10M-sample",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/slone/nllb-200-10M-sample/raw/112cd775b7d7146372f560738eda4fd53c8a563d/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:54.938Z",
+      "upstream_sha": "112cd775b7d7146372f560738eda4fd53c8a563d"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2207.04672",
+      "title": "No Language Left Behind: Scaling Human-Centered Machine Translation",
+      "year": 2022,
+      "authors": [
+        "NLLB Team",
+        "Marta R. Costa-jussà",
+        "James Cross",
+        "Onur Çelebi",
+        "Maha Elbayad",
+        "Kenneth Heafield",
+        "Kevin Heffernan",
+        "Elahe Kalbassi"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2207.04672",
+      "pdf": "https://arxiv.org/pdf/2207.04672",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/slone/nllb-200-10M-sample",
+          "https://huggingface.co/datasets/slone/nllb-200-10M-sample/raw/112cd775b7d7146372f560738eda4fd53c8a563d/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2308.11596",
+      "title": "SeamlessM4T: Massively Multilingual &amp; Multimodal Machine Translation",
+      "year": 2023,
+      "authors": [
+        "Seamless Communication",
+        "Loïc Barrault",
+        "Yu-An Chung",
+        "Mariano Cora Meglioli",
+        "David Dale",
+        "Ning Dong",
+        "Paul-Ambroise Duquenne",
+        "Hady Elsahar"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2308.11596",
+      "pdf": "https://arxiv.org/pdf/2308.11596",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/slone/nllb-200-10M-sample",
+          "https://huggingface.co/datasets/slone/nllb-200-10M-sample/raw/112cd775b7d7146372f560738eda4fd53c8a563d/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

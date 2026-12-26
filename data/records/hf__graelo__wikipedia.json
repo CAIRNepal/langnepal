@@ -1,0 +1,201 @@
+{
+  "id": "hf:graelo/wikipedia",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Wikipedia",
+  "hf_id": "graelo/wikipedia",
+  "url": "https://huggingface.co/datasets/graelo/wikipedia",
+  "author": "graelo",
+  "description": "Wikipedia dataset containing cleaned articles of all languages. The datasets are built from the Wikipedia dump (https://dumps.wikimedia.org/) with one split per language. Each example contains the content of one full Wikipedia article with cleaning to strip markdown and unwanted sections (references, etc.).",
+  "languages": [
+    "awa",
+    "dty",
+    "mai",
+    "npi",
+    "new",
+    "sat"
+  ],
+  "language_count": 316,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "fill-mask"
+  ],
+  "task_ids": [
+    "language-modeling",
+    "masked-language-modeling"
+  ],
+  "modalities": [],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 122847731,
+      "bytes": 282054203802
+    },
+    "per_language": {
+      "awa": {
+        "rows": 7397,
+        "bytes": 7179589,
+        "configs": [
+          "20230601.awa",
+          "20230901.awa"
+        ]
+      },
+      "dty": {
+        "rows": 7254,
+        "bytes": 13972826,
+        "configs": [
+          "20230601.dty",
+          "20230901.dty"
+        ]
+      },
+      "mai": {
+        "rows": 29295,
+        "bytes": 42642245,
+        "configs": [
+          "20230601.mai",
+          "20230901.mai"
+        ]
+      },
+      "npi": {
+        "rows": 64507,
+        "bytes": 212492835,
+        "configs": [
+          "20230601.ne",
+          "20230901.ne"
+        ]
+      },
+      "new": {
+        "rows": 146007,
+        "bytes": 318145929,
+        "configs": [
+          "20230601.new",
+          "20230901.new"
+        ]
+      },
+      "sat": {
+        "rows": 17293,
+        "bytes": 75863810,
+        "configs": [
+          "20230601.sat",
+          "20230901.sat"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "n<1K",
+  "license": "cc-by-sa-3.0",
+  "gated": false,
+  "downloads": 11019,
+  "likes": 73,
+  "created_at": "2023-06-10T22:40:06.000Z",
+  "last_modified": "2023-09-10T06:10:08.000Z",
+  "upstream_sha": "3c5d9004085ff5de9d57f4224f4ab3d5d34af789",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/graelo/wikipedia",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:dty",
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:new",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "3c5d9004085ff5de9d57f4224f4ab3d5d34af789",
+    "upstream_last_modified": "2023-09-10T06:10:08.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 3c5d900)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-3.0",
+      "source": "https://huggingface.co/datasets/graelo/wikipedia",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "graelo"
+      ],
+      "source": "https://huggingface.co/datasets/graelo/wikipedia",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "no-annotation"
+      ],
+      "source": "https://huggingface.co/datasets/graelo/wikipedia/raw/3c5d9004085ff5de9d57f4224f4ab3d5d34af789/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "crowdsourced"
+      ],
+      "source": "https://huggingface.co/datasets/graelo/wikipedia/raw/3c5d9004085ff5de9d57f4224f4ab3d5d34af789/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/graelo/wikipedia/raw/3c5d9004085ff5de9d57f4224f4ab3d5d34af789/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "fill-mask"
+      ],
+      "source": "https://huggingface.co/datasets/graelo/wikipedia",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/graelo/wikipedia/raw/3c5d9004085ff5de9d57f4224f4ab3d5d34af789/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:57.342Z",
+      "upstream_sha": "3c5d9004085ff5de9d57f4224f4ab3d5d34af789"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

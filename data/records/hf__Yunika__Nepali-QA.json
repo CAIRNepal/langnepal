@@ -1,0 +1,164 @@
+{
+  "id": "hf:Yunika/Nepali-QA",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali-QA",
+  "hf_id": "Yunika/Nepali-QA",
+  "url": "https://huggingface.co/datasets/Yunika/Nepali-QA",
+  "author": "Yunika",
+  "description": "Dataset Summary This dataset comprises 266 Nepali question-answer (QA) pairs, created using the Belebele dataset and the Haystack annotation tool. It serves as a benchmark for evaluating QA models against human-curated data, providing insights into performance variations due to distribution shifts from standard SQuAD datasets to human-annotated datasets. Dataset Creation Source Data Original Source: Belebele dataset, which spans 122 language…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 0,
+  "scope": "focused",
+  "tasks": [
+    "question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 46,
+  "likes": 0,
+  "created_at": "2025-03-02T17:18:36.000Z",
+  "last_modified": "2025-06-18T04:18:47.000Z",
+  "upstream_sha": "2c1c3376886d35f89e4908da441e55655044a3ee",
+  "arxiv": [],
+  "doi": null,
+  "inferred_languages": [
+    "npi"
+  ],
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Yunika/Nepali-QA",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "2c1c3376886d35f89e4908da441e55655044a3ee",
+    "upstream_last_modified": "2025-06-18T04:18:47.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 2c1c337)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/Yunika/Nepali-QA",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Yunika"
+      ],
+      "source": "https://huggingface.co/datasets/Yunika/Nepali-QA",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "- **Original Source:** Belebele dataset, which spans 122 language variants, including Nepali MCQ data. [Belebele Dataset](https://github.com/google-research-datasets/belebele)\n- **Base Passages:** Derived from the Flores-200 dataset. [Flores-200 Dataset](https://github.com/facebookresearch/flores)\n- **Annotation Method:** Manual annotation using the Haystack tool to convert multiple-choice questions into extractive QA format.",
+      "source": "https://huggingface.co/datasets/Yunika/Nepali-QA/raw/2c1c3376886d35f89e4908da441e55655044a3ee/README.md",
+      "via": "dataset card § Source Data"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "The dataset is intended to facilitate research in extractive question answering for Nepali, serving as a resource for evaluating model comprehension and performance.",
+      "source": "https://huggingface.co/datasets/Yunika/Nepali-QA/raw/2c1c3376886d35f89e4908da441e55655044a3ee/README.md",
+      "via": "dataset card § Intended Use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/Yunika/Nepali-QA",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{Yunika Bajracharya_Suban Shrestha_Saurav Bastola_Sanjivan Satyal_2025, \n  title={Extractive Nepali Question Answering System}, \n  volume={9}, \n  url={https://www.nepjol.info/index.php/kjse/article/view/78368}, \n  DOI={10.3126/kjse.v9i1.78368}, \n  number={1}, \n  journal={KEC Journal of Science and Engineering}, \n  author={Yunika Bajracharya and Suban Shrestha and Saurav Bastola and Sanjivan Satyal}, \n  year={2025}, \n  month={May}, \n  pages={95–102} \n}",
+      "source": "https://huggingface.co/datasets/Yunika/Nepali-QA/raw/2c1c3376886d35f89e4908da441e55655044a3ee/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Yunika/Nepali-QA/raw/2c1c3376886d35f89e4908da441e55655044a3ee/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:16:33.419Z",
+      "upstream_sha": "2c1c3376886d35f89e4908da441e55655044a3ee"
+    },
+    "landing_page": null,
+    "score": 4,
+    "missing": [
+      "curators"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.3126/kjse.v9i1.78368",
+      "title": "Extractive Nepali Question Answering System",
+      "year": 2025,
+      "authors": [
+        "Yunika Bajracharya",
+        "Suban Shrestha",
+        "Saurav Bastola",
+        "Sanjivan Satyal"
+      ],
+      "venue": "KEC Journal of Science and Engineering",
+      "url": "http://dx.doi.org/10.3126/kjse.v9i1.78368",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/Yunika/Nepali-QA/raw/2c1c3376886d35f89e4908da441e55655044a3ee/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

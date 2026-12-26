@@ -1,0 +1,171 @@
+{
+  "id": "hf:ranjitraut/nepal-section-wise-act-datasets",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepal Section-wise Act Datasets",
+  "hf_id": "ranjitraut/nepal-section-wise-act-datasets",
+  "url": "https://huggingface.co/datasets/ranjitraut/nepal-section-wise-act-datasets",
+  "author": "ranjitraut",
+  "description": "Nepal Section-wise Act Datasets Dataset Description This dataset contains section-wise legal acts and laws of Nepal, organized for easy access and analysis. It is designed to support legal research, natural language processing (NLP) tasks, and the development of legal tech applications in Nepal. Note: This dataset is released for research purposes only. Any other unwanted use can lead to the violation of the intended terms of use and may result in legal action or…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "question-answering",
+    "text-generation",
+    "text-to-speech"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text",
+    "audio"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 134,
+  "likes": 0,
+  "created_at": "2026-03-15T02:23:04.000Z",
+  "last_modified": "2026-08-11T10:01:19.000Z",
+  "upstream_sha": "e00a8f876a1b620205f453f7339ec7bbad681b57",
+  "arxiv": [],
+  "doi": "10.57967/hf/8030",
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/ranjitraut/nepal-section-wise-act-datasets",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "e00a8f876a1b620205f453f7339ec7bbad681b57",
+    "upstream_last_modified": "2026-08-11T10:01:19.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha e00a8f8)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/datasets/ranjitraut/nepal-section-wise-act-datasets",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ranjitraut"
+      ],
+      "source": "https://huggingface.co/datasets/ranjitraut/nepal-section-wise-act-datasets",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": {
+      "value": "The dataset was created to address the lack of structured, accessible legal data in Nepal. By providing section-wise legal texts, we aim to facilitate research, education, and innovation in the legal domain.",
+      "source": "https://huggingface.co/datasets/ranjitraut/nepal-section-wise-act-datasets/raw/e00a8f876a1b620205f453f7339ec7bbad681b57/README.md",
+      "via": "dataset card § Curation Rationale"
+    },
+    "collection": {
+      "value": "- Sourced from official Nepali government legal repositories (e.g., lawcommission.gov.np).\n- Processed via text extraction, section-wise splitting, and cleaning.\n- Language: Primarily Nepali (Devanagari script); some bilingual entries.\n- No PII or sensitive data included; anonymized where needed.",
+      "source": "https://huggingface.co/datasets/ranjitraut/nepal-section-wise-act-datasets/raw/e00a8f876a1b620205f453f7339ec7bbad681b57/README.md",
+      "via": "dataset card § Creation Methodology"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "- Legal research and analysis\n- NLP model training (e.g., legal chatbots, document classification)\n- Educational purposes for law students and practitioners",
+      "source": "https://huggingface.co/datasets/ranjitraut/nepal-section-wise-act-datasets/raw/e00a8f876a1b620205f453f7339ec7bbad681b57/README.md",
+      "via": "dataset card § Use Cases"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering",
+        "text-generation",
+        "text-to-speech"
+      ],
+      "source": "https://huggingface.co/datasets/ranjitraut/nepal-section-wise-act-datasets",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- Covers only a subset of Nepalese laws; not exhaustive.\n- Legal texts may be subject to amendments; always verify with official sources.\n- Potential OCR errors in scanned documents.\n- Not exhaustive; focuses on major acts.",
+      "source": "https://huggingface.co/datasets/ranjitraut/nepal-section-wise-act-datasets/raw/e00a8f876a1b620205f453f7339ec7bbad681b57/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{ranjitraut_nepal_section_wise_act_datasets,\n  author={Ranjit Raut},\n  title={Nepal Section-wise Act Datasets},\n  year={2026},\n  url={https://huggingface.co/datasets/ranjitraut/nepal-section-wise-act-datasets}\n}",
+      "source": "https://huggingface.co/datasets/ranjitraut/nepal-section-wise-act-datasets/raw/e00a8f876a1b620205f453f7339ec7bbad681b57/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/ranjitraut/nepal-section-wise-act-datasets/raw/e00a8f876a1b620205f453f7339ec7bbad681b57/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:04.949Z",
+      "upstream_sha": "e00a8f876a1b620205f453f7339ec7bbad681b57"
+    },
+    "landing_page": null,
+    "score": 4,
+    "missing": [
+      "curators"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.57967/hf/8030",
+      "title": "nepal-section-wise-act-datasets",
+      "year": 2026,
+      "authors": [
+        "Ranjit Raut"
+      ],
+      "venue": "Hugging Face",
+      "url": "https://huggingface.co/datasets/ranjitraut/nepal-section-wise-act-datasets",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/ranjitraut/nepal-section-wise-act-datasets"
+        ],
+        "method": [
+          "hf-tag:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

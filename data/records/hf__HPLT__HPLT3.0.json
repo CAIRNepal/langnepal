@@ -1,0 +1,171 @@
+{
+  "id": "hf:HPLT/HPLT3.0",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "HPLT3.0",
+  "hf_id": "HPLT/HPLT3.0",
+  "url": "https://huggingface.co/datasets/HPLT/HPLT3.0",
+  "author": "HPLT",
+  "description": "This is a large-scale collection of web-crawled documents in 198 world languages, produced by the HPLT project. The source of the data is Internet Archive and Common Crawl. For a detailed description of this and previous releases by HPLT, please refer to our website. NB: the HPLT datasets are not hosted on HuggingFace! See download instructions below. HPLT release v3.0 In July 2025, the European HPLT initiative has completed a new release of its monolingual datasets, offering…",
+  "languages": [
+    "awa",
+    "bho",
+    "mag",
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 192,
+  "scope": "multilingual",
+  "tasks": [
+    "fill-mask",
+    "text-generation"
+  ],
+  "task_ids": [
+    "language-modeling"
+  ],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": "n>1T",
+  "license": "cc0-1.0",
+  "gated": false,
+  "downloads": 515,
+  "likes": 27,
+  "created_at": "2025-10-27T19:10:34.000Z",
+  "last_modified": "2026-07-08T12:37:21.000Z",
+  "upstream_sha": "3394d6ba8dae4da834e3b11771daf95028a960b1",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/HPLT/HPLT3.0",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bho",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:npi",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "3394d6ba8dae4da834e3b11771daf95028a960b1",
+    "upstream_last_modified": "2026-07-08T12:37:21.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 3394d6b)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc0-1.0",
+      "source": "https://huggingface.co/datasets/HPLT/HPLT3.0",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "HPLT"
+      ],
+      "source": "https://huggingface.co/datasets/HPLT/HPLT3.0",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "fill-mask",
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/HPLT/HPLT3.0",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{oepen-etal-2026-very,\n  title = {HPLT 3.0: Very Large-Scale Multilingual Resources for LLMs and MT. Mono- and Bi-lingual Data, Multilingual Evaluation, and Pre-Trained Models},\n  author = {Oepen, Stephan and Arefyev, Nikolay and Aulamo, Mikko and Bañón, Marta and Buljan, Maja and Burchell, Laurie V. and Charpentier, Lucas Georges Gabriel and Chen, Pinzhen and Fedorova, Mariia and Gibert, Ona de and Haddow, Barry and Hajič, Jan and Helcl, Jindrich and Kutuzov, Andrey and Laippala, Veronika and Li, Zihao and Malik, Bhavitvya and Mikhailov, Vladislav and Myntti, Amanda and O'Brien, Dayyán and Polakova, Lucie and Ramírez-Sánchez, Gema and Siewert, Janine and Stepachev, Pavel and Tiedemann, Joerg and Vahtola, Teemu and Varis, Dusan and Vitiugin, Fedor and Zaragoza, Jaume},\n  booktitle = {Proceedings of the Fifteenth Language Resources and Evaluation Conference (LREC 2026)},\n  month = {May},\n  year = {2026},\n  pages = {1409--1434},\n  address = {Palma, Mallorca, Spain},\n  publisher = {European Language Resources Association (ELRA)},\n  editor = {Piperidis, Stelios and Bel, Núria and van den Heuvel, Henk and Ide, Nancy and Krek, Simon and Toral, Antonio},\n  doi = {10.63317/25xbdofco9od},\n}",
+      "source": "https://huggingface.co/datasets/HPLT/HPLT3.0/raw/3394d6ba8dae4da834e3b11771daf95028a960b1/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/HPLT/HPLT3.0/raw/3394d6ba8dae4da834e3b11771daf95028a960b1/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:33.848Z",
+      "upstream_sha": "3394d6ba8dae4da834e3b11771daf95028a960b1"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.63317/25xbdofco9od",
+      "title": "Very Large-Scale Multilingual Resources for LLMs and MT. Mono- and Bi-lingual Data, Multilingual Evaluation, and Pre-Trained Models",
+      "year": 2026,
+      "authors": [
+        "Stephan Oepen",
+        "Nikolay Arefyev",
+        "Mikko Aulamo",
+        "Marta Bañón",
+        "Maja Buljan",
+        "Laurie V. Burchell",
+        "Lucas Georges Gabriel Charpentier",
+        "Pinzhen Chen"
+      ],
+      "venue": "Proceedings of the Language Resources and Evaluation Conference",
+      "url": "http://dx.doi.org/10.63317/25xbdofco9od",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/HPLT/HPLT3.0/raw/3394d6ba8dae4da834e3b11771daf95028a960b1/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

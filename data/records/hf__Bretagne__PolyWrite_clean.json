@@ -1,0 +1,175 @@
+{
+  "id": "hf:Bretagne/PolyWrite_clean",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "PolyWrite_clean",
+  "hf_id": "Bretagne/PolyWrite_clean",
+  "url": "https://huggingface.co/datasets/Bretagne/PolyWrite_clean",
+  "author": "Bretagne",
+  "description": "Description Il s'agit du jeu de données MaLA-LM/PolyWrite nettoyé pour un usage plus aisé.Dans le cadre de ce répertoire/cette orginisation, les données en breton et en français sont probablement les plus intéressantes : from datasets import load_dataset ds = load_dataset(\"Bretagne/PolyWrite_clean\") ds = ds.select_columns(['category', 'name', 'prompt_fra_Latn', 'prompt_bre_Latn']) Citation @article{ji2024emma500enhancingmassivelymultilingual…",
+  "languages": [
+    "awa",
+    "bho",
+    "mai",
+    "npi",
+    "new"
+  ],
+  "language_count": 235,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 155,
+      "bytes": 7795728
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "n<1K",
+  "license": null,
+  "gated": false,
+  "downloads": 53,
+  "likes": 0,
+  "created_at": "2025-04-25T19:56:22.000Z",
+  "last_modified": "2025-04-25T20:10:11.000Z",
+  "upstream_sha": "014131d97862bcb23eb35d1099b5e5a71d908f75",
+  "arxiv": [
+    "2409.17892"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Bretagne/PolyWrite_clean",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bho",
+      "tag:language:mai",
+      "tag:language:nep",
+      "tag:language:new"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "014131d97862bcb23eb35d1099b5e5a71d908f75",
+    "upstream_last_modified": "2025-04-25T20:10:11.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 014131d)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Bretagne"
+      ],
+      "source": "https://huggingface.co/datasets/Bretagne/PolyWrite_clean",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/Bretagne/PolyWrite_clean",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{ji2024emma500enhancingmassivelymultilingual,\n      title={{EMMA}-500: Enhancing Massively Multilingual Adaptation of Large Language Models}, \n      author={Shaoxiong Ji and Zihao Li and Indraneil Paul and Jaakko Paavola and Peiqin Lin and Pinzhen Chen and Dayyán O'Brien and Hengyu Luo and Hinrich Schütze and Jörg Tiedemann and Barry Haddow},\n      year={2024},\n      journal={arXiv preprint 2409.17892},\n      url={https://arxiv.org/abs/2409.17892}, \n}",
+      "source": "https://huggingface.co/datasets/Bretagne/PolyWrite_clean/raw/014131d97862bcb23eb35d1099b5e5a71d908f75/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Bretagne/PolyWrite_clean/raw/014131d97862bcb23eb35d1099b5e5a71d908f75/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:35.188Z",
+      "upstream_sha": "014131d97862bcb23eb35d1099b5e5a71d908f75"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2409.17892",
+      "title": "EMMA-500: Enhancing Massively Multilingual Adaptation of Large Language Models",
+      "year": 2024,
+      "authors": [
+        "Shaoxiong Ji",
+        "Zihao Li",
+        "Jaakko Paavola",
+        "Peiqin Lin",
+        "Pinzhen Chen",
+        "Dayyán O'Brien",
+        "Hengyu Luo",
+        "Hinrich Schütze"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2409.17892",
+      "pdf": "https://arxiv.org/pdf/2409.17892",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.986Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/Bretagne/PolyWrite_clean",
+          "https://huggingface.co/datasets/Bretagne/PolyWrite_clean/raw/014131d97862bcb23eb35d1099b5e5a71d908f75/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "hf:bobHe2099/bluesky",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "bluesky",
+  "hf_id": "bobHe2099/bluesky",
+  "url": "https://huggingface.co/datasets/bobHe2099/bluesky",
+  "author": "bobHe2099",
+  "description": "Bluesky posts Approximately 9 million public Bluesky posts, processed and cleaned for machine learning research and experimentation. The dataset has been normalized and filtered to remove duplicates, with sensitive information replaced by placeholders. [!NOTE] This dataset isn't directly from Bluesky itself. It's a processed version of the Roronotalt/bluesky-ten-million dataset. Dataset Details Size: Approximately 9 million posts Format: JSON Lines (.jsonl)…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 121,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10M<n<100M",
+  "license": null,
+  "gated": false,
+  "downloads": 127,
+  "likes": 0,
+  "created_at": "2026-08-11T08:17:18.000Z",
+  "last_modified": "2026-08-11T08:17:18.000Z",
+  "upstream_sha": "2e0b867dffec68ee8877dc1d097c6c89ff33cf93",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/bobHe2099/bluesky",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "2e0b867dffec68ee8877dc1d097c6c89ff33cf93",
+    "upstream_last_modified": "2026-08-11T08:17:18.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 2e0b867)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "bobHe2099"
+      ],
+      "source": "https://huggingface.co/datasets/bobHe2099/bluesky",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": {
+      "value": "- Very bad language detection for short or ambiguous posts especially when the post includes emojis, names, hashtags, mispellings, and O-D-D-L-Y F-O-R-M-A-T-T-E-D TEXT~!!!\n- The dataset may not be representative of the entire Bluesky user base or social media in general\n- Content moderation status is not included, so the dataset may contain inappropriate or offensive material\n- The detailed information on each post and their authors have been removed in order to concentrate on the post content itself",
+      "source": "https://huggingface.co/datasets/bobHe2099/bluesky/raw/2e0b867dffec68ee8877dc1d097c6c89ff33cf93/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/bobHe2099/bluesky/raw/2e0b867dffec68ee8877dc1d097c6c89ff33cf93/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:58.784Z",
+      "upstream_sha": "2e0b867dffec68ee8877dc1d097c6c89ff33cf93"
+    },
+    "landing_page": null,
+    "score": 0,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

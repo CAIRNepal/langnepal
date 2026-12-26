@@ -1,0 +1,156 @@
+{
+  "id": "hf:DGurgurov/nepali_sa",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepali_sa",
+  "hf_id": "DGurgurov/nepali_sa",
+  "url": "https://huggingface.co/datasets/DGurgurov/nepali_sa",
+  "author": "DGurgurov",
+  "description": "Sentiment Analysis Data for the Nepali Language Dataset Description: This dataset contains a sentiment analysis dataset from Singh et al. (2020). Data Structure: The data was used for the project on injecting external commonsense knowledge into multilingual Large Language Models. Citation: @INPROCEEDINGS{9381292, author={Singh, Oyesh Mann and Timilsina, Sandesh and Bal, Bal Krishna and Joshi, Anupam}, booktitle={2020 IEEE/ACM International Conference on Advances in Social…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "mit",
+  "gated": false,
+  "downloads": 45,
+  "likes": 0,
+  "created_at": "2024-04-06T13:19:52.000Z",
+  "last_modified": "2024-05-30T10:54:18.000Z",
+  "upstream_sha": "8477640c72382e5c4e1efc4652dc1dcac4e007c6",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/DGurgurov/nepali_sa",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "8477640c72382e5c4e1efc4652dc1dcac4e007c6",
+    "upstream_last_modified": "2024-05-30T10:54:18.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 8477640)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/DGurgurov/nepali_sa",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "DGurgurov"
+      ],
+      "source": "https://huggingface.co/datasets/DGurgurov/nepali_sa",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/DGurgurov/nepali_sa",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@INPROCEEDINGS{9381292,\n  author={Singh, Oyesh Mann and Timilsina, Sandesh and Bal, Bal Krishna and Joshi, Anupam},\n  booktitle={2020 IEEE/ACM International Conference on Advances in Social Networks Analysis and Mining (ASONAM)}, \n  title={Aspect Based Abusive Sentiment Detection in Nepali Social Media Texts}, \n  year={2020},\n  volume={},\n  number={},\n  pages={301-308},\n  doi={10.1109/ASONAM49781.2020.9381292}\n}",
+      "source": "https://huggingface.co/datasets/DGurgurov/nepali_sa/raw/8477640c72382e5c4e1efc4652dc1dcac4e007c6/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/DGurgurov/nepali_sa/raw/8477640c72382e5c4e1efc4652dc1dcac4e007c6/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:12.347Z",
+      "upstream_sha": "8477640c72382e5c4e1efc4652dc1dcac4e007c6"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.1109/asonam49781.2020.9381292",
+      "title": "Aspect Based Abusive Sentiment Detection in Nepali Social Media Texts",
+      "year": 2020,
+      "authors": [
+        "Oyesh Mann Singh",
+        "Sandesh Timilsina",
+        "Bal Krishna Bal",
+        "Anupam Joshi"
+      ],
+      "venue": "2020 IEEE/ACM International Conference on Advances in Social Networks Analysis and Mining (ASONAM)",
+      "url": "http://dx.doi.org/10.1109/asonam49781.2020.9381292",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/DGurgurov/nepali_sa/raw/8477640c72382e5c4e1efc4652dc1dcac4e007c6/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

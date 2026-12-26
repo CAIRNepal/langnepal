@@ -1,0 +1,125 @@
+{
+  "id": "hfm:gamechanginggambler/Seraphina",
+  "type": "model",
+  "source": "huggingface",
+  "title": "Seraphina",
+  "hf_id": "gamechanginggambler/Seraphina",
+  "url": "https://huggingface.co/gamechanginggambler/Seraphina",
+  "author": "gamechanginggambler",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 121,
+  "scope": "multilingual",
+  "tasks": [
+    "any-to-any"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "adapter-transformers",
+  "base_model": [
+    "tiiuae/falcon-180B",
+    "Qwen/Qwen2.5-72B",
+    "CohereForAI/c4ai-command-r-plus-08-2024",
+    "nvidia/Llama-3.1-Nemotron-70B-Instruct-HF",
+    "meta-llama/Llama-3.2-11B-Vision-Instruct",
+    "mistralai/Mistral-Nemo-Instruct-2407",
+    "meta-llama/Llama-3.3-70B-Instruct",
+    "Qwen/QwQ-32B-Preview",
+    "Qwen/Qwen2.5-Coder-32B-Instruct",
+    "NousResearch/Hermes-3-Llama-3.1-8B",
+    "microsoft/Phi-3.5-mini-instruct"
+  ],
+  "datasets_used": [
+    "microsoft/orca-agentinstruct-1M-v1",
+    "fka/awesome-chatgpt-prompts",
+    "HuggingFaceFW/fineweb-2",
+    "alpindale/two-million-bluesky-posts",
+    "allenai/tulu-3-sft-mixture",
+    "5CD-AI/LLaVA-CoT-o1-Instruct"
+  ],
+  "license": "wtfpl",
+  "gated": false,
+  "downloads": 0,
+  "likes": 4,
+  "created_at": "2024-10-29T20:39:14.000Z",
+  "last_modified": "2024-12-14T01:28:22.000Z",
+  "upstream_sha": "aa6cc7ead94cd2f7af07645564387364cbdb0d50",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/gamechanginggambler/Seraphina",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "aa6cc7ead94cd2f7af07645564387364cbdb0d50",
+    "upstream_last_modified": "2024-12-14T01:28:22.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha aa6cc7e)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "wtfpl",
+      "source": "https://huggingface.co/gamechanginggambler/Seraphina",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "gamechanginggambler"
+      ],
+      "source": "https://huggingface.co/gamechanginggambler/Seraphina",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "any-to-any"
+      ],
+      "source": "https://huggingface.co/gamechanginggambler/Seraphina",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

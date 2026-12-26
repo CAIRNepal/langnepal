@@ -1,0 +1,164 @@
+{
+  "id": "hf:TigreGotico/numtag-benchmark",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "numtag number regression set",
+  "hf_id": "TigreGotico/numtag-benchmark",
+  "url": "https://huggingface.co/datasets/TigreGotico/numtag-benchmark",
+  "author": "TigreGotico",
+  "description": "numtag number regression set Regression set, not a benchmark of accuracy. A language model wrote most of the text, and numtag is tuned on these rows. Use the rows to detect regressions in numtag between versions. Do not quote a score on them as accuracy on real text, and do not use them to compare engines. 4,160 sentences in 17 languages. There is one JSONL file per language, data/<lang>.jsonl. Each language is a config with one test split, and the all config loads every…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 17,
+  "scope": "multilingual",
+  "tasks": [
+    "token-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 0,
+      "bytes": 0
+    },
+    "per_language": {
+      "npi": {
+        "rows": 0,
+        "bytes": 0,
+        "configs": [
+          "ne"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1K<n<10K",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 2726,
+  "likes": 1,
+  "created_at": "2026-11-28T17:17:58.000Z",
+  "last_modified": "2026-12-06T22:36:22.000Z",
+  "upstream_sha": "4c25d2fe23daed48b3963d97674a8c213655d731",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/TigreGotico/numtag-benchmark",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-30T13:44:16.849Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "4c25d2fe23daed48b3963d97674a8c213655d731",
+    "upstream_last_modified": "2026-12-06T22:36:22.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-30T13:44:16.849Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha bd84c20)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/46431274653"
+      },
+      {
+        "at": "2026-12-03T02:21:14.076Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha bd84c20 → 12ad2de",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47018902133"
+      },
+      {
+        "at": "2026-12-04T04:19:32.656Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 12ad2de → 5e6cdcb",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47265627038"
+      },
+      {
+        "at": "2026-12-05T11:59:46.756Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 5e6cdcb → 52dd73e",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47517207492"
+      },
+      {
+        "at": "2026-12-06T11:58:11.952Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 52dd73e → 506a1c8",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47646525554"
+      },
+      {
+        "at": "2026-12-07T13:30:34.309Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 506a1c8 → 4c25d2f",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47831154684"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/TigreGotico/numtag-benchmark",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "TigreGotico"
+      ],
+      "source": "https://huggingface.co/datasets/TigreGotico/numtag-benchmark",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "token-classification"
+      ],
+      "source": "https://huggingface.co/datasets/TigreGotico/numtag-benchmark",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/TigreGotico/numtag-benchmark/raw/4c25d2fe23daed48b3963d97674a8c213655d731/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-07T13:31:02.530Z",
+      "upstream_sha": "4c25d2fe23daed48b3963d97674a8c213655d731"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

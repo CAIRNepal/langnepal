@@ -1,0 +1,129 @@
+{
+  "id": "hf:cointegrated/panlex-definitions",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "panlex-definitions",
+  "hf_id": "cointegrated/panlex-definitions",
+  "url": "https://huggingface.co/datasets/cointegrated/panlex-definitions",
+  "author": "cointegrated",
+  "description": "Dataset Card for panlex-definitions This is a dataset of word definitions in several hudnred languages, extracted from https://panlex.org. Dataset Details Dataset Description This dataset has been extracted from https://panlex.org (the 20250201 database dump) and rearranged on the per-language basis (by the language of the definition). Each language subset consists of definitions (short phrases). Each definition is associated with some meanings (if…",
+  "languages": [
+    "npi",
+    "thl",
+    "ybh"
+  ],
+  "language_count": 203,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "cc0-1.0",
+  "gated": false,
+  "downloads": 603,
+  "likes": 2,
+  "created_at": "2025-03-27T16:45:32.000Z",
+  "last_modified": "2025-03-27T17:17:03.000Z",
+  "upstream_sha": "8b7e0b200795a4955c7d02db132ec11d21999a09",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/cointegrated/panlex-definitions",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:npi",
+      "tag:language:thq",
+      "tag:language:ybh"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "8b7e0b200795a4955c7d02db132ec11d21999a09",
+    "upstream_last_modified": "2025-03-27T17:17:03.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 8b7e0b2)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc0-1.0",
+      "source": "https://huggingface.co/datasets/cointegrated/panlex-definitions",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "cointegrated"
+      ],
+      "source": "https://huggingface.co/datasets/cointegrated/panlex-definitions",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "The intended use of the dataset is to extract monolingual or bilingual dictionaries for the purposes of language learning by machines or humans.\n\nThe code below illustrates how the dataset could be used to extract all French definitions of Finnish words found on Panlex.\n\n```Python\nfrom datasets import load_dataset\nds_fin_word = load_dataset('cointegrated/panlex-meanings', name='fin', split='train')\nds_fra_def = load_dataset('cointegrated/panlex-definitions', name='fra', split='train')\ndf_fin_word = ds_fin_word.to_pandas()\ndf_fra_def = ds_fra_def.to_pandas()\n\ndf_matched = df_fin_word.merge(df_fra_def, on='meaning', suffixes=['_wrd', '_def']).drop_duplicates(subset=['txt_wrd', 'txt_def'])\nprint(df_matched.shape)",
+      "source": "https://huggingface.co/datasets/cointegrated/panlex-definitions/raw/8b7e0b200795a4955c7d02db132ec11d21999a09/README.md",
+      "via": "dataset card § Uses"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/cointegrated/panlex-definitions",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "As with any multilingual dataset, Panlex data may exhbit the problem of under- and mis-representation of some languages.",
+      "source": "https://huggingface.co/datasets/cointegrated/panlex-definitions/raw/8b7e0b200795a4955c7d02db132ec11d21999a09/README.md",
+      "via": "dataset card § Bias, Risks, and Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{kamholz-etal-2014-panlex,\n    title = \"{P}an{L}ex: Building a Resource for Panlingual Lexical Translation\",\n    author = \"Kamholz, David  and\n      Pool, Jonathan  and\n      Colowick, Susan\",\n    editor = \"Calzolari, Nicoletta  and\n      Choukri, Khalid  and\n      Declerck, Thierry  and\n      Loftsson, Hrafn  and\n      Maegaard, Bente  and\n      Mariani, Joseph  and\n      Moreno, Asuncion  and\n      Odijk, Jan  and\n      Piperidis, Stelios\",\n    booktitle = \"Proceedings of the Ninth International Conference on Language Resources and Evaluation ({LREC}'14)\",\n    month = may,\n    year = \"2014\",\n    address = \"Reykjavik, Iceland\",\n    publisher = \"European Language Resources Association (ELRA)\",\n    url = \"http://www.lrec-conf.org/proceedings/lrec2014/pdf/1029_Paper.pdf\",\n    pages = \"3145--3150\",\n    abstract = \"PanLex, a project of The Long Now Foundation, aims to enable the translation of lexemes among all human languages in the world. By focusing on lexemic translations, rather than grammatical or corpus data, it achieves broader lexical and language coverage than related projects. The PanLex database currently documents 20 million lexemes in about 9,000 language varieties, with 1.1 billion pairwise translations. The project primarily engages in content procurement, while encouraging outside use of its data for research and development. Its data acquisition strategy emphasizes broad, high-quality lexical and language coverage. The project plans to add data derived from 4,000 new sources to the database by the end of 2016. The dataset is publicly accessible via an HTTP API and monthly snapshots in CSV, JSON, and XML formats. Several online applications have been developed that query PanLex data. More broadly, the project aims to make a contribution to the preservation of global linguistic diversity.\",\n}",
+      "source": "https://huggingface.co/datasets/cointegrated/panlex-definitions/raw/8b7e0b200795a4955c7d02db132ec11d21999a09/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/cointegrated/panlex-definitions/raw/8b7e0b200795a4955c7d02db132ec11d21999a09/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:12.352Z",
+      "upstream_sha": "8b7e0b200795a4955c7d02db132ec11d21999a09"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  }
+}

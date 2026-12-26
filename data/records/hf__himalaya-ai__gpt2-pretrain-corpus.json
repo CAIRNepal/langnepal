@@ -1,0 +1,127 @@
+{
+  "id": "hf:himalaya-ai/gpt2-pretrain-corpus",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "GPT-2 Pretrain Corpus",
+  "hf_id": "himalaya-ai/gpt2-pretrain-corpus",
+  "url": "https://huggingface.co/datasets/himalaya-ai/gpt2-pretrain-corpus",
+  "author": "himalaya-ai",
+  "description": "GPT-2 Pretrain Corpus A Nepali-centred pretraining mixture of 12,102,168 documents and about 8.47 billion tokens (as counted in the dataset's own tokens column), stored as 11.7 GB of Parquet. It combines Nepali web and news text with smaller shares of English, Hindi/Marathi (Devanagari), romanized Indic and Nepali, code and math text. The mixture is drawn from 16 subsets of public datasets, 10 of which are Himalaya AI Labs datasets. Every row records its upstream source and a…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 4,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [
+    "language-modeling"
+  ],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10M<n<100M",
+  "license": null,
+  "gated": false,
+  "downloads": 235,
+  "likes": 0,
+  "created_at": "2026-04-27T16:44:13.000Z",
+  "last_modified": "2026-10-02T08:41:38.000Z",
+  "upstream_sha": "9bf8d027fa49619558771201b1d9429ba1731cda",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/himalaya-ai/gpt2-pretrain-corpus",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "9bf8d027fa49619558771201b1d9429ba1731cda",
+    "upstream_last_modified": "2026-10-02T08:41:38.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 9bf8d02)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "himalaya-ai"
+      ],
+      "source": "https://huggingface.co/datasets/himalaya-ai/gpt2-pretrain-corpus",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "Compiled from 16 subsets of public datasets listed above. Ten are datasets from Himalaya AI Labs; the rest come from `HuggingFaceFW/fineweb-edu`, `mlfoundations/dclm-baseline-1.0`, `OpenCoder-LLM/opc-fineweb-code-corpus`, `OpenCoder-LLM/opc-fineweb-math-corpus`, `ronantakizawa/github-top-code` and `HuggingFaceTB/finemath`. All credit for the underlying data belongs to their respective creators.",
+      "source": "https://huggingface.co/datasets/himalaya-ai/gpt2-pretrain-corpus/raw/9bf8d027fa49619558771201b1d9429ba1731cda/README.md",
+      "via": "dataset card § Source data"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "- Pretraining or continued pretraining of Nepali-focused language models, with English, code and math text mixed in.\n- Token-budgeted data mixing experiments, using `source`, `lang` and `tokens`.",
+      "source": "https://huggingface.co/datasets/himalaya-ai/gpt2-pretrain-corpus/raw/9bf8d027fa49619558771201b1d9429ba1731cda/README.md",
+      "via": "dataset card § Intended uses"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/himalaya-ai/gpt2-pretrain-corpus",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **`tokens` is not GPT-2 token counts.** Do not use it to budget GPT-2-tokenizer training. The tokenizer that produced it is not documented here, and tokens per character vary widely by group in samples (about 0.2 for English, code and math, about 0.36-0.38 for Nepali and romanized text, and about 0.93 for the Hindi-heavy `deva_mix`).\n- **`lang` is a category label.** The `code` and `math` groups contain web text about those topics, and the `npi_Latn` sample looked like romanized Hindi rather than Nepali. Verify before relying on these labels.\n- **Very long documents** exist (up to about 1.35 million characters in sampled rows); chunk or truncate before training.\n- **Overlap between sources is likely.** Several Nepali sources derive from overlapping web corpora, and cross-source deduplication has not been verified.\n- **Inherited issues.** Web-text quality problems, noise, biases and personal data in the upstream datasets carry over. No additional filtering is documented.\n- **Missing provenance.** `url` is empty and `row_id` is not unique, so rows can be traced only through `source` and `doc_id`.\n- **Imbalance.** Nepali Devanagari text is about 57% of tokens; other categories are much smaller.",
+      "source": "https://huggingface.co/datasets/himalaya-ai/gpt2-pretrain-corpus/raw/9bf8d027fa49619558771201b1d9429ba1731cda/README.md",
+      "via": "dataset card § Limitations and biases"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{himalayaai_gpt2_pretrain_corpus_2026,\n  title        = {GPT-2 Pretrain Corpus},\n  author       = {{Himalaya AI Labs}},\n  year         = {2026},\n  publisher    = {Hugging Face},\n  howpublished = {\\url{https://huggingface.co/datasets/himalaya-ai/gpt2-pretrain-corpus}}\n}",
+      "source": "https://huggingface.co/datasets/himalaya-ai/gpt2-pretrain-corpus/raw/9bf8d027fa49619558771201b1d9429ba1731cda/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/himalaya-ai/gpt2-pretrain-corpus/raw/9bf8d027fa49619558771201b1d9429ba1731cda/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:29.368Z",
+      "upstream_sha": "9bf8d027fa49619558771201b1d9429ba1731cda"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "license",
+      "curators"
+    ]
+  }
+}

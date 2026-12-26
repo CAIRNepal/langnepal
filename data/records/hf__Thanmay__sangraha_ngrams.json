@@ -1,0 +1,116 @@
+{
+  "id": "hf:Thanmay/sangraha_ngrams",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Sangraha keyboard n-grams",
+  "hf_id": "Thanmay/sangraha_ngrams",
+  "url": "https://huggingface.co/datasets/Thanmay/sangraha_ngrams",
+  "author": "Thanmay",
+  "description": "Sangraha keyboard n-grams Pruned word 2-gram and 3-gram counts for the 22 languages of ai4bharat/sangraha (verified split), built for keyboard next-word prediction. The vocabulary (and unigram counts for backoff) is Thanmay/sangraha_vocab. Files Per language in data/: <lang>_2gram_min<N>_top10.tsv and <lang>_3gram_min<N>_top10.tsv, tab-separated with a header: file columns 2-gram w1 w2 count — w1 is the context, w2 the predicted word 3-gram w1 w2…",
+  "languages": [
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 22,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": "10M<n<100M",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 148,
+  "likes": 0,
+  "created_at": "2026-12-02T04:49:54.000Z",
+  "last_modified": "2026-12-02T04:50:50.000Z",
+  "upstream_sha": "0f22024ba9384b633e5b59258ad8233ea5a29844",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Thanmay/sangraha_ngrams",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-12-03T02:21:14.076Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "0f22024ba9384b633e5b59258ad8233ea5a29844",
+    "upstream_last_modified": "2026-12-02T04:50:50.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-03T02:21:14.076Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 0f22024)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47018902133"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/Thanmay/sangraha_ngrams",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Derived from [ai4bharat/sangraha](https://huggingface.co/datasets/ai4bharat/sangraha), licensed CC-BY-4.0.\nThis derived dataset is released under the same license; please cite the Sangraha / IndicLLMSuite paper when using it.",
+      "source": "https://huggingface.co/datasets/Thanmay/sangraha_ngrams/raw/0f22024ba9384b633e5b59258ad8233ea5a29844/README.md",
+      "via": "dataset card § License and attribution"
+    },
+    "curators": {
+      "value": [
+        "Thanmay"
+      ],
+      "source": "https://huggingface.co/datasets/Thanmay/sangraha_ngrams",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": {
+      "value": "- Abbreviations ending in `.` (`Ltd.`, `उ. प्र.`) create false sentence starts, e.g. ` के लिए` ranks high in Hindi.\n- Nepali documents are largely duplicated in the source, so Nepali counts are roughly doubled.\n- Low-resource languages (Dogri, Santali, Kashmiri, Manipuri, Bodo) have only thousands of n-grams.\n- Counts are raw and pruned; for a smoothed LM (e.g. Kneser-Ney) note that pruning changes the count-of-counts.\n- See also the vocabulary limitations in [Thanmay/sangraha_vocab](https://huggingface.co/datasets/Thanmay/sangraha_vocab)\n  (Sanskrit is unusable; Urdu contains some Persian/Arabic; agglutinative languages have limited word-level coverage).",
+      "source": "https://huggingface.co/datasets/Thanmay/sangraha_ngrams/raw/0f22024ba9384b633e5b59258ad8233ea5a29844/README.md",
+      "via": "dataset card § Known limitations"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Thanmay/sangraha_ngrams/raw/0f22024ba9384b633e5b59258ad8233ea5a29844/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-03T02:21:40.980Z",
+      "upstream_sha": "0f22024ba9384b633e5b59258ad8233ea5a29844"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

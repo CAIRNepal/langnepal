@@ -1,0 +1,261 @@
+{
+  "id": "hf:facebook/bouquet",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "bouquet",
+  "hf_id": "facebook/bouquet",
+  "url": "https://huggingface.co/datasets/facebook/bouquet",
+  "author": "facebook",
+  "description": "BOUQuET 💐: Benchmark and Open initiative for Universal Quality Evaluation in Translation BOUQuET is a multi-way parallel, multi-centric and multi-register/domain dataset and benchmark for machine translation quality. The underlying texts have been handcrafted by linguists in 8 diverse languages (Egyptian Arabic, French, German, Hindi, Indonesian, Mandarin Chinese, Russian, and Spanish) and translated to English and 270 other languoids (language + script + dialect combinations).…",
+  "languages": [
+    "bho",
+    "kru",
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 375,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "cc-by-4.0",
+  "gated": true,
+  "downloads": 8240,
+  "likes": 65,
+  "created_at": "2025-06-10T16:05:05.000Z",
+  "last_modified": "2026-12-08T11:50:28.000Z",
+  "upstream_sha": "e2a89e71c964f91b97069dbce41c2e64447c8e92",
+  "arxiv": [
+    "2502.04314",
+    "2603.16309",
+    "2205.08533"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/facebook/bouquet",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:bho",
+      "tag:language:kru",
+      "tag:language:mai",
+      "tag:language:npi",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "e2a89e71c964f91b97069dbce41c2e64447c8e92",
+    "upstream_last_modified": "2026-12-08T11:50:28.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha dac0394)",
+        "run_url": null
+      },
+      {
+        "at": "2026-11-28T11:48:31.006Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha dac0394 → d94056e",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/46141522818"
+      },
+      {
+        "at": "2026-12-08T14:29:43.157Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha d94056e → e2a89e7",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48081896085"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/facebook/bouquet",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "facebook"
+      ],
+      "source": "https://huggingface.co/datasets/facebook/bouquet",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/facebook/bouquet",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/facebook/bouquet/raw/e2a89e71c964f91b97069dbce41c2e64447c8e92/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-12-08T14:30:10.416Z",
+      "upstream_sha": "e2a89e71c964f91b97069dbce41c2e64447c8e92"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2205.08533",
+      "title": "Consistent Human Evaluation of Machine Translation across Language Pairs",
+      "year": 2022,
+      "authors": [
+        "Daniel Licht",
+        "Cynthia Gao",
+        "Janice Lam",
+        "Francisco Guzman",
+        "Mona Diab",
+        "Philipp Koehn"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2205.08533",
+      "pdf": "https://arxiv.org/pdf/2205.08533",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/facebook/bouquet"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2502.04314",
+      "title": "BOUQuET: dataset, Benchmark and Open initiative for Universal Quality Evaluation in Translation",
+      "year": 2025,
+      "authors": [
+        "The Omnilingual MT Team",
+        "Pierre Andrews",
+        "Mikel Artetxe",
+        "Mariano Coria Meglioli",
+        "Marta R. Costa-jussà",
+        "Joe Chuang",
+        "David Dale",
+        "Cynthia Gao"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2502.04314",
+      "pdf": "https://arxiv.org/pdf/2502.04314",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/facebook/bouquet"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2603.16309",
+      "title": "Omnilingual MT: Machine Translation for 1,600 Languages",
+      "year": 2026,
+      "authors": [
+        "Omnilingual MT Team",
+        "Belen Alastruey",
+        "Niyati Bafna",
+        "Andrea Caciolai",
+        "Kevin Heffernan",
+        "Artyom Kozhevnikov",
+        "Christophe Ropers",
+        "Eduardo Sánchez"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2603.16309",
+      "pdf": "https://arxiv.org/pdf/2603.16309",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/facebook/bouquet"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

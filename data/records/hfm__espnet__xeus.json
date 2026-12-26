@@ -1,0 +1,525 @@
+{
+  "id": "hfm:espnet/xeus",
+  "type": "model",
+  "source": "huggingface",
+  "title": "xeus",
+  "hf_id": "espnet/xeus",
+  "url": "https://huggingface.co/espnet/xeus",
+  "author": "espnet",
+  "description": "",
+  "languages": [
+    "npi",
+    "mai",
+    "bho",
+    "thl",
+    "taj",
+    "awa",
+    "new",
+    "mgp",
+    "dty",
+    "lif",
+    "gvr",
+    "bap",
+    "rjs",
+    "xsr",
+    "rab",
+    "mag",
+    "sat",
+    "suz",
+    "kle",
+    "tdh",
+    "ybh",
+    "klr",
+    "wme",
+    "ths",
+    "cdm",
+    "dhi",
+    "dhw",
+    "mjz",
+    "dry",
+    "kra",
+    "jul",
+    "scp",
+    "lep",
+    "kru",
+    "rji",
+    "bee",
+    "kif"
+  ],
+  "language_count": 4024,
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "modalities": [],
+  "media": "audio",
+  "library": "espnet",
+  "base_model": [],
+  "datasets_used": [
+    "espnet/yodas",
+    "facebook/voxpopuli",
+    "facebook/multilingual_librispeech",
+    "google/fleurs",
+    "openslr/librispeech_asr",
+    "speechcolab/gigaspeech",
+    "cheulyop/ksponspeech",
+    "espnet/mms_ulab_v2"
+  ],
+  "license": "cc-by-nc-sa-4.0",
+  "gated": false,
+  "downloads": 81,
+  "likes": 152,
+  "created_at": "2024-06-25T04:25:33.000Z",
+  "last_modified": "2025-06-17T02:46:08.000Z",
+  "upstream_sha": "b651261280bf792df4632ccb2d1ba4eeaabeaee2",
+  "arxiv": [
+    "2210.00077",
+    "2106.07447",
+    "2309.15317",
+    "2305.10615",
+    "2305.13516",
+    "2312.05187",
+    "2111.09296",
+    "2407.00837"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/espnet/xeus",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:awa",
+      "model-tag:bap",
+      "model-tag:bee",
+      "model-tag:bho",
+      "model-tag:cdm",
+      "model-tag:dhi",
+      "model-tag:dhw",
+      "model-tag:dry",
+      "model-tag:dty",
+      "model-tag:ggg",
+      "model-tag:gvr",
+      "model-tag:jul",
+      "model-tag:kgj",
+      "model-tag:kif",
+      "model-tag:kip",
+      "model-tag:kjl",
+      "model-tag:kle",
+      "model-tag:klr",
+      "model-tag:kra",
+      "model-tag:kru",
+      "model-tag:lep",
+      "model-tag:lif",
+      "model-tag:mag",
+      "model-tag:mai",
+      "model-tag:mgp",
+      "model-tag:mjz",
+      "model-tag:mrd",
+      "model-tag:new",
+      "model-tag:npi",
+      "model-tag:rab",
+      "model-tag:rji",
+      "model-tag:rjs",
+      "model-tag:sat",
+      "model-tag:scp",
+      "model-tag:suz",
+      "model-tag:taj",
+      "model-tag:tdg",
+      "model-tag:tdh",
+      "model-tag:the",
+      "model-tag:thl",
+      "model-tag:thq",
+      "model-tag:thr",
+      "model-tag:ths",
+      "model-tag:tkt",
+      "model-tag:wme",
+      "model-tag:xsr",
+      "model-tag:ybh"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "b651261280bf792df4632ccb2d1ba4eeaabeaee2",
+    "upstream_last_modified": "2025-06-17T02:46:08.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha b651261)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-sa-4.0",
+      "source": "https://huggingface.co/espnet/xeus",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "espnet"
+      ],
+      "source": "https://huggingface.co/espnet/xeus",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/espnet/xeus",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2106.07447",
+      "title": "HuBERT: Self-Supervised Speech Representation Learning by Masked Prediction of Hidden Units",
+      "year": 2021,
+      "authors": [
+        "Wei-Ning Hsu",
+        "Benjamin Bolte",
+        "Yao-Hung Hubert Tsai",
+        "Kushal Lakhotia",
+        "Ruslan Salakhutdinov",
+        "Abdelrahman Mohamed"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2106.07447",
+      "pdf": "https://arxiv.org/pdf/2106.07447",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.997Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/espnet/xeus"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2111.09296",
+      "title": "XLS-R: Self-supervised Cross-lingual Speech Representation Learning at Scale",
+      "year": 2021,
+      "authors": [
+        "Arun Babu",
+        "Changhan Wang",
+        "Andros Tjandra",
+        "Kushal Lakhotia",
+        "Qiantong Xu",
+        "Naman Goyal",
+        "Kritika Singh",
+        "Patrick von Platen"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2111.09296",
+      "pdf": "https://arxiv.org/pdf/2111.09296",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.997Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/espnet/xeus"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2210.00077",
+      "title": "E-Branchformer: Branchformer with Enhanced merging for speech recognition",
+      "year": 2022,
+      "authors": [
+        "Kwangyoun Kim",
+        "Felix Wu",
+        "Yifan Peng",
+        "Jing Pan",
+        "Prashant Sridhar",
+        "Kyu J. Han",
+        "Shinji Watanabe"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2210.00077",
+      "pdf": "https://arxiv.org/pdf/2210.00077",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.997Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/espnet/xeus"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2305.10615",
+      "title": "ML-SUPERB: Multilingual Speech Universal PERformance Benchmark",
+      "year": 2023,
+      "authors": [
+        "Jiatong Shi",
+        "Dan Berrebbi",
+        "William Chen",
+        "Ho-Lam Chung",
+        "En-Pei Hu",
+        "Wei Ping Huang",
+        "Xuankai Chang",
+        "Shang-Wen Li"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2305.10615",
+      "pdf": "https://arxiv.org/pdf/2305.10615",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.997Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/espnet/xeus"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2305.13516",
+      "title": "Scaling Speech Technology to 1,000+ Languages",
+      "year": 2023,
+      "authors": [
+        "Vineel Pratap",
+        "Andros Tjandra",
+        "Bowen Shi",
+        "Paden Tomasello",
+        "Arun Babu",
+        "Sayani Kundu",
+        "Ali Elkahky",
+        "Zhaoheng Ni"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2305.13516",
+      "pdf": "https://arxiv.org/pdf/2305.13516",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.997Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/espnet/xeus"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2309.15317",
+      "title": "Joint Prediction and Denoising for Large-scale Multilingual Self-supervised Learning",
+      "year": 2023,
+      "authors": [
+        "William Chen",
+        "Jiatong Shi",
+        "Brian Yan",
+        "Dan Berrebbi",
+        "Wangyou Zhang",
+        "Yifan Peng",
+        "Xuankai Chang",
+        "Soumi Maiti"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2309.15317",
+      "pdf": "https://arxiv.org/pdf/2309.15317",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.997Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/espnet/xeus"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2312.05187",
+      "title": "Seamless: Multilingual Expressive and Streaming Speech Translation",
+      "year": 2023,
+      "authors": [
+        "Seamless Communication",
+        "Loïc Barrault",
+        "Yu-An Chung",
+        "Mariano Coria Meglioli",
+        "David Dale",
+        "Ning Dong",
+        "Mark Duppenthaler",
+        "Paul-Ambroise Duquenne"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2312.05187",
+      "pdf": "https://arxiv.org/pdf/2312.05187",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.997Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/espnet/xeus"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2407.00837",
+      "title": "Towards Robust Speech Representation Learning for Thousands of Languages",
+      "year": 2024,
+      "authors": [
+        "William Chen",
+        "Wangyou Zhang",
+        "Yifan Peng",
+        "Xinjian Li",
+        "Jinchuan Tian",
+        "Jiatong Shi",
+        "Xuankai Chang",
+        "Soumi Maiti"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2407.00837",
+      "pdf": "https://arxiv.org/pdf/2407.00837",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.997Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/espnet/xeus"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

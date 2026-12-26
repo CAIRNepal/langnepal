@@ -1,0 +1,118 @@
+{
+  "id": "hf:ai4bharat/indic-aime-2026",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "indic-aime-2026",
+  "hf_id": "ai4bharat/indic-aime-2026",
+  "url": "https://huggingface.co/datasets/ai4bharat/indic-aime-2026",
+  "author": "ai4bharat",
+  "description": "indic-aime-2026 AIME 2026 is the 30 problems of the 2026 American Invitational Mathematics Examination, as extracted, converted to LaTeX and verified by MathArena for its leaderboard. Every answer is an integer from 0 to 999, so it tests multi-step competition mathematics with exact-match grading. indic-aime-2026 is AIME 2026 translated into 14 Indian languages by an LLM translation pipeline with automatic quality checks, with a portion of the translations reviewed and corrected…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 14,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "cc-by-nc-sa-4.0",
+  "gated": false,
+  "downloads": 98,
+  "likes": 0,
+  "created_at": "2026-09-22T14:30:52.000Z",
+  "last_modified": "2026-11-23T04:46:41.000Z",
+  "upstream_sha": "bcc4cdedc4f49556d0b9154545108233a1c287ce",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/ai4bharat/indic-aime-2026",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "bcc4cdedc4f49556d0b9154545108233a1c287ce",
+    "upstream_last_modified": "2026-11-23T04:46:41.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha bcc4cde)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-sa-4.0",
+      "source": "https://huggingface.co/datasets/ai4bharat/indic-aime-2026",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ai4bharat"
+      ],
+      "source": "https://huggingface.co/datasets/ai4bharat/indic-aime-2026",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/ai4bharat/indic-aime-2026",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{indicllmevalsuite2026blog,\n  title        = {Introducing Indic-LLM-Eval-Suite: Better Indic Models Need Better Benchmarks},\n  author       = {Kunchukuttan, Anoop and Kamath, Anusha and Khapra, Mitesh M. and\n                  Khan, Mohammed Safi Ur Rahman and Agarwal, Niket and Thethy, Rajpreet and\n                  Akkati, Ramani and Joshi, Raviraj and Murthy, Rudra and\n                  Jayakumar, Thanmay and Vaidya, Utkarsh},\n  year         = {2026},\n  month        = oct,\n  howpublished = {\\url{https://ai4bharat.github.io/indic-llm-eval-suite-blog/}},\n  note         = {AI4Bharat, IIT Madras and NVIDIA}\n}",
+      "source": "https://huggingface.co/datasets/ai4bharat/indic-aime-2026/raw/bcc4cdedc4f49556d0b9154545108233a1c287ce/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/ai4bharat/indic-aime-2026/raw/bcc4cdedc4f49556d0b9154545108233a1c287ce/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:23.901Z",
+      "upstream_sha": "bcc4cdedc4f49556d0b9154545108233a1c287ce"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "id": "hf:DontHash/nepasr-bench",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "NepASR-Bench",
+  "hf_id": "DontHash/nepasr-bench",
+  "url": "https://huggingface.co/datasets/DontHash/nepasr-bench",
+  "author": "DontHash",
+  "description": "NepASR-Bench v0 — Nepali and Nepali–English code-switched ASR benchmark An open, reproducible benchmark for speech recognition of Nepali and Nepali–English code-switched speech, with a fixed scoring protocol and a public leaderboard of open and commercial systems. Most published Nepali ASR numbers come from read news-style speech and from different normalization rules, so they cannot be compared. Real Nepali speech, especially in education, tech, business, and podcasts, switches…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text",
+    "audio"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 108,
+  "likes": 0,
+  "created_at": "2026-11-13T16:58:26.000Z",
+  "last_modified": "2026-11-16T13:59:31.000Z",
+  "upstream_sha": "8635d9838dc23be9da25c30c7cd0d6cf3785f9dd",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/DontHash/nepasr-bench",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "8635d9838dc23be9da25c30c7cd0d6cf3785f9dd",
+    "upstream_last_modified": "2026-11-16T13:59:31.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 8635d98)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/datasets/DontHash/nepasr-bench",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "DontHash"
+      ],
+      "source": "https://huggingface.co/datasets/DontHash/nepasr-bench",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/datasets/DontHash/nepasr-bench",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- `cs_conv` references are **silver labels** from the source dataset, not human\r\n  double-annotated gold. Their script and spelling conventions (for example, writing\r\n  English words in Latin script) favor systems trained toward the same style.\r\n- `cs_conv` covers only 3 YouTube channels (education and tech-talk speakers). It does not\r\n  represent all accents, devices, noise conditions, or conversation types.\r\n- `fleurs_ne` is read speech. FLEURS reuses sentences across speakers.\r\n- API results are a snapshot of a model version on 2026-11-13 and may change.\r\n- The benchmark maintainer also built one of the evaluated systems (`neptrans-v4`). All\r\n  predictions are released so anyone can re-score them.",
+      "source": "https://huggingface.co/datasets/DontHash/nepasr-bench/raw/8635d9838dc23be9da25c30c7cd0d6cf3785f9dd/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{nepasrbench2026,\r\n  title  = {NepASR-Bench: A Benchmark for Nepali and Nepali--English Code-Switched Speech Recognition},\r\n  author = {DontHash},\r\n  year   = {2026},\r\n  url    = {https://huggingface.co/datasets/DontHash/nepasr-bench}\r\n}",
+      "source": "https://huggingface.co/datasets/DontHash/nepasr-bench/raw/8635d9838dc23be9da25c30c7cd0d6cf3785f9dd/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/DontHash/nepasr-bench/raw/8635d9838dc23be9da25c30c7cd0d6cf3785f9dd/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:10.558Z",
+      "upstream_sha": "8635d9838dc23be9da25c30c7cd0d6cf3785f9dd"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

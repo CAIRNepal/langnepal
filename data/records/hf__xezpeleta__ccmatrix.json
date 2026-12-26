@@ -1,0 +1,261 @@
+{
+  "id": "hf:xezpeleta/ccmatrix",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "CCMatrixV1",
+  "hf_id": "xezpeleta/ccmatrix",
+  "url": "https://huggingface.co/datasets/xezpeleta/ccmatrix",
+  "author": "xezpeleta",
+  "description": "CCMatrix: Mining Billions of High-Quality Parallel Sentences on the WEB We show that margin-based bitext mining in LASER's multilingual sentence space can be applied to monolingual corpora of billions of sentences to produce high quality aligned translation data. We use thirty-two snapshots of a curated common crawl corpus [1] totaling 69 billion unique sentences. Using one unified approach for 80 languages, we were able to mine 10.8 billion parallel sentences, out of which only 2.9 billion are aligned with English. IMPORTANT: Please cite reference [2][3] if you use this data. [1] Guillaume Wenzek, Marie-Anne Lachaux, Alexis Conneau, Vishrav Chaudhary, Francisco Guzmán, Armand Jouli and Edo…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 91,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": "100M<n<1B",
+  "license": "unknown",
+  "gated": false,
+  "downloads": 58,
+  "likes": 0,
+  "created_at": "2024-02-19T07:49:33.000Z",
+  "last_modified": "2024-02-19T07:56:12.000Z",
+  "upstream_sha": "ad8308cc35b9b5e77c254713907b8b0ff2eddc33",
+  "arxiv": [
+    "1911.04944",
+    "1911.00359",
+    "2010.11125"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/xezpeleta/ccmatrix",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "ad8308cc35b9b5e77c254713907b8b0ff2eddc33",
+    "upstream_last_modified": "2024-02-19T07:56:12.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha ad8308c)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "unknown",
+      "source": "https://huggingface.co/datasets/xezpeleta/ccmatrix",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "xezpeleta"
+      ],
+      "source": "https://huggingface.co/datasets/xezpeleta/ccmatrix",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/xezpeleta/ccmatrix/raw/ad8308cc35b9b5e77c254713907b8b0ff2eddc33/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/xezpeleta/ccmatrix/raw/ad8308cc35b9b5e77c254713907b8b0ff2eddc33/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/xezpeleta/ccmatrix/raw/ad8308cc35b9b5e77c254713907b8b0ff2eddc33/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/xezpeleta/ccmatrix",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "IMPORTANT: Please cite reference [2][3] if you use this data.\n\n1. **[CCNet: Extracting High Quality Monolingual Datasets from Web Crawl Data](https://arxiv.org/abs/1911.00359)**\n   by *Guillaume Wenzek, Marie-Anne Lachaux, Alexis Conneau, Vishrav Chaudhary, Francisco Guzmán, Armand Jouli\n    and Edouard Grave*.\n2. **[CCMatrix: Mining Billions of High-Quality Parallel Sentences on the WEB](https://arxiv.org/abs/1911.04944)** by *Holger Schwenk, Guillaume Wenzek, Sergey Edunov, Edouard Grave and Armand Joulin*.\n3. **[Beyond English-Centric Multilingual Machine Translation](https://arxiv.org/abs/2010.11125)** by *Angela Fan, Shruti Bhosale, Holger Schwenk, Zhiyi Ma, Ahmed El-Kishky, Siddharth Goyal, Mandeep Baines,\n    Onur Celebi, Guillaume Wenzek, Vishrav Chaudhary, Naman Goyal, Tom Birch, Vitaliy Liptchinsky,\n    Sergey Edunov, Edouard Grave, Michael Auli, and Armand Joulin.*\n\nThis HuggingFace CCMatrix dataset is a wrapper around the service and files prepared and hosted by OPUS:\n\n* **[Parallel Data, Tools and Interfaces in OPUS](https://www.aclweb.org/anthology/L12-1246/)** by *Jörg Tiedemann*.",
+      "source": "https://huggingface.co/datasets/xezpeleta/ccmatrix/raw/ad8308cc35b9b5e77c254713907b8b0ff2eddc33/README.md",
+      "via": "dataset card § Citation Information"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/xezpeleta/ccmatrix/raw/ad8308cc35b9b5e77c254713907b8b0ff2eddc33/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:24.790Z",
+      "upstream_sha": "ad8308cc35b9b5e77c254713907b8b0ff2eddc33"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:1911.00359",
+      "title": "CCNet: Extracting High Quality Monolingual Datasets from Web Crawl Data",
+      "year": 2019,
+      "authors": [
+        "Guillaume Wenzek",
+        "Marie-Anne Lachaux",
+        "Alexis Conneau",
+        "Vishrav Chaudhary",
+        "Francisco Guzmán",
+        "Armand Joulin",
+        "Edouard Grave"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1911.00359",
+      "pdf": "https://arxiv.org/pdf/1911.00359",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.991Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/xezpeleta/ccmatrix",
+          "https://huggingface.co/datasets/xezpeleta/ccmatrix/raw/ad8308cc35b9b5e77c254713907b8b0ff2eddc33/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:1911.04944",
+      "title": "CCMatrix: Mining Billions of High-Quality Parallel Sentences on the WEB",
+      "year": 2019,
+      "authors": [
+        "Holger Schwenk",
+        "Guillaume Wenzek",
+        "Sergey Edunov",
+        "Edouard Grave",
+        "Armand Joulin"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1911.04944",
+      "pdf": "https://arxiv.org/pdf/1911.04944",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.991Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/xezpeleta/ccmatrix",
+          "https://huggingface.co/datasets/xezpeleta/ccmatrix/raw/ad8308cc35b9b5e77c254713907b8b0ff2eddc33/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2010.11125",
+      "title": "Beyond English-Centric Multilingual Machine Translation",
+      "year": 2020,
+      "authors": [
+        "Angela Fan",
+        "Shruti Bhosale",
+        "Holger Schwenk",
+        "Zhiyi Ma",
+        "Ahmed El-Kishky",
+        "Siddharth Goyal",
+        "Mandeep Baines",
+        "Onur Celebi"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2010.11125",
+      "pdf": "https://arxiv.org/pdf/2010.11125",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.991Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/xezpeleta/ccmatrix",
+          "https://huggingface.co/datasets/xezpeleta/ccmatrix/raw/ad8308cc35b9b5e77c254713907b8b0ff2eddc33/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

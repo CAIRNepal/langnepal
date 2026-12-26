@@ -1,0 +1,177 @@
+{
+  "id": "hf:Polygl0t/ARC-poly",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Arc Polyglot",
+  "hf_id": "Polygl0t/ARC-poly",
+  "url": "https://huggingface.co/datasets/Polygl0t/ARC-poly",
+  "author": "Polygl0t",
+  "description": "ARC Polyglot This dataset is a multilingual version of the original ARC (AI2 Reasoning Challenge) dataset, which consists of multiple-choice questions designed to test the reasoning abilities of AI systems. The polyglot version includes translations of the original English questions into various languages, allowing for evaluation of language models across different linguistic contexts. All languages supported * ar (Arabic) * bn (Bengali) * ca (Catalan) * da (Danish) * de…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 31,
+  "scope": "multilingual",
+  "tasks": [
+    "question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 79642,
+      "bytes": 167791998
+    },
+    "per_language": {
+      "npi": {
+        "rows": 2584,
+        "bytes": 7483197,
+        "configs": [
+          "ne"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10K<n<100K",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 570,
+  "likes": 0,
+  "created_at": "2025-11-06T13:07:06.000Z",
+  "last_modified": "2026-02-05T21:58:09.000Z",
+  "upstream_sha": "14c185b93eddd3d43f727f5e3ea437545b0f0fcb",
+  "arxiv": [
+    "1803.05457"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Polygl0t/ARC-poly",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "14c185b93eddd3d43f727f5e3ea437545b0f0fcb",
+    "upstream_last_modified": "2026-02-05T21:58:09.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 14c185b)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/Polygl0t/ARC-poly",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Polygl0t"
+      ],
+      "source": "https://huggingface.co/datasets/Polygl0t/ARC-poly",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/Polygl0t/ARC-poly",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{allenai:arc,\n      author    = {Peter Clark  and Isaac Cowhey and Oren Etzioni and Tushar Khot and\n                    Ashish Sabharwal and Carissa Schoenick and Oyvind Tafjord},\n      title     = {Think you have Solved Question Answering? Try ARC, the AI2 Reasoning Challenge},\n      journal   = {arXiv:1803.05457v1},\n      year      = {2018},\n}",
+      "source": "https://huggingface.co/datasets/Polygl0t/ARC-poly/raw/14c185b93eddd3d43f727f5e3ea437545b0f0fcb/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Polygl0t/ARC-poly/raw/14c185b93eddd3d43f727f5e3ea437545b0f0fcb/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:55.389Z",
+      "upstream_sha": "14c185b93eddd3d43f727f5e3ea437545b0f0fcb"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:1803.05457",
+      "title": "Think you have Solved Question Answering? Try ARC, the AI2 Reasoning Challenge",
+      "year": 2018,
+      "authors": [
+        "Peter Clark",
+        "Isaac Cowhey",
+        "Oren Etzioni",
+        "Tushar Khot",
+        "Ashish Sabharwal",
+        "Carissa Schoenick",
+        "Oyvind Tafjord"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1803.05457",
+      "pdf": "https://arxiv.org/pdf/1803.05457",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/Polygl0t/ARC-poly",
+          "https://huggingface.co/datasets/Polygl0t/ARC-poly/raw/14c185b93eddd3d43f727f5e3ea437545b0f0fcb/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

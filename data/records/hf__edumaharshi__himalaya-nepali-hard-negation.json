@@ -1,0 +1,111 @@
+{
+  "id": "hf:edumaharshi/himalaya-nepali-hard-negation",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Himalaya Nepali Hard-Negation",
+  "hf_id": "edumaharshi/himalaya-nepali-hard-negation",
+  "url": "https://huggingface.co/datasets/edumaharshi/himalaya-nepali-hard-negation",
+  "author": "edumaharshi",
+  "description": "Himalaya Nepali Hard-Negation Dataset Synthetic hard-negation pairs for evaluating Nepali (Devanagari) semantic embeddings — every negative is lexically near-identical to its query but semantically opposite, so bag-of-words / TF-IDF retrieval scores them as highly similar (mean cosine ~0.83). Language: Nepali, Devanagari script only (no Latin characters anywhere) Domains: news, legal, health, textbook License: MIT Splits: train.jsonl / bench.jsonl — disjoint queries AND…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "mit",
+  "gated": false,
+  "downloads": 61,
+  "likes": 0,
+  "created_at": "2026-10-09T09:58:21.000Z",
+  "last_modified": "2026-10-13T17:01:21.000Z",
+  "upstream_sha": "818b1368c7b72821b142cf80725bc8ea24034c5d",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/edumaharshi/himalaya-nepali-hard-negation",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "818b1368c7b72821b142cf80725bc8ea24034c5d",
+    "upstream_last_modified": "2026-10-13T17:01:21.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 818b136)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/edumaharshi/himalaya-nepali-hard-negation",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "edumaharshi"
+      ],
+      "source": "https://huggingface.co/datasets/edumaharshi/himalaya-nepali-hard-negation",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": {
+      "value": "- Seed negations come from one 4-bit GGUF model; phrasing diversity is model-bounded.\n- Mined negatives use TF-IDF ranking (no neural retriever at build time).\n- News-heavy train split (textbook wiki files fell mostly in bench files).\n- ~1% of rows have fewer than 5 mined negatives (thin bench pools).",
+      "source": "https://huggingface.co/datasets/edumaharshi/himalaya-nepali-hard-negation/raw/818b1368c7b72821b142cf80725bc8ea24034c5d/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/edumaharshi/himalaya-nepali-hard-negation/raw/818b1368c7b72821b142cf80725bc8ea24034c5d/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:50.870Z",
+      "upstream_sha": "818b1368c7b72821b142cf80725bc8ea24034c5d"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "id": "hf:chhatramani/nepal-bench",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "NepalBench",
+  "hf_id": "chhatramani/nepal-bench",
+  "url": "https://huggingface.co/datasets/chhatramani/nepal-bench",
+  "author": "chhatramani",
+  "description": "NepalBench A general Nepali-language benchmark in ten capability areas: knowledge, reading comprehension, language understanding, maths, reasoning, truthfulness, generation, code, instruction following, and long-context understanding. Items are authored in Nepali first, with Romanized, code-switched, and English parallel forms for a share of choice concepts. Each capability area is scored by its own metric; scores are never blended into a single headline number.…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "multiple-choice",
+    "question-answering",
+    "text-generation",
+    "summarization",
+    "translation"
+  ],
+  "task_ids": [
+    "multiple-choice-qa",
+    "abstractive-qa"
+  ],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 255,
+  "likes": 0,
+  "created_at": "2026-12-12T05:10:49.000Z",
+  "last_modified": "2026-12-12T05:46:30.000Z",
+  "upstream_sha": "8db2a7fc8c7266a18bc3124a6e8367c1417818b2",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/nepal-bench",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-12T18:17:23.607Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "8db2a7fc8c7266a18bc3124a6e8367c1417818b2",
+    "upstream_last_modified": "2026-12-12T05:46:30.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-12T18:17:23.607Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 8db2a7f)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49008890092"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-bench",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Data: CC BY 4.0. Code: MIT.",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-bench/raw/8db2a7fc8c7266a18bc3124a6e8367c1417818b2/README.md",
+      "via": "dataset card § Licence"
+    },
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-bench",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "multiple-choice",
+        "question-answering",
+        "text-generation",
+        "summarization",
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-bench",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "| Area | Limitation |\n|---|---|\n| Human review | No human validation, inter-annotator agreement, expert review, or human baselines. No row is human-validated. |\n| Held-out test | The test split must not be used for training. |\n| Civics and law | Content reflects the position before the 2082 BS amendments; advocate re-check is needed before publication or use in formal proceedings. |\n| Review scope | Review was carried out by reviewer agents only, under a unanimous-correctness keep rule with adjudication. Review scores are agent judgements, not human judgements. |\n| Difficulty | Difficulty labels are approximate and were not calibrated against human or model performance. |\n| Overlap checks | Overlap checks were run against public evaluation sets and training corpora; no overlapping items were retained. Past-paper and embedding-based overlap checks were not run. |\n| Templated wording | Explanations and distractors are substantially templated; wording repeats across items with different content. |\n| Health | Health items are general information only, not medical advice; clinician review is needed before health decisions. 50 of 322 health rows lack disclaimer phrasing under the scan's phrase list (knowledge 10 of 121, truthfulness 40 of 201). |\n| Factual claims | Superlative and \"first\" claims, including historical years, had no human fact check. |\n| Validation shortfall | Long-context validation holds 49 of 50 concepts. |",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-bench/raw/8db2a7fc8c7266a18bc3124a6e8367c1417818b2/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{yadav2026nepalbench,\n  title = {NepalBench},\n  author = {Chhatramani Yadav},\n  year = {2026},\n  publisher = {Hugging Face},\n  url = {https://huggingface.co/datasets/chhatramani/nepal-bench},\n  note = {Data curated using multi-agents; human validation pending}\n}",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-bench/raw/8db2a7fc8c7266a18bc3124a6e8367c1417818b2/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/nepal-bench/raw/8db2a7fc8c7266a18bc3124a6e8367c1417818b2/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-12T18:17:48.546Z",
+      "upstream_sha": "8db2a7fc8c7266a18bc3124a6e8367c1417818b2"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

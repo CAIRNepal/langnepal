@@ -1,0 +1,170 @@
+{
+  "id": "hf:CohereLabs/include-lite-44",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "include-lite-44",
+  "hf_id": "CohereLabs/include-lite-44",
+  "url": "https://huggingface.co/datasets/CohereLabs/include-lite-44",
+  "author": "CohereLabs",
+  "description": "INCLUDE-lite (44 languages) Dataset Description Paper: http://arxiv.org/abs/2411.19799 Dataset Summary INCLUDE is a comprehensive knowledge- and reasoning-centric benchmark across 44 languages that evaluates multilingual LLMs for performance in the actual language environments where they would be deployed. It contains 11,095 4-option multiple-choice-questions (MCQ) extracted from academic and professional exams, covering 57 topics, including…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 44,
+  "scope": "multilingual",
+  "tasks": [
+    "multiple-choice"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 11021,
+      "bytes": 5266432
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10K<n<100K",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 2596,
+  "likes": 17,
+  "created_at": "2024-12-02T11:03:07.000Z",
+  "last_modified": "2025-04-15T08:45:03.000Z",
+  "upstream_sha": "a027ccc923428c0c43c295a91efcc39a1e47fa60",
+  "arxiv": [
+    "2411.19799"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/CohereLabs/include-lite-44",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "a027ccc923428c0c43c295a91efcc39a1e47fa60",
+    "upstream_last_modified": "2025-04-15T08:45:03.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha a027ccc)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/CohereLabs/include-lite-44",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "CohereLabs"
+      ],
+      "source": "https://huggingface.co/datasets/CohereLabs/include-lite-44",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "multiple-choice"
+      ],
+      "source": "https://huggingface.co/datasets/CohereLabs/include-lite-44",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "```\n  @article{romanou2024include,\n  title={INCLUDE: Evaluating Multilingual Language Understanding with Regional Knowledge},\n  author={Romanou, Angelika and Foroutan, Negar and Sotnikova, Anna and Chen, Zeming and Nelaturu, Sree Harsha and Singh, Shivalika and Maheshwary, Rishabh and Altomare, Micol and Haggag, Mohamed A and Amayuelas, Alfonso and others},\n  journal={arXiv preprint arXiv:2411.19799},\n  year={2024}\n}\n```",
+      "source": "https://huggingface.co/datasets/CohereLabs/include-lite-44/raw/a027ccc923428c0c43c295a91efcc39a1e47fa60/README.md",
+      "via": "dataset card § Citation"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/CohereLabs/include-lite-44/raw/a027ccc923428c0c43c295a91efcc39a1e47fa60/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:00.013Z",
+      "upstream_sha": "a027ccc923428c0c43c295a91efcc39a1e47fa60"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2411.19799",
+      "title": "INCLUDE: Evaluating Multilingual Language Understanding with Regional Knowledge",
+      "year": 2024,
+      "authors": [
+        "Angelika Romanou",
+        "Negar Foroutan",
+        "Anna Sotnikova",
+        "Zeming Chen",
+        "Sree Harsha Nelaturu",
+        "Shivalika Singh",
+        "Rishabh Maheshwary",
+        "Micol Altomare"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2411.19799",
+      "pdf": "https://arxiv.org/pdf/2411.19799",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/CohereLabs/include-lite-44",
+          "https://huggingface.co/datasets/CohereLabs/include-lite-44/raw/a027ccc923428c0c43c295a91efcc39a1e47fa60/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

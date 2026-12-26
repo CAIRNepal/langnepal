@@ -1,0 +1,108 @@
+{
+  "id": "hfm:connect211/category-of-needs-classification-bge-m3-v2",
+  "type": "model",
+  "source": "huggingface",
+  "title": "category-of-needs-classification-bge-m3-v2",
+  "hf_id": "connect211/category-of-needs-classification-bge-m3-v2",
+  "url": "https://huggingface.co/connect211/category-of-needs-classification-bge-m3-v2",
+  "author": "connect211",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 30,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "sentence-transformers",
+  "base_model": [
+    "BAAI/bge-m3"
+  ],
+  "datasets_used": [],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 11,
+  "likes": 0,
+  "created_at": "2026-05-06T22:37:36.000Z",
+  "last_modified": "2026-05-06T23:05:27.000Z",
+  "upstream_sha": "6df70187571e30aa5b8b52dc610cf12ba382f6f6",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/connect211/category-of-needs-classification-bge-m3-v2",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "6df70187571e30aa5b8b52dc610cf12ba382f6f6",
+    "upstream_last_modified": "2026-05-06T23:05:27.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 6df7018)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/connect211/category-of-needs-classification-bge-m3-v2",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "connect211"
+      ],
+      "source": "https://huggingface.co/connect211/category-of-needs-classification-bge-m3-v2",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/connect211/category-of-needs-classification-bge-m3-v2",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

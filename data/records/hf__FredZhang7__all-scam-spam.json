@@ -1,0 +1,116 @@
+{
+  "id": "hf:FredZhang7/all-scam-spam",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "all-scam-spam",
+  "hf_id": "FredZhang7/all-scam-spam",
+  "url": "https://huggingface.co/datasets/FredZhang7/all-scam-spam",
+  "author": "FredZhang7",
+  "description": "This is a large corpus of 42,619 preprocessed text messages and emails sent by humans in 43 languages. is_spam=1 means spam and is_spam=0 means ham. 1040 rows of balanced data, consisting of casual conversations and scam emails in ≈10 languages, were manually collected and annotated by me, with some help from ChatGPT. Some preprcoessing algorithms spam_assassin.js, followed by spam_assassin.py enron_spam.py Data composition Description To…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 44,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification",
+    "zero-shot-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 414,
+  "likes": 16,
+  "created_at": "2023-07-04T22:07:15.000Z",
+  "last_modified": "2025-01-03T08:53:30.000Z",
+  "upstream_sha": "802cef358a0a0a9f7582fb96ff262b57a398ee17",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/FredZhang7/all-scam-spam",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "802cef358a0a0a9f7582fb96ff262b57a398ee17",
+    "upstream_last_modified": "2025-01-03T08:53:30.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 802cef3)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/FredZhang7/all-scam-spam",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "FredZhang7"
+      ],
+      "source": "https://huggingface.co/datasets/FredZhang7/all-scam-spam",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification",
+        "zero-shot-classification"
+      ],
+      "source": "https://huggingface.co/datasets/FredZhang7/all-scam-spam",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/FredZhang7/all-scam-spam/raw/802cef358a0a0a9f7582fb96ff262b57a398ee17/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:13.673Z",
+      "upstream_sha": "802cef358a0a0a9f7582fb96ff262b57a398ee17"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

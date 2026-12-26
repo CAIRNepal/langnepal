@@ -1,0 +1,140 @@
+{
+  "id": "hf:gahann/Nepali_law_articles_corpus",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepal Legal & Government Education Corpus",
+  "hf_id": "gahann/Nepali_law_articles_corpus",
+  "url": "https://huggingface.co/datasets/gahann/Nepali_law_articles_corpus",
+  "author": "gahann",
+  "description": "Nepal Legal & Government Education Corpus Dataset Summary This dataset is a collection of 868 explanatory legal and government-procedure articles scraped from 11 trusted Nepalese sources — legal blogs, law firm publications, government portals, and legal aid / human-rights organizations. It was built as part of NyayaLM, a bilingual (Nepali-English) legal foundation language model for Nepal, where it serves as one of the general-education corpora used to ground the…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "text-generation",
+    "question-answering",
+    "summarization"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "other",
+  "gated": false,
+  "downloads": 45,
+  "likes": 0,
+  "created_at": "2026-08-07T08:54:08.000Z",
+  "last_modified": "2026-08-07T09:33:27.000Z",
+  "upstream_sha": "0f9227b1a3d9b95bfa8e80d9355688a72966b665",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/gahann/Nepali_law_articles_corpus",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "0f9227b1a3d9b95bfa8e80d9355688a72966b665",
+    "upstream_last_modified": "2026-08-07T09:33:27.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 0f9227b)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/gahann/Nepali_law_articles_corpus",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Individual articles remain the copyright of their original publishing\nsource; this dataset provides `url` and `source` fields for full\nattribution. This dataset is released for **non-commercial research use**\nin connection with the NyayaLM project. Redistribution of the full article\ntext for commercial purposes is not authorized without checking the\noriginal source's terms of use. If you are a rights holder and want your\ncontent removed, please open an issue on this repository.",
+      "source": "https://huggingface.co/datasets/gahann/Nepali_law_articles_corpus/raw/0f9227b1a3d9b95bfa8e80d9355688a72966b665/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": "Collected as part of the NyayaLM project (bilingual Nepali-English legal\nfoundation language model for Nepal), data collection component.",
+      "source": "https://huggingface.co/datasets/gahann/Nepali_law_articles_corpus/raw/0f9227b1a3d9b95bfa8e80d9355688a72966b665/README.md",
+      "via": "dataset card § Dataset Curators"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "Articles were identified by crawling a manually vetted list of trusted\ndomains — government portals, law firm publications, and legal-aid /\nhuman-rights NGOs — rather than through generic web search, in order to\nbias the corpus toward reliable, non-forum, non-AI-generated content, per\nthe project's source-quality requirements.",
+      "source": "https://huggingface.co/datasets/gahann/Nepali_law_articles_corpus/raw/0f9227b1a3d9b95bfa8e80d9355688a72966b665/README.md",
+      "via": "dataset card § Source Data"
+    },
+    "source_producers": null,
+    "annotation": {
+      "value": "No manual annotation was performed. Category and language labels are\nautomatically assigned (see Collection Methodology) and have not been\nhuman-verified at scale; spot-checking is recommended before high-stakes use.",
+      "source": "https://huggingface.co/datasets/gahann/Nepali_law_articles_corpus/raw/0f9227b1a3d9b95bfa8e80d9355688a72966b665/README.md",
+      "via": "dataset card § Annotations"
+    },
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "This dataset is intended to help ground an AI system in accurate,\naccessible legal and government-procedure explanation for Nepal, a\nlow-resource language and jurisdiction that is otherwise underserved by\nexisting NLP resources. It is **not** a substitute for professional legal\nadvice, and content generated from models trained on it should not be\ntreated as authoritative legal counsel.",
+      "source": "https://huggingface.co/datasets/gahann/Nepali_law_articles_corpus/raw/0f9227b1a3d9b95bfa8e80d9355688a72966b665/README.md",
+      "via": "dataset card § Social Impact and Intended Use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "question-answering",
+        "summarization"
+      ],
+      "source": "https://huggingface.co/datasets/gahann/Nepali_law_articles_corpus",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Source skew:** article counts are not evenly distributed across\n  domains (see Source Distribution above); downstream users may wish to\n  rebalance or weight sampling accordingly.\n- **No legal-accuracy verification:** articles reflect the publishing\n  source's interpretation of the law at the time of writing and may be\n  outdated relative to current statutes; this dataset should be paired with\n  primary statutory sources (e.g. `NepalLegalCorpus`) for anything requiring\n  legal accuracy or citation correctness.\n- **Automated categorization/language labels** are heuristic, not\n  human-verified, and may contain misclassifications.\n- **Commercial law-firm content** may include promotional framing alongside\n  genuine legal explanation.",
+      "source": "https://huggingface.co/datasets/gahann/Nepali_law_articles_corpus/raw/0f9227b1a3d9b95bfa8e80d9355688a72966b665/README.md",
+      "via": "dataset card § Known Limitations and Biases"
+    },
+    "personal_info": {
+      "value": "This corpus consists of published, publicly accessible educational and\nprocedural content. It is not expected to contain personal data about\nprivate individuals, but no automated PII scrubbing has been applied since\nthe collection scope (legal-education articles) does not typically involve\npersonal case details. Users working with this data for anything beyond\nresearch should independently verify this assumption.",
+      "source": "https://huggingface.co/datasets/gahann/Nepali_law_articles_corpus/raw/0f9227b1a3d9b95bfa8e80d9355688a72966b665/README.md",
+      "via": "dataset card § Personal and Sensitive Information"
+    },
+    "citation": {
+      "value": "@misc{nyayalm2026corpus,\n  title        = {Nepal Legal \\& Government Education Corpus},\n  author       = {NyayaLM Project Contributors},\n  year         = {2026},\n  howpublished = {\\url{https://huggingface.co/datasets/gahann/Nepali_law_articles_corpus}},\n  note         = {Data collection component of the NyayaLM bilingual legal foundation model project}\n}",
+      "source": "https://huggingface.co/datasets/gahann/Nepali_law_articles_corpus/raw/0f9227b1a3d9b95bfa8e80d9355688a72966b665/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/gahann/Nepali_law_articles_corpus/raw/0f9227b1a3d9b95bfa8e80d9355688a72966b665/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:24.402Z",
+      "upstream_sha": "0f9227b1a3d9b95bfa8e80d9355688a72966b665"
+    },
+    "landing_page": null,
+    "score": 5,
+    "missing": []
+  }
+}

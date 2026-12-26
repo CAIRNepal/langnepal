@@ -1,0 +1,131 @@
+{
+  "id": "hf:omarkamali/wikipedia-labels",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Wikipedia Structural Labels",
+  "hf_id": "omarkamali/wikipedia-labels",
+  "url": "https://huggingface.co/datasets/omarkamali/wikipedia-labels",
+  "author": "omarkamali",
+  "description": "Wikipedia Structural Labels Dataset This dataset contains structural labels (namespaces and their aliases) for 358 Wikipedia languages. It is designed to help researchers and developers clean Wikipedia content by identifying and removing structural noise (e.g., \"Category:\", \"File:\", \"Template:\") across all supported languages. This is a sister project to wikipedia-monthly and is maintained by omarkamali. Dataset Structure The dataset is provided in Hugging Face…",
+  "languages": [
+    "awa",
+    "dty",
+    "mai",
+    "npi",
+    "new",
+    "sat"
+  ],
+  "language_count": 352,
+  "scope": "multilingual",
+  "tasks": [
+    "text-retrieval",
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 84,
+  "likes": 2,
+  "created_at": "2026-01-01T15:36:33.000Z",
+  "last_modified": "2026-01-01T15:45:50.000Z",
+  "upstream_sha": "35e1f51325010fd27e32d3c2d4791abc2964e521",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/omarkamali/wikipedia-labels",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:dty",
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:new",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "35e1f51325010fd27e32d3c2d4791abc2964e521",
+    "upstream_last_modified": "2026-01-01T15:45:50.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 35e1f51)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/omarkamali/wikipedia-labels",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This dataset is derived from Wikipedia/MediaWiki and is subject to the same licensing terms as Wikipedia data (**CC BY-SA 4.0**).",
+      "source": "https://huggingface.co/datasets/omarkamali/wikipedia-labels/raw/35e1f51325010fd27e32d3c2d4791abc2964e521/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "omarkamali"
+      ],
+      "source": "https://huggingface.co/datasets/omarkamali/wikipedia-labels",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-retrieval",
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/omarkamali/wikipedia-labels",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/omarkamali/wikipedia-labels/raw/35e1f51325010fd27e32d3c2d4791abc2964e521/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:12.644Z",
+      "upstream_sha": "35e1f51325010fd27e32d3c2d4791abc2964e521"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

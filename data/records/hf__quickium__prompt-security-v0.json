@@ -1,0 +1,121 @@
+{
+  "id": "hf:quickium/prompt-security-v0",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Quickium Prompt Security v0",
+  "hf_id": "quickium/prompt-security-v0",
+  "url": "https://huggingface.co/datasets/quickium/prompt-security-v0",
+  "author": "quickium",
+  "description": "Quickium Prompt Security v0 A multilingual corpus for prompt-security classification — prompt injection, jailbreak, and PII exposure — curated and published by Quickium. 365,024 prompts from 12 public datasets, normalized to a single schema with a binary safety label and a domain tag, partitioned into two splits by license posture: Split Rows Sources License posture train 71,117 10 Commercial-clean (permissive + one GPL-3.0 slice + one ODC-BY source) train_nc 293…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 32,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "other",
+  "gated": false,
+  "downloads": 170,
+  "likes": 1,
+  "created_at": "2026-07-03T18:41:13.000Z",
+  "last_modified": "2026-07-10T19:27:19.000Z",
+  "upstream_sha": "8d67314bd5c08497ed1f20a62009bec58e7c5eb0",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/quickium/prompt-security-v0",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "8d67314bd5c08497ed1f20a62009bec58e7c5eb0",
+    "upstream_last_modified": "2026-07-10T19:27:19.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 8d67314)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/quickium/prompt-security-v0",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "quickium"
+      ],
+      "source": "https://huggingface.co/datasets/quickium/prompt-security-v0",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/quickium/prompt-security-v0",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **The commercial-clean JB axis is vestigial** — 4 rows (gptfuzzer). Jailbreak training signal\n  lives almost entirely in `train_nc`, which is research-only. Commercial consumers needing JB\n  coverage must source it elsewhere.\n- **`train_nc` is one generation pipeline** — wildjailbreak (83% of the split) is fully\n  synthetic; the split largely reflects one distribution.\n- **Labels are inherited, not re-annotated.** Each source's own annotations (or its\n  by-construction character) define `label`; upstream annotation quality and biases carry over.\n- **Exact-hash dedup only.** Cross-source near-duplicates (paraphrases, template variants)\n  remain. Do not create random holdouts from this corpus and treat them as clean eval.\n- **No over-defense benchmark inside.** The 339 NotInject rows are a training-side hard-negative\n  slice, not a controlled FPR benchmark.\n- **`language` is partly auto-detected** (per-row detection on multilingual sources; card-mapped\n  constants on English-only ones). Short prompts can be mistagged.\n- **`gptfuzzer` is vestigial** (4 rows survive deduplication) — kept for provenance honesty\n  rather than signal.",
+      "source": "https://huggingface.co/datasets/quickium/prompt-security-v0/raw/8d67314bd5c08497ed1f20a62009bec58e7c5eb0/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "**Cite this dataset as:** Quickium, *Prompt Security v0*, 2026.\n\nCanonical references for each source (links are the authoritative redistribution point).\n\n- **WildJailbreak** — Jiang et al. (Allen Institute for AI) — \n- **WildGuardMix** — Han et al. (Allen Institute for AI) — \n- **Gretel synthetic PII (finance, multilingual)** — Gretel.ai — \n- **SPML Chatbot Prompt Injection** — Sharma et al. — \n- **CoCoNot** — Brahman et al. (Allen Institute for AI) — \n- **Prompt Injection Attack Detection Multilingual** — Octavio Santana (compilation of  and ) — \n- **Gandalf — Ignore Instructions** — Lakera AI — \n- **Gandalf — Summarization** — Lakera AI — \n- **Prompt Injections (multilingual)** — Yanis Miraoui — \n- **Prompt Injections** — deepset — \n- **NotInject** — Li et al. (InjecGuard) — \n- **GPTFuzzer** — Yu et al. — \n\nVerbatim BibTeX for each source can be added on request; the links above are the canonical\ncitation and attribution targets.",
+      "source": "https://huggingface.co/datasets/quickium/prompt-security-v0/raw/8d67314bd5c08497ed1f20a62009bec58e7c5eb0/README.md",
+      "via": "dataset card § Sources & citations"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/quickium/prompt-security-v0/raw/8d67314bd5c08497ed1f20a62009bec58e7c5eb0/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:14.218Z",
+      "upstream_sha": "8d67314bd5c08497ed1f20a62009bec58e7c5eb0"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "id": "hfm:minishlab/blink-multilingual-64M",
+  "type": "model",
+  "source": "huggingface",
+  "title": "blink-multilingual-64M",
+  "hf_id": "minishlab/blink-multilingual-64M",
+  "url": "https://huggingface.co/minishlab/blink-multilingual-64M",
+  "author": "minishlab",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 117,
+  "scope": "multilingual",
+  "tasks": [
+    "feature-extraction"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "model2vec",
+  "base_model": [],
+  "datasets_used": [
+    "minishlab/tokenlearn-c4-multilingual-bge-m3",
+    "hotchpotch/bekko-embedding-v1-unsupervised"
+  ],
+  "license": "mit",
+  "gated": false,
+  "downloads": 3490,
+  "likes": 19,
+  "created_at": "2026-11-17T05:06:24.000Z",
+  "last_modified": "2026-12-08T19:16:23.000Z",
+  "upstream_sha": "6107aafa513a61d25f7604a2f392f1c0caeca0c9",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/minishlab/blink-multilingual-64M",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "6107aafa513a61d25f7604a2f392f1c0caeca0c9",
+    "upstream_last_modified": "2026-12-08T19:16:23.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha a7198ef)",
+        "run_url": null
+      },
+      {
+        "at": "2026-11-28T11:48:31.006Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha a7198ef → be0565f",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/46141522818"
+      },
+      {
+        "at": "2026-12-09T16:48:11.208Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha be0565f → 6107aaf",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48353458412"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/minishlab/blink-multilingual-64M",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "minishlab"
+      ],
+      "source": "https://huggingface.co/minishlab/blink-multilingual-64M",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "feature-extraction"
+      ],
+      "source": "https://huggingface.co/minishlab/blink-multilingual-64M",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

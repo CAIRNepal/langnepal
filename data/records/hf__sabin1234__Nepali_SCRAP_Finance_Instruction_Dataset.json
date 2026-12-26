@@ -1,0 +1,124 @@
+{
+  "id": "hf:sabin1234/Nepali_SCRAP_Finance_Instruction_Dataset",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali_SCRAP_Finance_Instruction_Dataset",
+  "hf_id": "sabin1234/Nepali_SCRAP_Finance_Instruction_Dataset",
+  "url": "https://huggingface.co/datasets/sabin1234/Nepali_SCRAP_Finance_Instruction_Dataset",
+  "author": "sabin1234",
+  "description": "Nepali Finance Instruction Dataset File: NEPALI_finance_scrap_dataset_1.jsonl A single-turn, ShareGPT-style question–answer dataset written in Nepali (Devanagari script) that covers banking, financial institutions, capital markets, taxation, public budgets, macro-economic indicators, international trade and a few adjacent public-finance topics of Nepal. Every answer is grounded in a row of a structured source table (CSV / statistical table), so the data is mainly useful for…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 0,
+  "scope": "focused",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 96,
+  "likes": 0,
+  "created_at": "2026-10-11T10:40:06.000Z",
+  "last_modified": "2026-10-15T10:12:17.000Z",
+  "upstream_sha": "3f25c337ed20e5fd6c6f4684e56441b35ac25239",
+  "arxiv": [],
+  "doi": null,
+  "inferred_languages": [
+    "npi"
+  ],
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/sabin1234/Nepali_SCRAP_Finance_Instruction_Dataset",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "3f25c337ed20e5fd6c6f4684e56441b35ac25239",
+    "upstream_last_modified": "2026-10-15T10:12:17.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 3f25c33)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/sabin1234/Nepali_SCRAP_Finance_Instruction_Dataset",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "lic = clean.license.fillna(\"\")\npermissive = clean[lic.str.contains(\"CC0|CC-BY|CC BY 4.0\", case=False) &\n                   ~lic.str.contains(\"-sa\", case=False)]\n```",
+      "source": "https://huggingface.co/datasets/sabin1234/Nepali_SCRAP_Finance_Instruction_Dataset/raw/3f25c337ed20e5fd6c6f4684e56441b35ac25239/README.md",
+      "via": "dataset card § licence-aware subset (example: CC0 and CC BY only)"
+    },
+    "curators": {
+      "value": [
+        "sabin1234"
+      ],
+      "source": "https://huggingface.co/datasets/sabin1234/Nepali_SCRAP_Finance_Instruction_Dataset",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": {
+      "value": "| Intended use | Notes |\n|---|---|\n| Instruction-tuning or domain adaptation of Nepali LLMs on finance and economic statistics | Mix with general data (Section 11) |\n| Benchmarking factual recall of Nepali financial entities and figures | Use the deduplicated, conflict-free subset |\n| Multiple-choice evaluation of knowledge about Nepali bank branches | `bfi_nepal_mcq`, 3,979 questions |\n| Retrieval-augmented QA experiments | Use `grounding` fields (bank indicators, saving accounts, NEPSE) as the retrieval target |\n| Research on numeric-fact handling, number formatting and script mixing in Nepali | Mixed digit scripts and units |\n\n| Out-of-scope use | Reason |\n|---|---|\n| Financial, investment, tax or legal advice | Facts are historical table values; the data contains known errors (Section 9) |\n| Up-to-date market or macro-economic information | Snapshots of past periods |\n| Training a general-purpose chat model on this data alone | Short, template-driven, single-turn |\n| Treating all failed-bank rows as Nepali institutions | They are U.S. bank records |\n\n---",
+      "source": "https://huggingface.co/datasets/sabin1234/Nepali_SCRAP_Finance_Instruction_Dataset/raw/3f25c337ed20e5fd6c6f4684e56441b35ac25239/README.md",
+      "via": "dataset card § 12. Intended and out-of-scope uses"
+    },
+    "tasks": null,
+    "limitations": {
+      "value": "| Area | Limitation |\n|---|---|\n| Diversity | Question wording is template-driven. There are 21,554 unique questions, but many differ only in the entity, year or metric. Linguistic variety is much lower than the row count suggests. |\n| Reasoning | Almost no multi-step reasoning, no chain-of-thought, no calculation beyond simple differences and comparisons. |\n| Dialogue | Single turn only; no system prompts, no follow-up questions, no multi-turn context. |\n| Answer length | Short (median 68 characters); not suited for long-form generation training on its own. |\n| Question types | No \"why\", \"when\" or \"where\" questions; very few open-ended or explanatory prompts. |\n| Imbalance | 76.5% of unique pairs belong to banking; forestry, disasters and co-operatives together are about 1%. |\n| Time sensitivity | All figures are snapshots of the source tables; many are historical (Bikram Sambat years, 2005–2025). |\n| Geography | Failed-bank records describe non-Nepali (U.S.) institutions; they are not Nepali financial facts. |\n| Evaluation | No official train/validation/test split is provided; build your own group-aware split (Section 10.8). |\n\n---",
+      "source": "https://huggingface.co/datasets/sabin1234/Nepali_SCRAP_Finance_Instruction_Dataset/raw/3f25c337ed20e5fd6c6f4684e56441b35ac25239/README.md",
+      "via": "dataset card § 9.3 Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{nepali_finance_instruction_dataset,\n  title  = {Nepali Finance Instruction Dataset (NEPALI_finance_scrap_dataset_1)},\n  author = {SABIN BHATTARAI},\n  year   = {2026},\n  url    = {https://huggingface.co/datasets/sabin1234/Nepali_SCRAP_Finance_Instruction_Dataset},\n  note   = {Table-grounded Nepali question-answer pairs on banking, taxation, budgets, trade and macro-economic indicators}\n}",
+      "source": "https://huggingface.co/datasets/sabin1234/Nepali_SCRAP_Finance_Instruction_Dataset/raw/3f25c337ed20e5fd6c6f4684e56441b35ac25239/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/sabin1234/Nepali_SCRAP_Finance_Instruction_Dataset/raw/3f25c337ed20e5fd6c6f4684e56441b35ac25239/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:57.432Z",
+      "upstream_sha": "3f25c337ed20e5fd6c6f4684e56441b35ac25239"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

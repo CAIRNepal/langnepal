@@ -1,0 +1,123 @@
+{
+  "id": "hf:Somtharu181coder/educational_domain_dataset",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "educational_domain_dataset",
+  "hf_id": "Somtharu181coder/educational_domain_dataset",
+  "url": "https://huggingface.co/datasets/Somtharu181coder/educational_domain_dataset",
+  "author": "Somtharu181coder",
+  "description": "Nepali Grounded Education QA (OpenHermes-format) A small, fact-grounded Nepali instruction-tuning dataset of question–answer pairs about student enrollment statistics from Nepal's Ministry of Education. Every answer is anchored to a real numeric value pulled from government open data — nothing in the answers is model-hallucinated. Dataset Summary Rows 611 Language Nepali (Devanagari script) Format ShareGPT / hermes-instruction-response…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "question-answering",
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 15,
+  "likes": 0,
+  "created_at": "2026-08-24T09:26:01.000Z",
+  "last_modified": "2026-08-24T09:31:53.000Z",
+  "upstream_sha": "92ad192f66c25b1ab975d0f0c9dca8102e679538",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Somtharu181coder/educational_domain_dataset",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "92ad192f66c25b1ab975d0f0c9dca8102e679538",
+    "upstream_last_modified": "2026-08-24T09:31:53.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 92ad192)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/Somtharu181coder/educational_domain_dataset",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Somtharu181coder"
+      ],
+      "source": "https://huggingface.co/datasets/Somtharu181coder/educational_domain_dataset",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering",
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/Somtharu181coder/educational_domain_dataset",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Single topic, single year.** Every row is derived from one CSV (janajati enrollment\n  by district and grade, fiscal year 2011–012 BS). This dataset is narrow by design —\n  useful for grounded numeric QA in Nepali, not a general-purpose instruction dataset.\n- **Uneven grade coverage.** Grade 10 has roughly a third as many rows as Grade 4,\n  reflecting gaps in the source CSV rather than sampling choice.\n- **Arabic numerals only.** All numeric values in answers use Western digits (0–9)\n  rather than Devanagari numerals (०-९). If your downstream use case needs Devanagari\n  numeral consistency, a numeral-conversion pass is required before use.\n- **Single generation behavior.** All 611 rows use the `paraphrase` behavior — there is\n  no lexical/structural diversity from alternate generation strategies.\n- **Inherited source metadata quirk.** The `metadata.publisher` field on every row\n  reads \"Agriculture Inputs Company Limited,\" which does not match the actual\n  publishing body (Ministry of Education). This is inherited as-is from Open Data\n  Nepal's portal metadata and was not corrected, to preserve source-provenance\n  traceability; it should not be read as the actual publisher of the underlying\n  statistics.\n- **No held-out human review.** Audit checks above are automated (structural,\n  Unicode, contamination, and grounding-fidelity checks). No manual human-annotator\n  review pass has been run on this release.",
+      "source": "https://huggingface.co/datasets/Somtharu181coder/educational_domain_dataset/raw/92ad192f66c25b1ab975d0f0c9dca8102e679538/README.md",
+      "via": "dataset card § Known Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{nepali_grounded_education_qa,\n  title  = {Nepali Grounded Education QA},\n  author = {Tharu, Som Narayan},\n  year   = {2026},\n  note   = {Derived from Nepal Ministry of Education enrollment statistics, Open Data Nepal},\n  url    = {<add your Hugging Face repo URL here>}\n}",
+      "source": "https://huggingface.co/datasets/Somtharu181coder/educational_domain_dataset/raw/92ad192f66c25b1ab975d0f0c9dca8102e679538/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Somtharu181coder/educational_domain_dataset/raw/92ad192f66c25b1ab975d0f0c9dca8102e679538/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:45.069Z",
+      "upstream_sha": "92ad192f66c25b1ab975d0f0c9dca8102e679538"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

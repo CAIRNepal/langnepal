@@ -1,0 +1,121 @@
+{
+  "id": "hf:edumaharshi/himalaya-devanagari-ocr",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Himalaya Devanagari OCR",
+  "hf_id": "edumaharshi/himalaya-devanagari-ocr",
+  "url": "https://huggingface.co/datasets/edumaharshi/himalaya-devanagari-ocr",
+  "author": "edumaharshi",
+  "description": "Himalaya Devanagari OCR (himalaya-devanagari-ocr) A corpus of OCR-derived full text of ~1,000 Nepali-language books and documents in Devanagari script, totaling ~110,800 text pages. The collection includes school textbooks and teacher guides, curriculum and examination materials, literary works, essays and periodicals, dictionaries/glossaries, and government planning documents — largely in Nepali, with smaller amounts of English, Sanskrit, and other languages of Nepal.…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "cc-by-nc-nd-3.0",
+  "gated": false,
+  "downloads": 25,
+  "likes": 0,
+  "created_at": "2026-11-06T13:01:36.000Z",
+  "last_modified": "2026-11-06T13:03:45.000Z",
+  "upstream_sha": "7acbbfcd59b320e894ad40445d87f23aa5d50899",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/edumaharshi/himalaya-devanagari-ocr",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "7acbbfcd59b320e894ad40445d87f23aa5d50899",
+    "upstream_last_modified": "2026-11-06T13:03:45.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 7acbbfc)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-nd-3.0",
+      "source": "https://huggingface.co/datasets/edumaharshi/himalaya-devanagari-ocr",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "edumaharshi"
+      ],
+      "source": "https://huggingface.co/datasets/edumaharshi/himalaya-devanagari-ocr",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "- Training and evaluating Nepali / Devanagari NLP tasks (LM pre-training,\n  tokenization studies, retrieval, text classification across document types).\n- OCR evaluation and post-correction research.\n- Education and curriculum research on Nepali-language school materials.",
+      "source": "https://huggingface.co/datasets/edumaharshi/himalaya-devanagari-ocr/raw/7acbbfcd59b320e894ad40445d87f23aa5d50899/README.md",
+      "via": "dataset card § Intended use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/edumaharshi/himalaya-devanagari-ocr",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- Machine-recognized text only; **no human-verified ground truth** is included.\n- No provenance metadata per file beyond the in-file `Title`/`Author`/`Publisher`\n  header.\n- Uneven document quality: some material comes from decades-old print scans.\n- The corpus draws from a single web collection, so genre coverage is uneven.\n- Two documents with truncated identical filenames are disambiguated with a\n  ` (२)` suffix.",
+      "source": "https://huggingface.co/datasets/edumaharshi/himalaya-devanagari-ocr/raw/7acbbfcd59b320e894ad40445d87f23aa5d50899/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/edumaharshi/himalaya-devanagari-ocr/raw/7acbbfcd59b320e894ad40445d87f23aa5d50899/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:54.089Z",
+      "upstream_sha": "7acbbfcd59b320e894ad40445d87f23aa5d50899"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "citation"
+    ]
+  }
+}

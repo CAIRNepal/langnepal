@@ -1,0 +1,177 @@
+{
+  "id": "hf:PaDaS-Lab/webfaq",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "webfaq",
+  "hf_id": "PaDaS-Lab/webfaq",
+  "url": "https://huggingface.co/datasets/PaDaS-Lab/webfaq",
+  "author": "PaDaS-Lab",
+  "description": "WebFAQ Q&A Dataset Overview | Details | Structure | Examples | Considerations | License | Citation | Contact | Acknowledgement Overview The WebFAQ Q&A Dataset is a broad-coverage corpus of 96 million natural question-answer (QA) pairs in 75 languages, gathered from FAQ pages on the web. It leverages structured schema.org FAQPage annotations, making it a unique resource for large-scale Question Answering…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 75,
+  "scope": "multilingual",
+  "tasks": [
+    "question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 96269606,
+      "bytes": 0
+    },
+    "per_language": {
+      "npi": {
+        "rows": 1610,
+        "bytes": 0,
+        "configs": [
+          "nep"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10M<n<100M",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 3388,
+  "likes": 25,
+  "created_at": "2025-02-06T11:03:45.000Z",
+  "last_modified": "2025-07-07T09:52:58.000Z",
+  "upstream_sha": "692dd5d911a9f0172215e82e5fa1fb1fc2cc9c6e",
+  "arxiv": [
+    "2502.20936"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/PaDaS-Lab/webfaq",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:nep"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "692dd5d911a9f0172215e82e5fa1fb1fc2cc9c6e",
+    "upstream_last_modified": "2025-07-07T09:52:58.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 692dd5d)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/PaDaS-Lab/webfaq",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "The **Collection of WebFAQ Datasets** is shared under [**Creative Commons Attribution 4.0 (CC BY 4.0)**](https://creativecommons.org/licenses/by/4.0/) license.\n\n> **Note**: The dataset is derived from public webpages in Common Crawl snapshots (2022–2024) and intended for **research purposes**. Each FAQ’s text is published by the original website under their terms. Downstream users should verify any usage constraints from the **original websites** as well as [Common Crawl’s Terms of Use](https://commoncrawl.org/terms-of-use/).",
+      "source": "https://huggingface.co/datasets/PaDaS-Lab/webfaq/raw/692dd5d911a9f0172215e82e5fa1fb1fc2cc9c6e/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "PaDaS-Lab"
+      ],
+      "source": "https://huggingface.co/datasets/PaDaS-Lab/webfaq",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/PaDaS-Lab/webfaq",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{dinzinger2025webfaq,\n    title={WebFAQ: A Multilingual Collection of Natural Q&amp;A Datasets for Dense Retrieval},\n    author={Michael Dinzinger and Laura Caspari and Kanishka Ghosh Dastidar and Jelena Mitrović and Michael Granitzer},\n    year={2025},\n    eprint={2502.20936},\n    archivePrefix={arXiv},\n    primaryClass={cs.CL}\n}",
+      "source": "https://huggingface.co/datasets/PaDaS-Lab/webfaq/raw/692dd5d911a9f0172215e82e5fa1fb1fc2cc9c6e/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/PaDaS-Lab/webfaq/raw/692dd5d911a9f0172215e82e5fa1fb1fc2cc9c6e/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:51.104Z",
+      "upstream_sha": "692dd5d911a9f0172215e82e5fa1fb1fc2cc9c6e"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2502.20936",
+      "title": "WebFAQ: A Multilingual Collection of Natural Q&amp;A Datasets for Dense Retrieval",
+      "year": 2025,
+      "authors": [
+        "Michael Dinzinger",
+        "Laura Caspari",
+        "Kanishka Ghosh Dastidar",
+        "Jelena Mitrović",
+        "Michael Granitzer"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2502.20936",
+      "pdf": "https://arxiv.org/pdf/2502.20936",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/PaDaS-Lab/webfaq"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "id": "hf:sabin1234/Real_Scarp_Nepali_FINANCE_FAQ_Complile_Dataset",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Real_Scarp_Nepali_FINANCE_FAQ_Complile_Dataset",
+  "hf_id": "sabin1234/Real_Scarp_Nepali_FINANCE_FAQ_Complile_Dataset",
+  "url": "https://huggingface.co/datasets/sabin1234/Real_Scarp_Nepali_FINANCE_FAQ_Complile_Dataset",
+  "author": "sabin1234",
+  "description": "Nepali Finance FAQ (“Scrap” Release) — Instruction-Following Dataset A Nepali-language (Devanagari) question–answer dataset for the finance domain of Nepal: banking, central-bank policy, digital payments, stock market (NEPSE), dividends, mutual funds, pensions, provident fund, insurance, microfinance and cooperatives. Every record is a single-turn conversation (one question, one answer) in ShareGPT-style format, together with full provenance and generation metadata.…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 0,
+  "scope": "focused",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 25,
+  "likes": 0,
+  "created_at": "2026-10-11T09:52:24.000Z",
+  "last_modified": "2026-10-11T09:57:40.000Z",
+  "upstream_sha": "0e943b7e9f784b75e75281e3fb707869ed2fa7f1",
+  "arxiv": [],
+  "doi": null,
+  "inferred_languages": [
+    "npi"
+  ],
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/sabin1234/Real_Scarp_Nepali_FINANCE_FAQ_Complile_Dataset",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "0e943b7e9f784b75e75281e3fb707869ed2fa7f1",
+    "upstream_last_modified": "2026-10-11T09:57:40.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 0e943b7)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/sabin1234/Real_Scarp_Nepali_FINANCE_FAQ_Complile_Dataset",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "sabin1234"
+      ],
+      "source": "https://huggingface.co/datasets/sabin1234/Real_Scarp_Nepali_FINANCE_FAQ_Complile_Dataset",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": {
+      "value": "| Topic | Observation | Suggested handling |\n|:---|:---|:---|\n| Template dominance | 67.0% of rows are templated; ShareHub has 8 fixed question forms, dividends 6 forms | Down-sample if you need linguistic diversity; or use `source_name` to weight sources |\n| Time-sensitive facts | ShareHub prices, market caps, ratios and “as of ” statements are a **snapshot** (most last-price answers say “सेप्टेम्बर १७ सम्म” = “as of September 17”, a few carry earlier dates); NEPSE dividend values are historical | Do not treat as current market data; avoid training the model to *recall* prices |\n| Behavior diversity | Only 2 behaviors; no refusals, clarifications, multi-turn, system prompts | Mix with other instruction data if you need these behaviors |\n| Label coverage | `question_type` ‘जानकारीमूलक’ and ‘प्रक्रियामूलक’ exist only for Lemonn rows | Use text-based patterns (§9) rather than the label for fine-grained analysis |\n| Content identical to another release | Text and metadata are byte-identical to the Devanagari release `finance_nepali_faq.jsonl`; only `id` differs (§1) | Do not mix both in one training set (every example would appear twice); join via `source_row_id` (§3.9) |\n| Row order / leakage | Rows are grouped (ShareHub 5–7 consecutive rows per security; dividends by company) — a sequential cut or random row split leaks entities across splits | Use the group-aware split (§3.10) |\n| Duplicates | 25 duplicate questions and 4 fully duplicated (Q, A) pairs (e.g. generic “… के हो?…",
+      "source": "https://huggingface.co/datasets/sabin1234/Real_Scarp_Nepali_FINANCE_FAQ_Complile_Dataset/raw/0e943b7e9f784b75e75281e3fb707869ed2fa7f1/README.md",
+      "via": "dataset card § 13. Data quality notes and known limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "```\nNepali Finance FAQ — instruction-following dataset (6,635 single-turn conversations), v1.\n```",
+      "source": "https://huggingface.co/datasets/sabin1234/Real_Scarp_Nepali_FINANCE_FAQ_Complile_Dataset/raw/0e943b7e9f784b75e75281e3fb707869ed2fa7f1/README.md",
+      "via": "dataset card § Citation"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/sabin1234/Real_Scarp_Nepali_FINANCE_FAQ_Complile_Dataset/raw/0e943b7e9f784b75e75281e3fb707869ed2fa7f1/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:21.694Z",
+      "upstream_sha": "0e943b7e9f784b75e75281e3fb707869ed2fa7f1"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

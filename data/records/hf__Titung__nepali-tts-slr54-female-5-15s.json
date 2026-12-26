@@ -1,0 +1,123 @@
+{
+  "id": "hf:Titung/nepali-tts-slr54-female-5-15s",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepali-tts-slr54-female-5-15s",
+  "hf_id": "Titung/nepali-tts-slr54-female-5-15s",
+  "url": "https://huggingface.co/datasets/Titung/nepali-tts-slr54-female-5-15s",
+  "author": "Titung",
+  "description": "Nepali TTS — Female Voices (5–15s) Filtered and annotated subset of lilgoose777/nepali-tts-slr54-part-b. Processing Source: lilgoose777/nepali-tts-slr54-part-b Duration filter: 5.0s – 15.0s Gender filter: Female only Confidence threshold: ≥ 0.8 Total samples: 564 Approx. audio: 0.97 hours Dataset Columns Column Type Description audio Audio (16kHz) WAV audio text string Nepali transcript text_description string Speaker/style…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-to-speech"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 28,
+  "likes": 0,
+  "created_at": "2026-05-12T14:56:16.000Z",
+  "last_modified": "2026-05-12T14:58:24.000Z",
+  "upstream_sha": "22b9a789b4fa9062660206283417684bc6aade4c",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Titung/nepali-tts-slr54-female-5-15s",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "22b9a789b4fa9062660206283417684bc6aade4c",
+    "upstream_last_modified": "2026-05-12T14:58:24.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 22b9a78)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/Titung/nepali-tts-slr54-female-5-15s",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Titung"
+      ],
+      "source": "https://huggingface.co/datasets/Titung/nepali-tts-slr54-female-5-15s",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "Fine-tuning Indic Parler-TTS or other Nepali TTS systems.",
+      "source": "https://huggingface.co/datasets/Titung/nepali-tts-slr54-female-5-15s/raw/22b9a789b4fa9062660206283417684bc6aade4c/README.md",
+      "via": "dataset card § Intended Use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-to-speech"
+      ],
+      "source": "https://huggingface.co/datasets/Titung/nepali-tts-slr54-female-5-15s",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": {
+      "value": 0.97,
+      "source": "https://huggingface.co/datasets/Titung/nepali-tts-slr54-female-5-15s/raw/22b9a789b4fa9062660206283417684bc6aade4c/README.md",
+      "via": "dataset card text: “- **Confidence threshold**: ≥ 0.8 - **Total samples**: 564 - **Approx. audio**: 0.97 hours ## Dataset Columns | Column | Type | Description | |---|---|---| | `audio` |”"
+    },
+    "card": {
+      "url": "https://huggingface.co/datasets/Titung/nepali-tts-slr54-female-5-15s/raw/22b9a789b4fa9062660206283417684bc6aade4c/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:35.312Z",
+      "upstream_sha": "22b9a789b4fa9062660206283417684bc6aade4c"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "citation"
+    ]
+  }
+}

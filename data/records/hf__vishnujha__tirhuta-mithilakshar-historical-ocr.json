@@ -1,0 +1,122 @@
+{
+  "id": "hf:vishnujha/tirhuta-mithilakshar-historical-ocr",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "tirhuta-mithilakshar-historical-ocr",
+  "hf_id": "vishnujha/tirhuta-mithilakshar-historical-ocr",
+  "url": "https://huggingface.co/datasets/vishnujha/tirhuta-mithilakshar-historical-ocr",
+  "author": "vishnujha",
+  "description": "Tirhuta (Mithilakshar) Synthetic Archival OCR Dataset & Locked Historical Benchmark Open-source archival training dataset and locked real-manuscript evaluation benchmark for word- and line-level Optical Character Recognition of historical Tirhuta (Mithilakshar) manuscripts—the traditional script of the Maithili language. Dataset Configurations historical_benchmark (Locked Real Manuscript Evaluation, N = 98 crops across 6 plates): adapt (N = 24): Few-shot…",
+  "languages": [
+    "mai"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "image-to-text"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "image",
+    "text"
+  ],
+  "media": "image",
+  "volume": {
+    "total": {
+      "rows": 41698,
+      "bytes": 190359343
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10K<n<100K",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 183,
+  "likes": 0,
+  "created_at": "2026-12-08T16:22:56.000Z",
+  "last_modified": "2026-12-08T16:23:38.000Z",
+  "upstream_sha": "8edf71144923db55b7ebf0186914d8dd590e4d6b",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/vishnujha/tirhuta-mithilakshar-historical-ocr",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai"
+    ],
+    "first_seen_at": "2026-12-09T16:48:11.208Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "8edf71144923db55b7ebf0186914d8dd590e4d6b",
+    "upstream_last_modified": "2026-12-08T16:23:38.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-09T16:48:11.208Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 8edf711)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48353458412"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/vishnujha/tirhuta-mithilakshar-historical-ocr",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "vishnujha"
+      ],
+      "source": "https://huggingface.co/datasets/vishnujha/tirhuta-mithilakshar-historical-ocr",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "image-to-text"
+      ],
+      "source": "https://huggingface.co/datasets/vishnujha/tirhuta-mithilakshar-historical-ocr",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/vishnujha/tirhuta-mithilakshar-historical-ocr/raw/8edf71144923db55b7ebf0186914d8dd590e4d6b/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-09T16:48:39.798Z",
+      "upstream_sha": "8edf71144923db55b7ebf0186914d8dd590e4d6b"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

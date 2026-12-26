@@ -1,0 +1,159 @@
+{
+  "id": "hf:TaiMingLu/Multilingual-Benchmark",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Multilingual-Benchmark",
+  "hf_id": "TaiMingLu/Multilingual-Benchmark",
+  "url": "https://huggingface.co/datasets/TaiMingLu/Multilingual-Benchmark",
+  "author": "TaiMingLu",
+  "description": "These are the GSM8K and ARC dataset translated by Google Translate. BibTex @misc{lu2024languagecountslearnunlearn, title={Every Language Counts: Learn and Unlearn in Multilingual LLMs}, author={Taiming Lu and Philipp Koehn}, year={2024}, eprint={2406.13748}, archivePrefix={arXiv}, primaryClass={cs.CL}, url={https://arxiv.org/abs/2406.13748}, }",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 31,
+  "scope": "multilingual",
+  "tasks": [
+    "zero-shot-classification",
+    "question-answering",
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 162,
+  "likes": 3,
+  "created_at": "2024-07-06T18:24:12.000Z",
+  "last_modified": "2024-12-01T06:22:38.000Z",
+  "upstream_sha": "801297609d9203fefeeec8a0ca0601e58e18f549",
+  "arxiv": [
+    "2406.13748"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/TaiMingLu/Multilingual-Benchmark",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "801297609d9203fefeeec8a0ca0601e58e18f549",
+    "upstream_last_modified": "2024-12-01T06:22:38.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 8012976)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/TaiMingLu/Multilingual-Benchmark",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "TaiMingLu"
+      ],
+      "source": "https://huggingface.co/datasets/TaiMingLu/Multilingual-Benchmark",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "zero-shot-classification",
+        "question-answering",
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/TaiMingLu/Multilingual-Benchmark",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/TaiMingLu/Multilingual-Benchmark/raw/801297609d9203fefeeec8a0ca0601e58e18f549/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:00.153Z",
+      "upstream_sha": "801297609d9203fefeeec8a0ca0601e58e18f549"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2406.13748",
+      "title": "Learn and Unlearn: Addressing Misinformation in Multilingual LLMs",
+      "year": 2024,
+      "authors": [
+        "Taiming Lu",
+        "Philipp Koehn"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2406.13748",
+      "pdf": "https://arxiv.org/pdf/2406.13748",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/TaiMingLu/Multilingual-Benchmark",
+          "https://huggingface.co/datasets/TaiMingLu/Multilingual-Benchmark/raw/801297609d9203fefeeec8a0ca0601e58e18f549/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

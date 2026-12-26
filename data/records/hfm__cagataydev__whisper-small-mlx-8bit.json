@@ -1,0 +1,108 @@
+{
+  "id": "hfm:cagataydev/whisper-small-mlx-8bit",
+  "type": "model",
+  "source": "huggingface",
+  "title": "whisper-small-mlx-8bit",
+  "hf_id": "cagataydev/whisper-small-mlx-8bit",
+  "url": "https://huggingface.co/cagataydev/whisper-small-mlx-8bit",
+  "author": "cagataydev",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 99,
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "modalities": [],
+  "media": "audio",
+  "library": "mlx",
+  "base_model": [
+    "openai/whisper-small"
+  ],
+  "datasets_used": [],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 33,
+  "likes": 0,
+  "created_at": "2026-12-14T07:03:08.000Z",
+  "last_modified": "2026-12-14T07:23:25.000Z",
+  "upstream_sha": "4a0a8fc26839aa4d30632ffc28c6e44b3b3cd8dd",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/cagataydev/whisper-small-mlx-8bit",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-12-14T19:19:59.718Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "4a0a8fc26839aa4d30632ffc28c6e44b3b3cd8dd",
+    "upstream_last_modified": "2026-12-14T07:23:25.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-12-14T19:19:59.718Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 4a0a8fc)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49371011821"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/cagataydev/whisper-small-mlx-8bit",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "cagataydev"
+      ],
+      "source": "https://huggingface.co/cagataydev/whisper-small-mlx-8bit",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/cagataydev/whisper-small-mlx-8bit",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

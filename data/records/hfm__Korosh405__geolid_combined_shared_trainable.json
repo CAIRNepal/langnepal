@@ -1,0 +1,176 @@
+{
+  "id": "hfm:Korosh405/geolid_combined_shared_trainable",
+  "type": "model",
+  "source": "huggingface",
+  "title": "geolid_combined_shared_trainable",
+  "hf_id": "Korosh405/geolid_combined_shared_trainable",
+  "url": "https://huggingface.co/Korosh405/geolid_combined_shared_trainable",
+  "author": "Korosh405",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 157,
+  "scope": "multilingual",
+  "tasks": [],
+  "modalities": [],
+  "media": "text",
+  "library": "espnet",
+  "base_model": [],
+  "datasets_used": [
+    "geolid"
+  ],
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 3,
+  "likes": 0,
+  "created_at": "2026-09-06T22:06:27.000Z",
+  "last_modified": "2026-09-06T22:06:27.000Z",
+  "upstream_sha": "3bbd332ea130ca9b0d525564098d87d4569044ac",
+  "arxiv": [
+    "2508.17148",
+    "2005.07143"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/Korosh405/geolid_combined_shared_trainable",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:nep"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "3bbd332ea130ca9b0d525564098d87d4569044ac",
+    "upstream_last_modified": "2026-09-06T22:06:27.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 3bbd332)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/Korosh405/geolid_combined_shared_trainable",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Korosh405"
+      ],
+      "source": "https://huggingface.co/Korosh405/geolid_combined_shared_trainable",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2005.07143",
+      "title": "ECAPA-TDNN: Emphasized Channel Attention, Propagation and Aggregation in TDNN Based Speaker Verification",
+      "year": 2020,
+      "authors": [
+        "Brecht Desplanques",
+        "Jenthe Thienpondt",
+        "Kris Demuynck"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2005.07143",
+      "pdf": "https://arxiv.org/pdf/2005.07143",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.993Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/Korosh405/geolid_combined_shared_trainable"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2508.17148",
+      "title": "Geolocation-Aware Robust Spoken Language Identification",
+      "year": 2025,
+      "authors": [
+        "Qingzheng Wang",
+        "Hye-jin Shim",
+        "Jiancheng Sun",
+        "Shinji Watanabe"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2508.17148",
+      "pdf": "https://arxiv.org/pdf/2508.17148",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.993Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/Korosh405/geolid_combined_shared_trainable"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

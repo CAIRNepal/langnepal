@@ -1,0 +1,111 @@
+{
+  "id": "hfm:mahesh27/mms-300m-ipa-fleurs",
+  "type": "model",
+  "source": "huggingface",
+  "title": "mms-300m-ipa-fleurs",
+  "hf_id": "mahesh27/mms-300m-ipa-fleurs",
+  "url": "https://huggingface.co/mahesh27/mms-300m-ipa-fleurs",
+  "author": "mahesh27",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 85,
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "modalities": [],
+  "media": "audio",
+  "library": null,
+  "base_model": [
+    "facebook/mms-300m"
+  ],
+  "datasets_used": [
+    "google/fleurs",
+    "mahesh27/fleurs-ipa"
+  ],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 100,
+  "likes": 0,
+  "created_at": "2026-08-28T13:31:50.000Z",
+  "last_modified": "2026-10-29T15:03:33.000Z",
+  "upstream_sha": "7a3b422c58350f27c7d1a61da98a8f8da2b4fb03",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/mahesh27/mms-300m-ipa-fleurs",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:nep"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "7a3b422c58350f27c7d1a61da98a8f8da2b4fb03",
+    "upstream_last_modified": "2026-10-29T15:03:33.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 7a3b422)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/mahesh27/mms-300m-ipa-fleurs",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "mahesh27"
+      ],
+      "source": "https://huggingface.co/mahesh27/mms-300m-ipa-fleurs",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/mahesh27/mms-300m-ipa-fleurs",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

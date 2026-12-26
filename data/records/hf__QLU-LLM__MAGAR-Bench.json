@@ -1,0 +1,122 @@
+{
+  "id": "hf:QLU-LLM/MAGAR-Bench",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "MAGAR-Bench (Test inputs)",
+  "hf_id": "QLU-LLM/MAGAR-Bench",
+  "url": "https://huggingface.co/datasets/QLU-LLM/MAGAR-Bench",
+  "author": "QLU-LLM",
+  "description": "MAGAR-Bench — Test inputs This repository distributes only the public Test inputs of MAGAR-Bench: 1,000 samples, six assembly families, and 1,140 unique PNG files. The paper's full benchmark contains 4,000 samples (3,000 Train and 1,000 Test); the Train split is not included in this release. Task family Test samples Assembly Decision 238 Atomic Action 662 Minimal Rework 100 Total 1,000 The six Test families are gearbox_structure, luban_12_pillars…",
+  "languages": [
+    "mgp"
+  ],
+  "language_count": 0,
+  "scope": "focused",
+  "tasks": [
+    "visual-question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "image",
+    "text"
+  ],
+  "media": "image",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 39,
+  "likes": 0,
+  "created_at": "2026-11-05T02:30:40.000Z",
+  "last_modified": "2026-11-05T02:41:40.000Z",
+  "upstream_sha": "8271cc33591260b86edd79cb40096792046f3442",
+  "arxiv": [],
+  "doi": null,
+  "inferred_languages": [
+    "mgp"
+  ],
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/QLU-LLM/MAGAR-Bench",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:magar=>mgp"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "8271cc33591260b86edd79cb40096792046f3442",
+    "upstream_last_modified": "2026-11-05T02:41:40.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 8271cc3)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/datasets/QLU-LLM/MAGAR-Bench",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Dataset content and cleared images use CC BY-NC 4.0; original Python helpers\nuse Apache-2.0. See `LICENSE` and `ASSET_LICENSE.md`. Asset ownership and\nthird-party redistribution clearance are not established by an integrity\ncheck. The inherited maintainer asset attestation remains pending.\n\nThe associated manuscript is **MAGAG Multimodal Agents for GUI-Based 3D\nMechanical Assembly and Minimal Rework**. A verified author list and public\npaper identifier were not available during this export; no arXiv identifier\nor author citation is asserted here.",
+      "source": "https://huggingface.co/datasets/QLU-LLM/MAGAR-Bench/raw/8271cc33591260b86edd79cb40096792046f3442/README.md",
+      "via": "dataset card § License and attribution"
+    },
+    "curators": {
+      "value": [
+        "QLU-LLM"
+      ],
+      "source": "https://huggingface.co/datasets/QLU-LLM/MAGAR-Bench",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "visual-question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/QLU-LLM/MAGAR-Bench",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/QLU-LLM/MAGAR-Bench/raw/8271cc33591260b86edd79cb40096792046f3442/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:39.594Z",
+      "upstream_sha": "8271cc33591260b86edd79cb40096792046f3442"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

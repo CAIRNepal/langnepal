@@ -1,0 +1,133 @@
+{
+  "id": "hf:gbenson/webui-dom-snapshots",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "WebUI DOM snapshots",
+  "hf_id": "gbenson/webui-dom-snapshots",
+  "url": "https://huggingface.co/datasets/gbenson/webui-dom-snapshots",
+  "author": "gbenson",
+  "description": "Dataset Card for WebUI DOM snapshots This dataset card aims to be a base template for new datasets. It has been generated using this raw template. Dataset Details Dataset Description Curated by: Gary Benson Languages: Mostly English (87%); Dutch, French, Chinese, Japanese (1-2% each); 30+ others (<1% each) License: CC0 1.0 Universal Dataset Sources [optional] Repository: [More Information Needed] Paper [optional]: [More…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 41,
+  "scope": "multilingual",
+  "tasks": [
+    "image-feature-extraction",
+    "reinforcement-learning",
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "image",
+    "text"
+  ],
+  "media": "image",
+  "volume": {
+    "total": {
+      "rows": 4536,
+      "bytes": 2707342861
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1K<n<10K",
+  "license": "cc0-1.0",
+  "gated": false,
+  "downloads": 491,
+  "likes": 2,
+  "created_at": "2024-04-30T14:39:51.000Z",
+  "last_modified": "2024-06-09T07:36:33.000Z",
+  "upstream_sha": "3dc9dea26bb353d59d0653a2a233ff80bf4e3d8b",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/gbenson/webui-dom-snapshots",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "3dc9dea26bb353d59d0653a2a233ff80bf4e3d8b",
+    "upstream_last_modified": "2024-06-09T07:36:33.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 3dc9dea)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc0-1.0",
+      "source": "https://huggingface.co/datasets/gbenson/webui-dom-snapshots",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "gbenson"
+      ],
+      "source": "https://huggingface.co/datasets/gbenson/webui-dom-snapshots",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "biglab/webui-7k",
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/gbenson/webui-dom-snapshots/raw/3dc9dea26bb353d59d0653a2a233ff80bf4e3d8b/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "image-feature-extraction",
+        "reinforcement-learning",
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/gbenson/webui-dom-snapshots",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/gbenson/webui-dom-snapshots/raw/3dc9dea26bb353d59d0653a2a233ff80bf4e3d8b/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:47.001Z",
+      "upstream_sha": "3dc9dea26bb353d59d0653a2a233ff80bf4e3d8b"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

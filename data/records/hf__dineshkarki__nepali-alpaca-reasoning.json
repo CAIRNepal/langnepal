@@ -1,0 +1,115 @@
+{
+  "id": "hf:dineshkarki/nepali-alpaca-reasoning",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "ShareGPT Conversations",
+  "hf_id": "dineshkarki/nepali-alpaca-reasoning",
+  "url": "https://huggingface.co/datasets/dineshkarki/nepali-alpaca-reasoning",
+  "author": "dineshkarki",
+  "description": "ShareGPT Conversations This repository contains multi-turn human ↔ gpt conversations. Splits dineshkarki/nepali-alpaca-reasoning provides a split named train by default. Usage from datasets import load_dataset ds = load_dataset(\"dineshkarki/nepali-alpaca-reasoning\") train = ds[\"train\"] Schema Each row contains: id: unique string conversations: list of N messages (N ≥ 2), alternating human and gpt roles Notes: Conversations are…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 31,
+  "likes": 0,
+  "created_at": "2025-09-04T11:23:05.000Z",
+  "last_modified": "2025-09-16T12:20:37.000Z",
+  "upstream_sha": "570addadfb2823d9702a16b6f637c9878b6234dd",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/dineshkarki/nepali-alpaca-reasoning",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "570addadfb2823d9702a16b6f637c9878b6234dd",
+    "upstream_last_modified": "2025-09-16T12:20:37.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 570adda)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/dineshkarki/nepali-alpaca-reasoning",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "dineshkarki"
+      ],
+      "source": "https://huggingface.co/datasets/dineshkarki/nepali-alpaca-reasoning",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/dineshkarki/nepali-alpaca-reasoning",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/dineshkarki/nepali-alpaca-reasoning/raw/570addadfb2823d9702a16b6f637c9878b6234dd/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:16:39.540Z",
+      "upstream_sha": "570addadfb2823d9702a16b6f637c9878b6234dd"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

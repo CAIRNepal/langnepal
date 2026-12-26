@@ -1,0 +1,116 @@
+{
+  "id": "hf:Emulated-Inc/multilingual-knowledge-training-pool",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Multilingual Knowledge Training Pool",
+  "hf_id": "Emulated-Inc/multilingual-knowledge-training-pool",
+  "url": "https://huggingface.co/datasets/Emulated-Inc/multilingual-knowledge-training-pool",
+  "author": "Emulated-Inc",
+  "description": "Multilingual knowledge training pool Public multiple-choice questions in many languages from seven datasets, read at the pinned revisions named below and laid out twice. Train on either layer or on both. pool.jsonl Every source rewritten into one shape, 328665 rows in 116 languages, one JSON object per line, with these fields. Field What it holds id a row identifier unique within this file question the question text, as its source publishes it…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 116,
+  "scope": "multilingual",
+  "tasks": [
+    "question-answering",
+    "multiple-choice"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 447,
+  "likes": 0,
+  "created_at": "2026-09-12T01:54:55.000Z",
+  "last_modified": "2026-09-12T11:59:14.000Z",
+  "upstream_sha": "a68f61628ab6cb34d5b57a81d1c5d7f95d5f5ebc",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Emulated-Inc/multilingual-knowledge-training-pool",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "a68f61628ab6cb34d5b57a81d1c5d7f95d5f5ebc",
+    "upstream_last_modified": "2026-09-12T11:59:14.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha a68f616)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/Emulated-Inc/multilingual-knowledge-training-pool",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Emulated-Inc"
+      ],
+      "source": "https://huggingface.co/datasets/Emulated-Inc/multilingual-knowledge-training-pool",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering",
+        "multiple-choice"
+      ],
+      "source": "https://huggingface.co/datasets/Emulated-Inc/multilingual-knowledge-training-pool",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Emulated-Inc/multilingual-knowledge-training-pool/raw/a68f61628ab6cb34d5b57a81d1c5d7f95d5f5ebc/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:00.635Z",
+      "upstream_sha": "a68f61628ab6cb34d5b57a81d1c5d7f95d5f5ebc"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

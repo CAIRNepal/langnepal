@@ -1,0 +1,149 @@
+{
+  "id": "hfm:Twitter/twhin-bert-large",
+  "type": "model",
+  "source": "huggingface",
+  "title": "twhin-bert-large",
+  "hf_id": "Twitter/twhin-bert-large",
+  "url": "https://huggingface.co/Twitter/twhin-bert-large",
+  "author": "Twitter",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 89,
+  "scope": "multilingual",
+  "tasks": [
+    "fill-mask"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [],
+  "datasets_used": [],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 301,
+  "likes": 43,
+  "created_at": "2022-10-18T18:37:18.000Z",
+  "last_modified": "2023-07-07T03:38:46.000Z",
+  "upstream_sha": "f2786782c0f659550e3492093e4aab963d495243",
+  "arxiv": [
+    "2209.07562"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/Twitter/twhin-bert-large",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "f2786782c0f659550e3492093e4aab963d495243",
+    "upstream_last_modified": "2023-07-07T03:38:46.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha f278678)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/Twitter/twhin-bert-large",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Twitter"
+      ],
+      "source": "https://huggingface.co/Twitter/twhin-bert-large",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "fill-mask"
+      ],
+      "source": "https://huggingface.co/Twitter/twhin-bert-large",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2209.07562",
+      "title": "TwHIN-BERT: A Socially-Enriched Pre-trained Language Model for Multilingual Tweet Representations at Twitter",
+      "year": 2022,
+      "authors": [
+        "Xinyang Zhang",
+        "Yury Malkov",
+        "Omar Florez",
+        "Serim Park",
+        "Brian McWilliams",
+        "Jiawei Han",
+        "Ahmed El-Kishky"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2209.07562",
+      "pdf": "https://arxiv.org/pdf/2209.07562",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.995Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/Twitter/twhin-bert-large"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

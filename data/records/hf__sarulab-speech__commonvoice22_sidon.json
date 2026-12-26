@@ -1,0 +1,157 @@
+{
+  "id": "hf:sarulab-speech/commonvoice22_sidon",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "commonvoice22_sidon",
+  "hf_id": "sarulab-speech/commonvoice22_sidon",
+  "url": "https://huggingface.co/datasets/sarulab-speech/commonvoice22_sidon",
+  "author": "sarulab-speech",
+  "description": "CV22-Sidon Overview This dataset hosts a release of Mozilla Common Voice 22 restored with the Sidon speech restoration model. Source: Mozilla Common Voice 22.0 Processing: Sidon denoising (sarulab-speech/sidon-v0.1) with 21 s chunks and 48 kHz reconstruction Format: WebDataset shards (.tar.gz) Manifest: paths.yaml enumerates every shard path for Hugging Face–style loading License: Original Common Voice license (CC0 1.0) Languages 137 language…",
+  "languages": [
+    "npi",
+    "sat"
+  ],
+  "language_count": 134,
+  "scope": "multilingual",
+  "tasks": [
+    "text-to-speech"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text",
+    "audio"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "cc0-1.0",
+  "gated": true,
+  "downloads": 5508,
+  "likes": 32,
+  "created_at": "2025-10-05T15:31:53.000Z",
+  "last_modified": "2025-10-08T15:58:01.000Z",
+  "upstream_sha": "7c06e40565468fda8c80a57c0ce4a7d9af97c095",
+  "arxiv": [
+    "2509.17052"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/sarulab-speech/commonvoice22_sidon",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "7c06e40565468fda8c80a57c0ce4a7d9af97c095",
+    "upstream_last_modified": "2025-10-08T15:58:01.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 7c06e40)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc0-1.0",
+      "source": "https://huggingface.co/datasets/sarulab-speech/commonvoice22_sidon",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "sarulab-speech"
+      ],
+      "source": "https://huggingface.co/datasets/sarulab-speech/commonvoice22_sidon",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-to-speech"
+      ],
+      "source": "https://huggingface.co/datasets/sarulab-speech/commonvoice22_sidon",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/sarulab-speech/commonvoice22_sidon/raw/7c06e40565468fda8c80a57c0ce4a7d9af97c095/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:55.950Z",
+      "upstream_sha": "7c06e40565468fda8c80a57c0ce4a7d9af97c095"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2509.17052",
+      "title": "Sidon: Fast and Robust Open-Source Multilingual Speech Restoration for Large-scale Dataset Cleansing",
+      "year": 2025,
+      "authors": [
+        "Wataru Nakata",
+        "Yuki Saito",
+        "Yota Ueda",
+        "Hiroshi Saruwatari"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2509.17052",
+      "pdf": "https://arxiv.org/pdf/2509.17052",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/sarulab-speech/commonvoice22_sidon"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

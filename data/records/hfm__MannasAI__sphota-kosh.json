@@ -1,0 +1,151 @@
+{
+  "id": "hfm:MannasAI/sphota-kosh",
+  "type": "model",
+  "source": "huggingface",
+  "title": "sphota-kosh",
+  "hf_id": "MannasAI/sphota-kosh",
+  "url": "https://huggingface.co/MannasAI/sphota-kosh",
+  "author": "MannasAI",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 24,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [
+    "mistralai/Mistral-Nemo-Base-2407"
+  ],
+  "datasets_used": [
+    "ai4bharat/sangraha"
+  ],
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 24,
+  "likes": 1,
+  "created_at": "2026-12-23T10:40:55.000Z",
+  "last_modified": "2026-12-24T10:24:35.000Z",
+  "upstream_sha": "e548fc11ce1b85cddb4629ffda81e50e9f2231e9",
+  "arxiv": [
+    "2612.36773"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/MannasAI/sphota-kosh",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-12-24T10:26:07.011Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "e548fc11ce1b85cddb4629ffda81e50e9f2231e9",
+    "upstream_last_modified": "2026-12-24T10:24:35.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-12-24T10:26:07.011Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha e548fc1)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51565167111"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/MannasAI/sphota-kosh",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "MannasAI"
+      ],
+      "source": "https://huggingface.co/MannasAI/sphota-kosh",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/MannasAI/sphota-kosh",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2612.36773",
+      "title": "Sphota-Kosh: Multilingual Byte-Level BPE for Smaller Language Models",
+      "year": 2026,
+      "authors": [
+        "Parshva Runwal",
+        "Durga Sankari S.",
+        "Lakshya Saini",
+        "Sandeep Singh",
+        "Siddharth Panwar"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2612.36773",
+      "pdf": "https://arxiv.org/pdf/2612.36773",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.993Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/MannasAI/sphota-kosh"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

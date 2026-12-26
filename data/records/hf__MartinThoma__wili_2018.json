@@ -1,0 +1,223 @@
+{
+  "id": "hf:MartinThoma/wili_2018",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Wili2018",
+  "hf_id": "MartinThoma/wili_2018",
+  "url": "https://huggingface.co/datasets/MartinThoma/wili_2018",
+  "author": "MartinThoma",
+  "description": "Dataset Card for wili_2018 Dataset Summary WiLI-2018, the Wikipedia language identification benchmark dataset, contains 235000 paragraphs of 235 languages. The dataset is balanced and a train-test split is provided. Supported Tasks and Leaderboards [Needs More Information] Languages 235 Different Languages Dataset Structure Data Instances { 'label': 207, 'sentence': 'Ti Turkia ket maysa a…",
+  "languages": [
+    "bho",
+    "dty",
+    "mai",
+    "npi",
+    "new"
+  ],
+  "language_count": 232,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 235000,
+      "bytes": 131899365
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100K<n<1M",
+  "license": "odbl",
+  "gated": false,
+  "downloads": 1513,
+  "likes": 6,
+  "created_at": "2022-03-02T23:29:22.000Z",
+  "last_modified": "2024-08-08T05:56:26.000Z",
+  "upstream_sha": "12c3a519f58673e4051a5d9db51c1fcd94a94c75",
+  "arxiv": [
+    "1801.07779"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/MartinThoma/wili_2018",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:bho",
+      "tag:language:dty",
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:new"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "12c3a519f58673e4051a5d9db51c1fcd94a94c75",
+    "upstream_last_modified": "2024-08-08T05:56:26.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 12c3a51)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "odbl",
+      "source": "https://huggingface.co/datasets/MartinThoma/wili_2018",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "ODC Open Database License v1.0",
+      "source": "https://huggingface.co/datasets/MartinThoma/wili_2018/raw/12c3a519f58673e4051a5d9db51c1fcd94a94c75/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": "The dataset was initially created by Thomas Martin",
+      "source": "https://huggingface.co/datasets/MartinThoma/wili_2018/raw/12c3a519f58673e4051a5d9db51c1fcd94a94c75/README.md",
+      "via": "dataset card § Dataset Curators"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "no-annotation"
+      ],
+      "source": "https://huggingface.co/datasets/MartinThoma/wili_2018/raw/12c3a519f58673e4051a5d9db51c1fcd94a94c75/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/MartinThoma/wili_2018/raw/12c3a519f58673e4051a5d9db51c1fcd94a94c75/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/MartinThoma/wili_2018/raw/12c3a519f58673e4051a5d9db51c1fcd94a94c75/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/MartinThoma/wili_2018",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{thoma_martin_2018_841984,\n  author       = {Thoma, Martin},\n  title        = {{WiLI-2018 - Wikipedia Language Identification database}},\n  month        = jan,\n  year         = 2018,\n  publisher    = {Zenodo},\n  version      = {1.0.0},\n  doi          = {10.5281/zenodo.841984},\n  url          = {https://doi.org/10.5281/zenodo.841984}\n}",
+      "source": "https://huggingface.co/datasets/MartinThoma/wili_2018/raw/12c3a519f58673e4051a5d9db51c1fcd94a94c75/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/MartinThoma/wili_2018/raw/12c3a519f58673e4051a5d9db51c1fcd94a94c75/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:08.572Z",
+      "upstream_sha": "12c3a519f58673e4051a5d9db51c1fcd94a94c75"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:1801.07779",
+      "title": "The WiLI benchmark dataset for written language identification",
+      "year": 2018,
+      "authors": [
+        "Martin Thoma"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1801.07779",
+      "pdf": "https://arxiv.org/pdf/1801.07779",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/MartinThoma/wili_2018",
+          "https://huggingface.co/datasets/MartinThoma/wili_2018/raw/12c3a519f58673e4051a5d9db51c1fcd94a94c75/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.5281/zenodo.841984",
+      "title": "Wili-2018 - Wikipedia Language Identification Database",
+      "year": 2018,
+      "authors": [
+        "Martin Thoma"
+      ],
+      "venue": "Zenodo",
+      "url": "https://zenodo.org/record/841984",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/MartinThoma/wili_2018/raw/12c3a519f58673e4051a5d9db51c1fcd94a94c75/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

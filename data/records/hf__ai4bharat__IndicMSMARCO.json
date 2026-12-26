@@ -1,0 +1,170 @@
+{
+  "id": "hf:ai4bharat/IndicMSMARCO",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "IndicMSMARCO: Multilingual Information Retrieval Benchmark",
+  "hf_id": "ai4bharat/IndicMSMARCO",
+  "url": "https://huggingface.co/datasets/ai4bharat/IndicMSMARCO",
+  "author": "ai4bharat",
+  "description": "🔍 IndicMSMARCO: Multilingual Information Retrieval Benchmark A comprehensive multilingual variant of MS MARCO specifically tailored for Indian languages, featuring carefully selected queries and corresponding passages with high-quality translations. 🚀 Quick Start - Load Individual Languages from datasets import load_dataset # Load ONLY Hindi data (fast and efficient!) hindi_data = load_dataset(\"ai4bharat/IndicMSMARCO\", \"hi\") print(f\"Hindi queries:…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 13,
+  "scope": "multilingual",
+  "tasks": [
+    "text-retrieval",
+    "question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "mit",
+  "gated": false,
+  "downloads": 224,
+  "likes": 3,
+  "created_at": "2025-06-02T06:35:42.000Z",
+  "last_modified": "2025-06-03T04:24:23.000Z",
+  "upstream_sha": "8ee6694467b8ae520002b6d90edc4dd6f59fa6ef",
+  "arxiv": [
+    "2506.01615"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/ai4bharat/IndicMSMARCO",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "8ee6694467b8ae520002b6d90edc4dd6f59fa6ef",
+    "upstream_last_modified": "2025-06-03T04:24:23.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 8ee6694)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/ai4bharat/IndicMSMARCO",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ai4bharat"
+      ],
+      "source": "https://huggingface.co/datasets/ai4bharat/IndicMSMARCO",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "ms_marco"
+      ],
+      "source": "https://huggingface.co/datasets/ai4bharat/IndicMSMARCO/raw/8ee6694467b8ae520002b6d90edc4dd6f59fa6ef/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": {
+      "value": "- 🔍 **Information Retrieval**: Benchmark multilingual retrieval systems\n- 🤖 **RAG Evaluation**: Test retrieval-augmented generation systems\n- 📊 **Cross-lingual IR**: Evaluate cross-language information retrieval\n- 🧪 **Model Comparison**: Compare multilingual embedding models\n- 📚 **Academic Research**: Multilingual IR and NLP research",
+      "source": "https://huggingface.co/datasets/ai4bharat/IndicMSMARCO/raw/8ee6694467b8ae520002b6d90edc4dd6f59fa6ef/README.md",
+      "via": "dataset card § 🎯 Use Cases"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-retrieval",
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/ai4bharat/IndicMSMARCO",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{indic_msmarco_2024,\n  title={IndicRAGSuite: LargeScale Datasets and a Benchmark for Indian Language RAG Systems},\n  author={Pasunuti Prasanjith,Prathmesh B More,Anoop Kunchukuttan, Raj Dabre},\n  year={2025},\n  {journal = {arXiv preprint arXiv:2506.01615},\n  url={https://huggingface.co/datasets/ai4bharat/IndicMSMARCO}\n}",
+      "source": "https://huggingface.co/datasets/ai4bharat/IndicMSMARCO/raw/8ee6694467b8ae520002b6d90edc4dd6f59fa6ef/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/ai4bharat/IndicMSMARCO/raw/8ee6694467b8ae520002b6d90edc4dd6f59fa6ef/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:56.962Z",
+      "upstream_sha": "8ee6694467b8ae520002b6d90edc4dd6f59fa6ef"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2506.01615",
+      "title": "IndicRAGSuite: Large-Scale Datasets and a Benchmark for Indian Language RAG Systems",
+      "year": 2025,
+      "authors": [
+        "Pasunuti Prasanjith",
+        "Prathmesh B More",
+        "Anoop Kunchukuttan",
+        "Raj Dabre"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2506.01615",
+      "pdf": "https://arxiv.org/pdf/2506.01615",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/ai4bharat/IndicMSMARCO",
+          "https://huggingface.co/datasets/ai4bharat/IndicMSMARCO/raw/8ee6694467b8ae520002b6d90edc4dd6f59fa6ef/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

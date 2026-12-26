@@ -1,0 +1,128 @@
+{
+  "id": "hf:viai957/indic-duplex-speech-artifacts",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Indic Duplex Speech Artifacts",
+  "hf_id": "viai957/indic-duplex-speech-artifacts",
+  "url": "https://huggingface.co/datasets/viai957/indic-duplex-speech-artifacts",
+  "author": "viai957",
+  "description": "Indic Duplex Speech Artifacts These are research artifacts from OmniVoxtral, a full-duplex speech language model for Indian languages. The repo holds: an Indic SentencePiece tokenizer; measurements of the Mimi neural codec on Indic speech; tokenizer fertility measurements; the utterance arrangement and split labels used in the project's duplex experiments; a seed set of synthetic two-speaker Hindi dialogues. The matching corpus of Mimi codec tokens from open Indic speech…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 13,
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition",
+    "text-to-speech"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "tabular",
+    "text"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 171,
+  "likes": 0,
+  "created_at": "2026-11-04T03:33:05.000Z",
+  "last_modified": "2026-11-04T04:42:28.000Z",
+  "upstream_sha": "43c7ecde1e0c270c5f1d0c4e7b26161101363a00",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/viai957/indic-duplex-speech-artifacts",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "43c7ecde1e0c270c5f1d0c4e7b26161101363a00",
+    "upstream_last_modified": "2026-11-04T04:42:28.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 43c7ecd)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/viai957/indic-duplex-speech-artifacts",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "viai957"
+      ],
+      "source": "https://huggingface.co/datasets/viai957/indic-duplex-speech-artifacts",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "- Reference measurements for choosing a codec and tokenizer for Indic speech models.\n- A reusable Indic SentencePiece tokenizer.\n- Reproducible split definitions over IndicVoices and Shrutilipi Hindi.\n- A worked example of synthetic full-duplex dialogue generation.",
+      "source": "https://huggingface.co/datasets/viai957/indic-duplex-speech-artifacts/raw/43c7ecde1e0c270c5f1d0c4e7b26161101363a00/README.md",
+      "via": "dataset card § Intended use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition",
+        "text-to-speech"
+      ],
+      "source": "https://huggingface.co/datasets/viai957/indic-duplex-speech-artifacts",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- Codec and fertility numbers come from small samples (10 utterances and 100 sentences per language) of FLEURS-style read speech. Conversational and code-mixed speech will behave differently.\n- The tokenizer covers 13 Indic languages plus English, not all 22 scheduled languages.\n- The arrangement labels cover Hindi only and use a single arrangement type.\n- The synthetic dialogues are few, Hindi only, TTS-read, and below the project's quality bar. Do not train on them as if they were real conversations.",
+      "source": "https://huggingface.co/datasets/viai957/indic-duplex-speech-artifacts/raw/43c7ecde1e0c270c5f1d0c4e7b26161101363a00/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{indic_duplex_speech_artifacts_2026,\n  title        = {Indic Duplex Speech Artifacts},\n  author       = {Vignesh},\n  year         = {2026},\n  publisher    = {Hugging Face},\n  howpublished = {\\url{https://huggingface.co/datasets/viai957/indic-duplex-speech-artifacts}}\n}",
+      "source": "https://huggingface.co/datasets/viai957/indic-duplex-speech-artifacts/raw/43c7ecde1e0c270c5f1d0c4e7b26161101363a00/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/viai957/indic-duplex-speech-artifacts/raw/43c7ecde1e0c270c5f1d0c4e7b26161101363a00/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:25:08.056Z",
+      "upstream_sha": "43c7ecde1e0c270c5f1d0c4e7b26161101363a00"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  }
+}

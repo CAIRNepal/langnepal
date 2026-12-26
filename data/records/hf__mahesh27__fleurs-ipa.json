@@ -1,0 +1,142 @@
+{
+  "id": "hf:mahesh27/fleurs-ipa",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "fleurs-ipa",
+  "hf_id": "mahesh27/fleurs-ipa",
+  "url": "https://huggingface.co/datasets/mahesh27/fleurs-ipa",
+  "author": "mahesh27",
+  "description": "The dataset is intended to be used along side google/fleurs where both id and audio_file have to be matched (FLEURS may contain path from which file name has to be matched). Citation @inproceedings{akavarapu-etal-2026-phoneme, title = \"Phoneme- and Word-Level Metrics Using Self-Supervised Speech Representations for Forced Alignment Evaluation\", author = {Akavarapu, V.S.D.S.Mahesh and Daniel, Michael and J{\\\"a}ger, Gerhard}, editor = \"Lee, Hung-Yi and…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 85,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 69,
+  "likes": 0,
+  "created_at": "2026-08-28T14:38:43.000Z",
+  "last_modified": "2026-10-29T15:02:26.000Z",
+  "upstream_sha": "2983d0132ca583fe929c08fdeabc29185cfb418e",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/mahesh27/fleurs-ipa",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:nep"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "2983d0132ca583fe929c08fdeabc29185cfb418e",
+    "upstream_last_modified": "2026-10-29T15:02:26.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 2983d01)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/mahesh27/fleurs-ipa",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "mahesh27"
+      ],
+      "source": "https://huggingface.co/datasets/mahesh27/fleurs-ipa",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{akavarapu-etal-2026-phoneme,\n    title = \"Phoneme- and Word-Level Metrics Using Self-Supervised Speech Representations for Forced Alignment Evaluation\",\n    author = {Akavarapu, V.S.D.S.Mahesh  and\n      Daniel, Michael  and\n      J{\\\"a}ger, Gerhard},\n    editor = \"Lee, Hung-Yi  and\n      Dev, Sunipa  and\n      Li, Jessy  and\n      Elliott, Desmond\",\n    booktitle = \"Findings of the {A}ssociation for {C}omputational {L}inguistics: {EMNLP} 2026\",\n    month = oct,\n    year = \"2026\",\n    address = \"Budapest, Hungary\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2026.findings-emnlp.279/\",\n    pages = \"5865--5892\",\n    ISBN = \"979-8-89176-462-0\",\n}",
+      "source": "https://huggingface.co/datasets/mahesh27/fleurs-ipa/raw/2983d0132ca583fe929c08fdeabc29185cfb418e/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/mahesh27/fleurs-ipa/raw/2983d0132ca583fe929c08fdeabc29185cfb418e/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:35.145Z",
+      "upstream_sha": "2983d0132ca583fe929c08fdeabc29185cfb418e"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "acl:2026.findings-emnlp.279",
+      "title": "acl:2026.findings-emnlp.279",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/2026.findings-emnlp.279",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/mahesh27/fleurs-ipa/raw/2983d0132ca583fe929c08fdeabc29185cfb418e/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

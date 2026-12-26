@@ -1,0 +1,152 @@
+{
+  "id": "hfm:COIL-D/translate-nllb-hindi-maithili",
+  "type": "model",
+  "source": "huggingface",
+  "title": "translate-nllb-hindi-maithili",
+  "hf_id": "COIL-D/translate-nllb-hindi-maithili",
+  "url": "https://huggingface.co/COIL-D/translate-nllb-hindi-maithili",
+  "author": "COIL-D",
+  "description": "",
+  "languages": [
+    "mai"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "translation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": null,
+  "base_model": [
+    "facebook/nllb-200-distilled-600M"
+  ],
+  "datasets_used": [],
+  "license": "cc-by-nc-4.0",
+  "gated": true,
+  "downloads": 0,
+  "likes": 0,
+  "created_at": "2026-09-26T21:51:33.000Z",
+  "last_modified": "2026-09-29T17:01:00.000Z",
+  "upstream_sha": "a12fc9796b5200e8dfad8567fdf38590d40cf44a",
+  "arxiv": [
+    "2609.28826"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/COIL-D/translate-nllb-hindi-maithili",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:mai"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "a12fc9796b5200e8dfad8567fdf38590d40cf44a",
+    "upstream_last_modified": "2026-09-29T17:01:00.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha a12fc97)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/COIL-D/translate-nllb-hindi-maithili",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "COIL-D"
+      ],
+      "source": "https://huggingface.co/COIL-D/translate-nllb-hindi-maithili",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/COIL-D/translate-nllb-hindi-maithili",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2609.28826",
+      "title": "COILD: An Indic-Centric Parallel Corpus and Benchmark for Machine Translation Across Indian Languages",
+      "year": 2026,
+      "authors": [
+        "Kshetrimayum Boynao Singh",
+        "Nitin Kumar Mishra",
+        "Palash Pratim Dutta",
+        "Atai Waris Khan",
+        "Aparna Kaushik",
+        "Avinash Kumar",
+        "Deeksha",
+        "Deepak Kumar"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2609.28826",
+      "pdf": "https://arxiv.org/pdf/2609.28826",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.992Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/COIL-D/translate-nllb-hindi-maithili"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

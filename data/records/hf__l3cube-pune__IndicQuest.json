@@ -1,0 +1,158 @@
+{
+  "id": "hf:l3cube-pune/IndicQuest",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "IndicQuest",
+  "hf_id": "l3cube-pune/IndicQuest",
+  "url": "https://huggingface.co/datasets/l3cube-pune/IndicQuest",
+  "author": "l3cube-pune",
+  "description": "L3Cube-IndicQuest: A Benchmark Question Answering Dataset for Evaluating Knowledge of LLMs in Indic Context (LLM Factual Accuracy Benchmark) L3Cube-IndicQuest is a dataset comprising 4,000 question-answer pairs across 20 languages, including English, Assamese, Bengali, Dogri, Gujarati, Hindi, Kannada, Konkani, Maithili, Malayalam, Marathi, Meitei (Manipuri), Nepali, Odia, Punjabi, Sanskrit, Sindhi, Tamil, Telugu, and Urdu. This dataset is designed to assess the knowledge…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 15,
+  "scope": "multilingual",
+  "tasks": [
+    "question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 253,
+  "likes": 1,
+  "created_at": "2025-05-24T08:36:40.000Z",
+  "last_modified": "2025-05-31T18:59:51.000Z",
+  "upstream_sha": "2b76ed1ddabeb721381a621f162e769ac4de883e",
+  "arxiv": [
+    "2409.08706"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/l3cube-pune/IndicQuest",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "2b76ed1ddabeb721381a621f162e769ac4de883e",
+    "upstream_last_modified": "2025-05-31T18:59:51.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 2b76ed1)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/l3cube-pune/IndicQuest",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "l3cube-pune"
+      ],
+      "source": "https://huggingface.co/datasets/l3cube-pune/IndicQuest",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/l3cube-pune/IndicQuest",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{rohera2024l3cube,\n  title={L3Cube-IndicQuest: A Benchmark Question Answering Dataset for Evaluating Knowledge of LLMs in Indic Context},\n  author={Rohera, Pritika and Ginimav, Chaitrali and Salunke, Akanksha and Sawant, Gayatri and Joshi, Raviraj},\n  journal={arXiv preprint arXiv:2409.08706},\n  year={2024}\n}",
+      "source": "https://huggingface.co/datasets/l3cube-pune/IndicQuest/raw/2b76ed1ddabeb721381a621f162e769ac4de883e/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/l3cube-pune/IndicQuest/raw/2b76ed1ddabeb721381a621f162e769ac4de883e/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:59.953Z",
+      "upstream_sha": "2b76ed1ddabeb721381a621f162e769ac4de883e"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2409.08706",
+      "title": "L3Cube-IndicQuest: A Benchmark Question Answering Dataset for Evaluating Knowledge of LLMs in Indic Context",
+      "year": 2024,
+      "authors": [
+        "Pritika Rohera",
+        "Chaitrali Ginimav",
+        "Akanksha Salunke",
+        "Gayatri Sawant",
+        "Raviraj Joshi"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2409.08706",
+      "pdf": "https://arxiv.org/pdf/2409.08706",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/l3cube-pune/IndicQuest",
+          "https://huggingface.co/datasets/l3cube-pune/IndicQuest/raw/2b76ed1ddabeb721381a621f162e769ac4de883e/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

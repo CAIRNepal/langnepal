@@ -1,0 +1,158 @@
+{
+  "id": "hf:Somtharu181coder/Legal_domain_ocr_extracted_Nepali_sft_dataset",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali Legal SFT Dataset — Software Development & Operation Committee Order, 2083",
+  "hf_id": "Somtharu181coder/Legal_domain_ocr_extracted_Nepali_sft_dataset",
+  "url": "https://huggingface.co/datasets/Somtharu181coder/Legal_domain_ocr_extracted_Nepali_sft_dataset",
+  "author": "Somtharu181coder",
+  "description": "Nepali Legal SFT Dataset — Software Development & Operation Committee Order, 2083 Dataset Summary This dataset contains 31 single-turn instruction/response pairs in Nepali (Devanagari script), derived from a single Government of Nepal legal instrument: सफ्टवेयर विकास तथा सञ्चालन समिति (गठन) आदेश, २०८३ (Software Development and Operation Committee (Formation) Order, 2083) The order was issued by the Government of Nepal under Section 3 of the विकास समिति ऐन, २०१३…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation",
+    "question-answering"
+  ],
+  "task_ids": [
+    "closed-domain-qa",
+    "dialogue-generation"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 31,
+      "bytes": 0
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "n<1K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 25,
+  "likes": 0,
+  "created_at": "2026-09-09T02:56:44.000Z",
+  "last_modified": "2026-09-09T02:57:51.000Z",
+  "upstream_sha": "8b2b3d8cab384e641c47bb7d5f2317bb2157120d",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Somtharu181coder/Legal_domain_ocr_extracted_Nepali_sft_dataset",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "8b2b3d8cab384e641c47bb7d5f2317bb2157120d",
+    "upstream_last_modified": "2026-09-09T02:57:51.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 8b2b3d8)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/Somtharu181coder/Legal_domain_ocr_extracted_Nepali_sft_dataset",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Distributed under **CC BY 4.0** (`license_tier: permissive`). Users must provide appropriate attribution to the Nepal Law Commission (`lawcommission.gov.np`) as the publisher of the underlying legal text. Government legal instruments are generally treated as public administrative record in Nepal; downstream users redistributing this dataset should independently confirm applicable government-works licensing terms for their jurisdiction of use.",
+      "source": "https://huggingface.co/datasets/Somtharu181coder/Legal_domain_ocr_extracted_Nepali_sft_dataset/raw/8b2b3d8cab384e641c47bb7d5f2317bb2157120d/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "Somtharu181coder"
+      ],
+      "source": "https://huggingface.co/datasets/Somtharu181coder/Legal_domain_ocr_extracted_Nepali_sft_dataset",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": {
+      "value": "Nepali is a low-resource language for instruction-tuning data, and government/legal registers are especially underrepresented. This dataset packages a single, complete, freely-reusable Nepali legal instrument into clean instruction/response pairs suitable for SFT.",
+      "source": "https://huggingface.co/datasets/Somtharu181coder/Legal_domain_ocr_extracted_Nepali_sft_dataset/raw/8b2b3d8cab384e641c47bb7d5f2317bb2157120d/README.md",
+      "via": "dataset card § Curation Rationale"
+    },
+    "collection": {
+      "value": "- **Initial data**: A scanned PDF of the official order, OCR-processed into 504 text/table/header/footer fragments with page number, bounding box, and OCR confidence per fragment.\n- **Processing steps**:\n  1. Fragments were grouped by page and reordered by vertical/horizontal position to reconstruct reading order.\n  2. Adjacent fragments were semantically merged into coherent clauses and sections (दफा १ – दफा २९, अनुसूची १–३).\n  3. Instruction/response pairs were authored in Nepali against the reconstructed text, one or more per statutory section or schedule, plus one whole-document overview pair.",
+      "source": "https://huggingface.co/datasets/Somtharu181coder/Legal_domain_ocr_extracted_Nepali_sft_dataset/raw/8b2b3d8cab384e641c47bb7d5f2317bb2157120d/README.md",
+      "via": "dataset card § Source Data"
+    },
+    "source_producers": null,
+    "annotation": {
+      "value": "All `conversations` content is **synthetically generated** (`generation_type: synthetic`) directly from the source legal text — no human annotators/crowdworkers were used to write the questions or answers.",
+      "source": "https://huggingface.co/datasets/Somtharu181coder/Legal_domain_ocr_extracted_Nepali_sft_dataset/raw/8b2b3d8cab384e641c47bb7d5f2317bb2157120d/README.md",
+      "via": "dataset card § Annotations"
+    },
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/Somtharu181coder/Legal_domain_ocr_extracted_Nepali_sft_dataset/raw/8b2b3d8cab384e641c47bb7d5f2317bb2157120d/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": {
+      "value": "- Instruction-following / conversational QA in Nepali\n- Domain adaptation for Nepali legal and government-administration language\n- Low-resource-language (Nepali / npi) instruction-tuning data augmentation",
+      "source": "https://huggingface.co/datasets/Somtharu181coder/Legal_domain_ocr_extracted_Nepali_sft_dataset/raw/8b2b3d8cab384e641c47bb7d5f2317bb2157120d/README.md",
+      "via": "dataset card § Supported Tasks"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/Somtharu181coder/Legal_domain_ocr_extracted_Nepali_sft_dataset",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": {
+      "value": "None. The source is a public government administrative order; it contains no personal data about private individuals.",
+      "source": "https://huggingface.co/datasets/Somtharu181coder/Legal_domain_ocr_extracted_Nepali_sft_dataset/raw/8b2b3d8cab384e641c47bb7d5f2317bb2157120d/README.md",
+      "via": "dataset card § Personal and Sensitive Information"
+    },
+    "citation": {
+      "value": "@misc{np_software_committee_order_2083_sft,\n  title  = {Nepali Legal SFT Dataset: Software Development \\& Operation Committee (Formation) Order, 2083},\n  note   = {Derived from OCR of a Nepal Law Commission (lawcommission.gov.np) publication},\n  year   = {2026},\n  license = {CC-BY-4.0}\n}",
+      "source": "https://huggingface.co/datasets/Somtharu181coder/Legal_domain_ocr_extracted_Nepali_sft_dataset/raw/8b2b3d8cab384e641c47bb7d5f2317bb2157120d/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Somtharu181coder/Legal_domain_ocr_extracted_Nepali_sft_dataset/raw/8b2b3d8cab384e641c47bb7d5f2317bb2157120d/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:42.001Z",
+      "upstream_sha": "8b2b3d8cab384e641c47bb7d5f2317bb2157120d"
+    },
+    "landing_page": null,
+    "score": 4,
+    "missing": [
+      "curators"
+    ]
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "id": "hf:akoksal/muri-it",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "muri-it",
+  "hf_id": "akoksal/muri-it",
+  "url": "https://huggingface.co/datasets/akoksal/muri-it",
+  "author": "akoksal",
+  "description": "MURI-IT: Multilingual Instruction Tuning Dataset for 200 Languages via Multilingual Reverse Instructions MURI-IT is a large-scale multilingual instruction tuning dataset containing 2.2 million instruction-output pairs across 200 languages. It is designed to address the challenges of instruction tuning in low-resource languages with Multilingual Reverse Instructions (MURI), which ensures that the output is human-written, high-quality, and authentic to the cultural and linguistic…",
+  "languages": [
+    "awa",
+    "mai",
+    "npi",
+    "new"
+  ],
+  "language_count": 201,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "question-answering",
+    "summarization"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 2228499,
+      "bytes": 7001976717
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1M<n<10M",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 1023,
+  "likes": 13,
+  "created_at": "2024-09-19T14:39:40.000Z",
+  "last_modified": "2024-12-17T16:39:35.000Z",
+  "upstream_sha": "d4a210119d09c61ca0c427af2114a54faaf0293c",
+  "arxiv": [
+    "2409.12958"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/akoksal/muri-it",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:mai",
+      "tag:language:nep",
+      "tag:language:new"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "d4a210119d09c61ca0c427af2114a54faaf0293c",
+    "upstream_last_modified": "2024-12-17T16:39:35.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha d4a2101)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/akoksal/muri-it",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "akoksal"
+      ],
+      "source": "https://huggingface.co/datasets/akoksal/muri-it",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "question-answering",
+        "summarization"
+      ],
+      "source": "https://huggingface.co/datasets/akoksal/muri-it",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{koksal2024muri,\n      title={MURI: High-Quality Instruction Tuning Datasets for Low-Resource Languages via Reverse Instructions}, \n      author={Abdullatif Köksal and Marion Thaler and Ayyoob Imani and Ahmet Üstün and Anna Korhonen and Hinrich Schütze},\n      year={2024},\n      eprint={2409.12958},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2409.12958}, \n}",
+      "source": "https://huggingface.co/datasets/akoksal/muri-it/raw/d4a210119d09c61ca0c427af2114a54faaf0293c/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/akoksal/muri-it/raw/d4a210119d09c61ca0c427af2114a54faaf0293c/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:44.543Z",
+      "upstream_sha": "d4a210119d09c61ca0c427af2114a54faaf0293c"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2409.12958",
+      "title": "MURI: High-Quality Instruction Tuning Datasets for Low-Resource Languages via Reverse Instructions",
+      "year": 2024,
+      "authors": [
+        "Abdullatif Köksal",
+        "Marion Thaler",
+        "Ayyoob Imani",
+        "Ahmet Üstün",
+        "Anna Korhonen",
+        "Hinrich Schütze"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2409.12958",
+      "pdf": "https://arxiv.org/pdf/2409.12958",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/akoksal/muri-it",
+          "https://huggingface.co/datasets/akoksal/muri-it/raw/d4a210119d09c61ca0c427af2114a54faaf0293c/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

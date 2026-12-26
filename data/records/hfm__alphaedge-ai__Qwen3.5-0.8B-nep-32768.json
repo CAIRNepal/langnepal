@@ -1,0 +1,117 @@
+{
+  "id": "hfm:alphaedge-ai/Qwen3.5-0.8B-nep-32768",
+  "type": "model",
+  "source": "huggingface",
+  "title": "Qwen3.5-0.8B-nep-32768",
+  "hf_id": "alphaedge-ai/Qwen3.5-0.8B-nep-32768",
+  "url": "https://huggingface.co/alphaedge-ai/Qwen3.5-0.8B-nep-32768",
+  "author": "alphaedge-ai",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [
+    "Qwen3.5-0.8B"
+  ],
+  "datasets_used": [
+    "lbourdois/fineweb-2-trimming"
+  ],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 41,
+  "likes": 0,
+  "created_at": "2026-05-04T10:05:45.000Z",
+  "last_modified": "2026-12-14T19:11:55.000Z",
+  "upstream_sha": "5348396b31bb705923746b1ac6d3641b61de0da6",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/alphaedge-ai/Qwen3.5-0.8B-nep-32768",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "5348396b31bb705923746b1ac6d3641b61de0da6",
+    "upstream_last_modified": "2026-12-14T19:11:55.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 41073aa)",
+        "run_url": null
+      },
+      {
+        "at": "2026-12-14T19:19:59.718Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 41073aa → 5348396",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49371011821"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/alphaedge-ai/Qwen3.5-0.8B-nep-32768",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "alphaedge-ai"
+      ],
+      "source": "https://huggingface.co/alphaedge-ai/Qwen3.5-0.8B-nep-32768",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/alphaedge-ai/Qwen3.5-0.8B-nep-32768",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

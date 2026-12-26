@@ -1,0 +1,140 @@
+{
+  "id": "hf:Satyam810/BhojpuriCorpus",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Bhojpuri Corpus",
+  "hf_id": "Satyam810/BhojpuriCorpus",
+  "url": "https://huggingface.co/datasets/Satyam810/BhojpuriCorpus",
+  "author": "Satyam810",
+  "description": "Bhojpuri Corpus (BhojpuriCorpus) — Monolingual Pretraining Dataset for Bhojpuri (bho) Overview BhojpuriCorpus is a monolingual pretraining dataset for the Bhojpuri language (ISO 639-3: bho), containing 386,032 documents and approximately 24.97 Million estimated tokens. It is compiled from multiple public sources and preprocessed for vocabulary training and language model pretraining. Official GitHub repository: Satyam810/BhojpuriCorpus — reproducibility scripts…",
+  "languages": [
+    "bho"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [
+    "language-modeling"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "other",
+  "gated": false,
+  "downloads": 62,
+  "likes": 4,
+  "created_at": "2026-07-17T19:32:31.000Z",
+  "last_modified": "2026-12-25T08:55:12.000Z",
+  "upstream_sha": "73f4f4afabadf5bb70fba1b3fb28b6a4afa735de",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Satyam810/BhojpuriCorpus",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:bho"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "73f4f4afabadf5bb70fba1b3fb28b6a4afa735de",
+    "upstream_last_modified": "2026-12-25T08:55:12.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha d3b569e)",
+        "run_url": null
+      },
+      {
+        "at": "2026-12-25T10:36:41.804Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha d3b569e → 73f4f4a",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51771461777"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/Satyam810/BhojpuriCorpus",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Satyam810"
+      ],
+      "source": "https://huggingface.co/datasets/Satyam810/BhojpuriCorpus",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": {
+      "value": "BhojpuriCorpus was compiled to aggregate, clean, and deduplicate publicly available Bhojpuri text resources into a single standardized pretraining dataset, facilitating language modeling research for this low-resource Indo-Aryan language.",
+      "source": "https://huggingface.co/datasets/Satyam810/BhojpuriCorpus/raw/73f4f4afabadf5bb70fba1b3fb28b6a4afa735de/README.md",
+      "via": "dataset card § Motivation"
+    },
+    "collection": {
+      "value": "The text content was collected from the following public repositories:\r\n* **Wikipedia:** Bhojpuri Wikipedia articles.\r\n* **Web Crawls:** HPLT 2.0 and Goldfish (bho_deva).\r\n* **ASR Transcripts:** KonthouKabi, Google FLEURS, and Rural Women speech transcripts.\r\n* **Parallel Data Targets:** Monolingual Bhojpuri subsets of translation datasets (nilayshenai and Google Smol).\r\n* **Academic/Literary:** JNU-BHLTR corpora, IIT-BHU SSF chunked sentences, and Universal Dependencies Bhojpuri-BHTB treebank.\r\n* **Literary Blogs:** Domain-specific crawls from GlotCC-V1.",
+      "source": "https://huggingface.co/datasets/Satyam810/BhojpuriCorpus/raw/73f4f4afabadf5bb70fba1b3fb28b6a4afa735de/README.md",
+      "via": "dataset card § Data Collection"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "* **Tokenizer Training:** Training SentencePiece or BPE subword tokenizers.\r\n* **Pretraining from Scratch:** Pretraining small decoder-only Transformer models.\r\n* **Continual Pre-Training:** Adapting larger multilingual foundation models to the Bhojpuri language.",
+      "source": "https://huggingface.co/datasets/Satyam810/BhojpuriCorpus/raw/73f4f4afabadf5bb70fba1b3fb28b6a4afa735de/README.md",
+      "via": "dataset card § Intended Uses"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/Satyam810/BhojpuriCorpus",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "* **Spelling Orthography:** Because Bhojpuri lacks a universally standardized orthographic dictionary, there is spelling variation across partitions, particularly between academic collections and spoken transcripts.\r\n* **Scale Constraints:** At approximately 25 Million estimated tokens, training high-parameter models from scratch is constrained by data size.",
+      "source": "https://huggingface.co/datasets/Satyam810/BhojpuriCorpus/raw/73f4f4afabadf5bb70fba1b3fb28b6a4afa735de/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{kumar2026bhojpuricorpus,\r\n  author = {Satyam Kumar},\r\n  title = {BhojpuriCorpus: A Monolingual Pretraining Corpus for Bhojpuri},\r\n  year = {2026},\r\n  publisher = {Hugging Face},\r\n  howpublished = {\\url{https://huggingface.co/datasets/Satyam810/BhojpuriCorpus}}\r\n}",
+      "source": "https://huggingface.co/datasets/Satyam810/BhojpuriCorpus/raw/73f4f4afabadf5bb70fba1b3fb28b6a4afa735de/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Satyam810/BhojpuriCorpus/raw/73f4f4afabadf5bb70fba1b3fb28b6a4afa735de/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-25T10:37:12.009Z",
+      "upstream_sha": "73f4f4afabadf5bb70fba1b3fb28b6a4afa735de"
+    },
+    "landing_page": null,
+    "score": 4,
+    "missing": [
+      "curators"
+    ]
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "id": "hf:Svngoku/xP3x-Kongo",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "xP3x",
+  "hf_id": "Svngoku/xP3x-Kongo",
+  "url": "https://huggingface.co/datasets/Svngoku/xP3x-Kongo",
+  "author": "Svngoku",
+  "description": "Dataset Card for xP3x Kikongo Focus Dataset Summary xP3x (Crosslingual Public Pool of Prompts eXtended) is a collection of prompts & datasets across 277 languages & 16 NLP tasks. It contains all of xP3 + much more! It is used for training future contenders of mT0 & BLOOMZ at project Aya @C4AI 🧡 Creation: The dataset can be recreated using instructions available here together with the file in this repository named xp3x_create.py. We provide this version to save…",
+  "languages": [
+    "awa",
+    "bho",
+    "mag",
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 220,
+  "scope": "multilingual",
+  "tasks": [
+    "other",
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 67,
+  "likes": 4,
+  "created_at": "2024-06-24T21:26:30.000Z",
+  "last_modified": "2024-06-24T21:33:28.000Z",
+  "upstream_sha": "aa7799519d63bb40dbf964dd69fdcbc5dccb0196",
+  "arxiv": [
+    "2211.01786"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Svngoku/xP3x-Kongo",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bho",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:npi",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "aa7799519d63bb40dbf964dd69fdcbc5dccb0196",
+    "upstream_last_modified": "2024-06-24T21:33:28.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha aa77995)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/Svngoku/xP3x-Kongo",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "The dataset collection is released under Apache 2.0. Note that individual datasets may have different licenses.",
+      "source": "https://huggingface.co/datasets/Svngoku/xP3x-Kongo/raw/aa7799519d63bb40dbf964dd69fdcbc5dccb0196/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "Svngoku"
+      ],
+      "source": "https://huggingface.co/datasets/Svngoku/xP3x-Kongo",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "expert-generated",
+        "crowdsourced"
+      ],
+      "source": "https://huggingface.co/datasets/Svngoku/xP3x-Kongo/raw/aa7799519d63bb40dbf964dd69fdcbc5dccb0196/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "other",
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/Svngoku/xP3x-Kongo",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{muennighoff2022crosslingual,\n  title={Crosslingual generalization through multitask finetuning},\n  author={Muennighoff, Niklas and Wang, Thomas and Sutawika, Lintang and Roberts, Adam and Biderman, Stella and Scao, Teven Le and Bari, M Saiful and Shen, Sheng and Yong, Zheng-Xin and Schoelkopf, Hailey and others},\n  journal={arXiv preprint arXiv:2211.01786},\n  year={2022}\n}",
+      "source": "https://huggingface.co/datasets/Svngoku/xP3x-Kongo/raw/aa7799519d63bb40dbf964dd69fdcbc5dccb0196/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Svngoku/xP3x-Kongo/raw/aa7799519d63bb40dbf964dd69fdcbc5dccb0196/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:21.454Z",
+      "upstream_sha": "aa7799519d63bb40dbf964dd69fdcbc5dccb0196"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2211.01786",
+      "title": "Crosslingual Generalization through Multitask Finetuning",
+      "year": 2022,
+      "authors": [
+        "Niklas Muennighoff",
+        "Thomas Wang",
+        "Lintang Sutawika",
+        "Adam Roberts",
+        "Stella Biderman",
+        "Teven Le Scao",
+        "M Saiful Bari",
+        "Sheng Shen"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2211.01786",
+      "pdf": "https://arxiv.org/pdf/2211.01786",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/Svngoku/xP3x-Kongo",
+          "https://huggingface.co/datasets/Svngoku/xP3x-Kongo/raw/aa7799519d63bb40dbf964dd69fdcbc5dccb0196/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

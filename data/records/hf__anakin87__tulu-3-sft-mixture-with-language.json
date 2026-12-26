@@ -1,0 +1,152 @@
+{
+  "id": "hf:anakin87/tulu-3-sft-mixture-with-language",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "tulu-3-sft-mixture-with-language",
+  "hf_id": "anakin87/tulu-3-sft-mixture-with-language",
+  "url": "https://huggingface.co/datasets/anakin87/tulu-3-sft-mixture-with-language",
+  "author": "anakin87",
+  "description": "Just a version of the good tulu-3-sft-mixture dataset with a column indicating language. Language detection has been performed with fastText. ⚠️ It may contain errors.",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 70,
+  "scope": "multilingual",
+  "tasks": [
+    "other"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 939343,
+      "bytes": 2919890412
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100K<n<1M",
+  "license": "odc-by",
+  "gated": false,
+  "downloads": 86,
+  "likes": 0,
+  "created_at": "2024-12-11T18:19:21.000Z",
+  "last_modified": "2024-12-11T19:19:48.000Z",
+  "upstream_sha": "0c3c274e28becb95f7c14334dd048fdaf5d8143d",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/anakin87/tulu-3-sft-mixture-with-language",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:nep"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "0c3c274e28becb95f7c14334dd048fdaf5d8143d",
+    "upstream_last_modified": "2024-12-11T19:19:48.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 0c3c274)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "odc-by",
+      "source": "https://huggingface.co/datasets/anakin87/tulu-3-sft-mixture-with-language",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "anakin87"
+      ],
+      "source": "https://huggingface.co/datasets/anakin87/tulu-3-sft-mixture-with-language",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "crowdsourced",
+        "expert-generated",
+        "machine-generated"
+      ],
+      "source": "https://huggingface.co/datasets/anakin87/tulu-3-sft-mixture-with-language/raw/0c3c274e28becb95f7c14334dd048fdaf5d8143d/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "allenai/coconot",
+        "ai2-adapt-dev/flan_v2_converted",
+        "HuggingFaceH4/no_robots",
+        "OpenAssistant/oasst1",
+        "allenai/tulu-3-personas-math",
+        "allenai/tulu-3-sft-personas-math-grade",
+        "allenai/tulu-3-sft-personas-code",
+        "allenai/tulu-3-personas-algebra",
+        "allenai/tulu-3-sft-personas-instruction-following",
+        "AI-MO/NuminaMath-TIR",
+        "allenai/wildguardmix",
+        "allenai/wildjailbreak",
+        "allenai/tulu-3-hard-coded",
+        "CohereForAI/aya_dataset",
+        "allenai/WildChat-1M",
+        "LipengCS/Table-GPT",
+        "allenai/SciRIFF",
+        "theblackcat102/evol-codealpaca-v1"
+      ],
+      "source": "https://huggingface.co/datasets/anakin87/tulu-3-sft-mixture-with-language/raw/0c3c274e28becb95f7c14334dd048fdaf5d8143d/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "other"
+      ],
+      "source": "https://huggingface.co/datasets/anakin87/tulu-3-sft-mixture-with-language",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/anakin87/tulu-3-sft-mixture-with-language/raw/0c3c274e28becb95f7c14334dd048fdaf5d8143d/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:19.356Z",
+      "upstream_sha": "0c3c274e28becb95f7c14334dd048fdaf5d8143d"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

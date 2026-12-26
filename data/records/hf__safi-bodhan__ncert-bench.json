@@ -1,0 +1,123 @@
+{
+  "id": "hf:safi-bodhan/ncert-bench",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "NCERT-Bench",
+  "hf_id": "safi-bodhan/ncert-bench",
+  "url": "https://huggingface.co/datasets/safi-bodhan/ncert-bench",
+  "author": "safi-bodhan",
+  "description": "NCERT-Bench NCERT-Bench is a multilingual benchmark of school-level questions from the Indian NCERT / CBSE curriculum (Classes 6–12). Every question comes with a reference solution and is available in English and 14 Indian languages, which makes it possible to measure how well a model answers the same curriculum question across languages. 4,869 questions across 7 classes and 14 subjects, from maths and the sciences to accountancy, economics, history and computer science 15…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 15,
+  "scope": "multilingual",
+  "tasks": [
+    "question-answering",
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "mit",
+  "gated": false,
+  "downloads": 402,
+  "likes": 0,
+  "created_at": "2026-03-31T05:46:48.000Z",
+  "last_modified": "2026-11-25T09:35:31.000Z",
+  "upstream_sha": "6fac76022367f9b6267c8fa26da62432cab0336b",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/safi-bodhan/ncert-bench",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-05T11:59:46.756Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "6fac76022367f9b6267c8fa26da62432cab0336b",
+    "upstream_last_modified": "2026-11-25T09:35:31.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-05T11:59:46.756Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 6fac760)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47517207492"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/safi-bodhan/ncert-bench",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Released under the MIT License.",
+      "source": "https://huggingface.co/datasets/safi-bodhan/ncert-bench/raw/6fac76022367f9b6267c8fa26da62432cab0336b/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "safi-bodhan"
+      ],
+      "source": "https://huggingface.co/datasets/safi-bodhan/ncert-bench",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "NCERT-Bench is intended for **evaluating** language models on curriculum-aligned school questions in English and\nIndian languages: cross-lingual consistency, subject-wise strengths and weaknesses, and multilingual reasoning. It is\nnot intended as training data for models that will later be evaluated on it.",
+      "source": "https://huggingface.co/datasets/safi-bodhan/ncert-bench/raw/6fac76022367f9b6267c8fa26da62432cab0336b/README.md",
+      "via": "dataset card § Intended use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering",
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/safi-bodhan/ncert-bench",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/safi-bodhan/ncert-bench/raw/6fac76022367f9b6267c8fa26da62432cab0336b/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-05T12:00:14.495Z",
+      "upstream_sha": "6fac76022367f9b6267c8fa26da62432cab0336b"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "citation"
+    ]
+  }
+}

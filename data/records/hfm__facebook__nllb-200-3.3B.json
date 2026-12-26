@@ -1,0 +1,118 @@
+{
+  "id": "hfm:facebook/nllb-200-3.3B",
+  "type": "model",
+  "source": "huggingface",
+  "title": "nllb-200-3.3B",
+  "hf_id": "facebook/nllb-200-3.3B",
+  "url": "https://huggingface.co/facebook/nllb-200-3.3B",
+  "author": "facebook",
+  "description": "",
+  "languages": [
+    "npi",
+    "mai",
+    "bho",
+    "awa",
+    "mag",
+    "sat"
+  ],
+  "language_count": 196,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [],
+  "datasets_used": [
+    "flores-200"
+  ],
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 182089,
+  "likes": 490,
+  "created_at": "2022-07-08T10:06:00.000Z",
+  "last_modified": "2023-02-11T20:19:13.000Z",
+  "upstream_sha": "1a07f7d195896b2114afcb79b7b57ab512e7b43e",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/facebook/nllb-200-3.3B",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:awa",
+      "model-tag:bho",
+      "model-tag:mag",
+      "model-tag:mai",
+      "model-tag:npi",
+      "model-tag:sat"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "1a07f7d195896b2114afcb79b7b57ab512e7b43e",
+    "upstream_last_modified": "2023-02-11T20:19:13.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 1a07f7d)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/facebook/nllb-200-3.3B",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "facebook"
+      ],
+      "source": "https://huggingface.co/facebook/nllb-200-3.3B",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/facebook/nllb-200-3.3B",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

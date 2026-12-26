@@ -1,0 +1,290 @@
+{
+  "id": "hf:wikimedia/wit_base",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Wikipedia-based Image Text",
+  "hf_id": "wikimedia/wit_base",
+  "url": "https://huggingface.co/datasets/wikimedia/wit_base",
+  "author": "wikimedia",
+  "description": "Dataset Card for WIT Dataset Summary Wikimedia's version of the Wikipedia-based Image Text (WIT) Dataset, a large multimodal multilingual dataset. From the official blog post: The core training data is taken from the Wikipedia Image-Text (WIT) Dataset, a large curated set of more than 37 million image-text associations extracted from Wikipedia articles in 108 languages that was recently released by Google Research. The WIT dataset offers extremely valuable data…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 105,
+  "scope": "multilingual",
+  "tasks": [
+    "image-to-text",
+    "text-retrieval"
+  ],
+  "task_ids": [
+    "image-captioning"
+  ],
+  "modalities": [
+    "image",
+    "text"
+  ],
+  "media": "image",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 57380,
+  "likes": 78,
+  "created_at": "2022-05-02T16:08:58.000Z",
+  "last_modified": "2022-11-04T15:09:33.000Z",
+  "upstream_sha": "ff6d4fb32fd566d3a1fa20e946cba3234179465e",
+  "arxiv": [
+    "2103.01913",
+    "1512.03385",
+    "1905.00641"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/wikimedia/wit_base",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "ff6d4fb32fd566d3a1fa20e946cba3234179465e",
+    "upstream_last_modified": "2022-11-04T15:09:33.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha ff6d4fb)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/wikimedia/wit_base",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "[CC BY-SA 4.0 international license](https://creativecommons.org/licenses/by-sa/4.0/)",
+      "source": "https://huggingface.co/datasets/wikimedia/wit_base/raw/ff6d4fb32fd566d3a1fa20e946cba3234179465e/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": "Miriam Redi, Fabian Kaelin and Tiziano Piccardi.",
+      "source": "https://huggingface.co/datasets/wikimedia/wit_base/raw/ff6d4fb32fd566d3a1fa20e946cba3234179465e/README.md",
+      "via": "dataset card § Dataset Curators"
+    },
+    "curation_rationale": {
+      "value": "From the [official blog post](https://techblog.wikimedia.org/2021/09/09/the-wikipedia-image-caption-matching-challenge-and-a-huge-release-of-image-data-for-research/): \n\n> The WIT dataset offers extremely valuable data about the pieces of text associated with Wikipedia images.\n\n> Getting easy access to the image files is crucial for participants to successfully develop competitive models.\n \n> With this large release of visual data, we aim to help the competition participants—as well as researchers and practitioners who are interested in working with Wikipedia images—find and download the large number of image files associated with the challenge, in a compact form.",
+      "source": "https://huggingface.co/datasets/wikimedia/wit_base/raw/ff6d4fb32fd566d3a1fa20e946cba3234179465e/README.md",
+      "via": "dataset card § Curation Rationale"
+    },
+    "collection": {
+      "value": "From the [paper, section 3.1](https://arxiv.org/abs/2103.01913):\n\n> We started with all Wikipedia content pages (i.e., ignoring other\npages that have discussions, comments and such). These number about ~124M pages across 279 languages.",
+      "source": "https://huggingface.co/datasets/wikimedia/wit_base/raw/ff6d4fb32fd566d3a1fa20e946cba3234179465e/README.md",
+      "via": "dataset card § Initial Data Collection and Normalization"
+    },
+    "source_producers": {
+      "value": "Text was extracted from Wikipedia.",
+      "source": "https://huggingface.co/datasets/wikimedia/wit_base/raw/ff6d4fb32fd566d3a1fa20e946cba3234179465e/README.md",
+      "via": "dataset card § Who are the source language producers?"
+    },
+    "annotation": {
+      "value": "WIT was constructed using an automatic process. However it was human-validated.\n\nFrom the [paper, section 3.7](https://arxiv.org/abs/2103.01913):\n\n> To further verify the quality of the WIT dataset we performed a\nstudy using (crowd-sourced) human annotators. As seen in Fig. 3,\nwe asked raters to answer 3 questions. Given an image and the page\ntitle, raters first evaluate the quality of the attribution description\nand reference description in the first two questions (order randomized). The third question understands the contextual quality of these\ntext descriptions given the page description and caption. Each response is on a 3-point scale: \"Yes\" if the text perfectly describes\nthe image, \"Maybe\" if it is sufficiently explanatory and \"No\" if it is\nirrelevant or the image is inappropriate.",
+      "source": "https://huggingface.co/datasets/wikimedia/wit_base/raw/ff6d4fb32fd566d3a1fa20e946cba3234179465e/README.md",
+      "via": "dataset card § Annotation process"
+    },
+    "annotations_creators": {
+      "value": [
+        "machine-generated"
+      ],
+      "source": "https://huggingface.co/datasets/wikimedia/wit_base/raw/ff6d4fb32fd566d3a1fa20e946cba3234179465e/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/wikimedia/wit_base/raw/ff6d4fb32fd566d3a1fa20e946cba3234179465e/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original",
+        "extended|wikipedia"
+      ],
+      "source": "https://huggingface.co/datasets/wikimedia/wit_base/raw/ff6d4fb32fd566d3a1fa20e946cba3234179465e/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": {
+      "value": "- `image-captioning`: This dataset can be used to train a model for image captioning where the goal is to predict a caption given the image.\n\n- `text-retrieval`: The goal in this task is to build a model that retrieves the text (`caption_title_and_reference_description`) closest to an image. The leaderboard for this task can be found [here](https://paperswithcode.com/sota/text-image-retrieval-on-wit). This task also has a competition on [Kaggle](https://www.kaggle.com/c/wikipedia-image-caption). \n\nIn these tasks, any combination of the `caption_reference_description`, `caption_attribution_description` and `caption_alt_text_description` fields can be used as the input text/caption.",
+      "source": "https://huggingface.co/datasets/wikimedia/wit_base/raw/ff6d4fb32fd566d3a1fa20e946cba3234179465e/README.md",
+      "via": "dataset card § Supported Tasks and Leaderboards"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "image-to-text",
+        "text-retrieval"
+      ],
+      "source": "https://huggingface.co/datasets/wikimedia/wit_base",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "From the [paper, section 3.4](https://arxiv.org/abs/2103.01913):\n\n> Lastly we found that certain image-text pairs occurred very\nfrequently. These were often generic images that did not have\nmuch to do with the main article page. Common examples\nincluded flags, logos, maps, insignia and such. To prevent\nbiasing the data, we heavily under-sampled all such images",
+      "source": "https://huggingface.co/datasets/wikimedia/wit_base/raw/ff6d4fb32fd566d3a1fa20e946cba3234179465e/README.md",
+      "via": "dataset card § Discussion of Biases"
+    },
+    "personal_info": {
+      "value": "From the [official blog post](https://techblog.wikimedia.org/2021/09/09/the-wikipedia-image-caption-matching-challenge-and-a-huge-release-of-image-data-for-research/#FN1):\n\n> For privacy reasons, we are not publishing images where a person is the primary subject, i.e., where a person’s face covers more than 10% of the image surface. To identify faces and their bounding boxes, we use the [RetinaFace](https://arxiv.org/abs/1905.00641) detector. In addition, to avoid the inclusion of inappropriate images or images that violate copyright constraints, we have removed all images that are [candidate for deletion](https://commons.wikimedia.org/wiki/Commons:Deletion_requests) on Commons from the dataset.",
+      "source": "https://huggingface.co/datasets/wikimedia/wit_base/raw/ff6d4fb32fd566d3a1fa20e946cba3234179465e/README.md",
+      "via": "dataset card § Personal and Sensitive Information"
+    },
+    "citation": {
+      "value": "@article{srinivasan2021wit,\n  title={WIT: Wikipedia-based Image Text Dataset for Multimodal Multilingual Machine Learning},\n  author={Srinivasan, Krishna and Raman, Karthik and Chen, Jiecao and Bendersky, Michael and Najork, Marc},\n  journal={arXiv preprint arXiv:2103.01913},\n  year={2021}\n}",
+      "source": "https://huggingface.co/datasets/wikimedia/wit_base/raw/ff6d4fb32fd566d3a1fa20e946cba3234179465e/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/wikimedia/wit_base/raw/ff6d4fb32fd566d3a1fa20e946cba3234179465e/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:24.401Z",
+      "upstream_sha": "ff6d4fb32fd566d3a1fa20e946cba3234179465e"
+    },
+    "landing_page": null,
+    "score": 5,
+    "missing": []
+  },
+  "papers": [
+    {
+      "id": "arxiv:1512.03385",
+      "title": "Deep Residual Learning for Image Recognition",
+      "year": 2015,
+      "authors": [
+        "Kaiming He",
+        "Xiangyu Zhang",
+        "Shaoqing Ren",
+        "Jian Sun"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1512.03385",
+      "pdf": "https://arxiv.org/pdf/1512.03385",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.991Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/wikimedia/wit_base",
+          "https://huggingface.co/datasets/wikimedia/wit_base/raw/ff6d4fb32fd566d3a1fa20e946cba3234179465e/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:1905.00641",
+      "title": "RetinaFace: Single-stage Dense Face Localisation in the Wild",
+      "year": 2019,
+      "authors": [
+        "Jiankang Deng",
+        "Jia Guo",
+        "Yuxiang Zhou",
+        "Jinke Yu",
+        "Irene Kotsia",
+        "Stefanos Zafeiriou"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1905.00641",
+      "pdf": "https://arxiv.org/pdf/1905.00641",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.991Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/wikimedia/wit_base",
+          "https://huggingface.co/datasets/wikimedia/wit_base/raw/ff6d4fb32fd566d3a1fa20e946cba3234179465e/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2103.01913",
+      "title": "WIT: Wikipedia-based Image Text Dataset for Multimodal Multilingual Machine Learning",
+      "year": 2021,
+      "authors": [
+        "Krishna Srinivasan",
+        "Karthik Raman",
+        "Jiecao Chen",
+        "Michael Bendersky",
+        "Marc Najork"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2103.01913",
+      "pdf": "https://arxiv.org/pdf/2103.01913",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.991Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/wikimedia/wit_base",
+          "https://huggingface.co/datasets/wikimedia/wit_base/raw/ff6d4fb32fd566d3a1fa20e946cba3234179465e/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

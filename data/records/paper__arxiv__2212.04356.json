@@ -1,0 +1,2776 @@
+{
+  "id": "paper:arxiv:2212.04356",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Robust Speech Recognition via Large-Scale Weak Supervision",
+  "url": "https://arxiv.org/abs/2212.04356",
+  "author": "Alec Radford, Jong Wook Kim, Tao Xu et al.",
+  "description": "We study the capabilities of speech processing systems trained simply to predict large amounts of transcripts of audio on the internet. When scaled to 680,000 hours of multilingual and multitask supervision, the resulting models generalize well to standard benchmarks and are often competitive with prior fully supervised results but in a zero-shot transfer setting without the need for any fine-tuning. When compared to humans, the models approach their accuracy and robustness. We are releasing models and inference code to serve as a foundation for further work on robust speech processing.",
+  "languages": [
+    "npi"
+  ],
+  "scope": "focused",
+  "tasks": [
+    "automatic-speech-recognition",
+    "text-to-speech",
+    "translation"
+  ],
+  "year": 2022,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2212.04356",
+    "arxiv": "2212.04356",
+    "title": "Robust Speech Recognition via Large-Scale Weak Supervision",
+    "abstract": "We study the capabilities of speech processing systems trained simply to predict large amounts of transcripts of audio on the internet. When scaled to 680,000 hours of multilingual and multitask supervision, the resulting models generalize well to standard benchmarks and are often competitive with prior fully supervised results but in a zero-shot transfer setting without the need for any fine-tuning. When compared to humans, the models approach their accuracy and robustness. We are releasing models and inference code to serve as a foundation for further work on robust speech processing.",
+    "authors": [
+      "Alec Radford",
+      "Jong Wook Kim",
+      "Tao Xu",
+      "Greg Brockman",
+      "Christine McLeavey",
+      "Ilya Sutskever"
+    ],
+    "published": "2022-12-06T18:46:04Z",
+    "year": 2022,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "eess.AS",
+      "cs.CL",
+      "cs.LG",
+      "cs.SD"
+    ],
+    "url": "https://arxiv.org/abs/2212.04356",
+    "pdf": "https://arxiv.org/pdf/2212.04356",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2406.16783,2412.13860,2601.18536,2308.11596,1911.02116,1911.00359,2608.16344,2410.17973,2602.08600,2610.40516,2611.34785,2406.13748,2407.13435,2209.07562,2406.15481,2103.01913,1512.03385,1905.00641,2403.01926,2410.00037,2212.04356,2309.01859,2004.09813,1907.05791,2512.13884,2502.12852,2501.06117,1911.04944,2010.11125,2507.11832&max_results=30",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:21:09.038Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:viai957/omnivoxtral-data",
+      "f": "hf__viai957__omnivoxtral-data",
+      "title": "OmniVoxtral Data (Indic speech-LM corpus, working backup)",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:2fed/whisper-large-v3-turbo",
+      "f": "hfm__2fed__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:AIArchiveInfo/whisper-large-v3-turbo",
+      "f": "hfm__AIArchiveInfo__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:AbhishekDelMundu/whisper-large-v3",
+      "f": "hfm__AbhishekDelMundu__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Akshat-exe/whisper-base",
+      "f": "hfm__Akshat-exe__whisper-base",
+      "title": "whisper-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Allinsama/handy-computer__whisper-large-v3-gguf",
+      "f": "hfm__Allinsama__handy-computer__whisper-large-v3-gguf",
+      "title": "handy-computer__whisper-large-v3-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Allinsama/openai__whisper-large-v3-turbo",
+      "f": "hfm__Allinsama__openai__whisper-large-v3-turbo",
+      "title": "openai__whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Allinsama/openai__whisper-small",
+      "f": "hfm__Allinsama__openai__whisper-small",
+      "title": "openai__whisper-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Anjan9320/whisper-large-v3",
+      "f": "hfm__Anjan9320__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Atomic-Germ/Whisper-V3-Turbo-NPU2",
+      "f": "hfm__Atomic-Germ__Whisper-V3-Turbo-NPU2",
+      "title": "Whisper-V3-Turbo-NPU2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Atomic-Germ/whisper-large-v3-turbo-OpenFLM-GGUF",
+      "f": "hfm__Atomic-Germ__whisper-large-v3-turbo-OpenFLM-GGUF",
+      "title": "whisper-large-v3-turbo-OpenFLM-GGUF",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:BOGDANIMAL/whisper-small-openvino",
+      "f": "hfm__BOGDANIMAL__whisper-small-openvino",
+      "title": "whisper-small-openvino",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Blaxzter/whisper-large-v2-inference-endpoint",
+      "f": "hfm__Blaxzter__whisper-large-v2-inference-endpoint",
+      "title": "whisper-large-v2-inference-endpoint",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:BorisFaj/whisperL-v3-turbo",
+      "f": "hfm__BorisFaj__whisperL-v3-turbo",
+      "title": "whisperL-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:CollectionStudio/whisper-base",
+      "f": "hfm__CollectionStudio__whisper-base",
+      "title": "whisper-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:CollectionStudio/whisper-large-v2",
+      "f": "hfm__CollectionStudio__whisper-large-v2",
+      "title": "whisper-large-v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:CollectionStudio/whisper-large-v3-turbo",
+      "f": "hfm__CollectionStudio__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:CollectionStudio/whisper-large-v3",
+      "f": "hfm__CollectionStudio__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:CollectionStudio/whisper-large",
+      "f": "hfm__CollectionStudio__whisper-large",
+      "title": "whisper-large",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:CollectionStudio/whisper-medium",
+      "f": "hfm__CollectionStudio__whisper-medium",
+      "title": "whisper-medium",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:CollectionStudio/whisper-small",
+      "f": "hfm__CollectionStudio__whisper-small",
+      "title": "whisper-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:CollectionStudio/whisper-tiny",
+      "f": "hfm__CollectionStudio__whisper-tiny",
+      "title": "whisper-tiny",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Colossus-1/whisper-tiny",
+      "f": "hfm__Colossus-1__whisper-tiny",
+      "title": "whisper-tiny",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Compumacy/whisper_turbo",
+      "f": "hfm__Compumacy__whisper_turbo",
+      "title": "whisper_turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Cyril666/whisper-large-v3-encoder",
+      "f": "hfm__Cyril666__whisper-large-v3-encoder",
+      "title": "whisper-large-v3-encoder",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Dampi001/whisper-large-v3",
+      "f": "hfm__Dampi001__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Daniel178452/whisper-large-v3-gguf",
+      "f": "hfm__Daniel178452__whisper-large-v3-gguf",
+      "title": "whisper-large-v3-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Daniel178452/whisper-large-v3-turbo-gguf",
+      "f": "hfm__Daniel178452__whisper-large-v3-turbo-gguf",
+      "title": "whisper-large-v3-turbo-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Dex94/whisper-large-v2",
+      "f": "hfm__Dex94__whisper-large-v2",
+      "title": "whisper-large-v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Domenicoone/whisper-large-v3",
+      "f": "hfm__Domenicoone__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:DontHash/neptrans-v4-ct2",
+      "f": "hfm__DontHash__neptrans-v4-ct2",
+      "title": "neptrans-v4-ct2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:DontHash/neptrans-v4-lora",
+      "f": "hfm__DontHash__neptrans-v4-lora",
+      "title": "neptrans-v4-lora",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Dragon444/whisper-tiny",
+      "f": "hfm__Dragon444__whisper-tiny",
+      "title": "whisper-tiny",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Elonmsk/whisper-large-v3",
+      "f": "hfm__Elonmsk__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Evan-Lin/whisper-large-v1-tw",
+      "f": "hfm__Evan-Lin__whisper-large-v1-tw",
+      "title": "whisper-large-v1-tw",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Evilcarbon/whisper-large-v3",
+      "f": "hfm__Evilcarbon__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:FastFlowLM/Whisper-Medium-NPU2",
+      "f": "hfm__FastFlowLM__Whisper-Medium-NPU2",
+      "title": "Whisper-Medium-NPU2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:FastFlowLM/Whisper-V3-Turbo-NPU2",
+      "f": "hfm__FastFlowLM__Whisper-V3-Turbo-NPU2",
+      "title": "Whisper-V3-Turbo-NPU2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:FenomAI/whisper-large-v3-turbo",
+      "f": "hfm__FenomAI__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:FiveHeartL/whisper-large-v3",
+      "f": "hfm__FiveHeartL__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:GalaxyS2Gordon/whisper-large-v2",
+      "f": "hfm__GalaxyS2Gordon__whisper-large-v2",
+      "title": "whisper-large-v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:GhaythMahadin/whisper-base-gguf",
+      "f": "hfm__GhaythMahadin__whisper-base-gguf",
+      "title": "whisper-base-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:GhaythMahadin/whisper-large-gguf",
+      "f": "hfm__GhaythMahadin__whisper-large-gguf",
+      "title": "whisper-large-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:GhaythMahadin/whisper-large-v2-gguf",
+      "f": "hfm__GhaythMahadin__whisper-large-v2-gguf",
+      "title": "whisper-large-v2-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:GhaythMahadin/whisper-large-v3-gguf",
+      "f": "hfm__GhaythMahadin__whisper-large-v3-gguf",
+      "title": "whisper-large-v3-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:GhaythMahadin/whisper-large-v3-turbo-gguf",
+      "f": "hfm__GhaythMahadin__whisper-large-v3-turbo-gguf",
+      "title": "whisper-large-v3-turbo-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:GhaythMahadin/whisper-medium-gguf",
+      "f": "hfm__GhaythMahadin__whisper-medium-gguf",
+      "title": "whisper-medium-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:GhaythMahadin/whisper-small-gguf",
+      "f": "hfm__GhaythMahadin__whisper-small-gguf",
+      "title": "whisper-small-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:GhaythMahadin/whisper-tiny-gguf",
+      "f": "hfm__GhaythMahadin__whisper-tiny-gguf",
+      "title": "whisper-tiny-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Hagwell/whisper-base",
+      "f": "hfm__Hagwell__whisper-base",
+      "title": "whisper-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:IdoMachlev/ido-whisper-turbo",
+      "f": "hfm__IdoMachlev__ido-whisper-turbo",
+      "title": "ido-whisper-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Infinix-io/whisper-large-v3",
+      "f": "hfm__Infinix-io__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Intel/whisper-medium-openvino-fp16",
+      "f": "hfm__Intel__whisper-medium-openvino-fp16",
+      "title": "whisper-medium-openvino-fp16",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Intel/whisper-small-openvino",
+      "f": "hfm__Intel__whisper-small-openvino",
+      "title": "whisper-small-openvino",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:JSCreatorPro/offline-audio-whisper-v3",
+      "f": "hfm__JSCreatorPro__offline-audio-whisper-v3",
+      "title": "offline-audio-whisper-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:JacobAParasail/whisper-large-v3",
+      "f": "hfm__JacobAParasail__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:JimWong8899/whisper-large-v3-turbo",
+      "f": "hfm__JimWong8899__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Libres/whisper-large-v3",
+      "f": "hfm__Libres__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Litovation/whisper-medium-gguf",
+      "f": "hfm__Litovation__whisper-medium-gguf",
+      "title": "whisper-medium-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:LittleDesignSolution/whisper-large-v3-turbo",
+      "f": "hfm__LittleDesignSolution__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Lmoore78/whisper-large-v3",
+      "f": "hfm__Lmoore78__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:LostNotFound11/whisper-large-v3",
+      "f": "hfm__LostNotFound11__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:LuciferMaster/whisper-large-v3",
+      "f": "hfm__LuciferMaster__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Lynxplayer/whisper-tiny",
+      "f": "hfm__Lynxplayer__whisper-tiny",
+      "title": "whisper-tiny",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Menn5/whisper-large-v3",
+      "f": "hfm__Menn5__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:MinseokBlog/whisper-large-v3-turbo-goryeo",
+      "f": "hfm__MinseokBlog__whisper-large-v3-turbo-goryeo",
+      "title": "whisper-large-v3-turbo-goryeo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:MisterCD/whisper-small",
+      "f": "hfm__MisterCD__whisper-small",
+      "title": "whisper-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:MrZeggers/Whisper_Megi_IA",
+      "f": "hfm__MrZeggers__Whisper_Megi_IA",
+      "title": "Whisper_Megi_IA",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:MuVeraAI/whisper-large-v3",
+      "f": "hfm__MuVeraAI__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Mukhil06/my-stt-model",
+      "f": "hfm__Mukhil06__my-stt-model",
+      "title": "my-stt-model",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:NeuralNovel/whisper-small-hi",
+      "f": "hfm__NeuralNovel__whisper-small-hi",
+      "title": "whisper-small-hi",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:NostraEmpire/mirror-whisper-large-v3",
+      "f": "hfm__NostraEmpire__mirror-whisper-large-v3",
+      "title": "mirror-whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:NoxNotreve/whisper-tiny",
+      "f": "hfm__NoxNotreve__whisper-tiny",
+      "title": "whisper-tiny",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:OpenFlowLM/Whisper-V3-Turbo-NPU2",
+      "f": "hfm__OpenFlowLM__Whisper-V3-Turbo-NPU2",
+      "title": "Whisper-V3-Turbo-NPU2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:OpenFlowLM/whisper-large-v3-turbo-OpenFLM-GGUF",
+      "f": "hfm__OpenFlowLM__whisper-large-v3-turbo-OpenFLM-GGUF",
+      "title": "whisper-large-v3-turbo-OpenFLM-GGUF",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:OrpheraAI/whisper-large-v3-turbo",
+      "f": "hfm__OrpheraAI__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Pinatpong/whisper-tiny",
+      "f": "hfm__Pinatpong__whisper-tiny",
+      "title": "whisper-tiny",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Pq234/whisper-large-v3",
+      "f": "hfm__Pq234__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Pranjal12345/pranjal_whisper_medium",
+      "f": "hfm__Pranjal12345__pranjal_whisper_medium",
+      "title": "pranjal_whisper_medium",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:PraveenJesu/openai-whisper-small-zoomrx-colab-1",
+      "f": "hfm__PraveenJesu__openai-whisper-small-zoomrx-colab-1",
+      "title": "openai-whisper-small-zoomrx-colab-1",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:PraveenJesu/openai-whisper-small-zoomrx-colab-2",
+      "f": "hfm__PraveenJesu__openai-whisper-small-zoomrx-colab-2",
+      "title": "openai-whisper-small-zoomrx-colab-2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:PraveenJesu/openai-whisper-small-zoomrx-v2",
+      "f": "hfm__PraveenJesu__openai-whisper-small-zoomrx-v2",
+      "title": "openai-whisper-small-zoomrx-v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Prince-1/whisper-large-v3-onnx",
+      "f": "hfm__Prince-1__whisper-large-v3-onnx",
+      "title": "whisper-large-v3-onnx",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Quantumhash/Quantum_STT",
+      "f": "hfm__Quantumhash__Quantum_STT",
+      "title": "Quantum_STT",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:QueenFi/whisper-tiny",
+      "f": "hfm__QueenFi__whisper-tiny",
+      "title": "whisper-tiny",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:RedHatAI/whisper-tiny",
+      "f": "hfm__RedHatAI__whisper-tiny",
+      "title": "whisper-tiny",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Riyan200324200324/whisper-large-v3",
+      "f": "hfm__Riyan200324200324__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:RonalLI/whisper-large-v3-2026",
+      "f": "hfm__RonalLI__whisper-large-v3-2026",
+      "title": "whisper-large-v3-2026",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:S-Fry/large",
+      "f": "hfm__S-Fry__large",
+      "title": "large",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Sangramsing/whisper-base",
+      "f": "hfm__Sangramsing__whisper-base",
+      "title": "whisper-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Sangramsing/whisper-large",
+      "f": "hfm__Sangramsing__whisper-large",
+      "title": "whisper-large",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Sangramsing/whisper-medium",
+      "f": "hfm__Sangramsing__whisper-medium",
+      "title": "whisper-medium",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Sangramsing/whisper-small",
+      "f": "hfm__Sangramsing__whisper-small",
+      "title": "whisper-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Sangramsing/whisper-tiny",
+      "f": "hfm__Sangramsing__whisper-tiny",
+      "title": "whisper-tiny",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Scarperiodic100T/whisper-large-v3",
+      "f": "hfm__Scarperiodic100T__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Serkan007/openai-whisper-base",
+      "f": "hfm__Serkan007__openai-whisper-base",
+      "title": "openai-whisper-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Serkan007/openai-whisper-large-v2",
+      "f": "hfm__Serkan007__openai-whisper-large-v2",
+      "title": "openai-whisper-large-v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Serkan007/openai-whisper-large-v3-turbo",
+      "f": "hfm__Serkan007__openai-whisper-large-v3-turbo",
+      "title": "openai-whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Serkan007/openai-whisper-large-v3",
+      "f": "hfm__Serkan007__openai-whisper-large-v3",
+      "title": "openai-whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Serkan007/openai-whisper-large",
+      "f": "hfm__Serkan007__openai-whisper-large",
+      "title": "openai-whisper-large",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Serkan007/openai-whisper-medium",
+      "f": "hfm__Serkan007__openai-whisper-medium",
+      "title": "openai-whisper-medium",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Serkan007/openai-whisper-small",
+      "f": "hfm__Serkan007__openai-whisper-small",
+      "title": "openai-whisper-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Serkan007/openai-whisper-tiny",
+      "f": "hfm__Serkan007__openai-whisper-tiny",
+      "title": "openai-whisper-tiny",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Surapat27/whisper-tiny",
+      "f": "hfm__Surapat27__whisper-tiny",
+      "title": "whisper-tiny",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:SynthoCraft/Whisper-large-v3",
+      "f": "hfm__SynthoCraft__Whisper-large-v3",
+      "title": "Whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:TULLUS/whisper-large-v3-turbo",
+      "f": "hfm__TULLUS__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Topher20/whisper-large-v3-turbo",
+      "f": "hfm__Topher20__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Trendency/whisper-large-v3-hu",
+      "f": "hfm__Trendency__whisper-large-v3-hu",
+      "title": "whisper-large-v3-hu",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Tu43/whisper-tiny",
+      "f": "hfm__Tu43__whisper-tiny",
+      "title": "whisper-tiny",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Varosa/whisper-medium",
+      "f": "hfm__Varosa__whisper-medium",
+      "title": "whisper-medium",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Zhaaa01/whisper-small",
+      "f": "hfm__Zhaaa01__whisper-small",
+      "title": "whisper-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:a2s-ai/whisper-large-v3",
+      "f": "hfm__a2s-ai__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:aahouzi/whisper-npu",
+      "f": "hfm__aahouzi__whisper-npu",
+      "title": "whisper-npu",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:abhiramk6/whisper-large-v3-turbo",
+      "f": "hfm__abhiramk6__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:acrkaan/livenova-stt-whisper-small-onnx",
+      "f": "hfm__acrkaan__livenova-stt-whisper-small-onnx",
+      "title": "livenova-stt-whisper-small-onnx",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:aditii09/whisper_eng_asr",
+      "f": "hfm__aditii09__whisper_eng_asr",
+      "title": "whisper_eng_asr",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ahmadali-038/transcription-model",
+      "f": "hfm__ahmadali-038__transcription-model",
+      "title": "transcription-model",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:aidsoid/whisper-large-v3",
+      "f": "hfm__aidsoid__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:aitytech/Whisper-Base-MLX-FP16",
+      "f": "hfm__aitytech__Whisper-Base-MLX-FP16",
+      "title": "Whisper-Base-MLX-FP16",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:aitytech/Whisper-Large-V3-Turbo-MLX-FP16",
+      "f": "hfm__aitytech__Whisper-Large-V3-Turbo-MLX-FP16",
+      "title": "Whisper-Large-V3-Turbo-MLX-FP16",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:aitytech/Whisper-Medium-MLX-FP16",
+      "f": "hfm__aitytech__Whisper-Medium-MLX-FP16",
+      "title": "Whisper-Medium-MLX-FP16",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:aitytech/Whisper-Small-MLX-FP16",
+      "f": "hfm__aitytech__Whisper-Small-MLX-FP16",
+      "title": "Whisper-Small-MLX-FP16",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:aitytech/Whisper-Tiny-MLX-FP16",
+      "f": "hfm__aitytech__Whisper-Tiny-MLX-FP16",
+      "title": "Whisper-Tiny-MLX-FP16",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:algorithco/whisper-large-v3-turbo",
+      "f": "hfm__algorithco__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:algorithco/whisper-large-v3",
+      "f": "hfm__algorithco__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:algorithco/whisper-small",
+      "f": "hfm__algorithco__whisper-small",
+      "title": "whisper-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/whisper-base-nep-16384",
+      "f": "hfm__alphaedge-ai__whisper-base-nep-16384",
+      "title": "whisper-base-nep-16384",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/whisper-base-nep-32768",
+      "f": "hfm__alphaedge-ai__whisper-base-nep-32768",
+      "title": "whisper-base-nep-32768",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/whisper-large-v3-turbo-nep-16384",
+      "f": "hfm__alphaedge-ai__whisper-large-v3-turbo-nep-16384",
+      "title": "whisper-large-v3-turbo-nep-16384",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/whisper-large-v3-turbo-nep-32768",
+      "f": "hfm__alphaedge-ai__whisper-large-v3-turbo-nep-32768",
+      "title": "whisper-large-v3-turbo-nep-32768",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/whisper-medium-nep-16384",
+      "f": "hfm__alphaedge-ai__whisper-medium-nep-16384",
+      "title": "whisper-medium-nep-16384",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/whisper-medium-nep-32768",
+      "f": "hfm__alphaedge-ai__whisper-medium-nep-32768",
+      "title": "whisper-medium-nep-32768",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/whisper-small-nep-16384",
+      "f": "hfm__alphaedge-ai__whisper-small-nep-16384",
+      "title": "whisper-small-nep-16384",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/whisper-small-nep-32768",
+      "f": "hfm__alphaedge-ai__whisper-small-nep-32768",
+      "title": "whisper-small-nep-32768",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/whisper-tiny-nep-16384",
+      "f": "hfm__alphaedge-ai__whisper-tiny-nep-16384",
+      "title": "whisper-tiny-nep-16384",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/whisper-tiny-nep-32768",
+      "f": "hfm__alphaedge-ai__whisper-tiny-nep-32768",
+      "title": "whisper-tiny-nep-32768",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:anubhav200/openai-whisper-large-v3-turbo-openvino-int4",
+      "f": "hfm__anubhav200__openai-whisper-large-v3-turbo-openvino-int4",
+      "title": "openai-whisper-large-v3-turbo-openvino-int4",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:anubhav200/openai-whisper-small-openvino-int4",
+      "f": "hfm__anubhav200__openai-whisper-small-openvino-int4",
+      "title": "openai-whisper-small-openvino-int4",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:anubhav200/openai-whisper-tiny-openvino-int4",
+      "f": "hfm__anubhav200__openai-whisper-tiny-openvino-int4",
+      "title": "openai-whisper-tiny-openvino-int4",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:avericaai/whisper-medium-gguf",
+      "f": "hfm__avericaai__whisper-medium-gguf",
+      "title": "whisper-medium-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:beaupi/whisper-large-v3-turbo-oQ4",
+      "f": "hfm__beaupi__whisper-large-v3-turbo-oQ4",
+      "title": "whisper-large-v3-turbo-oQ4",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:beaupi/whisper-large-v3-turbo-oQ8",
+      "f": "hfm__beaupi__whisper-large-v3-turbo-oQ8",
+      "title": "whisper-large-v3-turbo-oQ8",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bendero/benderr",
+      "f": "hfm__bendero__benderr",
+      "title": "benderr",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:binant/whisper-small",
+      "f": "hfm__binant__whisper-small",
+      "title": "whisper-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bkfjeijfsl/whisper-large-v3",
+      "f": "hfm__bkfjeijfsl__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bofenghuang/whisper-large-v3-turbo-repl-enc",
+      "f": "hfm__bofenghuang__whisper-large-v3-turbo-repl-enc",
+      "title": "whisper-large-v3-turbo-repl-enc",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:brahmairesearch/vaani-opt",
+      "f": "hfm__brahmairesearch__vaani-opt",
+      "title": "vaani-opt",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:chaitnya26/whisper-large-v3-fork",
+      "f": "hfm__chaitnya26__whisper-large-v3-fork",
+      "title": "whisper-large-v3-fork",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:chaitnya26/whisper-large-v3-turbo-fork",
+      "f": "hfm__chaitnya26__whisper-large-v3-turbo-fork",
+      "title": "whisper-large-v3-turbo-fork",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:chalanzi/whisper-medium",
+      "f": "hfm__chalanzi__whisper-medium",
+      "title": "whisper-medium",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:chuaiyunxiang/whisper-large-v3",
+      "f": "hfm__chuaiyunxiang__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ciditel/whisper-large-v3",
+      "f": "hfm__ciditel__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:cstr/whisper-large-v3-turbo-int8_float32",
+      "f": "hfm__cstr__whisper-large-v3-turbo-int8_float32",
+      "title": "whisper-large-v3-turbo-int8_float32",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ctranslate2-4you/whisper-medium-ct2-bfloat16",
+      "f": "hfm__ctranslate2-4you__whisper-medium-ct2-bfloat16",
+      "title": "whisper-medium-ct2-bfloat16",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ctranslate2-4you/whisper-medium-ct2-float16",
+      "f": "hfm__ctranslate2-4you__whisper-medium-ct2-float16",
+      "title": "whisper-medium-ct2-float16",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ctranslate2-4you/whisper-medium-ct2-float32",
+      "f": "hfm__ctranslate2-4you__whisper-medium-ct2-float32",
+      "title": "whisper-medium-ct2-float32",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:cy110120/whisper-large-v3-turbo",
+      "f": "hfm__cy110120__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:dadayou/whisper-large-v3",
+      "f": "hfm__dadayou__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:davidmeikle/whisper-large-v2-eole",
+      "f": "hfm__davidmeikle__whisper-large-v2-eole",
+      "title": "whisper-large-v2-eole",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:davidmeikle/whisper-large-v3-eole",
+      "f": "hfm__davidmeikle__whisper-large-v3-eole",
+      "title": "whisper-large-v3-eole",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:davidmeikle/whisper-medium-eole",
+      "f": "hfm__davidmeikle__whisper-medium-eole",
+      "title": "whisper-medium-eole",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:davidmeikle/whisper-small-eole",
+      "f": "hfm__davidmeikle__whisper-small-eole",
+      "title": "whisper-small-eole",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:deepdml/whisper-large-v3-turbo",
+      "f": "hfm__deepdml__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:defining/maggle",
+      "f": "hfm__defining__maggle",
+      "title": "maggle",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:derive11/whisper-large-v3",
+      "f": "hfm__derive11__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:devendradhakad/autodroid-openai-whisper-tiny",
+      "f": "hfm__devendradhakad__autodroid-openai-whisper-tiny",
+      "title": "autodroid-openai-whisper-tiny",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:diprooo/whisper-large-v3-turbo",
+      "f": "hfm__diprooo__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:discounter/whisper-base",
+      "f": "hfm__discounter__whisper-base",
+      "title": "whisper-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:dziaineka/whisper-small",
+      "f": "hfm__dziaineka__whisper-small",
+      "title": "whisper-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:epapanita/whisper-base-gguf",
+      "f": "hfm__epapanita__whisper-base-gguf",
+      "title": "whisper-base-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:epapanita/whisper-large-gguf",
+      "f": "hfm__epapanita__whisper-large-gguf",
+      "title": "whisper-large-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:epapanita/whisper-large-v2-gguf",
+      "f": "hfm__epapanita__whisper-large-v2-gguf",
+      "title": "whisper-large-v2-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:epapanita/whisper-large-v3-gguf",
+      "f": "hfm__epapanita__whisper-large-v3-gguf",
+      "title": "whisper-large-v3-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:epapanita/whisper-large-v3-turbo-gguf",
+      "f": "hfm__epapanita__whisper-large-v3-turbo-gguf",
+      "title": "whisper-large-v3-turbo-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:epapanita/whisper-medium-gguf",
+      "f": "hfm__epapanita__whisper-medium-gguf",
+      "title": "whisper-medium-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:epapanita/whisper-small-gguf",
+      "f": "hfm__epapanita__whisper-small-gguf",
+      "title": "whisper-small-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:epapanita/whisper-tiny-gguf",
+      "f": "hfm__epapanita__whisper-tiny-gguf",
+      "title": "whisper-tiny-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:felarof01/whisper-large-v3-turbo",
+      "f": "hfm__felarof01__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:fiendshadow/whisper-large-v3",
+      "f": "hfm__fiendshadow__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:florianvoss/whisper-large-v3-turbo-a16w8",
+      "f": "hfm__florianvoss__whisper-large-v3-turbo-a16w8",
+      "title": "whisper-large-v3-turbo-a16w8",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:florianvoss/whisper-medium-a16w8",
+      "f": "hfm__florianvoss__whisper-medium-a16w8",
+      "title": "whisper-medium-a16w8",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:florianvoss/whisper-small-a16w8",
+      "f": "hfm__florianvoss__whisper-small-a16w8",
+      "title": "whisper-small-a16w8",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:fsousaon/whisper-large-v3-turbo-Lia",
+      "f": "hfm__fsousaon__whisper-large-v3-turbo-Lia",
+      "title": "whisper-large-v3-turbo-Lia",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:futurama2a/whisper-large-v3-turbo",
+      "f": "hfm__futurama2a__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:gallionlabs/whisper-large-v3",
+      "f": "hfm__gallionlabs__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ggfox00000/onnx-whisperlargev3",
+      "f": "hfm__ggfox00000__onnx-whisperlargev3",
+      "title": "onnx-whisperlargev3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ggfox00000/onnx-whispermedium",
+      "f": "hfm__ggfox00000__onnx-whispermedium",
+      "title": "onnx-whispermedium",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ghostwriter-app/whisper-base-gguf",
+      "f": "hfm__ghostwriter-app__whisper-base-gguf",
+      "title": "whisper-base-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ghostwriter-app/whisper-large-gguf",
+      "f": "hfm__ghostwriter-app__whisper-large-gguf",
+      "title": "whisper-large-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ghostwriter-app/whisper-large-v2-gguf",
+      "f": "hfm__ghostwriter-app__whisper-large-v2-gguf",
+      "title": "whisper-large-v2-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ghostwriter-app/whisper-large-v3-gguf",
+      "f": "hfm__ghostwriter-app__whisper-large-v3-gguf",
+      "title": "whisper-large-v3-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ghostwriter-app/whisper-large-v3-turbo-gguf",
+      "f": "hfm__ghostwriter-app__whisper-large-v3-turbo-gguf",
+      "title": "whisper-large-v3-turbo-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ghostwriter-app/whisper-medium-gguf",
+      "f": "hfm__ghostwriter-app__whisper-medium-gguf",
+      "title": "whisper-medium-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ghostwriter-app/whisper-small-gguf",
+      "f": "hfm__ghostwriter-app__whisper-small-gguf",
+      "title": "whisper-small-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ghostwriter-app/whisper-tiny-gguf",
+      "f": "hfm__ghostwriter-app__whisper-tiny-gguf",
+      "title": "whisper-tiny-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:gilbert2324/whisper-large-v3-turbo",
+      "f": "hfm__gilbert2324__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:golferjacky/whisper-small",
+      "f": "hfm__golferjacky__whisper-small",
+      "title": "whisper-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:gpy-424/whisper-small",
+      "f": "hfm__gpy-424__whisper-small",
+      "title": "whisper-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:gtmpsky/whisper-large-v3-gguf",
+      "f": "hfm__gtmpsky__whisper-large-v3-gguf",
+      "title": "whisper-large-v3-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:gtmpsky/whisper-large-v3-turbo-gguf",
+      "f": "hfm__gtmpsky__whisper-large-v3-turbo-gguf",
+      "title": "whisper-large-v3-turbo-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:handy-computer/whisper-base-gguf",
+      "f": "hfm__handy-computer__whisper-base-gguf",
+      "title": "whisper-base-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:handy-computer/whisper-large-gguf",
+      "f": "hfm__handy-computer__whisper-large-gguf",
+      "title": "whisper-large-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:handy-computer/whisper-large-v2-gguf",
+      "f": "hfm__handy-computer__whisper-large-v2-gguf",
+      "title": "whisper-large-v2-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:handy-computer/whisper-large-v3-gguf",
+      "f": "hfm__handy-computer__whisper-large-v3-gguf",
+      "title": "whisper-large-v3-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:handy-computer/whisper-large-v3-turbo-gguf",
+      "f": "hfm__handy-computer__whisper-large-v3-turbo-gguf",
+      "title": "whisper-large-v3-turbo-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:handy-computer/whisper-medium-gguf",
+      "f": "hfm__handy-computer__whisper-medium-gguf",
+      "title": "whisper-medium-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:handy-computer/whisper-small-gguf",
+      "f": "hfm__handy-computer__whisper-small-gguf",
+      "title": "whisper-small-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:handy-computer/whisper-tiny-gguf",
+      "f": "hfm__handy-computer__whisper-tiny-gguf",
+      "title": "whisper-tiny-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:hope589992026/whisper-large-v3-tw",
+      "f": "hfm__hope589992026__whisper-large-v3-tw",
+      "title": "whisper-large-v3-tw",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:hrm-labs/saying-base",
+      "f": "hfm__hrm-labs__saying-base",
+      "title": "saying-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:hrm-labs/saying-large-v2",
+      "f": "hfm__hrm-labs__saying-large-v2",
+      "title": "saying-large-v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:hrm-labs/saying-large-v3-turbo",
+      "f": "hfm__hrm-labs__saying-large-v3-turbo",
+      "title": "saying-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:hrm-labs/saying-large-v3",
+      "f": "hfm__hrm-labs__saying-large-v3",
+      "title": "saying-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:hrm-labs/saying-large",
+      "f": "hfm__hrm-labs__saying-large",
+      "title": "saying-large",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:hrm-labs/saying-medium",
+      "f": "hfm__hrm-labs__saying-medium",
+      "title": "saying-medium",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:hrm-labs/saying-small",
+      "f": "hfm__hrm-labs__saying-small",
+      "title": "saying-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:hrm-labs/saying-tiny",
+      "f": "hfm__hrm-labs__saying-tiny",
+      "title": "saying-tiny",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:huggingworld/whisper-base",
+      "f": "hfm__huggingworld__whisper-base",
+      "title": "whisper-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:huhe-2024/test-model2",
+      "f": "hfm__huhe-2024__test-model2",
+      "title": "test-model2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:jackzczhou/whisper-tiny",
+      "f": "hfm__jackzczhou__whisper-tiny",
+      "title": "whisper-tiny",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:jianboy/demo",
+      "f": "hfm__jianboy__demo",
+      "title": "demo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:kanren/whisper-large-v3",
+      "f": "hfm__kanren__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:kevinhermawan/whisper-base-fp16-CoreAI",
+      "f": "hfm__kevinhermawan__whisper-base-fp16-CoreAI",
+      "title": "whisper-base-fp16-CoreAI",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:kevinhermawan/whisper-large-fp16-CoreAI",
+      "f": "hfm__kevinhermawan__whisper-large-fp16-CoreAI",
+      "title": "whisper-large-fp16-CoreAI",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:kevinhermawan/whisper-large-fp8-CoreAI",
+      "f": "hfm__kevinhermawan__whisper-large-fp8-CoreAI",
+      "title": "whisper-large-fp8-CoreAI",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:kevinhermawan/whisper-large-v2-fp16-CoreAI",
+      "f": "hfm__kevinhermawan__whisper-large-v2-fp16-CoreAI",
+      "title": "whisper-large-v2-fp16-CoreAI",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:kevinhermawan/whisper-large-v2-fp8-CoreAI",
+      "f": "hfm__kevinhermawan__whisper-large-v2-fp8-CoreAI",
+      "title": "whisper-large-v2-fp8-CoreAI",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:kevinhermawan/whisper-large-v3-fp16-CoreAI",
+      "f": "hfm__kevinhermawan__whisper-large-v3-fp16-CoreAI",
+      "title": "whisper-large-v3-fp16-CoreAI",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:kevinhermawan/whisper-large-v3-fp8-CoreAI",
+      "f": "hfm__kevinhermawan__whisper-large-v3-fp8-CoreAI",
+      "title": "whisper-large-v3-fp8-CoreAI",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:kevinhermawan/whisper-large-v3-turbo-fp16-CoreAI",
+      "f": "hfm__kevinhermawan__whisper-large-v3-turbo-fp16-CoreAI",
+      "title": "whisper-large-v3-turbo-fp16-CoreAI",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:kevinhermawan/whisper-large-v3-turbo-fp8-CoreAI",
+      "f": "hfm__kevinhermawan__whisper-large-v3-turbo-fp8-CoreAI",
+      "title": "whisper-large-v3-turbo-fp8-CoreAI",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:kevinhermawan/whisper-medium-fp16-CoreAI",
+      "f": "hfm__kevinhermawan__whisper-medium-fp16-CoreAI",
+      "title": "whisper-medium-fp16-CoreAI",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:kevinhermawan/whisper-medium-fp8-CoreAI",
+      "f": "hfm__kevinhermawan__whisper-medium-fp8-CoreAI",
+      "title": "whisper-medium-fp8-CoreAI",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:kevinhermawan/whisper-small-fp16-CoreAI",
+      "f": "hfm__kevinhermawan__whisper-small-fp16-CoreAI",
+      "title": "whisper-small-fp16-CoreAI",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:kevinhermawan/whisper-tiny-fp16-CoreAI",
+      "f": "hfm__kevinhermawan__whisper-tiny-fp16-CoreAI",
+      "title": "whisper-tiny-fp16-CoreAI",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:kickjack/whisper-medium",
+      "f": "hfm__kickjack__whisper-medium",
+      "title": "whisper-medium",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:kimchaelin/whisper-large-v3-turbo",
+      "f": "hfm__kimchaelin__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:kingartyqueen/whisper-large-v3-turbo",
+      "f": "hfm__kingartyqueen__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:kjarni-ai/whisper-large-v3-turbo",
+      "f": "hfm__kjarni-ai__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:kjarni-ai/whisper-large-v3",
+      "f": "hfm__kjarni-ai__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:kjarni-ai/whisper-small",
+      "f": "hfm__kjarni-ai__whisper-small",
+      "title": "whisper-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:kp-forks/whisper-large-v3-turbo",
+      "f": "hfm__kp-forks__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:kugiyt8i/whisper-large-v3",
+      "f": "hfm__kugiyt8i__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:leonflux/FLUX-whisper-L3.2",
+      "f": "hfm__leonflux__FLUX-whisper-L3.2",
+      "title": "FLUX-whisper-L3.2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:lesliejd/jt-whisper",
+      "f": "hfm__lesliejd__jt-whisper",
+      "title": "jt-whisper",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:linuxme/whisper-large-v3",
+      "f": "hfm__linuxme__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:lionellee/whisper-large-v3-ct2",
+      "f": "hfm__lionellee__whisper-large-v3-ct2",
+      "title": "whisper-large-v3-ct2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:lionellee/whisper-large-v3-turbo-ct2",
+      "f": "hfm__lionellee__whisper-large-v3-turbo-ct2",
+      "title": "whisper-large-v3-turbo-ct2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:lipik/whisper-large-v3-gguf",
+      "f": "hfm__lipik__whisper-large-v3-gguf",
+      "title": "whisper-large-v3-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:lipik/whisper-large-v3-turbo-gguf",
+      "f": "hfm__lipik__whisper-large-v3-turbo-gguf",
+      "title": "whisper-large-v3-turbo-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:lipik/whisper-medium-gguf",
+      "f": "hfm__lipik__whisper-medium-gguf",
+      "title": "whisper-medium-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:lipik/whisper-small-gguf",
+      "f": "hfm__lipik__whisper-small-gguf",
+      "title": "whisper-small-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:litert-community/whisper-tiny",
+      "f": "hfm__litert-community__whisper-tiny",
+      "title": "whisper-tiny",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:loscrossos/whisper-large-v3-turbo",
+      "f": "hfm__loscrossos__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:loscrossos/whisper-small",
+      "f": "hfm__loscrossos__whisper-small",
+      "title": "whisper-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ltopaiman4/whisper-small",
+      "f": "hfm__ltopaiman4__whisper-small",
+      "title": "whisper-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:lustigoder/whisper-large-v3",
+      "f": "hfm__lustigoder__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:mainbrains/whisper-large-v3",
+      "f": "hfm__mainbrains__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:memoravox/whisper-base-gguf",
+      "f": "hfm__memoravox__whisper-base-gguf",
+      "title": "whisper-base-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:memoravox/whisper-large-gguf",
+      "f": "hfm__memoravox__whisper-large-gguf",
+      "title": "whisper-large-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:memoravox/whisper-large-v2-gguf",
+      "f": "hfm__memoravox__whisper-large-v2-gguf",
+      "title": "whisper-large-v2-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:memoravox/whisper-large-v3-gguf",
+      "f": "hfm__memoravox__whisper-large-v3-gguf",
+      "title": "whisper-large-v3-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:memoravox/whisper-large-v3-turbo-gguf",
+      "f": "hfm__memoravox__whisper-large-v3-turbo-gguf",
+      "title": "whisper-large-v3-turbo-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:memoravox/whisper-medium-gguf",
+      "f": "hfm__memoravox__whisper-medium-gguf",
+      "title": "whisper-medium-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:memoravox/whisper-small-gguf",
+      "f": "hfm__memoravox__whisper-small-gguf",
+      "title": "whisper-small-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:memoravox/whisper-tiny-gguf",
+      "f": "hfm__memoravox__whisper-tiny-gguf",
+      "title": "whisper-tiny-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:michaellee8/wisper-base-jwt",
+      "f": "hfm__michaellee8__wisper-base-jwt",
+      "title": "wisper-base-jwt",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:microsoft/whisper-base-webnn",
+      "f": "hfm__microsoft__whisper-base-webnn",
+      "title": "whisper-base-webnn",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:mijuanlo/whisper-large-v3-turbo-ct2-int8",
+      "f": "hfm__mijuanlo__whisper-large-v3-turbo-ct2-int8",
+      "title": "whisper-large-v3-turbo-ct2-int8",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:mijuanlo/whisper-small-ct2-int8",
+      "f": "hfm__mijuanlo__whisper-small-ct2-int8",
+      "title": "whisper-small-ct2-int8",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:moueen/modelrepo",
+      "f": "hfm__moueen__modelrepo",
+      "title": "modelrepo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:mrmannainfo/whisper-large-v3",
+      "f": "hfm__mrmannainfo__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:mrsoundmind/whisper-large-v3-gguf",
+      "f": "hfm__mrsoundmind__whisper-large-v3-gguf",
+      "title": "whisper-large-v3-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:mrsoundmind/whisper-large-v3-turbo-gguf",
+      "f": "hfm__mrsoundmind__whisper-large-v3-turbo-gguf",
+      "title": "whisper-large-v3-turbo-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:mrsoundmind/whisper-medium-gguf",
+      "f": "hfm__mrsoundmind__whisper-medium-gguf",
+      "title": "whisper-medium-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:mrsoundmind/whisper-small-gguf",
+      "f": "hfm__mrsoundmind__whisper-small-gguf",
+      "title": "whisper-small-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:my-ai-app-2026/MyUnityAI",
+      "f": "hfm__my-ai-app-2026__MyUnityAI",
+      "title": "MyUnityAI",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:myflow-ai/whisper-base-gguf",
+      "f": "hfm__myflow-ai__whisper-base-gguf",
+      "title": "whisper-base-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:myflow-ai/whisper-large-gguf",
+      "f": "hfm__myflow-ai__whisper-large-gguf",
+      "title": "whisper-large-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:myflow-ai/whisper-large-v2-gguf",
+      "f": "hfm__myflow-ai__whisper-large-v2-gguf",
+      "title": "whisper-large-v2-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:myflow-ai/whisper-large-v3-gguf",
+      "f": "hfm__myflow-ai__whisper-large-v3-gguf",
+      "title": "whisper-large-v3-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:myflow-ai/whisper-large-v3-turbo-gguf",
+      "f": "hfm__myflow-ai__whisper-large-v3-turbo-gguf",
+      "title": "whisper-large-v3-turbo-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:myflow-ai/whisper-medium-gguf",
+      "f": "hfm__myflow-ai__whisper-medium-gguf",
+      "title": "whisper-medium-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:myflow-ai/whisper-small-gguf",
+      "f": "hfm__myflow-ai__whisper-small-gguf",
+      "title": "whisper-small-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:myflow-ai/whisper-tiny-gguf",
+      "f": "hfm__myflow-ai__whisper-tiny-gguf",
+      "title": "whisper-tiny-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:nahiar/whisper-v1",
+      "f": "hfm__nahiar__whisper-v1",
+      "title": "whisper-v1",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:neurlang/ipa-whisper-base",
+      "f": "hfm__neurlang__ipa-whisper-base",
+      "title": "ipa-whisper-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:niemozeszwyswietlicnazwyuzytkownikaerror69/whisper-large-v3",
+      "f": "hfm__niemozeszwyswietlicnazwyuzytkownikaerror69__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:nokkela-ai/whisper-large-v3-turbo",
+      "f": "hfm__nokkela-ai__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:nokkela-ai/whisper-large-v3",
+      "f": "hfm__nokkela-ai__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:np-deploys/whisper-large-v3-turbo",
+      "f": "hfm__np-deploys__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ns167/whisper-tiny",
+      "f": "hfm__ns167__whisper-tiny",
+      "title": "whisper-tiny",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:omartariq612/whisper-small-with-tajweed-tokens",
+      "f": "hfm__omartariq612__whisper-small-with-tajweed-tokens",
+      "title": "whisper-small-with-tajweed-tokens",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:onnx-community/ipa-whisper-base-ONNX",
+      "f": "hfm__onnx-community__ipa-whisper-base-ONNX",
+      "title": "ipa-whisper-base-ONNX",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:openai/whisper-base",
+      "f": "hfm__openai__whisper-base",
+      "title": "whisper-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:openai/whisper-large-v2",
+      "f": "hfm__openai__whisper-large-v2",
+      "title": "whisper-large-v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:openai/whisper-large-v3-turbo",
+      "f": "hfm__openai__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:openai/whisper-large-v3",
+      "f": "hfm__openai__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:openai/whisper-large",
+      "f": "hfm__openai__whisper-large",
+      "title": "whisper-large",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:openai/whisper-medium",
+      "f": "hfm__openai__whisper-medium",
+      "title": "whisper-medium",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:openai/whisper-small",
+      "f": "hfm__openai__whisper-small",
+      "title": "whisper-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:openai/whisper-tiny",
+      "f": "hfm__openai__whisper-tiny",
+      "title": "whisper-tiny",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:patrol90/whisper-large",
+      "f": "hfm__patrol90__whisper-large",
+      "title": "whisper-large",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:phan-kim-tu/whisper-large-v3-turbo",
+      "f": "hfm__phan-kim-tu__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:priyammmmm/whisper_base",
+      "f": "hfm__priyammmmm__whisper_base",
+      "title": "whisper_base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:purrv/whisper-large-v3-turbo",
+      "f": "hfm__purrv__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:qqceqqq/whisper-large-v3",
+      "f": "hfm__qqceqqq__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:racheltong/whisper-tiny",
+      "f": "hfm__racheltong__whisper-tiny",
+      "title": "whisper-tiny",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:reach-vb/whisper-large-v3",
+      "f": "hfm__reach-vb__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:remiklajn/whisper-large-v3-turbo",
+      "f": "hfm__remiklajn__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:richiebailey/whisper-large-v3-turbo",
+      "f": "hfm__richiebailey__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:rish-madan/whisper-large-v3-turbo",
+      "f": "hfm__rish-madan__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:rishabhjain16/whisper-base",
+      "f": "hfm__rishabhjain16__whisper-base",
+      "title": "whisper-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:rishabhjain16/whisper-large-v2",
+      "f": "hfm__rishabhjain16__whisper-large-v2",
+      "title": "whisper-large-v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:rishabhjain16/whisper-large-v3",
+      "f": "hfm__rishabhjain16__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:rishabhjain16/whisper-large",
+      "f": "hfm__rishabhjain16__whisper-large",
+      "title": "whisper-large",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:rishabhjain16/whisper-medium",
+      "f": "hfm__rishabhjain16__whisper-medium",
+      "title": "whisper-medium",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:rishabhjain16/whisper-small",
+      "f": "hfm__rishabhjain16__whisper-small",
+      "title": "whisper-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:rishabhjain16/whisper-tiny",
+      "f": "hfm__rishabhjain16__whisper-tiny",
+      "title": "whisper-tiny",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:sairaph-official/whisper-tiny-9d0bc31",
+      "f": "hfm__sairaph-official__whisper-tiny-9d0bc31",
+      "title": "whisper-tiny-9d0bc31",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:scikit-plots/whisper-base",
+      "f": "hfm__scikit-plots__whisper-base",
+      "title": "whisper-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:seamon67/whisper-large-v3",
+      "f": "hfm__seamon67__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:shantanu0092/whisper-large-v3-turbo",
+      "f": "hfm__shantanu0092__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:simaai/whisper-large-v3-turbo-a16w8",
+      "f": "hfm__simaai__whisper-large-v3-turbo-a16w8",
+      "title": "whisper-large-v3-turbo-a16w8",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:simaai/whisper-medium-a16w8",
+      "f": "hfm__simaai__whisper-medium-a16w8",
+      "title": "whisper-medium-a16w8",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:simaai/whisper-small-a16w8",
+      "f": "hfm__simaai__whisper-small-a16w8",
+      "title": "whisper-small-a16w8",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:sivan22/faster-whisper-ivrit-ai-whisper-large-v2-tuned",
+      "f": "hfm__sivan22__faster-whisper-ivrit-ai-whisper-large-v2-tuned",
+      "title": "faster-whisper-ivrit-ai-whisper-large-v2-tuned",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:spellingdragon/whisper-large-v3-handler",
+      "f": "hfm__spellingdragon__whisper-large-v3-handler",
+      "title": "whisper-large-v3-handler",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:strangevil/whisper-small",
+      "f": "hfm__strangevil__whisper-small",
+      "title": "whisper-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:sumankhadka/whisper-small-nepali-codeswitch",
+      "f": "hfm__sumankhadka__whisper-small-nepali-codeswitch",
+      "title": "whisper-small-nepali-codeswitch",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:sumankhadka/whisper-small-nepali-slr54-4shards",
+      "f": "hfm__sumankhadka__whisper-small-nepali-slr54-4shards",
+      "title": "whisper-small-nepali-slr54-4shards",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:sumankhadka/whisper-small-nepali-slr54",
+      "f": "hfm__sumankhadka__whisper-small-nepali-slr54",
+      "title": "whisper-small-nepali-slr54",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:tamilnlpSLIIT/whisper-tiny-ta-v3",
+      "f": "hfm__tamilnlpSLIIT__whisper-tiny-ta-v3",
+      "title": "whisper-tiny-ta-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:tensorlake/whisper-large-v3",
+      "f": "hfm__tensorlake__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:thucdangvan020999/whisper_v3_turbo_noise_dataset_2_7_200_step",
+      "f": "hfm__thucdangvan020999__whisper_v3_turbo_noise_dataset_2_7_200_step",
+      "title": "whisper_v3_turbo_noise_dataset_2_7_200_step",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:torahanytimecom/whisper-large-v3-yeshivish",
+      "f": "hfm__torahanytimecom__whisper-large-v3-yeshivish",
+      "title": "whisper-large-v3-yeshivish",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:totoku/whisper-large-v3",
+      "f": "hfm__totoku__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:tryambientai/whisper-base-gguf",
+      "f": "hfm__tryambientai__whisper-base-gguf",
+      "title": "whisper-base-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:tryambientai/whisper-large-gguf",
+      "f": "hfm__tryambientai__whisper-large-gguf",
+      "title": "whisper-large-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:tryambientai/whisper-large-v2-gguf",
+      "f": "hfm__tryambientai__whisper-large-v2-gguf",
+      "title": "whisper-large-v2-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:tryambientai/whisper-large-v3-gguf",
+      "f": "hfm__tryambientai__whisper-large-v3-gguf",
+      "title": "whisper-large-v3-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:tryambientai/whisper-large-v3-turbo-gguf",
+      "f": "hfm__tryambientai__whisper-large-v3-turbo-gguf",
+      "title": "whisper-large-v3-turbo-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:tryambientai/whisper-medium-gguf",
+      "f": "hfm__tryambientai__whisper-medium-gguf",
+      "title": "whisper-medium-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:tryambientai/whisper-small-gguf",
+      "f": "hfm__tryambientai__whisper-small-gguf",
+      "title": "whisper-small-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:tryambientai/whisper-tiny-gguf",
+      "f": "hfm__tryambientai__whisper-tiny-gguf",
+      "title": "whisper-tiny-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:turkishai/whisper-large-v3-turbo",
+      "f": "hfm__turkishai__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:turkishai/whisper-large-v3",
+      "f": "hfm__turkishai__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:uguraslan/whisper-large-v2-custom",
+      "f": "hfm__uguraslan__whisper-large-v2-custom",
+      "title": "whisper-large-v2-custom",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:unsloth/whisper-base",
+      "f": "hfm__unsloth__whisper-base",
+      "title": "whisper-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:unsloth/whisper-large-v3-turbo",
+      "f": "hfm__unsloth__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:unsloth/whisper-large-v3",
+      "f": "hfm__unsloth__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:unsloth/whisper-small",
+      "f": "hfm__unsloth__whisper-small",
+      "title": "whisper-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:unsloth/whisper-tiny",
+      "f": "hfm__unsloth__whisper-tiny",
+      "title": "whisper-tiny",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:userbame2/whisper-large-v3",
+      "f": "hfm__userbame2__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:valentinenzeakor/fly-large-v3",
+      "f": "hfm__valentinenzeakor__fly-large-v3",
+      "title": "fly-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:venmayuri/whisper-large-v3-turbo",
+      "f": "hfm__venmayuri__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:versae/whisper-large-v3",
+      "f": "hfm__versae__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:vicky4s4s/voice_recognition_technology",
+      "f": "hfm__vicky4s4s__voice_recognition_technology",
+      "title": "voice_recognition_technology",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:victorg-kv2/whisper-tiny",
+      "f": "hfm__victorg-kv2__whisper-tiny",
+      "title": "whisper-tiny",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:vkshdev/whisper-large-turbo-0.8B",
+      "f": "hfm__vkshdev__whisper-large-turbo-0.8B",
+      "title": "whisper-large-turbo-0.8B",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:vsadhu1/MotionGPT-whisper-large-v2",
+      "f": "hfm__vsadhu1__MotionGPT-whisper-large-v2",
+      "title": "MotionGPT-whisper-large-v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:vsadhu1/MotionGPT-whisper",
+      "f": "hfm__vsadhu1__MotionGPT-whisper",
+      "title": "MotionGPT-whisper",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:wannabehandsome/whisper-large-v3-turbo",
+      "f": "hfm__wannabehandsome__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:webnn/whisper-base-webnn",
+      "f": "hfm__webnn__whisper-base-webnn",
+      "title": "whisper-base-webnn",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:wenminzhi/whisper-large-v3-turbo",
+      "f": "hfm__wenminzhi__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:willopcbeta/unsloth-whisper-large-v3-turbo-ONNX",
+      "f": "hfm__willopcbeta__unsloth-whisper-large-v3-turbo-ONNX",
+      "title": "unsloth-whisper-large-v3-turbo-ONNX",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:willopcbeta/unsloth-whisper-small-ONNX",
+      "f": "hfm__willopcbeta__unsloth-whisper-small-ONNX",
+      "title": "unsloth-whisper-small-ONNX",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:woponi/whisper-medium",
+      "f": "hfm__woponi__whisper-medium",
+      "title": "whisper-medium",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:xgatsby/whisper-large-v3-avt-workshop",
+      "f": "hfm__xgatsby__whisper-large-v3-avt-workshop",
+      "title": "whisper-large-v3-avt-workshop",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:xix3r/voxix-whisper-base-gguf",
+      "f": "hfm__xix3r__voxix-whisper-base-gguf",
+      "title": "voxix-whisper-base-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:xix3r/voxix-whisper-large-gguf",
+      "f": "hfm__xix3r__voxix-whisper-large-gguf",
+      "title": "voxix-whisper-large-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:xix3r/voxix-whisper-large-v2-gguf",
+      "f": "hfm__xix3r__voxix-whisper-large-v2-gguf",
+      "title": "voxix-whisper-large-v2-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:xix3r/voxix-whisper-large-v3-gguf",
+      "f": "hfm__xix3r__voxix-whisper-large-v3-gguf",
+      "title": "voxix-whisper-large-v3-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:xix3r/voxix-whisper-large-v3-turbo-gguf",
+      "f": "hfm__xix3r__voxix-whisper-large-v3-turbo-gguf",
+      "title": "voxix-whisper-large-v3-turbo-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:xix3r/voxix-whisper-medium-gguf",
+      "f": "hfm__xix3r__voxix-whisper-medium-gguf",
+      "title": "voxix-whisper-medium-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:xix3r/voxix-whisper-small-gguf",
+      "f": "hfm__xix3r__voxix-whisper-small-gguf",
+      "title": "voxix-whisper-small-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:xix3r/voxix-whisper-tiny-gguf",
+      "f": "hfm__xix3r__voxix-whisper-tiny-gguf",
+      "title": "voxix-whisper-tiny-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:xkeyC/whisper-large-v2-gguf",
+      "f": "hfm__xkeyC__whisper-large-v2-gguf",
+      "title": "whisper-large-v2-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:xkeyC/whisper-large-v3-turbo-gguf",
+      "f": "hfm__xkeyC__whisper-large-v3-turbo-gguf",
+      "title": "whisper-large-v3-turbo-gguf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:xyzYK/whisper-large-v3-turbo",
+      "f": "hfm__xyzYK__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:yangsu0423/whisper-small-npu-fp16",
+      "f": "hfm__yangsu0423__whisper-small-npu-fp16",
+      "title": "whisper-small-npu-fp16",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:yogendra16/whisper-large-v3",
+      "f": "hfm__yogendra16__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ystsai/whisper-tiny-bnb-4bit",
+      "f": "hfm__ystsai__whisper-tiny-bnb-4bit",
+      "title": "whisper-tiny-bnb-4bit",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:yukiakai/whisper-large-v3",
+      "f": "hfm__yukiakai__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:zhaoaaa/whisper-large-v3-turbo",
+      "f": "hfm__zhaoaaa__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:zheng14/whisper-large-v3-turbo",
+      "f": "hfm__zheng14__whisper-large-v3-turbo",
+      "title": "whisper-large-v3-turbo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:zhouyunhu/whisper-large-v3",
+      "f": "hfm__zhouyunhu__whisper-large-v3",
+      "title": "whisper-large-v3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2406.16783,2412.13860,2601.18536,2308.11596,1911.02116,1911.00359,2608.16344,2410.17973,2602.08600,2610.40516,2611.34785,2406.13748,2407.13435,2209.07562,2406.15481,2103.01913,1512.03385,1905.00641,2403.01926,2410.00037,2212.04356,2309.01859,2004.09813,1907.05791,2512.13884,2502.12852,2501.06117,1911.04944,2010.11125,2507.11832&max_results=30",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2406.16783,2412.13860,2601.18536,2308.11596,1911.02116,1911.00359,2608.16344,2410.17973,2602.08600,2610.40516,2611.34785,2406.13748,2407.13435,2209.07562,2406.15481,2103.01913,1512.03385,1905.00641,2403.01926,2410.00037,2212.04356,2309.01859,2004.09813,1907.05791,2512.13884,2502.12852,2501.06117,1911.04944,2010.11125,2507.11832&max_results=30",
+    "fetched_at": "2026-11-27T06:21:09.038Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:09.038Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2406.16783,2412.13860,2601.18536,2308.11596,1911.02116,1911.00359,2608.16344,2410.17973,2602.08600,2610.40516,2611.34785,2406.13748,2407.13435,2209.07562,2406.15481,2103.01913,1512.03385,1905.00641,2403.01926,2410.00037,2212.04356,2309.01859,2004.09813,1907.05791,2512.13884,2502.12852,2501.06117,1911.04944,2010.11125,2507.11832&max_results=30"
+      }
+    ]
+  }
+}

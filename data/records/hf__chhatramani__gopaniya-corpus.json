@@ -1,0 +1,114 @@
+{
+  "id": "hf:chhatramani/gopaniya-corpus",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "gopaniya-corpus",
+  "hf_id": "chhatramani/gopaniya-corpus",
+  "url": "https://huggingface.co/datasets/chhatramani/gopaniya-corpus",
+  "author": "chhatramani",
+  "description": "Gopaniya Corpus Author: Chhatramani Yadav. Data curated using multi-agents. 100,000 train + 5,000 dev synthetic fictional PII documents (40% Devanagari Nepali, 20% Romanized, 15% code-mixed, 15% English, 10% Hindi; ~18% clean hard negatives in train). 25 labels, Unicode code-point offsets, text[start:end] verified for every entity. Machine-validated, not human reviewed. Independent bench: chhatramani/gopaniya-bench. Code/model: github.com/chhatramani01/gopaniya-onnx…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 3,
+  "scope": "focused",
+  "tasks": [
+    "token-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 60,
+  "likes": 0,
+  "created_at": "2026-12-16T12:54:15.000Z",
+  "last_modified": "2026-12-16T12:54:37.000Z",
+  "upstream_sha": "a49470301cde995bff66066764a565a7f79a262d",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/gopaniya-corpus",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-16T14:26:22.782Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "a49470301cde995bff66066764a565a7f79a262d",
+    "upstream_last_modified": "2026-12-16T12:54:37.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-16T14:26:22.782Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha a494703)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49819322498"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/chhatramani/gopaniya-corpus",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/gopaniya-corpus",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "token-classification"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/gopaniya-corpus",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/gopaniya-corpus/raw/a49470301cde995bff66066764a565a7f79a262d/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-16T14:26:56.634Z",
+      "upstream_sha": "a49470301cde995bff66066764a565a7f79a262d"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "id": "hf:SilencioNetwork/indic-languages-speech",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Indic Spontaneous Speech — Silencio",
+  "hf_id": "SilencioNetwork/indic-languages-speech",
+  "url": "https://huggingface.co/datasets/SilencioNetwork/indic-languages-speech",
+  "author": "SilencioNetwork",
+  "description": "Indic Spontaneous Speech — Silencio Spontaneous speech in 7 Indic languages from 161 speakers, one clip each. Hindi, Urdu, Bengali, Marathi, Nepali, Sindhi and Gujarati, recorded by speakers born in India, Pakistan, Bangladesh, Nepal and the diaspora, and labelled with 34 self-reported regional varieties. Audio and speaker metadata only. Human-validated transcription is available on request. Hours 2.00 Clips 161 Speakers 161 (one clip each) Languages 7…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 7,
+  "scope": "focused",
+  "tasks": [
+    "audio-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 68,
+  "likes": 0,
+  "created_at": "2026-09-23T04:52:29.000Z",
+  "last_modified": "2026-09-23T05:04:01.000Z",
+  "upstream_sha": "4aa33beab0accffb51d495e6ed482b270178f46d",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/SilencioNetwork/indic-languages-speech",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "4aa33beab0accffb51d495e6ed482b270178f46d",
+    "upstream_last_modified": "2026-09-23T05:04:01.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 4aa33be)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/datasets/SilencioNetwork/indic-languages-speech",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "`cc-by-nc-4.0`: free for research and non-commercial use with attribution.\n\nAttribution string: **Silencio Network, Indic Spontaneous Speech, 2026. CC BY-NC 4.0.**\n\nNon-commercial covers research, evaluation and publication. Benchmarking a commercial product model against this data is a commercial use and needs a licence. Ask; it is usually granted for evaluation. Model weights trained on this sample inherit the non-commercial restriction.\n\nCommercial licensing, including terms for models trained on this data: **[silencio.network/contact](https://www.silencio.network/contact)**",
+      "source": "https://huggingface.co/datasets/SilencioNetwork/indic-languages-speech/raw/4aa33beab0accffb51d495e6ed482b270178f46d/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "SilencioNetwork"
+      ],
+      "source": "https://huggingface.co/datasets/SilencioNetwork/indic-languages-speech",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "crowdsourced"
+      ],
+      "source": "https://huggingface.co/datasets/SilencioNetwork/indic-languages-speech/raw/4aa33beab0accffb51d495e6ed482b270178f46d/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "crowdsourced"
+      ],
+      "source": "https://huggingface.co/datasets/SilencioNetwork/indic-languages-speech/raw/4aa33beab0accffb51d495e6ed482b270178f46d/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/SilencioNetwork/indic-languages-speech/raw/4aa33beab0accffb51d495e6ed482b270178f46d/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "audio-classification"
+      ],
+      "source": "https://huggingface.co/datasets/SilencioNetwork/indic-languages-speech",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Small, and a sample.** 2 hours is for evaluation and for checking the format, not for training.\n- **Gender skew.** 124 of 161 speakers are men. Balanced subsets can be drawn to order.\n- **Uneven language counts.** Hindi, Urdu and Bengali carry almost all of the release; Marathi,\n  Nepali, Sindhi and Gujarati appear with one or two speakers each and are indicative only.\n- **No transcripts** in this release. See `transcript` above.\n- **Self-reported labels.** Language, regional variety, first language and proficiency are declared\n  by contributors, not assessed.\n- **Mixed channel layout.** Audio is shipped as recorded; 2 clips are stereo with one silent\n  channel. Downmix to mono before analysis.",
+      "source": "https://huggingface.co/datasets/SilencioNetwork/indic-languages-speech/raw/4aa33beab0accffb51d495e6ed482b270178f46d/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{silencio_indic_2026,\n  title  = {Indic Spontaneous Speech — Silencio},\n  author = {Silencio Network},\n  year   = {2026},\n  url    = {https://huggingface.co/datasets/SilencioNetwork/indic-languages-speech}\n}",
+      "source": "https://huggingface.co/datasets/SilencioNetwork/indic-languages-speech/raw/4aa33beab0accffb51d495e6ed482b270178f46d/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": {
+      "value": 2,
+      "source": "https://huggingface.co/datasets/SilencioNetwork/indic-languages-speech/raw/4aa33beab0accffb51d495e6ed482b270178f46d/README.md",
+      "via": "dataset card text: “ic-languages-speech} } ``` ## Indic languages off the shelf This release is a 2-hour sample. Catalogue depth for the languages in it, September 2026, published in b”"
+    },
+    "card": {
+      "url": "https://huggingface.co/datasets/SilencioNetwork/indic-languages-speech/raw/4aa33beab0accffb51d495e6ed482b270178f46d/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:13.595Z",
+      "upstream_sha": "4aa33beab0accffb51d495e6ed482b270178f46d"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

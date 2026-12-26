@@ -1,0 +1,128 @@
+{
+  "id": "hf:SughamKharel/NepLRL",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "NepLRL: A Corpus of Low-Resource Languages of Nepal",
+  "hf_id": "SughamKharel/NepLRL",
+  "url": "https://huggingface.co/datasets/SughamKharel/NepLRL",
+  "author": "SughamKharel",
+  "description": "NepLRL: A Corpus of Low-Resource Languages of Nepal A monolingual text corpus for two low-resource languages spoken in Nepal: Newari (Nepal Bhasa) and Maithili. Dataset Description Newari (Nepal Bhasa) Maithili Total Documents 18,428 3,408 21,836 Total Characters ~27.7M ~10.3M ~38.0M Data Collection The text was collected from Maithili and Newari news websites. The documents are kept as collected, and exact duplicate documents…",
+  "languages": [
+    "mai",
+    "new"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 21836,
+      "bytes": 100672461
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10K<n<100K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 54,
+  "likes": 0,
+  "created_at": "2026-10-17T02:23:55.000Z",
+  "last_modified": "2026-12-07T13:36:07.000Z",
+  "upstream_sha": "4ef237e04868aea159c3dcb0e02bf41f9946c9c2",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/SughamKharel/NepLRL",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:new"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "4ef237e04868aea159c3dcb0e02bf41f9946c9c2",
+    "upstream_last_modified": "2026-12-07T13:36:07.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 9023b0b)",
+        "run_url": null
+      },
+      {
+        "at": "2026-12-08T14:29:43.157Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 9023b0b → 4ef237e",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48081896085"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/SughamKharel/NepLRL",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "SughamKharel"
+      ],
+      "source": "https://huggingface.co/datasets/SughamKharel/NepLRL",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "The text was collected from Maithili and Newari news websites. The documents are kept as collected, and exact duplicate documents were removed.",
+      "source": "https://huggingface.co/datasets/SughamKharel/NepLRL/raw/4ef237e04868aea159c3dcb0e02bf41f9946c9c2/README.md",
+      "via": "dataset card § Data Collection"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "This corpus is designed to support NLP research for low-resource languages of Nepal, including but not limited to:\n\n- Language modeling and pretraining\n- Named Entity Recognition (NER)\n- Text classification\n- Tokenizer development\n- Linguistic analysis and computational typology",
+      "source": "https://huggingface.co/datasets/SughamKharel/NepLRL/raw/4ef237e04868aea159c3dcb0e02bf41f9946c9c2/README.md",
+      "via": "dataset card § Intended Use"
+    },
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/SughamKharel/NepLRL/raw/4ef237e04868aea159c3dcb0e02bf41f9946c9c2/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-08T14:30:10.251Z",
+      "upstream_sha": "4ef237e04868aea159c3dcb0e02bf41f9946c9c2"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "citation"
+    ]
+  }
+}

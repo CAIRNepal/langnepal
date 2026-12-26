@@ -1,0 +1,111 @@
+{
+  "id": "hf:jangedoo/paraphrase-nepali",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "paraphrase-nepali",
+  "hf_id": "jangedoo/paraphrase-nepali",
+  "url": "https://huggingface.co/datasets/jangedoo/paraphrase-nepali",
+  "author": "jangedoo",
+  "description": "Paraphrase data set containing paraphrases in either English or Nepali. Suitable to train multi-lingual similarity model. The dataset was generated using several LLMs including Gemini 2.5 Flash and GPT 4.1 mini. The label column indicates whether the pair are paraphrases of each other or not. Currently about 81% of pairs have label=1 i.e. paraphrases.",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 837,
+      "bytes": 571379
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "n<1K",
+  "license": null,
+  "gated": false,
+  "downloads": 48,
+  "likes": 0,
+  "created_at": "2025-07-14T19:08:37.000Z",
+  "last_modified": "2025-07-14T19:12:32.000Z",
+  "upstream_sha": "b521e5ab755a301191c9118c6afc6889895f37bf",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/jangedoo/paraphrase-nepali",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "b521e5ab755a301191c9118c6afc6889895f37bf",
+    "upstream_last_modified": "2025-07-14T19:12:32.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha b521e5a)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "jangedoo"
+      ],
+      "source": "https://huggingface.co/datasets/jangedoo/paraphrase-nepali",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/jangedoo/paraphrase-nepali/raw/b521e5ab755a301191c9118c6afc6889895f37bf/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:17:01.259Z",
+      "upstream_sha": "b521e5ab755a301191c9118c6afc6889895f37bf"
+    },
+    "landing_page": null,
+    "score": 0,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

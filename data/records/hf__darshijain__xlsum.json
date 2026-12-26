@@ -1,0 +1,223 @@
+{
+  "id": "hf:darshijain/xlsum",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "XL-Sum",
+  "hf_id": "darshijain/xlsum",
+  "url": "https://huggingface.co/datasets/darshijain/xlsum",
+  "author": "darshijain",
+  "description": "We present XLSum, a comprehensive and diverse dataset comprising 1.35 million professionally annotated article-summary pairs from BBC, extracted using a set of carefully designed heuristics. The dataset covers 45 languages ranging from low to high-resource, for many of which no public dataset is currently available. XL-Sum is highly abstractive, concise, and of high quality, as indicated by human and intrinsic evaluation.",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 43,
+  "scope": "multilingual",
+  "tasks": [
+    "summarization",
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "cc-by-nc-sa-4.0",
+  "gated": false,
+  "downloads": 214,
+  "likes": 0,
+  "created_at": "2026-03-08T09:37:28.000Z",
+  "last_modified": "2026-03-08T09:37:29.000Z",
+  "upstream_sha": "c914471ca849fa61a70250a0ad6a4be5b78969fb",
+  "arxiv": [
+    "1607.01759"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/darshijain/xlsum",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "c914471ca849fa61a70250a0ad6a4be5b78969fb",
+    "upstream_last_modified": "2026-03-08T09:37:29.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha c914471)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-sa-4.0",
+      "source": "https://huggingface.co/datasets/darshijain/xlsum",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Contents of this repository are restricted to only non-commercial research purposes under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/). Copyright of the dataset contents belongs to the original copyright holders.",
+      "source": "https://huggingface.co/datasets/darshijain/xlsum/raw/c914471ca849fa61a70250a0ad6a4be5b78969fb/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "darshijain"
+      ],
+      "source": "https://huggingface.co/datasets/darshijain/xlsum",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "[BBC News](https://www.bbc.co.uk/ws/languages)",
+      "source": "https://huggingface.co/datasets/darshijain/xlsum/raw/c914471ca849fa61a70250a0ad6a4be5b78969fb/README.md",
+      "via": "dataset card § Source Data"
+    },
+    "source_producers": {
+      "value": "[Detailed in the paper](https://aclanthology.org/2021.findings-acl.413/)",
+      "source": "https://huggingface.co/datasets/darshijain/xlsum/raw/c914471ca849fa61a70250a0ad6a4be5b78969fb/README.md",
+      "via": "dataset card § Who are the source language producers?"
+    },
+    "annotation": {
+      "value": "[Detailed in the paper](https://aclanthology.org/2021.findings-acl.413/)",
+      "source": "https://huggingface.co/datasets/darshijain/xlsum/raw/c914471ca849fa61a70250a0ad6a4be5b78969fb/README.md",
+      "via": "dataset card § Annotations"
+    },
+    "annotations_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/darshijain/xlsum/raw/c914471ca849fa61a70250a0ad6a4be5b78969fb/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/darshijain/xlsum/raw/c914471ca849fa61a70250a0ad6a4be5b78969fb/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/darshijain/xlsum/raw/c914471ca849fa61a70250a0ad6a4be5b78969fb/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "summarization",
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/darshijain/xlsum",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{hasan-etal-2021-xl,\n    title = \"{XL}-Sum: Large-Scale Multilingual Abstractive Summarization for 44 Languages\",\n    author = \"Hasan, Tahmid  and\n      Bhattacharjee, Abhik  and\n      Islam, Md. Saiful  and\n      Mubasshir, Kazi  and\n      Li, Yuan-Fang  and\n      Kang, Yong-Bin  and\n      Rahman, M. Sohel  and\n      Shahriyar, Rifat\",\n    booktitle = \"Findings of the Association for Computational Linguistics: ACL-IJCNLP 2021\",\n    month = aug,\n    year = \"2021\",\n    address = \"Online\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2021.findings-acl.413\",\n    pages = \"4693--4703\",\n}",
+      "source": "https://huggingface.co/datasets/darshijain/xlsum/raw/c914471ca849fa61a70250a0ad6a4be5b78969fb/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/darshijain/xlsum/raw/c914471ca849fa61a70250a0ad6a4be5b78969fb/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:44.960Z",
+      "upstream_sha": "c914471ca849fa61a70250a0ad6a4be5b78969fb"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "acl:2021.findings-acl.413",
+      "title": "acl:2021.findings-acl.413",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/2021.findings-acl.413",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/darshijain/xlsum/raw/c914471ca849fa61a70250a0ad6a4be5b78969fb/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:1607.01759",
+      "title": "Bag of Tricks for Efficient Text Classification",
+      "year": 2016,
+      "authors": [
+        "Armand Joulin",
+        "Edouard Grave",
+        "Piotr Bojanowski",
+        "Tomas Mikolov"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1607.01759",
+      "pdf": "https://arxiv.org/pdf/1607.01759",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/darshijain/xlsum",
+          "https://huggingface.co/datasets/darshijain/xlsum/raw/c914471ca849fa61a70250a0ad6a4be5b78969fb/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

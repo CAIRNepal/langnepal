@@ -1,0 +1,177 @@
+{
+  "id": "hfm:rahular/varta-t5",
+  "type": "model",
+  "source": "huggingface",
+  "title": "varta-t5",
+  "hf_id": "rahular/varta-t5",
+  "url": "https://huggingface.co/rahular/varta-t5",
+  "author": "rahular",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 15,
+  "scope": "multilingual",
+  "tasks": [],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [],
+  "datasets_used": [
+    "rahular/varta"
+  ],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 26,
+  "likes": 3,
+  "created_at": "2023-01-12T01:24:39.000Z",
+  "last_modified": "2023-09-17T22:49:45.000Z",
+  "upstream_sha": "d30d91c9ce69fb7fb937dbd9d1d5f1b410cd1ccc",
+  "arxiv": [
+    "2305.05858",
+    "1912.08777"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/rahular/varta-t5",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "d30d91c9ce69fb7fb937dbd9d1d5f1b410cd1ccc",
+    "upstream_last_modified": "2023-09-17T22:49:45.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha d30d91c)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/rahular/varta-t5",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "rahular"
+      ],
+      "source": "https://huggingface.co/rahular/varta-t5",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:1912.08777",
+      "title": "PEGASUS: Pre-training with Extracted Gap-sentences for Abstractive Summarization",
+      "year": 2019,
+      "authors": [
+        "Jingqing Zhang",
+        "Yao Zhao",
+        "Mohammad Saleh",
+        "Peter J. Liu"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1912.08777",
+      "pdf": "https://arxiv.org/pdf/1912.08777",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.002Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/rahular/varta-t5"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2305.05858",
+      "title": "Vārta: A Large-Scale Headline-Generation Dataset for Indic Languages",
+      "year": 2023,
+      "authors": [
+        "Rahul Aralikatte",
+        "Ziling Cheng",
+        "Sumanth Doddapaneni",
+        "Jackie Chi Kit Cheung"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2305.05858",
+      "pdf": "https://arxiv.org/pdf/2305.05858",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.002Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/rahular/varta-t5"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

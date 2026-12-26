@@ -1,0 +1,148 @@
+{
+  "id": "hfm:racai/borg",
+  "type": "model",
+  "source": "huggingface",
+  "title": "borg",
+  "hf_id": "racai/borg",
+  "url": "https://huggingface.co/racai/borg",
+  "author": "racai",
+  "description": "",
+  "languages": [
+    "npi",
+    "bho"
+  ],
+  "language_count": 229,
+  "scope": "multilingual",
+  "tasks": [
+    "feature-extraction"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [],
+  "datasets_used": [
+    "universal-dependencies/universal_dependencies"
+  ],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 188,
+  "likes": 1,
+  "created_at": "2026-11-23T15:22:24.000Z",
+  "last_modified": "2026-12-14T08:23:27.000Z",
+  "upstream_sha": "a87f6cd4a53f8769e92d4c548349fd4dce086123",
+  "arxiv": [
+    "2612.10975"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/racai/borg",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:bho",
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-12-14T19:19:59.718Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "a87f6cd4a53f8769e92d4c548349fd4dce086123",
+    "upstream_last_modified": "2026-12-14T08:23:27.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-12-14T19:19:59.718Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha a87f6cd)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49371011821"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/racai/borg",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "racai"
+      ],
+      "source": "https://huggingface.co/racai/borg",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "feature-extraction"
+      ],
+      "source": "https://huggingface.co/racai/borg",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2612.10975",
+      "title": "From Raw Text to Universal Dependencies Revisited: Monolingual Versus Multilingual Models Using Parameter-Efficient Training",
+      "year": 2026,
+      "authors": [
+        "Tiberiu Boros",
+        "Radu Chivereanu"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2612.10975",
+      "pdf": "https://arxiv.org/pdf/2612.10975",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.002Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/racai/borg"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "hf:bosonai/Higgs-Multilingual-Eval",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Higgs-Multilingual-Eval",
+  "hf_id": "bosonai/Higgs-Multilingual-Eval",
+  "url": "https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval",
+  "author": "bosonai",
+  "description": "Higgs-Multilingual-Eval We created this benchmark to assess the multilingual zero-shot voice-cloning capabilities of TTS models. Most public voice-cloning benchmarks cover only a handful of languages; Higgs-Multilingual-Eval spans 110, and each language provides 100 (reference-audio, target-text) pairs: a reference clip to clone the voice from, its transcript, and a distinct target text to synthesize in that voice. The pairs are built from 13 public speech corpora…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 110,
+  "scope": "multilingual",
+  "tasks": [
+    "text-to-speech"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": {
+    "total": {
+      "rows": 11000,
+      "bytes": 6629548891
+    },
+    "per_language": {
+      "npi": {
+        "rows": 100,
+        "bytes": 33182246,
+        "configs": [
+          "ne"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10K<n<100K",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 3450,
+  "likes": 362,
+  "created_at": "2026-08-14T21:16:22.000Z",
+  "last_modified": "2026-12-04T20:49:06.000Z",
+  "upstream_sha": "7e33660b1afd192241d8ee23f16087b79b277183",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-03T02:21:14.076Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "7e33660b1afd192241d8ee23f16087b79b277183",
+    "upstream_last_modified": "2026-12-04T20:49:06.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-03T02:21:14.076Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha f55bc7e)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47018902133"
+      },
+      {
+        "at": "2026-12-04T04:19:32.656Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha f55bc7e → fc99f15",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47265627038"
+      },
+      {
+        "at": "2026-12-05T11:59:46.756Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha fc99f15 → 7e33660",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47517207492"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This dataset is released under **CC-BY-SA-4.0**. Several of the source corpora above are\nlicensed CC-BY-SA, whose ShareAlike term propagates to this redistribution; the remaining\nsources permit redistribution under their respective attribution terms, which the table\nabove satisfies.",
+      "source": "https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval/raw/7e33660b1afd192241d8ee23f16087b79b277183/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": "Jonah Mackey¹, Ke Bai¹, Ruskin Raj Manku¹, Xiling Zhao¹, Huapeng Zhou¹, Hao Yu¹,\nDavid Ifeoluwa Adelani²³⁴, Murdock Aubry¹, Silin Meng¹, Mu Li¹, Alex Smola¹\n\n¹Boson AI · ²McGill University · ³Mila-Quebec AI Institute · ⁴Canada CIFAR AI Chair",
+      "source": "https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval/raw/7e33660b1afd192241d8ee23f16087b79b277183/README.md",
+      "via": "dataset card § Authors"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "All reference audio and transcripts are drawn from the following public corpora and\nredistributed under their respective licenses:\n\n| Source | Languages | License |\n| --- | ---: | --- |\n| [Common Voice 22](https://huggingface.co/datasets/fsicoli/common_voice_22_0) | 75 | CC0-1.0 |\n| [FLEURS](https://huggingface.co/datasets/google/fleurs) | 15 | CC-BY-4.0 |\n| OpenSLR [SLR35](https://openslr.org/35/), [SLR54](https://openslr.org/54/), [SLR66](https://openslr.org/66/), [SLR78](https://openslr.org/78/), [SLR80](https://openslr.org/80/) | 5 | CC-BY-SA-4.0 |\n| [WAXAL](https://huggingface.co/datasets/google/WaxalNLP) | 4 | CC-BY-SA-4.0 |\n| [NCHLT Speech](https://repo.sadilar.org/) | 3 | CC-BY-3.0 |\n| [ParlaSpeech-HR](https://huggingface.co/datasets/classla/ParlaSpeech-HR) | 1 | CC-BY-SA-4.0 |\n| [Samrómur](https://openslr.org/112/) | 1 | CC-BY-4.0 |\n| [IISc-MILE Kannada, SLR126](https://openslr.org/126/) | 1 | CC-BY-2.0 |\n| [Vox Classica](https://huggingface.co/datasets/Ken-Z/Latin-Audio) | 1 | CC-BY-4.0 |\n| [NPSC](https://huggingface.co/datasets/NbAiLab/NPSC) | 1 | CC0-1.0 |\n| [African Next Voices — Somali](https://huggingface.co/datasets/Anv-ke/Somali) | 1 | CC-BY-4.0 |\n| [Kallaama, SLR151](https://openslr.org/151/) | 1 | CC-BY-4.0 |\n| [CMU Haitian Creole speech](https://huggingface.co/datasets/jsbeaudry/cmu_haitian_creole_speech) | 1 | MIT |",
+      "source": "https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval/raw/7e33660b1afd192241d8ee23f16087b79b277183/README.md",
+      "via": "dataset card § Data sources"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-to-speech"
+      ],
+      "source": "https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{higgs_multilingual_2026,\n  title     = {{Higgs-Multilingual}: An Open Benchmark for Zero-Shot Voice Cloning in 110 Languages},\n  author    = {Mackey, Jonah and Bai, Ke and Manku, Ruskin Raj and Zhao, Xiling and Zhou, Huapeng and\n               Yu, Hao and Adelani, David Ifeoluwa and Aubry, Murdock and Meng, Silin and Li, Mu and\n               Smola, Alex},\n  year      = {2026},\n  publisher = {Boson AI},\n  url       = {https://github.com/boson-ai/Higgs-Multilingual-Eval},\n  note      = {Dataset: https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval},\n}",
+      "source": "https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval/raw/7e33660b1afd192241d8ee23f16087b79b277183/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/bosonai/Higgs-Multilingual-Eval/raw/7e33660b1afd192241d8ee23f16087b79b277183/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-05T12:00:13.877Z",
+      "upstream_sha": "7e33660b1afd192241d8ee23f16087b79b277183"
+    },
+    "landing_page": null,
+    "score": 4,
+    "missing": [
+      "uses"
+    ]
+  }
+}

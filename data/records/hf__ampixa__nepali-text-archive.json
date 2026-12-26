@@ -1,0 +1,120 @@
+{
+  "id": "hf:ampixa/nepali-text-archive",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali Text Archive",
+  "hf_id": "ampixa/nepali-text-archive",
+  "url": "https://huggingface.co/datasets/ampixa/nepali-text-archive",
+  "author": "ampixa",
+  "description": "Nepali Text Archive A cross-corpus-deduplicated archive of Nepali (Devanagari) text assembled on 28 October 2026 by Ampixa from three public sources. It exists so Nepali language-model and tokenizer work does not have to redo the download, dedup and screening. This is an archive, not a training-clean dataset. Read Caveats before training. Contents Config Source (pinned) Documents Notes wikipedia wikimedia/wikipedia 20231101.ne, revision…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "other",
+  "gated": false,
+  "downloads": 309,
+  "likes": 0,
+  "created_at": "2026-10-31T16:12:02.000Z",
+  "last_modified": "2026-10-31T16:43:58.000Z",
+  "upstream_sha": "151fdfc7fc8baad4e52e51c1635594f5b5a89d04",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/ampixa/nepali-text-archive",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "151fdfc7fc8baad4e52e51c1635594f5b5a89d04",
+    "upstream_last_modified": "2026-10-31T16:43:58.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 151fdfc)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/ampixa/nepali-text-archive",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "The compilation and processing are released by Ampixa without additional restrictions beyond those of the sources. The underlying text is third-party content. Each row carries its own `license` string; summarised:\n\n| Source | Packaging licence | Obligations |\n|---|---|---|\n| Wikipedia | CC BY-SA 3.0 / GFDL | Attribution (article `url`, `source_article_history_url`) and share-alike. |\n| FineWeb-2 | ODC-By 1.0 | Attribution. Underlying pages are Common Crawl content under their authors' rights; see the [Common Crawl terms](https://commoncrawl.org/terms-of-use). |\n| HPLT3 | CC0 for the packaging | Underlying page rights are not cleared by the CC0 packaging. |\n\n**No per-page rights review has been performed** (`license_reviewed: false` on every row). If you are a rights holder and want a page removed, open a discussion on this dataset with the URL; it will be removed from the archive.",
+      "source": "https://huggingface.co/datasets/ampixa/nepali-text-archive/raw/151fdfc7fc8baad4e52e51c1635594f5b5a89d04/README.md",
+      "via": "dataset card § Licences and rights"
+    },
+    "curators": {
+      "value": [
+        "ampixa"
+      ],
+      "source": "https://huggingface.co/datasets/ampixa/nepali-text-archive",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/ampixa/nepali-text-archive",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/ampixa/nepali-text-archive/raw/151fdfc7fc8baad4e52e51c1635594f5b5a89d04/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:40.608Z",
+      "upstream_sha": "151fdfc7fc8baad4e52e51c1635594f5b5a89d04"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "id": "hfm:LangTech-MT/salamandraTA-7b-instruct-WMT25",
+  "type": "model",
+  "source": "huggingface",
+  "title": "salamandraTA-7b-instruct-WMT25",
+  "hf_id": "LangTech-MT/salamandraTA-7b-instruct-WMT25",
+  "url": "https://huggingface.co/LangTech-MT/salamandraTA-7b-instruct-WMT25",
+  "author": "LangTech-MT",
+  "description": "",
+  "languages": [
+    "bho"
+  ],
+  "language_count": 44,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [
+    "BSC-LT/salamandra-7b"
+  ],
+  "datasets_used": [],
+  "license": null,
+  "gated": false,
+  "downloads": 24,
+  "likes": 0,
+  "created_at": "2025-07-07T11:31:21.000Z",
+  "last_modified": "2025-09-18T15:10:29.000Z",
+  "upstream_sha": "af19a5a1eb4e74fa32cbe03d620a0eda9fa073b6",
+  "arxiv": [
+    "2207.04672",
+    "1911.04944",
+    "2402.17733",
+    "2309.04662"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/LangTech-MT/salamandraTA-7b-instruct-WMT25",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:bho"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "af19a5a1eb4e74fa32cbe03d620a0eda9fa073b6",
+    "upstream_last_modified": "2025-09-18T15:10:29.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha af19a5a)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "LangTech-MT"
+      ],
+      "source": "https://huggingface.co/LangTech-MT/salamandraTA-7b-instruct-WMT25",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/LangTech-MT/salamandraTA-7b-instruct-WMT25",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 0,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:1911.04944",
+      "title": "CCMatrix: Mining Billions of High-Quality Parallel Sentences on the WEB",
+      "year": 2019,
+      "authors": [
+        "Holger Schwenk",
+        "Guillaume Wenzek",
+        "Sergey Edunov",
+        "Edouard Grave",
+        "Armand Joulin"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1911.04944",
+      "pdf": "https://arxiv.org/pdf/1911.04944",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.993Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/LangTech-MT/salamandraTA-7b-instruct-WMT25"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2207.04672",
+      "title": "No Language Left Behind: Scaling Human-Centered Machine Translation",
+      "year": 2022,
+      "authors": [
+        "NLLB Team",
+        "Marta R. Costa-jussà",
+        "James Cross",
+        "Onur Çelebi",
+        "Maha Elbayad",
+        "Kenneth Heafield",
+        "Kevin Heffernan",
+        "Elahe Kalbassi"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2207.04672",
+      "pdf": "https://arxiv.org/pdf/2207.04672",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.993Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/LangTech-MT/salamandraTA-7b-instruct-WMT25"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2309.04662",
+      "title": "MADLAD-400: A Multilingual And Document-Level Large Audited Dataset",
+      "year": 2023,
+      "authors": [
+        "Sneha Kudugunta",
+        "Isaac Caswell",
+        "Biao Zhang",
+        "Xavier Garcia",
+        "Christopher A. Choquette-Choo",
+        "Katherine Lee",
+        "Derrick Xin",
+        "Aditya Kusupati"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2309.04662",
+      "pdf": "https://arxiv.org/pdf/2309.04662",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.993Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/LangTech-MT/salamandraTA-7b-instruct-WMT25"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2402.17733",
+      "title": "Tower: An Open Multilingual Large Language Model for Translation-Related Tasks",
+      "year": 2024,
+      "authors": [
+        "Duarte M. Alves",
+        "José Pombal",
+        "Nuno M. Guerreiro",
+        "Pedro H. Martins",
+        "João Alves",
+        "Amin Farajian",
+        "Ben Peters",
+        "Ricardo Rei"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2402.17733",
+      "pdf": "https://arxiv.org/pdf/2402.17733",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.993Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/LangTech-MT/salamandraTA-7b-instruct-WMT25"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

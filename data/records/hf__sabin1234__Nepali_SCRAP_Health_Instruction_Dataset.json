@@ -1,0 +1,119 @@
+{
+  "id": "hf:sabin1234/Nepali_SCRAP_Health_Instruction_Dataset",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali_SCRAP_Health_Instruction_Dataset",
+  "hf_id": "sabin1234/Nepali_SCRAP_Health_Instruction_Dataset",
+  "url": "https://huggingface.co/datasets/sabin1234/Nepali_SCRAP_Health_Instruction_Dataset",
+  "author": "sabin1234",
+  "description": "Nepali Health Instruction Dataset (REAL_SCRAP_HEALTH_COMPILE_DATASET) A compiled instruction-following dataset of 87,182 Nepali-language question–answer pairs on public health. The records combine official Nepali health statistics, a US CDC county-level mortality table, an Economist / WHO vaccination scenario dataset, and model-generated and templated Q&A. Every record is a two-turn conversation (one human question, one assistant answer) stored as JSON Lines. This README…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 0,
+  "scope": "focused",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 35,
+  "likes": 0,
+  "created_at": "2026-10-13T07:03:53.000Z",
+  "last_modified": "2026-10-15T09:13:56.000Z",
+  "upstream_sha": "d93b02db404351cf7a94adeacc9918044c170130",
+  "arxiv": [],
+  "doi": null,
+  "inferred_languages": [
+    "npi"
+  ],
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/sabin1234/Nepali_SCRAP_Health_Instruction_Dataset",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "d93b02db404351cf7a94adeacc9918044c170130",
+    "upstream_last_modified": "2026-10-15T09:13:56.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha d93b02d)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/sabin1234/Nepali_SCRAP_Health_Instruction_Dataset",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "sabin1234"
+      ],
+      "source": "https://huggingface.co/datasets/sabin1234/Nepali_SCRAP_Health_Instruction_Dataset",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "**Intended use**\n\n- Research and experimentation on Nepali instruction tuning and evaluation.\n- Building Nepali health question-answering benchmarks, after you have verified the answers you intend to use.\n- Studying how templated and model-generated data affects a model's language and reasoning behaviour.\n\n**Limitations**\n\n- **Not a clinical or medical reference.** Numbers and statements are not validated against source documents. Do not use the dataset for diagnosis, treatment or policy decisions without checking the sources.\n- **Mostly synthetic.** About 96% of records are model-generated or template-generated. Answers can be wrong, incoherent or ungrammatical (see [Section 11](#11-data-quality-and-known-issues)).\n- **Not representative of Nepal.** About two-thirds of the file is US data, and the remaining Nepal material is a small set of topics.\n- **Limited question diversity.** Two blocks use a handful of sentence templates. The question length is narrow (mostly 100–199 characters).\n- **Language mixing.** Some answers contain English words or romanised names.\n- **Calendar ambiguity.** `वि.सं.` years in the Economist / WHO block may be Gregorian. See [Section 10.1](#101-time-references).\n- **Licensing.** The `apache-2.0` tag is applied at the dataset level. Check the upstream publisher terms before redistribution or commercial use.\n\n---",
+      "source": "https://huggingface.co/datasets/sabin1234/Nepali_SCRAP_Health_Instruction_Dataset/raw/d93b02db404351cf7a94adeacc9918044c170130/README.md",
+      "via": "dataset card § 14. Intended Use and Limitations"
+    },
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": {
+      "value": "1. **Health content, not reviewed by a clinician.** Do not use these answers as medical advice. Have a clinician or the publishing body review them before any deployment.\n2. **Paired statements, not independent questions.** Section 5.1. Splitting by row leaks questions across train and test (Section 4.1).\n3. **Yes-bias in the HIV file.** Section 6.1. No \"no\" answers exist.\n4. **Question-answer mismatch.** Section 5.3. Some answers do not answer the question they are paired with.\n5. **Over-broad symptom claims.** Section 6.2.\n6. **No \"not in document\" answers.** Neither file teaches the model to say the material does not cover a question. Both files have 0 such answers.\n7. **Undated and unversioned.** The pamphlet and poster editions are not recorded.\n8. **Attribution and license need checking.** Section 1.1.\n9. **Repetitive answers.** A few answers are used 13 to 14 times each.\n10. **No metadata variety.** Every metadata value is the same within each file.\n\n---",
+      "source": "https://huggingface.co/datasets/sabin1234/Nepali_SCRAP_Health_Instruction_Dataset/raw/d93b02db404351cf7a94adeacc9918044c170130/README.md",
+      "via": "dataset card § 7. Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "```python\nimport re\n\nTAIL = re.compile(r\"\\s*तथ्य सन्दर्भ:.*$\")\n\ndef strip_tail(row):\n    row[\"conversations\"][1][\"value\"] = TAIL.sub(\"\", row[\"conversations\"][1][\"value\"])\n    return row\n\ncleaned = ds.map(strip_tail)\n```",
+      "source": "https://huggingface.co/datasets/sabin1234/Nepali_SCRAP_Health_Instruction_Dataset/raw/d93b02db404351cf7a94adeacc9918044c170130/README.md",
+      "via": "dataset card § 8.8 Strip the citation tail (only needed if you keep templated rows)"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/sabin1234/Nepali_SCRAP_Health_Instruction_Dataset/raw/d93b02db404351cf7a94adeacc9918044c170130/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:24.612Z",
+      "upstream_sha": "d93b02db404351cf7a94adeacc9918044c170130"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  }
+}

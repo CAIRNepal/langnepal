@@ -1,0 +1,139 @@
+{
+  "id": "hf:chhatramani/nepali_muluki_dewani_QA_v1",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali Muliki Dewani Samhita 2074 Q&A Dataset",
+  "hf_id": "chhatramani/nepali_muluki_dewani_QA_v1",
+  "url": "https://huggingface.co/datasets/chhatramani/nepali_muluki_dewani_QA_v1",
+  "author": "chhatramani",
+  "description": "Nepali Muliki Dewani Samhita 2074 Q&A Dataset This dataset contains Question-Answer (Q&A) pairs derived from the Nepal Civil Code 2074 (Muluki Devani Samhita Ain, 2074). It is designed to facilitate the development and fine-tuning of Large Language Models (LLMs) for understanding and generating responses related to Nepali Civil Law. Dataset Description The dataset was synthetically generated using the Google Gemini 2.0 Flash model, processing the full text of the…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 3517,
+      "bytes": 2406912
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1K<n<10K",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 36,
+  "likes": 0,
+  "created_at": "2025-07-16T05:51:48.000Z",
+  "last_modified": "2025-07-16T06:34:18.000Z",
+  "upstream_sha": "2e7801465ce9cc0b091bc1cfad68ce58e993f387",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/nepali_muluki_dewani_QA_v1",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "2e7801465ce9cc0b091bc1cfad68ce58e993f387",
+    "upstream_last_modified": "2025-07-16T06:34:18.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 2e78014)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/chhatramani/nepali_muluki_dewani_QA_v1",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This dataset is licensed under [CC BY 4.0]",
+      "source": "https://huggingface.co/datasets/chhatramani/nepali_muluki_dewani_QA_v1/raw/2e7801465ce9cc0b091bc1cfad68ce58e993f387/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepali_muluki_dewani_QA_v1",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "The dataset was generated using a custom Python script that performs the following steps:\n\n1.  **Text Extraction:** The full text of the Nepal Civil Code was extracted from a PDF document into a plain `.txt` file.\n2.  **Text Chunking:** The raw text was split into manageable chunks (e.g., `CHUNK_SIZE = 2000` characters) with a specified overlap (e.g., `OVERLAP_SIZE = 300` characters) to maintain context across boundaries.\n3.  **LLM-based Q&A Generation:** Each text chunk was fed to the Google Gemini 2.0 Flash model with a carefully crafted prompt. The prompt instructed the model to:\n    * Generate multiple diverse Q&A pairs per chunk.\n    * Focus on factual knowledge, legal principles, application scenarios, and interpretations.\n    * Use proper legal terminology and maintain accuracy.\n    * **Crucially, generate comprehensive, detailed, and complete answers.**\n    * **Strictly extract exact section numbers from the provided text only, avoiding hallucination.**\n4.  **Incremental Saving & Resume:** The generation process includes a resume functionality, saving progress incrementally to prevent data loss due to interruptions or API limits.",
+      "source": "https://huggingface.co/datasets/chhatramani/nepali_muluki_dewani_QA_v1/raw/2e7801465ce9cc0b091bc1cfad68ce58e993f387/README.md",
+      "via": "dataset card § Data Generation Methodology"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "This dataset is intended for:\n\n* **Fine-tuning LLMs:** To enhance their understanding and generation capabilities specifically for Nepali Civil Law.\n* **Research:** For studies on synthetic data generation, domain adaptation of LLMs, and legal NLP.\n* **Development of Legal AI Tools:** Building chatbots, legal assistants, or information retrieval systems for Nepali legal contexts.",
+      "source": "https://huggingface.co/datasets/chhatramani/nepali_muluki_dewani_QA_v1/raw/2e7801465ce9cc0b091bc1cfad68ce58e993f387/README.md",
+      "via": "dataset card § Intended Use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepali_muluki_dewani_QA_v1",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "* **Synthetic Nature:** While generated with care, synthetic data may not perfectly replicate the nuances or complexities of human-curated data.\n* **Source Text Dependency:** The quality and scope of the dataset are directly dependent on the completeness and accuracy of the original Nepal Civil Code text provided.\n* **Language Nuances:** As the generation is based on the provided Nepali text, specific regional or colloquial legal interpretations not present in the formal code might be absent.\n* **Hallucination Risk (Reduced):** While efforts were made to reduce hallucination of section numbers, LLMs can still generate plausible but incorrect information. Always verify critical outputs with official legal sources.",
+      "source": "https://huggingface.co/datasets/chhatramani/nepali_muluki_dewani_QA_v1/raw/2e7801465ce9cc0b091bc1cfad68ce58e993f387/README.md",
+      "via": "dataset card § Limitations and Bias"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "If you use this dataset in your research or projects, please consider citing it (replace with actual citation if published):\n\n```bibtex\n@misc{chhatramani_nepali_muluki_dewani_qa_v1,\n  author = {Chhatramani, [Your Full Name/Team Name]},\n  title = {Nepali Muliki Dewani Samhita 2074 Q\\&A Dataset},\n  year = {2024},\n  publisher = {Hugging Face},\n  url = {[https://huggingface.co/datasets/chhatramani/nepali_muluki_dewani_QA_v1](https://huggingface.co/datasets/chhatramani/nepali_muluki_dewani_QA_v1)},\n}",
+      "source": "https://huggingface.co/datasets/chhatramani/nepali_muluki_dewani_QA_v1/raw/2e7801465ce9cc0b091bc1cfad68ce58e993f387/README.md",
+      "via": "dataset card § Citation"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/nepali_muluki_dewani_QA_v1/raw/2e7801465ce9cc0b091bc1cfad68ce58e993f387/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:16:14.114Z",
+      "upstream_sha": "2e7801465ce9cc0b091bc1cfad68ce58e993f387"
+    },
+    "landing_page": null,
+    "score": 4,
+    "missing": [
+      "curators"
+    ]
+  }
+}

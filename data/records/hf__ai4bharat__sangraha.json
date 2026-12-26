@@ -1,0 +1,163 @@
+{
+  "id": "hf:ai4bharat/sangraha",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "sangraha",
+  "hf_id": "ai4bharat/sangraha",
+  "url": "https://huggingface.co/datasets/ai4bharat/sangraha",
+  "author": "ai4bharat",
+  "description": "Sangraha Sangraha is the largest high-quality, cleaned Indic language pretraining data containing 251B tokens summed up over 22 languages, extracted from curated sources, existing multilingual corpora and large scale translations. More information: For detailed information on the curation and cleaning process of Sangraha, please checkout our paper on Arxiv; Check out the scraping and cleaning pipelines used to curate Sangraha on GitHub; Getting Started For…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 17,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100M<n<1B",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 54174,
+  "likes": 96,
+  "created_at": "2024-03-05T10:55:09.000Z",
+  "last_modified": "2025-03-05T06:35:50.000Z",
+  "upstream_sha": "8b813c3f62d37b2fa174d68c31e8b35ae2fe85e8",
+  "arxiv": [
+    "2403.06350"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/ai4bharat/sangraha",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "8b813c3f62d37b2fa174d68c31e8b35ae2fe85e8",
+    "upstream_last_modified": "2025-03-05T06:35:50.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 8b813c3)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/ai4bharat/sangraha",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ai4bharat"
+      ],
+      "source": "https://huggingface.co/datasets/ai4bharat/sangraha",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/ai4bharat/sangraha",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{khan2024indicllmsuite,\n  title   = {IndicLLMSuite: A Blueprint for Creating Pre-training and Fine-Tuning Datasets for Indian Languages},\n  author  = {Mohammed Safi Ur Rahman Khan and Priyam Mehta and Ananth Sankar and Umashankar Kumaravelan and Sumanth Doddapaneni and Suriyaprasaad G and Varun Balan G and Sparsh Jain and Anoop Kunchukuttan and Pratyush Kumar and Raj Dabre and Mitesh M. Khapra},\n  year    = {2024},\n  journal = {arXiv preprint arXiv: 2403.06350}\n}",
+      "source": "https://huggingface.co/datasets/ai4bharat/sangraha/raw/8b813c3f62d37b2fa174d68c31e8b35ae2fe85e8/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/ai4bharat/sangraha/raw/8b813c3f62d37b2fa174d68c31e8b35ae2fe85e8/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:14.933Z",
+      "upstream_sha": "8b813c3f62d37b2fa174d68c31e8b35ae2fe85e8"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2403.06350",
+      "title": "IndicLLMSuite: A Blueprint for Creating Pre-training and Fine-Tuning Datasets for Indian Languages",
+      "year": 2024,
+      "authors": [
+        "Mohammed Safi Ur Rahman Khan",
+        "Priyam Mehta",
+        "Ananth Sankar",
+        "Umashankar Kumaravelan",
+        "Sumanth Doddapaneni",
+        "Suriyaprasaad B",
+        "Varun Balan G",
+        "Sparsh Jain"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2403.06350",
+      "pdf": "https://arxiv.org/pdf/2403.06350",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/ai4bharat/sangraha",
+          "https://huggingface.co/datasets/ai4bharat/sangraha/raw/8b813c3f62d37b2fa174d68c31e8b35ae2fe85e8/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

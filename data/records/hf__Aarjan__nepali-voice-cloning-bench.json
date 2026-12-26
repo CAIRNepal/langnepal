@@ -1,0 +1,122 @@
+{
+  "id": "hf:Aarjan/nepali-voice-cloning-bench",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali Voice Cloning Benchmark",
+  "hf_id": "Aarjan/nepali-voice-cloning-bench",
+  "url": "https://huggingface.co/datasets/Aarjan/nepali-voice-cloning-bench",
+  "author": "Aarjan",
+  "description": "Nepali Voice Cloning Benchmark An open test of zero-shot voice cloning in Nepali. A system hears one short clip of a person it has never heard, then says a new Nepali sentence in that voice. We score how correctly it speaks, how much it sounds like that person, and how natural it sounds. Audio: this dataset Code, scorer and leaderboard: github.com/Naamche-Labs/nepali-voice-cloning-bench Built by: Naamche Labs, alongside Swar Leaderboard Clean track…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-to-speech"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 655,
+  "likes": 1,
+  "created_at": "2026-10-25T03:21:43.000Z",
+  "last_modified": "2026-10-29T17:15:21.000Z",
+  "upstream_sha": "5675715e66373552b2378bd67384c6dd74d70923",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Aarjan/nepali-voice-cloning-bench",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "5675715e66373552b2378bd67384c6dd74d70923",
+    "upstream_last_modified": "2026-10-29T17:15:21.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 5675715)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/Aarjan/nepali-voice-cloning-bench",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Code: MIT. Audio and text derived from FLEURS: CC BY 4.0 (Google). System outputs: released under CC BY 4.0 by Naamche Labs for checking the results.",
+      "source": "https://huggingface.co/datasets/Aarjan/nepali-voice-cloning-bench/raw/5675715e66373552b2378bd67384c6dd74d70923/README.md",
+      "via": "dataset card § Licence"
+    },
+    "curators": {
+      "value": [
+        "Aarjan"
+      ],
+      "source": "https://huggingface.co/datasets/Aarjan/nepali-voice-cloning-bench",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-to-speech"
+      ],
+      "source": "https://huggingface.co/datasets/Aarjan/nepali-voice-cloning-bench",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{nepalivcbench2026,\n  title  = {Nepali Voice Cloning Benchmark},\n  author = {Chaudhary, Aarjan},\n  year   = {2026},\n  note   = {Naamche Labs. https://github.com/Naamche-Labs/nepali-voice-cloning-bench}\n}",
+      "source": "https://huggingface.co/datasets/Aarjan/nepali-voice-cloning-bench/raw/5675715e66373552b2378bd67384c6dd74d70923/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Aarjan/nepali-voice-cloning-bench/raw/5675715e66373552b2378bd67384c6dd74d70923/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:04.272Z",
+      "upstream_sha": "5675715e66373552b2378bd67384c6dd74d70923"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

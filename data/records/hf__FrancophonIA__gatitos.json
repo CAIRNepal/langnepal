@@ -1,0 +1,174 @@
+{
+  "id": "hf:FrancophonIA/gatitos",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "gatitos",
+  "hf_id": "FrancophonIA/gatitos",
+  "url": "https://huggingface.co/datasets/FrancophonIA/gatitos",
+  "author": "FrancophonIA",
+  "description": "[!NOTE] Dataset origin: https://github.com/google-research/url-nlp/tree/main/gatitos GATITOS Multilingual Lexicon The GATITOS (Google's Additional Translations Into Tail-languages: Often Short) dataset is a high-quality, multi-way parallel dataset of tokens and short phrases, intended for training and improving machine translation models. Experiments on this dataset and Panlex focusing on unsupervised translation in a 208-language model can be found in BiLex Rx: Lexical Data…",
+  "languages": [
+    "awa",
+    "bho",
+    "mag",
+    "mai",
+    "new",
+    "sat"
+  ],
+  "language_count": 164,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": null,
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 833,
+  "likes": 4,
+  "created_at": "2024-10-17T20:30:50.000Z",
+  "last_modified": "2025-03-30T15:38:19.000Z",
+  "upstream_sha": "ccc39bec84f0fea1d2a90f4f61944f1519685b35",
+  "arxiv": [
+    "2303.15265"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/FrancophonIA/gatitos",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bho",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:new",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "ccc39bec84f0fea1d2a90f4f61944f1519685b35",
+    "upstream_last_modified": "2025-03-30T15:38:19.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha ccc39be)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/FrancophonIA/gatitos",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This data is released with the `CC-BY-4.0` license.",
+      "source": "https://huggingface.co/datasets/FrancophonIA/gatitos/raw/ccc39bec84f0fea1d2a90f4f61944f1519685b35/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "FrancophonIA"
+      ],
+      "source": "https://huggingface.co/datasets/FrancophonIA/gatitos",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "This dataset consists in 4,000 English segments (4,500 tokens) that have been\ntranslated into each of 173 languages, 170 of which are low-resource, and three\nof which are mid-high resource (es, fr, hi). All translations were made\ndirectly from English, with the exception of Aymara, which was translated from\nthe Spanish.\n\nThis dataset contains primarily short segments: 93% single tokens, and only 23\nsentences (0.6%) have over 5 tokens. As such it is best thought of as a\nmultilingual lexicon, rather than a parallel training corpus. The source text is\nfrequent words in the English Language, along with some common phrases and short\nsentences. Care has been taken to ensure that they include good coverage of\nnumbers, months, days of the week, swadesh words, and names of the languages\nthemselves (including the endonym).\n\nSingle tokens are remarkably fickle to translate because of the common issue of\npolysemy. Some languages in this dataset only provide one translation per\nsource token; others provide multiple translations. When multiple translations\nare given, they are broken up into multiple lines. Therefore, you can get the\naverage number of translations per token by looking at the number of lines in\nthe file versus the number of deduplicated English lines in the file. The three\nlanguages with the most average translations per English token are Betawi,\nKachin, and Occitan, each with over 1.5 on average.\n\nSometimes translators have left annotations like \"pike (verb)\", \"او (مونث)\",…",
+      "source": "https://huggingface.co/datasets/FrancophonIA/gatitos/raw/ccc39bec84f0fea1d2a90f4f61944f1519685b35/README.md",
+      "via": "dataset card § About the Data and Data Collection"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/FrancophonIA/gatitos",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{jones2023bilexrxlexicaldata,\n      title={Bilex Rx: Lexical Data Augmentation for Massively Multilingual Machine Translation}, \n      author={Alex Jones and Isaac Caswell and Ishank Saxena and Orhan Firat},\n      year={2023},\n      eprint={2303.15265},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2303.15265}, \n}",
+      "source": "https://huggingface.co/datasets/FrancophonIA/gatitos/raw/ccc39bec84f0fea1d2a90f4f61944f1519685b35/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/FrancophonIA/gatitos/raw/ccc39bec84f0fea1d2a90f4f61944f1519685b35/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:58.581Z",
+      "upstream_sha": "ccc39bec84f0fea1d2a90f4f61944f1519685b35"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2303.15265",
+      "title": "Bilex Rx: Lexical Data Augmentation for Massively Multilingual Machine Translation",
+      "year": 2023,
+      "authors": [
+        "Alex Jones",
+        "Isaac Caswell",
+        "Ishank Saxena",
+        "Orhan Firat"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2303.15265",
+      "pdf": "https://arxiv.org/pdf/2303.15265",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/FrancophonIA/gatitos",
+          "https://huggingface.co/datasets/FrancophonIA/gatitos/raw/ccc39bec84f0fea1d2a90f4f61944f1519685b35/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

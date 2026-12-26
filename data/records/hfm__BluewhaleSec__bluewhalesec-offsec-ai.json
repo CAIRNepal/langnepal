@@ -1,0 +1,108 @@
+{
+  "id": "hfm:BluewhaleSec/bluewhalesec-offsec-ai",
+  "type": "model",
+  "source": "huggingface",
+  "title": "bluewhalesec-offsec-ai",
+  "hf_id": "BluewhaleSec/bluewhalesec-offsec-ai",
+  "url": "https://huggingface.co/BluewhaleSec/bluewhalesec-offsec-ai",
+  "author": "BluewhaleSec",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 3,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "adapter-transformers",
+  "base_model": [
+    "Qwen/Qwen2.5-Coder-32B-Instruct"
+  ],
+  "datasets_used": [],
+  "license": "mit",
+  "gated": false,
+  "downloads": 0,
+  "likes": 1,
+  "created_at": "2024-12-06T13:42:18.000Z",
+  "last_modified": "2024-12-06T19:26:16.000Z",
+  "upstream_sha": "cce18317a3ce8c26987cf6f7d22418dc127853cc",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/BluewhaleSec/bluewhalesec-offsec-ai",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "cce18317a3ce8c26987cf6f7d22418dc127853cc",
+    "upstream_last_modified": "2024-12-06T19:26:16.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha cce1831)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/BluewhaleSec/bluewhalesec-offsec-ai",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "BluewhaleSec"
+      ],
+      "source": "https://huggingface.co/BluewhaleSec/bluewhalesec-offsec-ai",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/BluewhaleSec/bluewhalesec-offsec-ai",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

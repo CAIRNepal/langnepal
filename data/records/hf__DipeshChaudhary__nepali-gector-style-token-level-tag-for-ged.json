@@ -1,0 +1,115 @@
+{
+  "id": "hf:DipeshChaudhary/nepali-gector-style-token-level-tag-for-ged",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepali-gector-style-token-level-tag-for-ged",
+  "hf_id": "DipeshChaudhary/nepali-gector-style-token-level-tag-for-ged",
+  "url": "https://huggingface.co/datasets/DipeshChaudhary/nepali-gector-style-token-level-tag-for-ged",
+  "author": "DipeshChaudhary",
+  "description": "Nepali GEC (gector style) Token Tagging Dataset This is a processed version of the sumitaryal/nepali_grammatical_error_correction dataset, designed for training GEC-ToR-style sequence tagging models. This dataset has been processed with a robust, multi-pass, content-aware alignment algorithm to generate high-fidelity correction tags, including complex and adjacent SWAP operations. Total Examples: 16,260,992 Training: 13,008,711 Validation: 2,439,231 test: 813,050…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "token-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10M<n<100M",
+  "license": "mit",
+  "gated": false,
+  "downloads": 137,
+  "likes": 0,
+  "created_at": "2025-11-08T07:24:28.000Z",
+  "last_modified": "2025-11-08T08:47:32.000Z",
+  "upstream_sha": "cbb4bff6c5e3a222b311bb77e37e4e7a239e83ab",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/DipeshChaudhary/nepali-gector-style-token-level-tag-for-ged",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "cbb4bff6c5e3a222b311bb77e37e4e7a239e83ab",
+    "upstream_last_modified": "2025-11-08T08:47:32.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha cbb4bff)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/DipeshChaudhary/nepali-gector-style-token-level-tag-for-ged",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "DipeshChaudhary"
+      ],
+      "source": "https://huggingface.co/datasets/DipeshChaudhary/nepali-gector-style-token-level-tag-for-ged",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "token-classification"
+      ],
+      "source": "https://huggingface.co/datasets/DipeshChaudhary/nepali-gector-style-token-level-tag-for-ged",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/DipeshChaudhary/nepali-gector-style-token-level-tag-for-ged/raw/cbb4bff6c5e3a222b311bb77e37e4e7a239e83ab/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:36.697Z",
+      "upstream_sha": "cbb4bff6c5e3a222b311bb77e37e4e7a239e83ab"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

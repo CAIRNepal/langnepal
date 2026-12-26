@@ -1,0 +1,124 @@
+{
+  "id": "hf:MLCQA/MLCQA-dataset",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "MLCQA-dataset",
+  "hf_id": "MLCQA/MLCQA-dataset",
+  "url": "https://huggingface.co/datasets/MLCQA/MLCQA-dataset",
+  "author": "MLCQA",
+  "description": "MLCQA v1 Multilingual Language Chart Question Answering — A large-scale multilingual Chart VQA dataset covering 11 languages and 8 chart types. Dataset Summary Metric Count Total Images 440,000 Total QA Pairs 4,400,000 Languages 11 (bn, en, gu, hi, kn, ml, mr, ne, pa, ta, te) Chart Types 8 (area, donut, grouped_bar, horizontal_bar, line, pie, stacked_bar, vertical_bar) Questions per Image 10 Random Seed 22 Splits…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 11,
+  "scope": "multilingual",
+  "tasks": [
+    "visual-question-answering",
+    "image-to-text"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "image",
+    "text"
+  ],
+  "media": "image",
+  "volume": {
+    "total": {
+      "rows": 440000,
+      "bytes": 0
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100K<n<1M",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 155,
+  "likes": 0,
+  "created_at": "2026-02-19T11:41:00.000Z",
+  "last_modified": "2026-02-19T13:27:49.000Z",
+  "upstream_sha": "2bf5f650e88be51291699e7922e3e75d6424bcf9",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/MLCQA/MLCQA-dataset",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "2bf5f650e88be51291699e7922e3e75d6424bcf9",
+    "upstream_last_modified": "2026-02-19T13:27:49.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 2bf5f65)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/MLCQA/MLCQA-dataset",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "MLCQA"
+      ],
+      "source": "https://huggingface.co/datasets/MLCQA/MLCQA-dataset",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "visual-question-answering",
+        "image-to-text"
+      ],
+      "source": "https://huggingface.co/datasets/MLCQA/MLCQA-dataset",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/MLCQA/MLCQA-dataset/raw/2bf5f650e88be51291699e7922e3e75d6424bcf9/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:45.427Z",
+      "upstream_sha": "2bf5f650e88be51291699e7922e3e75d6424bcf9"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "id": "hf:alchemist8848/katha-seed",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Katha-Seed",
+  "hf_id": "alchemist8848/katha-seed",
+  "url": "https://huggingface.co/datasets/alchemist8848/katha-seed",
+  "author": "alchemist8848",
+  "description": "Katha-Seed Katha-Seed is a collection of Nepali children's stories in Devanagari for small language model experiments. It combines stories from StoryWeaver with text transcribed from printed books using OCR and corrected by hand. Dataset creator and curator — Dev Raj Gautam Dataset The collection contains 72 stories and 10,282 words, averaging 143 words per story. The story text contains 62,094 characters. Word counts use whitespace-separated words in the text…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "other",
+  "gated": false,
+  "downloads": 0,
+  "likes": 0,
+  "created_at": "2026-12-26T04:49:49.000Z",
+  "last_modified": "2026-12-26T05:52:06.000Z",
+  "upstream_sha": "298511fd073b94d17a806956a49cb61308b67034",
+  "arxiv": [],
+  "doi": "10.57967/hf/12817",
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/alchemist8848/katha-seed",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-26T10:02:26.516Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "298511fd073b94d17a806956a49cb61308b67034",
+    "upstream_last_modified": "2026-12-26T05:52:06.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-26T10:02:26.516Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 298511f)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/alchemist8848/katha-seed",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "alchemist8848"
+      ],
+      "source": "https://huggingface.co/datasets/alchemist8848/katha-seed",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/alchemist8848/katha-seed",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/alchemist8848/katha-seed/raw/298511fd073b94d17a806956a49cb61308b67034/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-26T10:02:53.613Z",
+      "upstream_sha": "298511fd073b94d17a806956a49cb61308b67034"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.57967/hf/12817",
+      "title": "katha-seed",
+      "year": 2026,
+      "authors": [
+        "Dev Raj Gautam"
+      ],
+      "venue": "Hugging Face",
+      "url": "https://huggingface.co/datasets/alchemist8848/katha-seed",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/alchemist8848/katha-seed"
+        ],
+        "method": [
+          "hf-tag:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

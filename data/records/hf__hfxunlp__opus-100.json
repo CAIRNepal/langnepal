@@ -1,0 +1,169 @@
+{
+  "id": "hf:hfxunlp/opus-100",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "OPUS-100",
+  "hf_id": "hfxunlp/opus-100",
+  "url": "https://huggingface.co/datasets/hfxunlp/opus-100",
+  "author": "hfxunlp",
+  "description": "Dataset Card for OPUS-100 Dataset Summary OPUS-100 is an English-centric multilingual corpus covering 100 languages. OPUS-100 is English-centric, meaning that all training pairs include English on either the source or target side. The corpus covers 100 languages (including English). The languages were selected based on the volume of parallel data available in OPUS. Supported Tasks and Leaderboards Translation. Languages OPUS-100…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 100,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 55057504,
+      "bytes": 7073197392
+    },
+    "per_language": {
+      "npi": {
+        "rows": 410381,
+        "bytes": 44527383,
+        "configs": [
+          "en-ne"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10M<n<100M",
+  "license": "unknown",
+  "gated": true,
+  "downloads": 300,
+  "likes": 0,
+  "created_at": "2026-02-25T11:49:22.000Z",
+  "last_modified": "2026-02-25T11:49:23.000Z",
+  "upstream_sha": "e3c5ad905c62aa2ceeeab77e69ad185084a099d7",
+  "arxiv": [
+    "2004.11867"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/hfxunlp/opus-100",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "e3c5ad905c62aa2ceeeab77e69ad185084a099d7",
+    "upstream_last_modified": "2026-02-25T11:49:23.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha e3c5ad9)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "unknown",
+      "source": "https://huggingface.co/datasets/hfxunlp/opus-100",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "hfxunlp"
+      ],
+      "source": "https://huggingface.co/datasets/hfxunlp/opus-100",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/hfxunlp/opus-100",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/hfxunlp/opus-100/raw/e3c5ad905c62aa2ceeeab77e69ad185084a099d7/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:08.118Z",
+      "upstream_sha": "e3c5ad905c62aa2ceeeab77e69ad185084a099d7"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2004.11867",
+      "title": "Improving Massively Multilingual Neural Machine Translation and Zero-Shot Translation",
+      "year": 2020,
+      "authors": [
+        "Biao Zhang",
+        "Philip Williams",
+        "Ivan Titov",
+        "Rico Sennrich"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2004.11867",
+      "pdf": "https://arxiv.org/pdf/2004.11867",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/hfxunlp/opus-100"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

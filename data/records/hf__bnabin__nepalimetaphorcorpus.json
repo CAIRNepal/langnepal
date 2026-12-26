@@ -1,0 +1,125 @@
+{
+  "id": "hf:bnabin/nepalimetaphorcorpus",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Rupak by Nabin",
+  "hf_id": "bnabin/nepalimetaphorcorpus",
+  "url": "https://huggingface.co/datasets/bnabin/nepalimetaphorcorpus",
+  "author": "bnabin",
+  "description": "Nepali Metaphor Detection Dataset Here metaphor includes all kind of figurative speech that can be interpreted diferrently while reading literal and mean differently in meaning. The AarthaAlankaars like Simile,oxymoron, paradox, juxtaposition, personification, proverbs and idioms/phrases are included as a metaphor and thus annotated as metaphor. The classification of these subtypes is not done in dataset. Dataset Card Dataset Summary…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "mit",
+  "gated": false,
+  "downloads": 64,
+  "likes": 0,
+  "created_at": "2025-04-25T07:01:52.000Z",
+  "last_modified": "2025-05-02T11:51:37.000Z",
+  "upstream_sha": "4a046cce7d94bd696b0d42e794f3c6309c2b345a",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/bnabin/nepalimetaphorcorpus",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "4a046cce7d94bd696b0d42e794f3c6309c2b345a",
+    "upstream_last_modified": "2025-05-02T11:51:37.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 4a046cc)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/bnabin/nepalimetaphorcorpus",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "bnabin"
+      ],
+      "source": "https://huggingface.co/datasets/bnabin/nepalimetaphorcorpus",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": {
+      "value": "Existing datasets for metaphor detection predominantly focus on English and other resource-rich languages. Nepali, being a morphologically rich, under-resourced language, lacks such curated resources. This dataset addresses this gap to:\n\n- Enable fine-tuning and benchmarking of language models for figurative tasks.\n- Encourage exploration of metaphorical nuances in Nepali culture and literature.",
+      "source": "https://huggingface.co/datasets/bnabin/nepalimetaphorcorpus/raw/4a046cce7d94bd696b0d42e794f3c6309c2b345a/README.md",
+      "via": "dataset card § Motivation"
+    },
+    "collection": null,
+    "source_producers": null,
+    "annotation": {
+      "value": "- Annotators: Nabin Bhusal,Manoj Bhandari and Sudesh Satyal.\n              [Manually Annotated using webapp https://meta4app.web.app/]\n- Guidelines: Based on literary, cultural, and linguistic cues in Nepali Grammar.\n- Quality Control: Dual annotation with consensus resolution.",
+      "source": "https://huggingface.co/datasets/bnabin/nepalimetaphorcorpus/raw/4a046cce7d94bd696b0d42e794f3c6309c2b345a/README.md",
+      "via": "dataset card § Annotation Process"
+    },
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/bnabin/nepalimetaphorcorpus",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{rupakbynabin,\n  title={Nepali Sentence-level Metaphor Detection Dataset},\n  author={Nabin Bhusal},\n  year={2025},\n  url={https://huggingface.co/datasets/bnabin/nepalimetaphorcorpus/}\n}",
+      "source": "https://huggingface.co/datasets/bnabin/nepalimetaphorcorpus/raw/4a046cce7d94bd696b0d42e794f3c6309c2b345a/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/bnabin/nepalimetaphorcorpus/raw/4a046cce7d94bd696b0d42e794f3c6309c2b345a/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:22.492Z",
+      "upstream_sha": "4a046cce7d94bd696b0d42e794f3c6309c2b345a"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "id": "hf:quranlab/quran",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "QuranLab — Verse-Aligned Multilingual Quran Corpus",
+  "hf_id": "quranlab/quran",
+  "url": "https://huggingface.co/datasets/quranlab/quran",
+  "author": "quranlab",
+  "description": "QuranLab — Verse-Aligned Multilingual Quran Corpus A unified, verse-aligned multilingual Quran corpus spanning 82 languages and 191 translations. Every recension and translation is a separate config (subset), all row-aligned on the canonical 6,236-ayah verse_key (Hafs ʿan ʿAsim reading, 114 surahs). The corpus also contains 111 tafsir configs: verse-grain classical and openly licensed Arabic works, plus the native-passage and verse-expanded views of Diyanet's Turkish Kur'an Yolu…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 82,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "translation",
+    "text-retrieval",
+    "question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "other",
+  "gated": false,
+  "downloads": 1379,
+  "likes": 3,
+  "created_at": "2026-06-26T20:01:50.000Z",
+  "last_modified": "2026-10-14T07:37:00.000Z",
+  "upstream_sha": "b4e0edc2a0c8ffa6952c6f5fdf31a19acd75a068",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/quranlab/quran",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "b4e0edc2a0c8ffa6952c6f5fdf31a19acd75a068",
+    "upstream_last_modified": "2026-10-14T07:37:00.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha b4e0edc)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/quranlab/quran",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "quranlab"
+      ],
+      "source": "https://huggingface.co/datasets/quranlab/quran",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "expert-generated"
+      ],
+      "source": "https://huggingface.co/datasets/quranlab/quran/raw/b4e0edc2a0c8ffa6952c6f5fdf31a19acd75a068/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "expert-generated",
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/quranlab/quran/raw/b4e0edc2a0c8ffa6952c6f5fdf31a19acd75a068/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/quranlab/quran/raw/b4e0edc2a0c8ffa6952c6f5fdf31a19acd75a068/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "translation",
+        "text-retrieval",
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/quranlab/quran",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{quranlab_quran_2026,\n  title        = {QuranLab — Verse-Aligned Multilingual Quran Corpus},\n  author       = {QuranLab},\n  year         = {2026},\n  publisher    = {Hugging Face},\n  howpublished = {\\url{https://huggingface.co/datasets/quranlab/quran}}\n}",
+      "source": "https://huggingface.co/datasets/quranlab/quran/raw/b4e0edc2a0c8ffa6952c6f5fdf31a19acd75a068/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/quranlab/quran/raw/b4e0edc2a0c8ffa6952c6f5fdf31a19acd75a068/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:21.465Z",
+      "upstream_sha": "b4e0edc2a0c8ffa6952c6f5fdf31a19acd75a068"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

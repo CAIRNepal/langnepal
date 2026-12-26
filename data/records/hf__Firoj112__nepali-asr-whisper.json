@@ -1,0 +1,120 @@
+{
+  "id": "hf:Firoj112/nepali-asr-whisper",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepali-asr-whisper",
+  "hf_id": "Firoj112/nepali-asr-whisper",
+  "url": "https://huggingface.co/datasets/Firoj112/nepali-asr-whisper",
+  "author": "Firoj112",
+  "description": "Nepali ASR Dataset (FLAC, Prepared for Whisper Fine-Tuning) This dataset is a preprocessed and ready-to-use version of the OpenSLR Nepali Automatic Speech Recognition (ASR) corpus, repackaged and standardized to facilitate Whisper model fine-tuning and other speech-to-text experiments. It provides audio-text pairs in Nepali language, with all audio stored as .flac files and transcriptions in Devanagari script. The dataset follows the Hugging Face datasets format for seamless use…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 0,
+  "scope": "focused",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": {
+    "total": {
+      "rows": 2526480,
+      "bytes": 145481262522.69202
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1M<n<10M",
+  "license": null,
+  "gated": false,
+  "downloads": 203,
+  "likes": 2,
+  "created_at": "2025-11-08T07:39:00.000Z",
+  "last_modified": "2025-11-08T10:59:37.000Z",
+  "upstream_sha": "d0402e62952117b9544379f760a12b798d1ce79f",
+  "arxiv": [],
+  "doi": null,
+  "inferred_languages": [
+    "npi"
+  ],
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Firoj112/nepali-asr-whisper",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "d0402e62952117b9544379f760a12b798d1ce79f",
+    "upstream_last_modified": "2025-11-08T10:59:37.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha d0402e6)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Firoj112"
+      ],
+      "source": "https://huggingface.co/datasets/Firoj112/nepali-asr-whisper",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "* Fine-tuning **Whisper**, **Wav2Vec2**, or **Conformer** models for Nepali ASR tasks.\n* Benchmarking **speech recognition** and **language modeling** in Nepali.\n* Supporting **RAG (Retrieval-Augmented Generation)** speech-text pipelines or **multilingual** model adaptation.\n\n---",
+      "source": "https://huggingface.co/datasets/Firoj112/nepali-asr-whisper/raw/d0402e62952117b9544379f760a12b798d1ce79f/README.md",
+      "via": "dataset card § 🧠 Intended Use"
+    },
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{openslr_nepali_asr,\n  title = {Nepali ASR Corpus (OpenSLR #114)},\n  author = {OpenSLR Contributors},\n  year = {2022},\n  url = {https://www.openslr.org/114},\n  note = {Licensed under CC BY-SA 4.0}\n}\n\n@misc{nepali_asr_flac_prep,\n  title = {Nepali ASR (FLAC) - Whisper Fine-Tuning Ready Dataset},\n  author = {SAGEA},\n  year = {2025},\n  note = {Processed and released on Hugging Face Datasets}\n}",
+      "source": "https://huggingface.co/datasets/Firoj112/nepali-asr-whisper/raw/d0402e62952117b9544379f760a12b798d1ce79f/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Firoj112/nepali-asr-whisper/raw/d0402e62952117b9544379f760a12b798d1ce79f/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:07.203Z",
+      "upstream_sha": "d0402e62952117b9544379f760a12b798d1ce79f"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "license",
+      "curators",
+      "collection"
+    ]
+  }
+}

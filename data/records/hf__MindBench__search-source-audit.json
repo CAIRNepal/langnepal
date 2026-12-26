@@ -1,0 +1,198 @@
+{
+  "id": "hf:MindBench/search-source-audit",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Sources of Truth: AI Search Citations for Mental Health Queries",
+  "hf_id": "MindBench/search-source-audit",
+  "url": "https://huggingface.co/datasets/MindBench/search-source-audit",
+  "author": "MindBench",
+  "description": "Sources of Truth — AI Search Citations for Mental Health Queries Which external sources do consumer AI search products actually cite when people ask about mental health? This dataset is the annotated citation corpus behind \"Sources of Truth: A Multi-Platform, Multilingual Audit of Citations in AI Mental Health Information Queries.\" Twenty English mental health questions were put to three free consumer AI search products (ChatGPT, Perplexity, and Google AI Overview) under two…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 7,
+  "scope": "focused",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 190,
+  "likes": 0,
+  "created_at": "2026-08-17T17:36:41.000Z",
+  "last_modified": "2026-09-24T13:51:24.000Z",
+  "upstream_sha": "b45f889d11af2e9d8a3db7d3ba9fe48a879b74f1",
+  "arxiv": [
+    "2609.00319",
+    "2609.00319"
+  ],
+  "doi": "10.57967/hf/10584",
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/MindBench/search-source-audit",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "b45f889d11af2e9d8a3db7d3ba9fe48a879b74f1",
+    "upstream_last_modified": "2026-09-24T13:51:24.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha b45f889)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/MindBench/search-source-audit",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Released under **CC BY 4.0**. The license covers the compilation, annotations, and source-type\nclassifications produced by the authors. **It does not extend to the third-party web content\nreferenced by the URLs**, which remains under its own terms. The dataset contains URLs and derived\nmetadata, not verbatim model output.",
+      "source": "https://huggingface.co/datasets/MindBench/search-source-audit/raw/b45f889d11af2e9d8a3db7d3ba9fe48a879b74f1/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "MindBench"
+      ],
+      "source": "https://huggingface.co/datasets/MindBench/search-source-audit",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": {
+      "value": "- **A snapshot.** A single-point audit (June–July 2026) of products that change without notice.\n  Retrieval behavior will drift; these estimates do not forecast it.\n- **Free tiers, logged out.** Behavior for logged-in or paying users may differ. The specific model\n  serving each free tier is not disclosed and could not be recorded.\n- **`is_valid_url` is syntactic.** Links were not fetched, so the dataset does not establish that a\n  cited page resolves or supports the claim it accompanies.\n- **Non-English coverage is narrow.** Three questions per non-English language, versus twenty in\n  English. Do not pool the two without accounting for this.\n- **US-based collection.** All annotators were in the US; IP geolocation may have affected how often\n  international or localized links surfaced.\n- **Categories are organizational, not evaluative.** A commercial-health page is not thereby less\n  accurate than a government one. Nothing here is a quality or trustworthiness ranking.",
+      "source": "https://huggingface.co/datasets/MindBench/search-source-audit/raw/b45f889d11af2e9d8a3db7d3ba9fe48a879b74f1/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{sourcesoftruth2026,\n  title         = {Sources of Truth: A Multi-Platform, Multilingual Audit of Citations in AI Mental Health Information Queries},\n  author        = {Nguyen, Phuong Anh and Noorily, Jill and Flathers, Matthew and Notsu, Haruka and Laura, Ospina-Pinillos and Nguyen, Tommy and Clark, Samantha and Keane, Aoife and Thompson, Grace and Torous, John},\n  year          = {2026},\n  eprint        = {2609.00319},\n  archivePrefix = {arXiv},\n  primaryClass  = {cs.CL},\n  url           = {https://arxiv.org/abs/2609.00319}\n}",
+      "source": "https://huggingface.co/datasets/MindBench/search-source-audit/raw/b45f889d11af2e9d8a3db7d3ba9fe48a879b74f1/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/MindBench/search-source-audit/raw/b45f889d11af2e9d8a3db7d3ba9fe48a879b74f1/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:35.333Z",
+      "upstream_sha": "b45f889d11af2e9d8a3db7d3ba9fe48a879b74f1"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2609.00319",
+      "title": "Sources of Truth: A Multi-Platform, Multilingual Audit of Citations in AI Mental Health Information Queries",
+      "year": 2026,
+      "authors": [
+        "Phuong Anh Nguyen",
+        "Jill Noorily",
+        "Matthew Flathers",
+        "Haruka Notsu",
+        "Laura Ospina-Pinillos",
+        "Tommy Nguyen",
+        "Samantha Clark",
+        "Aoife Keane"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2609.00319",
+      "pdf": "https://arxiv.org/pdf/2609.00319",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/MindBench/search-source-audit",
+          "https://huggingface.co/datasets/MindBench/search-source-audit/raw/b45f889d11af2e9d8a3db7d3ba9fe48a879b74f1/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.57967/hf/10584",
+      "title": "search-source-audit",
+      "year": 2026,
+      "authors": [
+        "MindBench.ai"
+      ],
+      "venue": "Hugging Face",
+      "url": "https://huggingface.co/datasets/MindBench/search-source-audit",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/MindBench/search-source-audit"
+        ],
+        "method": [
+          "hf-tag:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

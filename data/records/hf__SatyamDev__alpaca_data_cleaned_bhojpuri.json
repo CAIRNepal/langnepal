@@ -1,0 +1,123 @@
+{
+  "id": "hf:SatyamDev/alpaca_data_cleaned_bhojpuri",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Bhojpuri Dataset",
+  "hf_id": "SatyamDev/alpaca_data_cleaned_bhojpuri",
+  "url": "https://huggingface.co/datasets/SatyamDev/alpaca_data_cleaned_bhojpuri",
+  "author": "SatyamDev",
+  "description": "Dataset Card for Dataset Name This repository contains a translated version of the Alpaca-Cleaned dataset, originally provided by Yahma on Hugging Face. The dataset has been translated into Bhojpuri, a language spoken in the northern-eastern part of India and the Terai region of Nepal. This dataset card aims to be a base template for new datasets. It has been generated using this raw template. Dataset Details Dataset Description The Alpaca-Cleaned…",
+  "languages": [
+    "bho"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "translation",
+    "question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": null,
+  "gated": false,
+  "downloads": 44,
+  "likes": 1,
+  "created_at": "2024-05-21T19:32:35.000Z",
+  "last_modified": "2024-05-21T20:01:55.000Z",
+  "upstream_sha": "31dfaba1cb62f18464235d00bde484974000ad46",
+  "arxiv": [],
+  "doi": null,
+  "inferred_languages": [
+    "bho"
+  ],
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/SatyamDev/alpaca_data_cleaned_bhojpuri",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:bhojpuri=>bho"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "31dfaba1cb62f18464235d00bde484974000ad46",
+    "upstream_last_modified": "2024-05-21T20:01:55.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 31dfaba)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "SatyamDev"
+      ],
+      "source": "https://huggingface.co/datasets/SatyamDev/alpaca_data_cleaned_bhojpuri",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "https://huggingface.co/datasets/yahma/alpaca-cleaned",
+      "source": "https://huggingface.co/datasets/SatyamDev/alpaca_data_cleaned_bhojpuri/raw/31dfaba1cb62f18464235d00bde484974000ad46/README.md",
+      "via": "dataset card § Source Data"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation",
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/SatyamDev/alpaca_data_cleaned_bhojpuri",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "1. This is directly translated dataset it translated code, and other things which should not be translated.\n2. There are more issue it just translated by the Google Translator which may be not totally right.",
+      "source": "https://huggingface.co/datasets/SatyamDev/alpaca_data_cleaned_bhojpuri/raw/31dfaba1cb62f18464235d00bde484974000ad46/README.md",
+      "via": "dataset card § Bias, Risks, and Limitations"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/SatyamDev/alpaca_data_cleaned_bhojpuri/raw/31dfaba1cb62f18464235d00bde484974000ad46/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:23.519Z",
+      "upstream_sha": "31dfaba1cb62f18464235d00bde484974000ad46"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "license",
+      "curators",
+      "uses",
+      "citation"
+    ]
+  }
+}

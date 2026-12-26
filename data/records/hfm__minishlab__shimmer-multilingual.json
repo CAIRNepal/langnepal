@@ -1,0 +1,107 @@
+{
+  "id": "hfm:minishlab/shimmer-multilingual",
+  "type": "model",
+  "source": "huggingface",
+  "title": "shimmer-multilingual",
+  "hf_id": "minishlab/shimmer-multilingual",
+  "url": "https://huggingface.co/minishlab/shimmer-multilingual",
+  "author": "minishlab",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 117,
+  "scope": "multilingual",
+  "tasks": [],
+  "modalities": [],
+  "media": "text",
+  "library": "model2vec",
+  "base_model": [
+    "minishlab/blink-multilingual-64M"
+  ],
+  "datasets_used": [],
+  "license": "mit",
+  "gated": false,
+  "downloads": 460,
+  "likes": 6,
+  "created_at": "2026-12-08T18:43:06.000Z",
+  "last_modified": "2026-12-16T06:04:57.000Z",
+  "upstream_sha": "b55d696f4d6b8c6b4da8387d9c736b6426aa1aaa",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/minishlab/shimmer-multilingual",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-12-11T19:38:03.761Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "b55d696f4d6b8c6b4da8387d9c736b6426aa1aaa",
+    "upstream_last_modified": "2026-12-16T06:04:57.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-12-11T19:38:03.761Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 0d2f5d5)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48860087093"
+      },
+      {
+        "at": "2026-12-16T14:26:22.782Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 0d2f5d5 → b55d696",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49819322498"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/minishlab/shimmer-multilingual",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "minishlab"
+      ],
+      "source": "https://huggingface.co/minishlab/shimmer-multilingual",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

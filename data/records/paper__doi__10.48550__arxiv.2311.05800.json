@@ -1,0 +1,66 @@
+{
+  "id": "paper:doi:10.48550/arxiv.2311.05800",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Leveraging LLMs for Synthesizing Training Data Across Many Languages in Multilingual Dense Retrieval",
+  "url": "https://arxiv.org/abs/2311.05800",
+  "author": "Nandan Thakur, Jianmo Ni, Gustavo Hernández Ábrego et al.",
+  "description": "There has been limited success for dense retrieval models in multilingual retrieval, due to uneven and scarce training data available across multiple languages. Synthetic training data generation is promising (e.g., InPars or Promptagator), but has been investigated only for English. Therefore, to study model capabilities across both cross-lingual and monolingual retrieval tasks, we develop SWIM-IR, a synthetic retrieval training dataset containing 33 (high to very-low resource) languages for fine-tuning multilingual dense retrievers without requiring any human supervision. To construct SWIM-IR, we propose SAP (summarize-then-ask prompting), where the large language model (LLM) generates a textual summary prior to the query generation step. SAP assists the LLM in generating informative queries in the target language. Using SWIM-IR, we explore synthetic fine-tuning of multilingual dense r",
+  "languages": [
+    "bho",
+    "mai"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "text-retrieval",
+    "question-answering"
+  ],
+  "year": 2023,
+  "license": null,
+  "paper": {
+    "id": "doi:10.48550/arxiv.2311.05800",
+    "status": "resolved",
+    "resolved_via": "https://doi.org/10.48550/arxiv.2311.05800",
+    "title": "Leveraging LLMs for Synthesizing Training Data Across Many Languages in Multilingual Dense Retrieval",
+    "authors": [
+      "Nandan Thakur",
+      "Jianmo Ni",
+      "Gustavo Hernández Ábrego",
+      "John Wieting",
+      "Jimmy Lin",
+      "Daniel Cer"
+    ],
+    "year": 2023,
+    "venue": "arXiv",
+    "abstract": "There has been limited success for dense retrieval models in multilingual retrieval, due to uneven and scarce training data available across multiple languages. Synthetic training data generation is promising (e.g., InPars or Promptagator), but has been investigated only for English. Therefore, to study model capabilities across both cross-lingual and monolingual retrieval tasks, we develop SWIM-IR, a synthetic retrieval training dataset containing 33 (high to very-low resource) languages for fine-tuning multilingual dense retrievers without requiring any human supervision. To construct SWIM-IR, we propose SAP (summarize-then-ask prompting), where the large language model (LLM) generates a textual summary prior to the query generation step. SAP assists the LLM in generating informative queries in the target language. Using SWIM-IR, we explore synthetic fine-tuning of multilingual dense retrieval models and evaluate them robustly on three retrieval benchmarks: XOR-Retrieve (cross-lingual), MIRACL (monolingual) and XTREME-UP (cross-lingual). Our models, called SWIM-X, are competitive with human-supervised dense retrieval models, e.g., mContriever-X, finding that SWIM-IR can cheaply substitute for expensive human-labeled retrieval training data. SWIM-IR dataset and SWIM-X models are available at https://github.com/google-research-datasets/SWIM-IR.",
+    "url": "https://arxiv.org/abs/2311.05800",
+    "doi": "10.48550/arxiv.2311.05800",
+    "type": "article",
+    "fetched_at": "2026-11-27T06:21:25.123Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:nthakur/indic-swim-ir-cross-lingual",
+      "f": "hf__nthakur__indic-swim-ir-cross-lingual",
+      "title": "Indic SWIM-IR (Cross-lingual)",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://doi.org/10.48550/arxiv.2311.05800",
+    "resolved_via": "https://doi.org/10.48550/arxiv.2311.05800",
+    "fetched_at": "2026-11-27T06:21:25.123Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:25.123Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from doi.org",
+        "ref": "https://doi.org/10.48550/arxiv.2311.05800"
+      }
+    ]
+  }
+}

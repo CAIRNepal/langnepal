@@ -1,0 +1,115 @@
+{
+  "id": "hf:dineshkarki/nepali_alpaca_multiturn",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "ShareGPT Conversations",
+  "hf_id": "dineshkarki/nepali_alpaca_multiturn",
+  "url": "https://huggingface.co/datasets/dineshkarki/nepali_alpaca_multiturn",
+  "author": "dineshkarki",
+  "description": "ShareGPT Conversations This repository contains multi-turn human ↔ gpt conversations. Splits dineshkarki/nepali_alpaca_multiturn provides a split named train by default. Usage from datasets import load_dataset ds = load_dataset(\"dineshkarki/nepali_alpaca_multiturn\") train = ds[\"train\"] Schema Each row contains: id: unique string conversations: list of N messages (N ≥ 2), alternating human and gpt roles Notes: Conversations are…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 27,
+  "likes": 0,
+  "created_at": "2025-08-28T14:33:15.000Z",
+  "last_modified": "2025-09-10T21:00:29.000Z",
+  "upstream_sha": "2991effd7f703bea6473319b590d8ea65b600aa2",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/dineshkarki/nepali_alpaca_multiturn",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "2991effd7f703bea6473319b590d8ea65b600aa2",
+    "upstream_last_modified": "2025-09-10T21:00:29.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 2991eff)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/dineshkarki/nepali_alpaca_multiturn",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "dineshkarki"
+      ],
+      "source": "https://huggingface.co/datasets/dineshkarki/nepali_alpaca_multiturn",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/dineshkarki/nepali_alpaca_multiturn",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/dineshkarki/nepali_alpaca_multiturn/raw/2991effd7f703bea6473319b590d8ea65b600aa2/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:22.696Z",
+      "upstream_sha": "2991effd7f703bea6473319b590d8ea65b600aa2"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

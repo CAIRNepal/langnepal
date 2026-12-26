@@ -1,0 +1,189 @@
+{
+  "id": "hf:QCRI/MMCQA-SemEval27",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "MMCultureQA-SemEval27",
+  "hf_id": "QCRI/MMCQA-SemEval27",
+  "url": "https://huggingface.co/datasets/QCRI/MMCQA-SemEval27",
+  "author": "QCRI",
+  "description": "MMCultureQA (SemEval 2027) 🖼️🗣️ Data for MMCultureQA, the SemEval 2027 shared task on culturally grounded visual question answering. A system gets an image and a question about it, asked as text or as speech, and writes a short open-ended answer in the language of the question. Questions are about food, places, customs and everyday objects, so the answer often needs local knowledge, not only what is visible in the image. 🌐 Website mmcultureqa-semeval27.github.io:…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 21,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "image",
+    "text"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 8886,
+  "likes": 21,
+  "created_at": "2026-06-14T13:05:37.000Z",
+  "last_modified": "2026-12-21T08:45:26.000Z",
+  "upstream_sha": "a02a27290909e4d5d2391b023294d76d2d7b00e5",
+  "arxiv": [
+    "2510.06371"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/QCRI/MMCQA-SemEval27",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "a02a27290909e4d5d2391b023294d76d2d7b00e5",
+    "upstream_last_modified": "2026-12-21T08:45:26.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 41c0b5b)",
+        "run_url": null
+      },
+      {
+        "at": "2026-12-13T17:47:49.433Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 41c0b5b → d40756d",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49142602529"
+      },
+      {
+        "at": "2026-12-14T19:19:59.718Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha d40756d → d381d1d",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49371011821"
+      },
+      {
+        "at": "2026-12-16T14:26:22.782Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha d381d1d → a8c42b9",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49819322498"
+      },
+      {
+        "at": "2026-12-21T10:38:40.525Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha a8c42b9 → a02a272",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50782055557"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/datasets/QCRI/MMCQA-SemEval27",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Released under CC BY-NC-SA 4.0, for non-commercial research. This data builds on the OASIS dataset. If you use it, please cite:\n\n```bibtex\n@article{alam2025everydaymmqa,\n  title = {{OASIS}: A Multilingual and Multimodal Dataset for Culturally Grounded Spoken Visual QA},\n  author = {Alam, Firoj and Shahroor, Ali Ezzat and Hasan, Md. Arid and Ali, Zien Sheikh and Bhatti, Hunzalah Hassan and Kmainasi, Mohamed Bayan and Chowdhury, Shammur Absar and Mousi, Basel and Dalvi, Fahim and Durrani, Nadir and Milic-Frayling, Natasa},\n  journal = {arXiv preprint arXiv:2510.06371},\n  year = {2025},\n}\n```",
+      "source": "https://huggingface.co/datasets/QCRI/MMCQA-SemEval27/raw/a02a27290909e4d5d2391b023294d76d2d7b00e5/README.md",
+      "via": "dataset card § License and citation"
+    },
+    "curators": {
+      "value": [
+        "QCRI"
+      ],
+      "source": "https://huggingface.co/datasets/QCRI/MMCQA-SemEval27",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{alam2025everydaymmqa,\n  title = {{OASIS}: A Multilingual and Multimodal Dataset for Culturally Grounded Spoken Visual QA},\n  author = {Alam, Firoj and Shahroor, Ali Ezzat and Hasan, Md. Arid and Ali, Zien Sheikh and Bhatti, Hunzalah Hassan and Kmainasi, Mohamed Bayan and Chowdhury, Shammur Absar and Mousi, Basel and Dalvi, Fahim and Durrani, Nadir and Milic-Frayling, Natasa},\n  journal = {arXiv preprint arXiv:2510.06371},\n  year = {2025},\n}",
+      "source": "https://huggingface.co/datasets/QCRI/MMCQA-SemEval27/raw/a02a27290909e4d5d2391b023294d76d2d7b00e5/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/QCRI/MMCQA-SemEval27/raw/a02a27290909e4d5d2391b023294d76d2d7b00e5/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-21T10:39:10.061Z",
+      "upstream_sha": "a02a27290909e4d5d2391b023294d76d2d7b00e5"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2510.06371",
+      "title": "OASIS: A Multilingual and Multimodal Dataset for Culturally Grounded Spoken Visual QA",
+      "year": 2025,
+      "authors": [
+        "Firoj Alam",
+        "Ali Ezzat Shahroor",
+        "Md. Arid Hasan",
+        "Zien Sheikh Ali",
+        "Hunzalah Hassan Bhatti",
+        "Mohamed Bayan Kmainasi",
+        "Shammur Absar Chowdhury",
+        "Basel Mousi"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2510.06371",
+      "pdf": "https://arxiv.org/pdf/2510.06371",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/QCRI/MMCQA-SemEval27",
+          "https://huggingface.co/datasets/QCRI/MMCQA-SemEval27/raw/a02a27290909e4d5d2391b023294d76d2d7b00e5/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

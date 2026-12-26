@@ -1,0 +1,192 @@
+{
+  "id": "hf:krist67/wikipedia",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "wikipedia",
+  "hf_id": "krist67/wikipedia",
+  "url": "https://huggingface.co/datasets/krist67/wikipedia",
+  "author": "krist67",
+  "description": "Dataset Card for Wikimedia Wikipedia Dataset Summary Wikipedia dataset containing cleaned articles of all languages. The dataset is built from the Wikipedia dumps (https://dumps.wikimedia.org/) with one subset per language, each containing a single train split. Each example contains the content of one full Wikipedia article with cleaning to strip markdown and unwanted sections (references, etc.). All language subsets have already been processed for recent dump…",
+  "languages": [
+    "awa",
+    "dty",
+    "mai",
+    "npi",
+    "new",
+    "sat"
+  ],
+  "language_count": 322,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "fill-mask"
+  ],
+  "task_ids": [
+    "language-modeling",
+    "masked-language-modeling"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 61614907,
+      "bytes": 141564977020
+    },
+    "per_language": {
+      "awa": {
+        "rows": 3679,
+        "bytes": 3703396,
+        "configs": [
+          "20231101.awa"
+        ]
+      },
+      "dty": {
+        "rows": 3632,
+        "bytes": 7030648,
+        "configs": [
+          "20231101.dty"
+        ]
+      },
+      "mai": {
+        "rows": 14714,
+        "bytes": 21562856,
+        "configs": [
+          "20231101.mai"
+        ]
+      },
+      "npi": {
+        "rows": 32885,
+        "bytes": 109032486,
+        "configs": [
+          "20231101.ne"
+        ]
+      },
+      "new": {
+        "rows": 73003,
+        "bytes": 159095610,
+        "configs": [
+          "20231101.new"
+        ]
+      },
+      "sat": {
+        "rows": 9767,
+        "bytes": 45247783,
+        "configs": [
+          "20231101.sat"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10M<n<100M",
+  "license": "cc-by-sa-3.0",
+  "gated": false,
+  "downloads": 319,
+  "likes": 0,
+  "created_at": "2026-07-04T20:40:57.000Z",
+  "last_modified": "2026-07-04T20:40:58.000Z",
+  "upstream_sha": "ba9e1d19df4bd10d92082a497f83032db707750f",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/krist67/wikipedia",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:dty",
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:new",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "ba9e1d19df4bd10d92082a497f83032db707750f",
+    "upstream_last_modified": "2026-07-04T20:40:58.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha ba9e1d1)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-3.0",
+      "source": "https://huggingface.co/datasets/krist67/wikipedia",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Copyright licensing information: https://dumps.wikimedia.org/legal.html\n\nAll original textual content is licensed under the [GNU Free Documentation License](https://www.gnu.org/licenses/fdl-1.3.html) (GFDL)\nand the [Creative Commons Attribution-Share-Alike 3.0 License](https://creativecommons.org/licenses/by-sa/3.0/).\nSome text may be available only under the Creative Commons license; see their [Terms of Use](https://foundation.wikimedia.org/wiki/Policy:Terms_of_Use) for details.\nText written by some authors may be released under additional licenses or into the public domain.",
+      "source": "https://huggingface.co/datasets/krist67/wikipedia/raw/ba9e1d19df4bd10d92082a497f83032db707750f/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "krist67"
+      ],
+      "source": "https://huggingface.co/datasets/krist67/wikipedia",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "The dataset is built from the Wikipedia dumps: https://dumps.wikimedia.org\n\nYou can find the full list of languages and dates here: https://dumps.wikimedia.org/backup-index.html\n\nThe articles have been parsed using the [`mwparserfromhell`](https://mwparserfromhell.readthedocs.io) tool.\n\nWhen uploading the data files for the 20231101 dump, we noticed that the Wikimedia Dumps website does not contain this date dump\nfor the \"bbc\", \"dga\", nor \"zgh\" Wikipedias. We have reported the issue to the Wikimedia Phabricator: https://phabricator.wikimedia.org/T351761",
+      "source": "https://huggingface.co/datasets/krist67/wikipedia/raw/ba9e1d19df4bd10d92082a497f83032db707750f/README.md",
+      "via": "dataset card § Initial Data Collection and Normalization"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "The dataset is generally used for Language Modeling.",
+      "source": "https://huggingface.co/datasets/krist67/wikipedia/raw/ba9e1d19df4bd10d92082a497f83032db707750f/README.md",
+      "via": "dataset card § Supported Tasks and Leaderboards"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "fill-mask"
+      ],
+      "source": "https://huggingface.co/datasets/krist67/wikipedia",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@ONLINE{wikidump,\n    author = \"Wikimedia Foundation\",\n    title  = \"Wikimedia Downloads\",\n    url    = \"https://dumps.wikimedia.org\"\n}",
+      "source": "https://huggingface.co/datasets/krist67/wikipedia/raw/ba9e1d19df4bd10d92082a497f83032db707750f/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/krist67/wikipedia/raw/ba9e1d19df4bd10d92082a497f83032db707750f/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:43.401Z",
+      "upstream_sha": "ba9e1d19df4bd10d92082a497f83032db707750f"
+    },
+    "landing_page": null,
+    "score": 4,
+    "missing": [
+      "curators"
+    ]
+  }
+}

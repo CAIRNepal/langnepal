@@ -1,0 +1,119 @@
+{
+  "id": "hf:alexandrainst/m_truthfulqa",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "m_truthfulqa",
+  "hf_id": "alexandrainst/m_truthfulqa",
+  "url": "https://huggingface.co/datasets/alexandrainst/m_truthfulqa",
+  "author": "alexandrainst",
+  "description": "Multilingual TruthfulQA Dataset Summary This dataset is a machine translated version of the TruthfulQA dataset, translated using GPT-3.5-turbo. This dataset was created by the University of Oregon, and was originally uploaded to this Github repository. Citation If you use this dataset in your work, please cite the following paper: @article{dac2023okapi, title={Okapi: Instruction-tuned Large Language Models in Multiple Languages with Reinforcement…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 31,
+  "scope": "multilingual",
+  "tasks": [
+    "question-answering"
+  ],
+  "task_ids": [
+    "multiple-choice-qa"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 1350,
+  "likes": 1,
+  "created_at": "2023-12-27T20:56:57.000Z",
+  "last_modified": "2023-12-27T20:56:58.000Z",
+  "upstream_sha": "f0445d470f1925882b990f5f247fdcf288972f60",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/alexandrainst/m_truthfulqa",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "f0445d470f1925882b990f5f247fdcf288972f60",
+    "upstream_last_modified": "2023-12-27T20:56:58.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha f0445d4)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/datasets/alexandrainst/m_truthfulqa",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "alexandrainst"
+      ],
+      "source": "https://huggingface.co/datasets/alexandrainst/m_truthfulqa",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/alexandrainst/m_truthfulqa",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{dac2023okapi,\n  title={Okapi: Instruction-tuned Large Language Models in Multiple Languages with Reinforcement Learning from Human Feedback},\n  author={Dac Lai, Viet and Van Nguyen, Chien and Ngo, Nghia Trung and Nguyen, Thuat and Dernoncourt, Franck and Rossi, Ryan A and Nguyen, Thien Huu},\n  journal={arXiv e-prints},\n  pages={arXiv--2307},\n  year={2023}\n}",
+      "source": "https://huggingface.co/datasets/alexandrainst/m_truthfulqa/raw/f0445d470f1925882b990f5f247fdcf288972f60/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/alexandrainst/m_truthfulqa/raw/f0445d470f1925882b990f5f247fdcf288972f60/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:50.012Z",
+      "upstream_sha": "f0445d470f1925882b990f5f247fdcf288972f60"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

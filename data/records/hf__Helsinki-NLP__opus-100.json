@@ -1,0 +1,290 @@
+{
+  "id": "hf:Helsinki-NLP/opus-100",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "OPUS-100",
+  "hf_id": "Helsinki-NLP/opus-100",
+  "url": "https://huggingface.co/datasets/Helsinki-NLP/opus-100",
+  "author": "Helsinki-NLP",
+  "description": "Dataset Card for OPUS-100 Dataset Summary OPUS-100 is an English-centric multilingual corpus covering 100 languages. OPUS-100 is English-centric, meaning that all training pairs include English on either the source or target side. The corpus covers 100 languages (including English). The languages were selected based on the volume of parallel data available in OPUS. Supported Tasks and Leaderboards Translation. Languages OPUS-100…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 100,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 55057504,
+      "bytes": 7073197392
+    },
+    "per_language": {
+      "npi": {
+        "rows": 410381,
+        "bytes": 44527383,
+        "configs": [
+          "en-ne"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10M<n<100M",
+  "license": "unknown",
+  "gated": false,
+  "downloads": 49443,
+  "likes": 256,
+  "created_at": "2022-03-02T23:29:22.000Z",
+  "last_modified": "2024-02-28T09:17:34.000Z",
+  "upstream_sha": "805090dc28bf78897da9641cdf08b61287580df9",
+  "arxiv": [
+    "2004.11867"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Helsinki-NLP/opus-100",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "805090dc28bf78897da9641cdf08b61287580df9",
+    "upstream_last_modified": "2024-02-28T09:17:34.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 805090d)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "unknown",
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/opus-100",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Helsinki-NLP"
+      ],
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/opus-100",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "no-annotation"
+      ],
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/opus-100/raw/805090dc28bf78897da9641cdf08b61287580df9/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/opus-100/raw/805090dc28bf78897da9641cdf08b61287580df9/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "extended"
+      ],
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/opus-100/raw/805090dc28bf78897da9641cdf08b61287580df9/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/opus-100",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{zhang-etal-2020-improving,\n    title = \"Improving Massively Multilingual Neural Machine Translation and Zero-Shot Translation\",\n    author = \"Zhang, Biao  and\n      Williams, Philip  and\n      Titov, Ivan  and\n      Sennrich, Rico\",\n    editor = \"Jurafsky, Dan  and\n      Chai, Joyce  and\n      Schluter, Natalie  and\n      Tetreault, Joel\",\n    booktitle = \"Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics\",\n    month = jul,\n    year = \"2020\",\n    address = \"Online\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2020.acl-main.148\",\n    doi = \"10.18653/v1/2020.acl-main.148\",\n    pages = \"1628--1639\",\n}",
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/opus-100/raw/805090dc28bf78897da9641cdf08b61287580df9/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Helsinki-NLP/opus-100/raw/805090dc28bf78897da9641cdf08b61287580df9/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:18.425Z",
+      "upstream_sha": "805090dc28bf78897da9641cdf08b61287580df9"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "acl:2020.acl-main.148",
+      "title": "acl:2020.acl-main.148",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/2020.acl-main.148",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/Helsinki-NLP/opus-100/raw/805090dc28bf78897da9641cdf08b61287580df9/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "acl:L10-1473",
+      "title": "acl:L10-1473",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/L10-1473",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/Helsinki-NLP/opus-100/raw/805090dc28bf78897da9641cdf08b61287580df9/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2004.11867",
+      "title": "Improving Massively Multilingual Neural Machine Translation and Zero-Shot Translation",
+      "year": 2020,
+      "authors": [
+        "Biao Zhang",
+        "Philip Williams",
+        "Ivan Titov",
+        "Rico Sennrich"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2004.11867",
+      "pdf": "https://arxiv.org/pdf/2004.11867",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/Helsinki-NLP/opus-100",
+          "https://huggingface.co/datasets/Helsinki-NLP/opus-100/raw/805090dc28bf78897da9641cdf08b61287580df9/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.18653/v1/2020.acl-main.148",
+      "title": "Improving Massively Multilingual Neural Machine Translation and Zero-Shot Translation",
+      "year": 2020,
+      "authors": [
+        "Biao Zhang",
+        "Philip Williams",
+        "Ivan Titov",
+        "Rico Sennrich"
+      ],
+      "venue": "Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics",
+      "url": "http://dx.doi.org/10.18653/v1/2020.acl-main.148",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/Helsinki-NLP/opus-100/raw/805090dc28bf78897da9641cdf08b61287580df9/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

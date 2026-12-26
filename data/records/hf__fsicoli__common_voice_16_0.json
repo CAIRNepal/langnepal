@@ -1,0 +1,121 @@
+{
+  "id": "hf:fsicoli/common_voice_16_0",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Common Voice Corpus 16.0",
+  "hf_id": "fsicoli/common_voice_16_0",
+  "url": "https://huggingface.co/datasets/fsicoli/common_voice_16_0",
+  "author": "fsicoli",
+  "description": "Dataset Card for Common Voice Corpus 16.0 This dataset is an unofficial version of the Mozilla Common Voice Corpus 16. It was downloaded and converted from the project's website https://commonvoice.mozilla.org/. Languages Abkhaz, Albanian, Amharic, Arabic, Armenian, Assamese, Asturian, Azerbaijani, Basaa, Bashkir, Basque, Belarusian, Bengali, Breton, Bulgarian, Cantonese, Catalan, Central Kurdish, Chinese (China), Chinese (Hong Kong), Chinese (Taiwan), Chuvash…",
+  "languages": [
+    "sat"
+  ],
+  "language_count": 102,
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "100B<n<1T",
+  "license": "cc0-1.0",
+  "gated": false,
+  "downloads": 9230,
+  "likes": 4,
+  "created_at": "2023-12-19T17:26:21.000Z",
+  "last_modified": "2023-12-22T19:58:33.000Z",
+  "upstream_sha": "d9db8fa40905175d3a0c09c5668d7cb4b8f2937d",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/fsicoli/common_voice_16_0",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "d9db8fa40905175d3a0c09c5668d7cb4b8f2937d",
+    "upstream_last_modified": "2023-12-22T19:58:33.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha d9db8fa)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc0-1.0",
+      "source": "https://huggingface.co/datasets/fsicoli/common_voice_16_0",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Public Domain, CC-0",
+      "source": "https://huggingface.co/datasets/fsicoli/common_voice_16_0/raw/d9db8fa40905175d3a0c09c5668d7cb4b8f2937d/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "fsicoli"
+      ],
+      "source": "https://huggingface.co/datasets/fsicoli/common_voice_16_0",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/datasets/fsicoli/common_voice_16_0",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{commonvoice:2020,\n  author = {Ardila, R. and Branson, M. and Davis, K. and Henretty, M. and Kohler, M. and Meyer, J. and Morais, R. and Saunders, L. and Tyers, F. M. and Weber, G.},\n  title = {Common Voice: A Massively-Multilingual Speech Corpus},\n  booktitle = {Proceedings of the 12th Conference on Language Resources and Evaluation (LREC 2020)},\n  pages = {4211--4215},\n  year = 2020\n}",
+      "source": "https://huggingface.co/datasets/fsicoli/common_voice_16_0/raw/d9db8fa40905175d3a0c09c5668d7cb4b8f2937d/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/fsicoli/common_voice_16_0/raw/d9db8fa40905175d3a0c09c5668d7cb4b8f2937d/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:54.389Z",
+      "upstream_sha": "d9db8fa40905175d3a0c09c5668d7cb4b8f2937d"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

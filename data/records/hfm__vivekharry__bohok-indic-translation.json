@@ -1,0 +1,152 @@
+{
+  "id": "hfm:vivekharry/bohok-indic-translation",
+  "type": "model",
+  "source": "huggingface",
+  "title": "bohok-indic-translation",
+  "hf_id": "vivekharry/bohok-indic-translation",
+  "url": "https://huggingface.co/vivekharry/bohok-indic-translation",
+  "author": "vivekharry",
+  "description": "",
+  "languages": [
+    "sat"
+  ],
+  "language_count": 8,
+  "scope": "focused",
+  "tasks": [
+    "translation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": null,
+  "base_model": [],
+  "datasets_used": [
+    "google/smol"
+  ],
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 0,
+  "likes": 0,
+  "created_at": "2026-11-01T11:32:31.000Z",
+  "last_modified": "2026-11-01T11:33:03.000Z",
+  "upstream_sha": "3b30910f07bb451949bd055dc8a32536d48fb701",
+  "arxiv": [
+    "2502.12301"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/vivekharry/bohok-indic-translation",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:sat"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "3b30910f07bb451949bd055dc8a32536d48fb701",
+    "upstream_last_modified": "2026-11-01T11:33:03.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 3b30910)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/vivekharry/bohok-indic-translation",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "vivekharry"
+      ],
+      "source": "https://huggingface.co/vivekharry/bohok-indic-translation",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/vivekharry/bohok-indic-translation",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2502.12301",
+      "title": "SMOL: Professionally translated parallel data for 115 under-represented languages",
+      "year": 2025,
+      "authors": [
+        "Isaac Caswell",
+        "Elizabeth Nielsen",
+        "Jiaming Luo",
+        "Colin Cherry",
+        "Geza Kovacs",
+        "Hadar Shemtov",
+        "Partha Talukdar",
+        "Dinesh Tewari"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2502.12301",
+      "pdf": "https://arxiv.org/pdf/2502.12301",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.003Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/vivekharry/bohok-indic-translation"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

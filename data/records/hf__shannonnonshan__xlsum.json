@@ -1,0 +1,221 @@
+{
+  "id": "hf:shannonnonshan/xlsum",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "xlsum",
+  "hf_id": "shannonnonshan/xlsum",
+  "url": "https://huggingface.co/datasets/shannonnonshan/xlsum",
+  "author": "shannonnonshan",
+  "description": "We present XLSum, a comprehensive and diverse dataset comprising 1.35 million professionally annotated article-summary pairs from BBC, extracted using a set of carefully designed heuristics. The dataset covers 45 languages ranging from low to high-resource, for many of which no public dataset is currently available. XL-Sum is highly abstractive, concise, and of high quality, as indicated by human and intrinsic evaluation.",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 44,
+  "scope": "multilingual",
+  "tasks": [
+    "summarization"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": null,
+  "license": "cc-by-nc-sa-4.0",
+  "gated": false,
+  "downloads": 333,
+  "likes": 0,
+  "created_at": "2026-04-16T10:25:16.000Z",
+  "last_modified": "2026-04-16T10:25:17.000Z",
+  "upstream_sha": "0818094720978e25254cd45913089b4b23b69430",
+  "arxiv": [
+    "1607.01759"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/shannonnonshan/xlsum",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "0818094720978e25254cd45913089b4b23b69430",
+    "upstream_last_modified": "2026-04-16T10:25:17.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 0818094)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-sa-4.0",
+      "source": "https://huggingface.co/datasets/shannonnonshan/xlsum",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "cc-by-nc-sa-4.0: Creative Commons Attribution Non Commercial Share Alike 4.0 International",
+      "source": "https://huggingface.co/datasets/shannonnonshan/xlsum/raw/0818094720978e25254cd45913089b4b23b69430/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "shannonnonshan"
+      ],
+      "source": "https://huggingface.co/datasets/shannonnonshan/xlsum",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": {
+      "value": "State-of-the-art text summarization models are heavily data-driven, i.e., a large number of article-summary pairs are required to train them effectively. As a result, abstractive summarization has centered around the English language, as most large abstractive summarization datasets are available in English only. Though there have been some recent efforts for curating multilingual abstractive summarization datasets, they are limited in terms of the number of languages covered, the number of training samples, or both. To this end, we curate **XL-Sum**, a large-scale abstractive summarization dataset of 1.35 million news articles from 45 languages crawled from the British Broadcasting Corporation website.",
+      "source": "https://huggingface.co/datasets/shannonnonshan/xlsum/raw/0818094720978e25254cd45913089b4b23b69430/README.md",
+      "via": "dataset card § Original Curation Rationale"
+    },
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "none"
+      ],
+      "source": "https://huggingface.co/datasets/shannonnonshan/xlsum/raw/0818094720978e25254cd45913089b4b23b69430/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "unknown"
+      ],
+      "source": "https://huggingface.co/datasets/shannonnonshan/xlsum/raw/0818094720978e25254cd45913089b4b23b69430/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/shannonnonshan/xlsum/raw/0818094720978e25254cd45913089b4b23b69430/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": {
+      "value": "Abstractive summarization has centered around the English language, as most large abstractive summarization datasets are available in English only. Though there have been some recent efforts for curating multilingual abstractive summarization datasets, they are limited in terms of the number of languages covered, the number of training samples, or both. To this end, **XL-Sum** presents a large-scale abstractive summarization dataset of 1.35 million news articles from 45 languages crawled from the British Broadcasting Corporation website. It is intended to be used for both multilingual and per-language summarization tasks.",
+      "source": "https://huggingface.co/datasets/shannonnonshan/xlsum/raw/0818094720978e25254cd45913089b4b23b69430/README.md",
+      "via": "dataset card § Intended Use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "summarization"
+      ],
+      "source": "https://huggingface.co/datasets/shannonnonshan/xlsum",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "Human evaluation showed most languages had a high percentage of good summaries in the upper nineties, almost none of the summaries contained any conflicting information, while about one-third on average had information that was not directly inferrable from the source article. Since generally multiple articles are written regarding an important event, there could be an overlap between the training and evaluation data in terms on content.",
+      "source": "https://huggingface.co/datasets/shannonnonshan/xlsum/raw/0818094720978e25254cd45913089b4b23b69430/README.md",
+      "via": "dataset card § Technical Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{hasan-etal-2021-xl,\n    title = \"{XL}-Sum: Large-Scale Multilingual Abstractive Summarization for 44 Languages\",\n    author = \"Hasan, Tahmid  and\n      Bhattacharjee, Abhik  and\n      Islam, Md. Saiful  and\n      Mubasshir, Kazi  and\n      Li, Yuan-Fang  and\n      Kang, Yong-Bin  and\n      Rahman, M. Sohel  and\n      Shahriyar, Rifat\",\n    booktitle = \"Findings of the Association for Computational Linguistics: ACL-IJCNLP 2021\",\n    month = aug,\n    year = \"2021\",\n    address = \"Online\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2021.findings-acl.413\",\n    pages = \"4693--4703\",\n}",
+      "source": "https://huggingface.co/datasets/shannonnonshan/xlsum/raw/0818094720978e25254cd45913089b4b23b69430/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/shannonnonshan/xlsum/raw/0818094720978e25254cd45913089b4b23b69430/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:34.668Z",
+      "upstream_sha": "0818094720978e25254cd45913089b4b23b69430"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  },
+  "papers": [
+    {
+      "id": "acl:2021.findings-acl.413",
+      "title": "acl:2021.findings-acl.413",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/2021.findings-acl.413",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/shannonnonshan/xlsum/raw/0818094720978e25254cd45913089b4b23b69430/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:1607.01759",
+      "title": "Bag of Tricks for Efficient Text Classification",
+      "year": 2016,
+      "authors": [
+        "Armand Joulin",
+        "Edouard Grave",
+        "Piotr Bojanowski",
+        "Tomas Mikolov"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1607.01759",
+      "pdf": "https://arxiv.org/pdf/1607.01759",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/shannonnonshan/xlsum",
+          "https://huggingface.co/datasets/shannonnonshan/xlsum/raw/0818094720978e25254cd45913089b4b23b69430/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

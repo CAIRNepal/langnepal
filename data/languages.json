@@ -1,0 +1,2365 @@
+{
+  "_provenance": {
+    "description": "Curated registry of languages of Nepal used to drive Hugging Face harvesting and the language map.",
+    "sources": [
+      "National Statistics Office (NSO) Nepal, National Population and Housing Census 2021 — mother-tongue tables (speaker counts, rounded; only filled where recorded)",
+      "ISO 639-3 registry (SIL International) for codes",
+      "Glottolog / Ethnologue for family classification",
+      "UNESCO Atlas of the World's Languages in Danger for vitality labels (indicative)"
+    ],
+    "caveats": "Coordinates are approximate homeland centroids for map display only, not language boundaries. Speaker counts and vitality labels must be verified against the primary sources before citation. Propose corrections via the 'Correction' issue form. Province lists indicate main areas of use (indicative, from the region descriptions), not exhaustive distribution.",
+    "created": "2026-11-27",
+    "maintainers": [
+      "lanepal maintainers"
+    ],
+    "national_total": {
+      "count": 124,
+      "what": "languages reported as mother tongues",
+      "source": "National Statistics Office (NSO) Nepal, National Population and Housing Census 2021",
+      "note": "Used for the coverage denominator on the site. Verify against the census language tables before citing."
+    }
+  },
+  "languages": [
+    {
+      "code": "npi",
+      "name": "Nepali",
+      "native": "नेपाली",
+      "hf_codes": [
+        "ne",
+        "npi",
+        "nep"
+      ],
+      "search_terms": [
+        "nepali"
+      ],
+      "family": "Indo-European",
+      "branch": "Indo-Aryan (Pahari)",
+      "scripts": [
+        "Devanagari"
+      ],
+      "speakers_2021": 13084457,
+      "region": "Nationwide; official language",
+      "lat": 28.25,
+      "lng": 83.95,
+      "vitality": "national",
+      "provinces": [
+        "Koshi",
+        "Madhesh",
+        "Bagmati",
+        "Gandaki",
+        "Lumbini",
+        "Karnali",
+        "Sudurpashchim"
+      ],
+      "stats": {
+        "total": 7191,
+        "focused": 2315,
+        "focused_data": 810,
+        "focused_models": 1505,
+        "community": 0,
+        "papers": 461,
+        "licensed": 5786,
+        "documented": 216,
+        "audio": 443,
+        "audio_hours": 611.21,
+        "types": {
+          "dataset": 1467,
+          "model": 5263,
+          "paper": 461
+        },
+        "tasks": {
+          "summarization": 88,
+          "text-generation": 1026,
+          "fill-mask": 188,
+          "automatic-speech-recognition": 1160,
+          "text-to-speech": 469,
+          "image-to-text": 67,
+          "text-to-image": 6,
+          "question-answering": 193,
+          "text-classification": 288,
+          "text-retrieval": 75,
+          "audio-classification": 87,
+          "token-classification": 143,
+          "table-question-answering": 6,
+          "translation": 763,
+          "other": 50,
+          "audio-text-to-text": 21,
+          "multiple-choice": 33,
+          "zero-shot-classification": 23,
+          "sentence-similarity": 275,
+          "feature-extraction": 237,
+          "image-to-image": 3,
+          "robotics": 3,
+          "visual-question-answering": 22,
+          "audio-to-audio": 24,
+          "object-detection": 6,
+          "video-classification": 8,
+          "image-classification": 9,
+          "document-question-answering": 15,
+          "image-text-to-text": 225,
+          "video-text-to-text": 6,
+          "text-to-audio": 9,
+          "voice-activity-detection": 6,
+          "depth-estimation": 2,
+          "image-segmentation": 2,
+          "unconditional-image-generation": 2,
+          "image-to-video": 6,
+          "reinforcement-learning": 3,
+          "tabular-classification": 4,
+          "tabular-regression": 2,
+          "tabular-to-text": 2,
+          "table-to-text": 3,
+          "time-series-forecasting": 2,
+          "text-to-video": 3,
+          "zero-shot-image-classification": 14,
+          "graph-ml": 2,
+          "mask-generation": 2,
+          "zero-shot-object-detection": 2,
+          "text-to-3d": 2,
+          "image-to-3d": 2,
+          "image-feature-extraction": 3,
+          "text-ranking": 28,
+          "any-to-any": 10,
+          "visual-document-retrieval": 13
+        },
+        "downloads": 151886723
+      }
+    },
+    {
+      "code": "mai",
+      "name": "Maithili",
+      "native": "मैथिली",
+      "hf_codes": [
+        "mai"
+      ],
+      "search_terms": [
+        "maithili"
+      ],
+      "family": "Indo-European",
+      "branch": "Indo-Aryan (Bihari)",
+      "scripts": [
+        "Devanagari",
+        "Tirhuta"
+      ],
+      "speakers_2021": 3222389,
+      "region": "Madhesh & Koshi provinces (Janakpur, Siraha, Saptari)",
+      "lat": 26.73,
+      "lng": 85.92,
+      "vitality": null,
+      "provinces": [
+        "Madhesh",
+        "Koshi"
+      ],
+      "stats": {
+        "total": 1228,
+        "focused": 99,
+        "focused_data": 55,
+        "focused_models": 44,
+        "community": 0,
+        "papers": 126,
+        "licensed": 1025,
+        "documented": 101,
+        "audio": 16,
+        "audio_hours": 900,
+        "types": {
+          "dataset": 320,
+          "model": 782,
+          "paper": 126
+        },
+        "tasks": {
+          "text-generation": 241,
+          "fill-mask": 80,
+          "automatic-speech-recognition": 115,
+          "translation": 432,
+          "other": 9,
+          "text-classification": 64,
+          "question-answering": 30,
+          "image-to-text": 18,
+          "text-to-speech": 166,
+          "text-to-audio": 3,
+          "multiple-choice": 4,
+          "token-classification": 29,
+          "visual-question-answering": 5,
+          "summarization": 16,
+          "image-text-to-text": 11,
+          "audio-classification": 17,
+          "audio-text-to-text": 3,
+          "document-question-answering": 4,
+          "audio-to-audio": 13,
+          "text-retrieval": 21,
+          "image-classification": 1,
+          "video-classification": 1,
+          "feature-extraction": 19,
+          "sentence-similarity": 9,
+          "voice-activity-detection": 2,
+          "zero-shot-classification": 2,
+          "text-to-image": 1
+        },
+        "downloads": 8274987
+      }
+    },
+    {
+      "code": "bho",
+      "name": "Bhojpuri",
+      "native": "भोजपुरी",
+      "hf_codes": [
+        "bho"
+      ],
+      "search_terms": [
+        "bhojpuri"
+      ],
+      "family": "Indo-European",
+      "branch": "Indo-Aryan (Bihari)",
+      "scripts": [
+        "Devanagari",
+        "Kaithi"
+      ],
+      "speakers_2021": 1820795,
+      "region": "Parsa, Bara, Rautahat, Rupandehi",
+      "lat": 27.01,
+      "lng": 84.88,
+      "vitality": null,
+      "provinces": [
+        "Madhesh",
+        "Lumbini"
+      ],
+      "stats": {
+        "total": 785,
+        "focused": 76,
+        "focused_data": 46,
+        "focused_models": 30,
+        "community": 0,
+        "papers": 97,
+        "licensed": 621,
+        "documented": 38,
+        "audio": 19,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 184,
+          "model": 504,
+          "paper": 97
+        },
+        "tasks": {
+          "automatic-speech-recognition": 86,
+          "text-generation": 82,
+          "translation": 315,
+          "other": 5,
+          "text-classification": 57,
+          "image-to-text": 6,
+          "feature-extraction": 9,
+          "fill-mask": 15,
+          "question-answering": 17,
+          "multiple-choice": 5,
+          "token-classification": 22,
+          "audio-classification": 19,
+          "summarization": 10,
+          "image-text-to-text": 2,
+          "visual-question-answering": 2,
+          "audio-text-to-text": 3,
+          "text-to-speech": 132,
+          "document-question-answering": 4,
+          "audio-to-audio": 9,
+          "text-retrieval": 17,
+          "zero-shot-classification": 1,
+          "sentence-similarity": 6,
+          "text-to-image": 1
+        },
+        "downloads": 6656474
+      }
+    },
+    {
+      "code": "thl",
+      "name": "Tharu",
+      "native": "थारू",
+      "hf_codes": [
+        "thl",
+        "thr",
+        "thq",
+        "the",
+        "tkt"
+      ],
+      "search_terms": [
+        "tharu"
+      ],
+      "family": "Indo-European",
+      "branch": "Indo-Aryan",
+      "scripts": [
+        "Devanagari"
+      ],
+      "speakers_2021": 1714091,
+      "region": "Terai from Kanchanpur to Morang (Dang, Bardiya, Kailali)",
+      "lat": 28.05,
+      "lng": 82.3,
+      "vitality": null,
+      "provinces": [
+        "Sudurpashchim",
+        "Lumbini",
+        "Koshi",
+        "Madhesh",
+        "Bagmati"
+      ],
+      "stats": {
+        "total": 210,
+        "focused": 5,
+        "focused_data": 2,
+        "focused_models": 3,
+        "community": 0,
+        "papers": 25,
+        "licensed": 157,
+        "documented": 9,
+        "audio": 1,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 37,
+          "model": 148,
+          "paper": 25
+        },
+        "tasks": {
+          "translation": 16,
+          "text-classification": 8,
+          "text-generation": 24,
+          "automatic-speech-recognition": 32,
+          "audio-classification": 12,
+          "question-answering": 1,
+          "audio-to-audio": 7,
+          "text-to-speech": 100,
+          "zero-shot-classification": 1,
+          "fill-mask": 8,
+          "token-classification": 4,
+          "summarization": 2,
+          "feature-extraction": 3
+        },
+        "downloads": 4268636
+      }
+    },
+    {
+      "code": "taj",
+      "name": "Tamang",
+      "native": "तामाङ",
+      "hf_codes": [
+        "taj",
+        "tdg",
+        "tmk",
+        "tge"
+      ],
+      "search_terms": [
+        "tamang"
+      ],
+      "family": "Sino-Tibetan",
+      "branch": "Tibeto-Burman (Tamangic)",
+      "scripts": [
+        "Devanagari",
+        "Tibetan"
+      ],
+      "speakers_2021": 1423075,
+      "region": "Bagmati Province hills (Makwanpur, Nuwakot, Sindhupalchok)",
+      "lat": 27.62,
+      "lng": 85.15,
+      "vitality": null,
+      "provinces": [
+        "Bagmati",
+        "Koshi"
+      ],
+      "stats": {
+        "total": 193,
+        "focused": 3,
+        "focused_data": 1,
+        "focused_models": 2,
+        "community": 0,
+        "papers": 32,
+        "licensed": 158,
+        "documented": 3,
+        "audio": 2,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 35,
+          "model": 126,
+          "paper": 32
+        },
+        "tasks": {
+          "translation": 107,
+          "text-classification": 10,
+          "text-generation": 18,
+          "text-retrieval": 3,
+          "audio-to-audio": 7,
+          "audio-classification": 8,
+          "automatic-speech-recognition": 28,
+          "text-to-speech": 4,
+          "zero-shot-classification": 1,
+          "fill-mask": 6,
+          "sentence-similarity": 2,
+          "feature-extraction": 4,
+          "summarization": 2
+        },
+        "downloads": 1400087
+      }
+    },
+    {
+      "code": "vjk",
+      "name": "Bajjika",
+      "native": "बज्जिका",
+      "hf_codes": [
+        "vjk"
+      ],
+      "search_terms": [
+        "bajjika"
+      ],
+      "family": "Indo-European",
+      "branch": "Indo-Aryan (Bihari)",
+      "scripts": [
+        "Devanagari"
+      ],
+      "speakers_2021": 1133764,
+      "region": "Sarlahi, Rautahat, Mahottari",
+      "lat": 26.95,
+      "lng": 85.45,
+      "vitality": null,
+      "provinces": [
+        "Madhesh"
+      ],
+      "stats": {
+        "total": 6,
+        "focused": 0,
+        "focused_data": 0,
+        "focused_models": 0,
+        "community": 0,
+        "papers": 3,
+        "licensed": 2,
+        "documented": 0,
+        "audio": 0,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 3,
+          "paper": 3
+        },
+        "tasks": {
+          "automatic-speech-recognition": 4,
+          "text-to-speech": 1,
+          "image-to-text": 1,
+          "text-to-image": 1
+        },
+        "downloads": 91299
+      }
+    },
+    {
+      "code": "awa",
+      "name": "Awadhi",
+      "native": "अवधी",
+      "hf_codes": [
+        "awa"
+      ],
+      "search_terms": [
+        "awadhi"
+      ],
+      "family": "Indo-European",
+      "branch": "Indo-Aryan (Eastern Hindi)",
+      "scripts": [
+        "Devanagari"
+      ],
+      "speakers_2021": 864276,
+      "region": "Lumbini Province (Banke, Kapilvastu)",
+      "lat": 27.62,
+      "lng": 82.3,
+      "vitality": null,
+      "provinces": [
+        "Lumbini"
+      ],
+      "stats": {
+        "total": 560,
+        "focused": 23,
+        "focused_data": 19,
+        "focused_models": 4,
+        "community": 0,
+        "papers": 71,
+        "licensed": 472,
+        "documented": 55,
+        "audio": 4,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 157,
+          "model": 332,
+          "paper": 71
+        },
+        "tasks": {
+          "text-generation": 97,
+          "fill-mask": 46,
+          "translation": 295,
+          "other": 4,
+          "text-classification": 31,
+          "image-to-text": 4,
+          "token-classification": 11,
+          "summarization": 10,
+          "question-answering": 14,
+          "automatic-speech-recognition": 39,
+          "image-text-to-text": 2,
+          "visual-question-answering": 2,
+          "audio-classification": 11,
+          "audio-text-to-text": 3,
+          "text-to-speech": 8,
+          "document-question-answering": 3,
+          "text-retrieval": 17,
+          "audio-to-audio": 7,
+          "feature-extraction": 8,
+          "sentence-similarity": 9,
+          "zero-shot-classification": 1
+        },
+        "downloads": 4121811
+      }
+    },
+    {
+      "code": "new",
+      "name": "Nepal Bhasa (Newar)",
+      "native": "नेपाल भाषा",
+      "hf_codes": [
+        "new"
+      ],
+      "search_terms": [
+        "newari",
+        "nepal bhasa",
+        "newar"
+      ],
+      "family": "Sino-Tibetan",
+      "branch": "Tibeto-Burman (Newaric)",
+      "scripts": [
+        "Devanagari",
+        "Ranjana",
+        "Prachalit"
+      ],
+      "speakers_2021": 863380,
+      "region": "Kathmandu Valley",
+      "lat": 27.7,
+      "lng": 85.32,
+      "vitality": null,
+      "provinces": [
+        "Bagmati"
+      ],
+      "stats": {
+        "total": 388,
+        "focused": 35,
+        "focused_data": 11,
+        "focused_models": 24,
+        "community": 0,
+        "papers": 62,
+        "licensed": 303,
+        "documented": 54,
+        "audio": 11,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 127,
+          "model": 199,
+          "paper": 62
+        },
+        "tasks": {
+          "text-generation": 107,
+          "fill-mask": 72,
+          "translation": 120,
+          "text-classification": 31,
+          "text-retrieval": 6,
+          "image-to-text": 2,
+          "token-classification": 17,
+          "question-answering": 10,
+          "summarization": 8,
+          "audio-to-audio": 7,
+          "audio-classification": 9,
+          "feature-extraction": 17,
+          "document-question-answering": 1,
+          "sentence-similarity": 6,
+          "zero-shot-classification": 1,
+          "text-to-speech": 3,
+          "automatic-speech-recognition": 33
+        },
+        "downloads": 6288848
+      }
+    },
+    {
+      "code": "mgp",
+      "name": "Magar",
+      "native": "मगर ढुट",
+      "hf_codes": [
+        "mgp",
+        "mrd"
+      ],
+      "search_terms": [
+        "magar"
+      ],
+      "family": "Sino-Tibetan",
+      "branch": "Tibeto-Burman (Magaric)",
+      "scripts": [
+        "Devanagari",
+        "Akkha"
+      ],
+      "speakers_2021": 810315,
+      "region": "Palpa, Tanahun, Syangja, Nawalparasi",
+      "lat": 27.88,
+      "lng": 83.55,
+      "vitality": null,
+      "provinces": [
+        "Gandaki",
+        "Lumbini",
+        "Karnali"
+      ],
+      "stats": {
+        "total": 30,
+        "focused": 3,
+        "focused_data": 1,
+        "focused_models": 2,
+        "community": 0,
+        "papers": 12,
+        "licensed": 18,
+        "documented": 0,
+        "audio": 0,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 11,
+          "model": 7,
+          "paper": 12
+        },
+        "tasks": {
+          "translation": 8,
+          "text-classification": 2,
+          "visual-question-answering": 1,
+          "text-retrieval": 3,
+          "text-generation": 5,
+          "audio-to-audio": 7,
+          "audio-classification": 7,
+          "automatic-speech-recognition": 9,
+          "text-to-speech": 2,
+          "summarization": 2,
+          "feature-extraction": 3
+        },
+        "downloads": 264517
+      }
+    },
+    {
+      "code": "dty",
+      "name": "Doteli",
+      "native": "डोटेली",
+      "hf_codes": [
+        "dty"
+      ],
+      "search_terms": [
+        "doteli"
+      ],
+      "family": "Indo-European",
+      "branch": "Indo-Aryan (Pahari)",
+      "scripts": [
+        "Devanagari"
+      ],
+      "speakers_2021": 494864,
+      "region": "Sudurpashchim Province (Doti, Dadeldhura)",
+      "lat": 29.27,
+      "lng": 80.6,
+      "vitality": null,
+      "provinces": [
+        "Sudurpashchim"
+      ],
+      "stats": {
+        "total": 253,
+        "focused": 2,
+        "focused_data": 1,
+        "focused_models": 1,
+        "community": 0,
+        "papers": 31,
+        "licensed": 193,
+        "documented": 49,
+        "audio": 0,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 86,
+          "model": 136,
+          "paper": 31
+        },
+        "tasks": {
+          "text-generation": 64,
+          "fill-mask": 47,
+          "image-to-text": 1,
+          "text-classification": 13,
+          "translation": 15,
+          "automatic-speech-recognition": 32,
+          "audio-classification": 12,
+          "text-retrieval": 5,
+          "question-answering": 4,
+          "audio-to-audio": 7,
+          "token-classification": 3,
+          "feature-extraction": 5,
+          "summarization": 1,
+          "text-to-speech": 96,
+          "sentence-similarity": 3,
+          "zero-shot-classification": 1
+        },
+        "downloads": 5240982
+      }
+    },
+    {
+      "code": "lif",
+      "name": "Limbu (Yakthung)",
+      "native": "याक्थुङ पान",
+      "hf_codes": [
+        "lif"
+      ],
+      "search_terms": [
+        "limbu"
+      ],
+      "family": "Sino-Tibetan",
+      "branch": "Tibeto-Burman (Kiranti)",
+      "scripts": [
+        "Limbu (Sirijanga)",
+        "Devanagari"
+      ],
+      "speakers_2021": null,
+      "region": "Taplejung, Panchthar, Terhathum",
+      "lat": 27.35,
+      "lng": 87.67,
+      "vitality": null,
+      "provinces": [
+        "Koshi"
+      ],
+      "stats": {
+        "total": 113,
+        "focused": 8,
+        "focused_data": 3,
+        "focused_models": 5,
+        "community": 0,
+        "papers": 31,
+        "licensed": 75,
+        "documented": 2,
+        "audio": 2,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 36,
+          "model": 46,
+          "paper": 31
+        },
+        "tasks": {
+          "image-to-text": 3,
+          "text-generation": 13,
+          "translation": 26,
+          "text-retrieval": 3,
+          "audio-to-audio": 7,
+          "audio-classification": 8,
+          "text-classification": 10,
+          "document-question-answering": 1,
+          "zero-shot-classification": 1,
+          "text-to-speech": 4,
+          "fill-mask": 6,
+          "automatic-speech-recognition": 26,
+          "sentence-similarity": 2,
+          "feature-extraction": 4
+        },
+        "downloads": 1395343
+      }
+    },
+    {
+      "code": "gvr",
+      "name": "Gurung (Tamu)",
+      "native": "तमु क्यी",
+      "hf_codes": [
+        "gvr",
+        "ggg"
+      ],
+      "search_terms": [
+        "gurung"
+      ],
+      "family": "Sino-Tibetan",
+      "branch": "Tibeto-Burman (Tamangic)",
+      "scripts": [
+        "Devanagari",
+        "Khema"
+      ],
+      "speakers_2021": null,
+      "region": "Gandaki Province (Lamjung, Kaski, Gorkha)",
+      "lat": 28.25,
+      "lng": 84.3,
+      "vitality": null,
+      "provinces": [
+        "Gandaki"
+      ],
+      "stats": {
+        "total": 137,
+        "focused": 2,
+        "focused_data": 1,
+        "focused_models": 1,
+        "community": 0,
+        "papers": 12,
+        "licensed": 98,
+        "documented": 0,
+        "audio": 1,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 10,
+          "model": 115,
+          "paper": 12
+        },
+        "tasks": {
+          "translation": 3,
+          "text-retrieval": 4,
+          "text-generation": 4,
+          "audio-to-audio": 7,
+          "audio-classification": 8,
+          "image-to-text": 1,
+          "document-question-answering": 1,
+          "text-to-speech": 97,
+          "automatic-speech-recognition": 26,
+          "text-classification": 1,
+          "feature-extraction": 3
+        },
+        "downloads": 3123036
+      }
+    },
+    {
+      "code": "bap",
+      "name": "Bantawa",
+      "native": "बान्तवा",
+      "hf_codes": [
+        "bap"
+      ],
+      "search_terms": [
+        "bantawa"
+      ],
+      "family": "Sino-Tibetan",
+      "branch": "Tibeto-Burman (Kiranti)",
+      "scripts": [
+        "Devanagari",
+        "Kirat Rai"
+      ],
+      "speakers_2021": null,
+      "region": "Bhojpur, Dhankuta, Ilam",
+      "lat": 27.17,
+      "lng": 87.05,
+      "vitality": null,
+      "provinces": [
+        "Koshi"
+      ],
+      "stats": {
+        "total": 28,
+        "focused": 1,
+        "focused_data": 0,
+        "focused_models": 1,
+        "community": 0,
+        "papers": 12,
+        "licensed": 14,
+        "documented": 0,
+        "audio": 1,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 11,
+          "model": 5,
+          "paper": 12
+        },
+        "tasks": {
+          "translation": 6,
+          "text-classification": 2,
+          "text-retrieval": 3,
+          "text-generation": 5,
+          "audio-to-audio": 7,
+          "audio-classification": 7,
+          "image-to-text": 1,
+          "document-question-answering": 1,
+          "text-to-speech": 3,
+          "automatic-speech-recognition": 9,
+          "summarization": 2,
+          "feature-extraction": 3
+        },
+        "downloads": 271137
+      }
+    },
+    {
+      "code": "rjs",
+      "name": "Rajbanshi",
+      "native": "राजबंशी",
+      "hf_codes": [
+        "rjs"
+      ],
+      "search_terms": [
+        "rajbanshi"
+      ],
+      "family": "Indo-European",
+      "branch": "Indo-Aryan (Bengali–Assamese)",
+      "scripts": [
+        "Devanagari",
+        "Bengali"
+      ],
+      "speakers_2021": null,
+      "region": "Jhapa, Morang",
+      "lat": 26.55,
+      "lng": 87.95,
+      "vitality": null,
+      "provinces": [
+        "Koshi"
+      ],
+      "stats": {
+        "total": 91,
+        "focused": 1,
+        "focused_data": 0,
+        "focused_models": 1,
+        "community": 0,
+        "papers": 26,
+        "licensed": 63,
+        "documented": 7,
+        "audio": 1,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 26,
+          "model": 39,
+          "paper": 26
+        },
+        "tasks": {
+          "translation": 19,
+          "text-classification": 5,
+          "text-generation": 18,
+          "text-retrieval": 3,
+          "audio-to-audio": 7,
+          "audio-classification": 8,
+          "zero-shot-classification": 1,
+          "text-to-speech": 3,
+          "fill-mask": 6,
+          "automatic-speech-recognition": 26,
+          "summarization": 2,
+          "feature-extraction": 3
+        },
+        "downloads": 1342553
+      }
+    },
+    {
+      "code": "xsr",
+      "name": "Sherpa",
+      "native": "शेर्पा",
+      "hf_codes": [
+        "xsr"
+      ],
+      "search_terms": [
+        "sherpa"
+      ],
+      "family": "Sino-Tibetan",
+      "branch": "Tibetic",
+      "scripts": [
+        "Tibetan",
+        "Devanagari"
+      ],
+      "speakers_2021": null,
+      "region": "Solukhumbu, Dolakha, Sankhuwasabha",
+      "lat": 27.8,
+      "lng": 86.7,
+      "vitality": null,
+      "provinces": [
+        "Koshi",
+        "Bagmati"
+      ],
+      "stats": {
+        "total": 101,
+        "focused": 9,
+        "focused_data": 8,
+        "focused_models": 1,
+        "community": 0,
+        "papers": 28,
+        "licensed": 65,
+        "documented": 4,
+        "audio": 2,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 33,
+          "model": 40,
+          "paper": 28
+        },
+        "tasks": {
+          "translation": 20,
+          "text-classification": 6,
+          "text-generation": 17,
+          "text-retrieval": 3,
+          "audio-to-audio": 7,
+          "audio-classification": 8,
+          "image-to-text": 1,
+          "document-question-answering": 1,
+          "zero-shot-classification": 1,
+          "text-to-speech": 3,
+          "fill-mask": 6,
+          "automatic-speech-recognition": 26,
+          "summarization": 2,
+          "feature-extraction": 3
+        },
+        "downloads": 1408208
+      }
+    },
+    {
+      "code": "rab",
+      "name": "Chamling",
+      "native": "चाम्लिङ",
+      "hf_codes": [
+        "rab"
+      ],
+      "search_terms": [
+        "chamling"
+      ],
+      "family": "Sino-Tibetan",
+      "branch": "Tibeto-Burman (Kiranti)",
+      "scripts": [
+        "Devanagari",
+        "Kirat Rai"
+      ],
+      "speakers_2021": null,
+      "region": "Khotang, Udayapur",
+      "lat": 27.2,
+      "lng": 86.75,
+      "vitality": null,
+      "provinces": [
+        "Koshi"
+      ],
+      "stats": {
+        "total": 25,
+        "focused": 0,
+        "focused_data": 0,
+        "focused_models": 0,
+        "community": 0,
+        "papers": 12,
+        "licensed": 13,
+        "documented": 0,
+        "audio": 0,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 10,
+          "model": 3,
+          "paper": 12
+        },
+        "tasks": {
+          "translation": 6,
+          "text-classification": 1,
+          "text-retrieval": 3,
+          "text-generation": 5,
+          "audio-to-audio": 7,
+          "audio-classification": 7,
+          "automatic-speech-recognition": 9,
+          "text-to-speech": 2,
+          "summarization": 2,
+          "feature-extraction": 3
+        },
+        "downloads": 18282
+      }
+    },
+    {
+      "code": "mag",
+      "name": "Magahi",
+      "native": "मगही",
+      "hf_codes": [
+        "mag"
+      ],
+      "search_terms": [
+        "magahi"
+      ],
+      "family": "Indo-European",
+      "branch": "Indo-Aryan (Bihari)",
+      "scripts": [
+        "Devanagari"
+      ],
+      "speakers_2021": null,
+      "region": "Eastern Terai (Siraha, Saptari)",
+      "lat": 26.65,
+      "lng": 86.3,
+      "vitality": null,
+      "provinces": [
+        "Madhesh",
+        "Koshi"
+      ],
+      "stats": {
+        "total": 531,
+        "focused": 28,
+        "focused_data": 19,
+        "focused_models": 9,
+        "community": 0,
+        "papers": 69,
+        "licensed": 444,
+        "documented": 21,
+        "audio": 9,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 102,
+          "model": 360,
+          "paper": 69
+        },
+        "tasks": {
+          "automatic-speech-recognition": 45,
+          "other": 4,
+          "translation": 285,
+          "text-classification": 32,
+          "image-to-text": 5,
+          "fill-mask": 15,
+          "text-generation": 60,
+          "question-answering": 6,
+          "multiple-choice": 3,
+          "token-classification": 12,
+          "image-text-to-text": 2,
+          "visual-question-answering": 2,
+          "audio-classification": 13,
+          "audio-text-to-text": 3,
+          "text-to-speech": 35,
+          "document-question-answering": 3,
+          "audio-to-audio": 9,
+          "text-retrieval": 17,
+          "zero-shot-classification": 1,
+          "any-to-any": 1,
+          "sentence-similarity": 6,
+          "text-to-image": 1,
+          "feature-extraction": 4,
+          "summarization": 2
+        },
+        "downloads": 3618928
+      }
+    },
+    {
+      "code": "sat",
+      "name": "Santali",
+      "native": "ᱥᱟᱱᱛᱟᱲᱤ",
+      "hf_codes": [
+        "sat"
+      ],
+      "search_terms": [
+        "santali"
+      ],
+      "family": "Austroasiatic",
+      "branch": "Munda",
+      "scripts": [
+        "Ol Chiki",
+        "Devanagari"
+      ],
+      "speakers_2021": null,
+      "region": "Jhapa, Morang",
+      "lat": 26.62,
+      "lng": 87.55,
+      "vitality": null,
+      "provinces": [
+        "Koshi"
+      ],
+      "stats": {
+        "total": 917,
+        "focused": 46,
+        "focused_data": 17,
+        "focused_models": 29,
+        "community": 0,
+        "papers": 100,
+        "licensed": 754,
+        "documented": 80,
+        "audio": 16,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 244,
+          "model": 573,
+          "paper": 100
+        },
+        "tasks": {
+          "automatic-speech-recognition": 108,
+          "text-generation": 175,
+          "fill-mask": 64,
+          "other": 9,
+          "text-classification": 48,
+          "question-answering": 19,
+          "image-to-text": 14,
+          "translation": 322,
+          "multiple-choice": 4,
+          "visual-question-answering": 4,
+          "summarization": 9,
+          "token-classification": 19,
+          "image-text-to-text": 9,
+          "audio-classification": 15,
+          "audio-text-to-text": 3,
+          "text-to-speech": 141,
+          "document-question-answering": 3,
+          "audio-to-audio": 14,
+          "text-retrieval": 4,
+          "image-classification": 3,
+          "feature-extraction": 15,
+          "sentence-similarity": 10,
+          "voice-activity-detection": 2,
+          "zero-shot-classification": 2,
+          "text-to-audio": 1,
+          "text-to-image": 1
+        },
+        "downloads": 8050821
+      }
+    },
+    {
+      "code": "suz",
+      "name": "Sunuwar",
+      "native": "सुनुवार",
+      "hf_codes": [
+        "suz"
+      ],
+      "search_terms": [
+        "sunuwar",
+        "koĩts"
+      ],
+      "family": "Sino-Tibetan",
+      "branch": "Tibeto-Burman (Kiranti)",
+      "scripts": [
+        "Devanagari",
+        "Jenticha"
+      ],
+      "speakers_2021": null,
+      "region": "Ramechhap, Okhaldhunga",
+      "lat": 27.35,
+      "lng": 86.15,
+      "vitality": "vulnerable",
+      "provinces": [
+        "Bagmati",
+        "Koshi"
+      ],
+      "stats": {
+        "total": 188,
+        "focused": 1,
+        "focused_data": 0,
+        "focused_models": 1,
+        "community": 0,
+        "papers": 33,
+        "licensed": 152,
+        "documented": 2,
+        "audio": 1,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 31,
+          "model": 124,
+          "paper": 33
+        },
+        "tasks": {
+          "translation": 105,
+          "text-classification": 10,
+          "text-generation": 18,
+          "text-retrieval": 3,
+          "audio-to-audio": 7,
+          "audio-classification": 8,
+          "image-to-text": 1,
+          "document-question-answering": 1,
+          "zero-shot-classification": 1,
+          "text-to-speech": 3,
+          "fill-mask": 6,
+          "automatic-speech-recognition": 26,
+          "sentence-similarity": 2,
+          "feature-extraction": 4,
+          "summarization": 2
+        },
+        "downloads": 1408703
+      }
+    },
+    {
+      "code": "kle",
+      "name": "Kulung",
+      "native": "कुलुङ",
+      "hf_codes": [
+        "kle"
+      ],
+      "search_terms": [
+        "kulung"
+      ],
+      "family": "Sino-Tibetan",
+      "branch": "Tibeto-Burman (Kiranti)",
+      "scripts": [
+        "Devanagari"
+      ],
+      "speakers_2021": null,
+      "region": "Solukhumbu, Sankhuwasabha",
+      "lat": 27.55,
+      "lng": 86.95,
+      "vitality": "vulnerable",
+      "provinces": [
+        "Koshi"
+      ],
+      "stats": {
+        "total": 72,
+        "focused": 1,
+        "focused_data": 0,
+        "focused_models": 1,
+        "community": 0,
+        "papers": 20,
+        "licensed": 50,
+        "documented": 2,
+        "audio": 1,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 12,
+          "model": 40,
+          "paper": 20
+        },
+        "tasks": {
+          "text-generation": 9,
+          "audio-to-audio": 7,
+          "audio-classification": 8,
+          "zero-shot-classification": 1,
+          "translation": 7,
+          "text-to-speech": 3,
+          "fill-mask": 6,
+          "automatic-speech-recognition": 26,
+          "text-classification": 4,
+          "feature-extraction": 3
+        },
+        "downloads": 1268353
+      }
+    },
+    {
+      "code": "tdh",
+      "name": "Thulung",
+      "native": "थुलुङ",
+      "hf_codes": [
+        "tdh"
+      ],
+      "search_terms": [
+        "thulung"
+      ],
+      "family": "Sino-Tibetan",
+      "branch": "Tibeto-Burman (Kiranti)",
+      "scripts": [
+        "Devanagari"
+      ],
+      "speakers_2021": null,
+      "region": "Solukhumbu",
+      "lat": 27.45,
+      "lng": 86.6,
+      "vitality": "endangered",
+      "provinces": [
+        "Koshi"
+      ],
+      "stats": {
+        "total": 22,
+        "focused": 0,
+        "focused_data": 0,
+        "focused_models": 0,
+        "community": 0,
+        "papers": 10,
+        "licensed": 12,
+        "documented": 0,
+        "audio": 0,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 8,
+          "model": 4,
+          "paper": 10
+        },
+        "tasks": {
+          "translation": 3,
+          "text-retrieval": 3,
+          "text-generation": 3,
+          "audio-to-audio": 7,
+          "audio-classification": 7,
+          "text-classification": 1,
+          "automatic-speech-recognition": 9,
+          "text-to-speech": 2,
+          "feature-extraction": 3
+        },
+        "downloads": 258407
+      }
+    },
+    {
+      "code": "ybh",
+      "name": "Yakkha",
+      "native": "याक्खा",
+      "hf_codes": [
+        "ybh"
+      ],
+      "search_terms": [
+        "yakkha"
+      ],
+      "family": "Sino-Tibetan",
+      "branch": "Tibeto-Burman (Kiranti)",
+      "scripts": [
+        "Devanagari"
+      ],
+      "speakers_2021": null,
+      "region": "Sankhuwasabha, Dhankuta",
+      "lat": 27.15,
+      "lng": 87.3,
+      "vitality": "endangered",
+      "provinces": [
+        "Koshi"
+      ],
+      "stats": {
+        "total": 33,
+        "focused": 0,
+        "focused_data": 0,
+        "focused_models": 0,
+        "community": 0,
+        "papers": 13,
+        "licensed": 20,
+        "documented": 3,
+        "audio": 0,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 17,
+          "model": 3,
+          "paper": 13
+        },
+        "tasks": {
+          "translation": 9,
+          "text-classification": 1,
+          "text-retrieval": 3,
+          "text-generation": 5,
+          "audio-to-audio": 7,
+          "audio-classification": 7,
+          "automatic-speech-recognition": 9,
+          "text-to-speech": 2,
+          "summarization": 2,
+          "feature-extraction": 3
+        },
+        "downloads": 44829
+      }
+    },
+    {
+      "code": "klr",
+      "name": "Khaling",
+      "native": "खालिङ",
+      "hf_codes": [
+        "klr"
+      ],
+      "search_terms": [
+        "khaling"
+      ],
+      "family": "Sino-Tibetan",
+      "branch": "Tibeto-Burman (Kiranti)",
+      "scripts": [
+        "Devanagari"
+      ],
+      "speakers_2021": null,
+      "region": "Solukhumbu",
+      "lat": 27.6,
+      "lng": 86.75,
+      "vitality": "endangered",
+      "provinces": [
+        "Koshi"
+      ],
+      "stats": {
+        "total": 24,
+        "focused": 0,
+        "focused_data": 0,
+        "focused_models": 0,
+        "community": 0,
+        "papers": 11,
+        "licensed": 13,
+        "documented": 0,
+        "audio": 0,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 10,
+          "model": 3,
+          "paper": 11
+        },
+        "tasks": {
+          "token-classification": 3,
+          "text-classification": 3,
+          "translation": 3,
+          "text-retrieval": 3,
+          "text-generation": 3,
+          "audio-to-audio": 7,
+          "audio-classification": 7,
+          "automatic-speech-recognition": 9,
+          "text-to-speech": 2,
+          "feature-extraction": 3
+        },
+        "downloads": 13336
+      }
+    },
+    {
+      "code": "wme",
+      "name": "Wambule",
+      "native": "वाम्बुले",
+      "hf_codes": [
+        "wme"
+      ],
+      "search_terms": [
+        "wambule"
+      ],
+      "family": "Sino-Tibetan",
+      "branch": "Tibeto-Burman (Kiranti)",
+      "scripts": [
+        "Devanagari"
+      ],
+      "speakers_2021": null,
+      "region": "Udayapur, Okhaldhunga",
+      "lat": 27.1,
+      "lng": 86.45,
+      "vitality": "endangered",
+      "provinces": [
+        "Koshi"
+      ],
+      "stats": {
+        "total": 21,
+        "focused": 0,
+        "focused_data": 0,
+        "focused_models": 0,
+        "community": 0,
+        "papers": 10,
+        "licensed": 11,
+        "documented": 0,
+        "audio": 0,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 8,
+          "model": 3,
+          "paper": 10
+        },
+        "tasks": {
+          "translation": 3,
+          "text-retrieval": 3,
+          "text-generation": 3,
+          "audio-to-audio": 7,
+          "audio-classification": 7,
+          "automatic-speech-recognition": 9,
+          "text-to-speech": 2,
+          "feature-extraction": 3
+        },
+        "downloads": 12234
+      }
+    },
+    {
+      "code": "ths",
+      "name": "Thakali",
+      "native": "थकाली",
+      "hf_codes": [
+        "ths"
+      ],
+      "search_terms": [
+        "thakali"
+      ],
+      "family": "Sino-Tibetan",
+      "branch": "Tibeto-Burman (Tamangic)",
+      "scripts": [
+        "Devanagari"
+      ],
+      "speakers_2021": null,
+      "region": "Mustang, Myagdi",
+      "lat": 28.75,
+      "lng": 83.7,
+      "vitality": "endangered",
+      "provinces": [
+        "Gandaki"
+      ],
+      "stats": {
+        "total": 18,
+        "focused": 0,
+        "focused_data": 0,
+        "focused_models": 0,
+        "community": 0,
+        "papers": 9,
+        "licensed": 9,
+        "documented": 0,
+        "audio": 0,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 6,
+          "model": 3,
+          "paper": 9
+        },
+        "tasks": {
+          "audio-to-audio": 7,
+          "audio-classification": 7,
+          "automatic-speech-recognition": 9,
+          "text-to-speech": 2,
+          "feature-extraction": 3
+        },
+        "downloads": 9700
+      }
+    },
+    {
+      "code": "cdm",
+      "name": "Chepang",
+      "native": "चेपाङ",
+      "hf_codes": [
+        "cdm"
+      ],
+      "search_terms": [
+        "chepang"
+      ],
+      "family": "Sino-Tibetan",
+      "branch": "Tibeto-Burman (Chepangic)",
+      "scripts": [
+        "Devanagari"
+      ],
+      "speakers_2021": null,
+      "region": "Chitwan, Makwanpur, Dhading hills",
+      "lat": 27.75,
+      "lng": 84.65,
+      "vitality": "endangered",
+      "provinces": [
+        "Bagmati",
+        "Gandaki"
+      ],
+      "stats": {
+        "total": 25,
+        "focused": 0,
+        "focused_data": 0,
+        "focused_models": 0,
+        "community": 0,
+        "papers": 12,
+        "licensed": 13,
+        "documented": 0,
+        "audio": 0,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 10,
+          "model": 3,
+          "paper": 12
+        },
+        "tasks": {
+          "translation": 6,
+          "text-classification": 1,
+          "text-retrieval": 3,
+          "text-generation": 5,
+          "audio-to-audio": 7,
+          "audio-classification": 7,
+          "automatic-speech-recognition": 9,
+          "text-to-speech": 2,
+          "summarization": 2,
+          "feature-extraction": 3
+        },
+        "downloads": 18282
+      }
+    },
+    {
+      "code": "dhi",
+      "name": "Dhimal",
+      "native": "धिमाल",
+      "hf_codes": [
+        "dhi"
+      ],
+      "search_terms": [
+        "dhimal"
+      ],
+      "family": "Sino-Tibetan",
+      "branch": "Tibeto-Burman (Dhimalish)",
+      "scripts": [
+        "Devanagari"
+      ],
+      "speakers_2021": null,
+      "region": "Morang, Jhapa",
+      "lat": 26.62,
+      "lng": 87.4,
+      "vitality": "endangered",
+      "provinces": [
+        "Koshi"
+      ],
+      "stats": {
+        "total": 47,
+        "focused": 3,
+        "focused_data": 1,
+        "focused_models": 2,
+        "community": 0,
+        "papers": 13,
+        "licensed": 31,
+        "documented": 0,
+        "audio": 2,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 11,
+          "model": 23,
+          "paper": 13
+        },
+        "tasks": {
+          "translation": 6,
+          "text-classification": 2,
+          "text-retrieval": 4,
+          "text-generation": 6,
+          "audio-to-audio": 7,
+          "audio-classification": 8,
+          "text-to-speech": 4,
+          "automatic-speech-recognition": 26,
+          "summarization": 2,
+          "feature-extraction": 3
+        },
+        "downloads": 293506
+      }
+    },
+    {
+      "code": "dhw",
+      "name": "Danuwar",
+      "native": "दनुवार",
+      "hf_codes": [
+        "dhw"
+      ],
+      "search_terms": [
+        "danuwar"
+      ],
+      "family": "Indo-European",
+      "branch": "Indo-Aryan",
+      "scripts": [
+        "Devanagari"
+      ],
+      "speakers_2021": null,
+      "region": "Sindhuli, Kavre, Makwanpur",
+      "lat": 27.25,
+      "lng": 85.85,
+      "vitality": null,
+      "provinces": [
+        "Bagmati",
+        "Madhesh"
+      ],
+      "stats": {
+        "total": 21,
+        "focused": 0,
+        "focused_data": 0,
+        "focused_models": 0,
+        "community": 0,
+        "papers": 11,
+        "licensed": 10,
+        "documented": 0,
+        "audio": 0,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 7,
+          "model": 3,
+          "paper": 11
+        },
+        "tasks": {
+          "translation": 3,
+          "text-classification": 1,
+          "audio-to-audio": 7,
+          "audio-classification": 7,
+          "automatic-speech-recognition": 9,
+          "text-to-speech": 2,
+          "text-generation": 2,
+          "summarization": 2,
+          "feature-extraction": 3
+        },
+        "downloads": 15339
+      }
+    },
+    {
+      "code": "mjz",
+      "name": "Majhi",
+      "native": "माझी",
+      "hf_codes": [
+        "mjz"
+      ],
+      "search_terms": [
+        "majhi"
+      ],
+      "family": "Indo-European",
+      "branch": "Indo-Aryan",
+      "scripts": [
+        "Devanagari"
+      ],
+      "speakers_2021": null,
+      "region": "Along the Sunkoshi river (Sindhuli, Okhaldhunga)",
+      "lat": 27.3,
+      "lng": 86,
+      "vitality": "endangered",
+      "provinces": [
+        "Bagmati",
+        "Koshi"
+      ],
+      "stats": {
+        "total": 17,
+        "focused": 0,
+        "focused_data": 0,
+        "focused_models": 0,
+        "community": 0,
+        "papers": 9,
+        "licensed": 8,
+        "documented": 0,
+        "audio": 0,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 5,
+          "model": 3,
+          "paper": 9
+        },
+        "tasks": {
+          "audio-to-audio": 7,
+          "audio-classification": 7,
+          "automatic-speech-recognition": 9,
+          "text-to-speech": 2,
+          "feature-extraction": 3
+        },
+        "downloads": 9291
+      }
+    },
+    {
+      "code": "dry",
+      "name": "Darai",
+      "native": "दराई",
+      "hf_codes": [
+        "dry"
+      ],
+      "search_terms": [
+        "darai"
+      ],
+      "family": "Indo-European",
+      "branch": "Indo-Aryan",
+      "scripts": [
+        "Devanagari"
+      ],
+      "speakers_2021": null,
+      "region": "Chitwan, Tanahun",
+      "lat": 27.8,
+      "lng": 84.25,
+      "vitality": "endangered",
+      "provinces": [
+        "Bagmati",
+        "Gandaki"
+      ],
+      "stats": {
+        "total": 23,
+        "focused": 1,
+        "focused_data": 1,
+        "focused_models": 0,
+        "community": 0,
+        "papers": 11,
+        "licensed": 11,
+        "documented": 0,
+        "audio": 0,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 9,
+          "model": 3,
+          "paper": 11
+        },
+        "tasks": {
+          "translation": 3,
+          "text-classification": 1,
+          "audio-to-audio": 7,
+          "audio-classification": 7,
+          "automatic-speech-recognition": 9,
+          "text-to-speech": 2,
+          "text-generation": 2,
+          "summarization": 2,
+          "feature-extraction": 3
+        },
+        "downloads": 15751
+      }
+    },
+    {
+      "code": "kra",
+      "name": "Kumal",
+      "native": "कुमाल",
+      "hf_codes": [
+        "kra"
+      ],
+      "search_terms": [
+        "kumal"
+      ],
+      "family": "Indo-European",
+      "branch": "Indo-Aryan",
+      "scripts": [
+        "Devanagari"
+      ],
+      "speakers_2021": null,
+      "region": "Gulmi, Palpa, Arghakhanchi",
+      "lat": 28,
+      "lng": 83.25,
+      "vitality": "endangered",
+      "provinces": [
+        "Lumbini",
+        "Gandaki"
+      ],
+      "stats": {
+        "total": 21,
+        "focused": 0,
+        "focused_data": 0,
+        "focused_models": 0,
+        "community": 0,
+        "papers": 11,
+        "licensed": 10,
+        "documented": 0,
+        "audio": 0,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 7,
+          "model": 3,
+          "paper": 11
+        },
+        "tasks": {
+          "translation": 3,
+          "text-classification": 1,
+          "audio-to-audio": 7,
+          "audio-classification": 7,
+          "automatic-speech-recognition": 9,
+          "text-to-speech": 2,
+          "text-generation": 2,
+          "summarization": 2,
+          "feature-extraction": 3
+        },
+        "downloads": 15339
+      }
+    },
+    {
+      "code": "jul",
+      "name": "Jirel",
+      "native": "जिरेल",
+      "hf_codes": [
+        "jul"
+      ],
+      "search_terms": [
+        "jirel"
+      ],
+      "family": "Sino-Tibetan",
+      "branch": "Tibetic",
+      "scripts": [
+        "Devanagari",
+        "Tibetan"
+      ],
+      "speakers_2021": null,
+      "region": "Dolakha (Jiri)",
+      "lat": 27.63,
+      "lng": 86.23,
+      "vitality": "endangered",
+      "provinces": [
+        "Bagmati"
+      ],
+      "stats": {
+        "total": 18,
+        "focused": 0,
+        "focused_data": 0,
+        "focused_models": 0,
+        "community": 0,
+        "papers": 9,
+        "licensed": 9,
+        "documented": 0,
+        "audio": 0,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 6,
+          "model": 3,
+          "paper": 9
+        },
+        "tasks": {
+          "audio-to-audio": 7,
+          "audio-classification": 7,
+          "automatic-speech-recognition": 9,
+          "text-to-speech": 2,
+          "feature-extraction": 3
+        },
+        "downloads": 9700
+      }
+    },
+    {
+      "code": "scp",
+      "name": "Hyolmo",
+      "native": "ह्योल्मो",
+      "hf_codes": [
+        "scp"
+      ],
+      "search_terms": [
+        "hyolmo",
+        "yolmo"
+      ],
+      "family": "Sino-Tibetan",
+      "branch": "Tibetic",
+      "scripts": [
+        "Tibetan",
+        "Devanagari"
+      ],
+      "speakers_2021": null,
+      "region": "Sindhupalchok (Helambu)",
+      "lat": 28,
+      "lng": 85.55,
+      "vitality": "vulnerable",
+      "provinces": [
+        "Bagmati"
+      ],
+      "stats": {
+        "total": 26,
+        "focused": 0,
+        "focused_data": 0,
+        "focused_models": 0,
+        "community": 0,
+        "papers": 12,
+        "licensed": 14,
+        "documented": 0,
+        "audio": 0,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 10,
+          "model": 4,
+          "paper": 12
+        },
+        "tasks": {
+          "translation": 6,
+          "text-classification": 2,
+          "text-retrieval": 3,
+          "text-generation": 5,
+          "audio-to-audio": 7,
+          "audio-classification": 7,
+          "automatic-speech-recognition": 9,
+          "text-to-speech": 2,
+          "summarization": 2,
+          "feature-extraction": 3
+        },
+        "downloads": 264455
+      }
+    },
+    {
+      "code": "lep",
+      "name": "Lepcha",
+      "native": "लेप्चा",
+      "hf_codes": [
+        "lep"
+      ],
+      "search_terms": [
+        "lepcha"
+      ],
+      "family": "Sino-Tibetan",
+      "branch": "Tibeto-Burman",
+      "scripts": [
+        "Lepcha (Róng)"
+      ],
+      "speakers_2021": null,
+      "region": "Ilam",
+      "lat": 26.9,
+      "lng": 87.95,
+      "vitality": "endangered",
+      "provinces": [
+        "Koshi"
+      ],
+      "stats": {
+        "total": 40,
+        "focused": 0,
+        "focused_data": 0,
+        "focused_models": 0,
+        "community": 0,
+        "papers": 18,
+        "licensed": 20,
+        "documented": 0,
+        "audio": 0,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 17,
+          "model": 5,
+          "paper": 18
+        },
+        "tasks": {
+          "automatic-speech-recognition": 14,
+          "translation": 13,
+          "text-classification": 3,
+          "image-to-text": 3,
+          "audio-classification": 8,
+          "text-retrieval": 3,
+          "text-generation": 5,
+          "audio-to-audio": 7,
+          "document-question-answering": 1,
+          "text-to-speech": 3,
+          "text-to-image": 1,
+          "summarization": 2,
+          "feature-extraction": 3
+        },
+        "downloads": 383935
+      }
+    },
+    {
+      "code": "kru",
+      "name": "Kurux",
+      "native": "कुँडुख",
+      "hf_codes": [
+        "kru"
+      ],
+      "search_terms": [
+        "kurux",
+        "kurukh"
+      ],
+      "family": "Dravidian",
+      "branch": "North Dravidian",
+      "scripts": [
+        "Devanagari",
+        "Tolong Siki"
+      ],
+      "speakers_2021": null,
+      "region": "Sunsari, Morang, Jhapa",
+      "lat": 26.62,
+      "lng": 87.15,
+      "vitality": "vulnerable",
+      "provinces": [
+        "Koshi"
+      ],
+      "stats": {
+        "total": 123,
+        "focused": 8,
+        "focused_data": 1,
+        "focused_models": 7,
+        "community": 0,
+        "papers": 31,
+        "licensed": 89,
+        "documented": 5,
+        "audio": 1,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 36,
+          "model": 56,
+          "paper": 31
+        },
+        "tasks": {
+          "translation": 42,
+          "text-classification": 9,
+          "image-to-text": 1,
+          "text-generation": 21,
+          "token-classification": 2,
+          "automatic-speech-recognition": 29,
+          "text-retrieval": 3,
+          "audio-to-audio": 7,
+          "audio-classification": 8,
+          "summarization": 3,
+          "zero-shot-classification": 1,
+          "text-to-speech": 3,
+          "fill-mask": 6,
+          "feature-extraction": 3
+        },
+        "downloads": 1525642
+      }
+    },
+    {
+      "code": "rji",
+      "name": "Raji",
+      "native": "राजी",
+      "hf_codes": [
+        "rji"
+      ],
+      "search_terms": [
+        "raji"
+      ],
+      "family": "Sino-Tibetan",
+      "branch": "Tibeto-Burman (Raji–Raute)",
+      "scripts": [
+        "Devanagari"
+      ],
+      "speakers_2021": null,
+      "region": "Kailali, Bardiya, Surkhet",
+      "lat": 28.7,
+      "lng": 81.2,
+      "vitality": "severely endangered",
+      "provinces": [
+        "Sudurpashchim",
+        "Karnali",
+        "Lumbini"
+      ],
+      "stats": {
+        "total": 24,
+        "focused": 2,
+        "focused_data": 2,
+        "focused_models": 0,
+        "community": 0,
+        "papers": 11,
+        "licensed": 11,
+        "documented": 0,
+        "audio": 0,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 10,
+          "model": 3,
+          "paper": 11
+        },
+        "tasks": {
+          "translation": 3,
+          "text-classification": 1,
+          "audio-to-audio": 7,
+          "audio-classification": 7,
+          "automatic-speech-recognition": 9,
+          "text-to-speech": 2,
+          "text-generation": 2,
+          "summarization": 2,
+          "feature-extraction": 3
+        },
+        "downloads": 15791
+      }
+    },
+    {
+      "code": "kgg",
+      "name": "Kusunda",
+      "native": "कुसुन्डा",
+      "hf_codes": [
+        "kgg"
+      ],
+      "search_terms": [
+        "kusunda"
+      ],
+      "family": "Isolate",
+      "branch": "Language isolate",
+      "scripts": [
+        "Devanagari"
+      ],
+      "speakers_2021": null,
+      "region": "Dang, Pyuthan",
+      "lat": 28.05,
+      "lng": 82.6,
+      "vitality": "critically endangered",
+      "provinces": [
+        "Lumbini",
+        "Karnali"
+      ],
+      "stats": {
+        "total": 9,
+        "focused": 0,
+        "focused_data": 0,
+        "focused_models": 0,
+        "community": 0,
+        "papers": 3,
+        "licensed": 6,
+        "documented": 0,
+        "audio": 0,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 6,
+          "paper": 3
+        },
+        "tasks": {
+          "translation": 6,
+          "text-classification": 1,
+          "text-retrieval": 3,
+          "text-generation": 5,
+          "summarization": 2
+        },
+        "downloads": 9199
+      }
+    },
+    {
+      "code": "bee",
+      "name": "Byangsi",
+      "native": "ब्याँसी",
+      "hf_codes": [
+        "bee"
+      ],
+      "search_terms": [
+        "byangsi"
+      ],
+      "family": "Sino-Tibetan",
+      "branch": "Tibeto-Burman (West Himalayish)",
+      "scripts": [
+        "Devanagari"
+      ],
+      "speakers_2021": null,
+      "region": "Darchula",
+      "lat": 29.95,
+      "lng": 80.75,
+      "vitality": "endangered",
+      "provinces": [
+        "Sudurpashchim"
+      ],
+      "stats": {
+        "total": 21,
+        "focused": 0,
+        "focused_data": 0,
+        "focused_models": 0,
+        "community": 0,
+        "papers": 10,
+        "licensed": 11,
+        "documented": 0,
+        "audio": 0,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 8,
+          "model": 3,
+          "paper": 10
+        },
+        "tasks": {
+          "translation": 3,
+          "text-retrieval": 3,
+          "text-generation": 3,
+          "audio-to-audio": 7,
+          "audio-classification": 7,
+          "automatic-speech-recognition": 9,
+          "text-to-speech": 2,
+          "feature-extraction": 3
+        },
+        "downloads": 12234
+      }
+    },
+    {
+      "code": "kif",
+      "name": "Kham",
+      "native": "खाम",
+      "hf_codes": [
+        "kif",
+        "kjl",
+        "kgj",
+        "kip"
+      ],
+      "search_terms": [
+        "kham magar"
+      ],
+      "family": "Sino-Tibetan",
+      "branch": "Tibeto-Burman (Kham–Magaric)",
+      "scripts": [
+        "Devanagari"
+      ],
+      "speakers_2021": null,
+      "region": "Rolpa, Rukum",
+      "lat": 28.5,
+      "lng": 82.7,
+      "vitality": "vulnerable",
+      "provinces": [
+        "Karnali",
+        "Lumbini"
+      ],
+      "stats": {
+        "total": 21,
+        "focused": 0,
+        "focused_data": 0,
+        "focused_models": 0,
+        "community": 0,
+        "papers": 10,
+        "licensed": 11,
+        "documented": 0,
+        "audio": 0,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 8,
+          "model": 3,
+          "paper": 10
+        },
+        "tasks": {
+          "translation": 3,
+          "text-retrieval": 3,
+          "text-generation": 3,
+          "audio-to-audio": 7,
+          "audio-classification": 7,
+          "automatic-speech-recognition": 9,
+          "text-to-speech": 2,
+          "feature-extraction": 3
+        },
+        "downloads": 12234
+      }
+    },
+    {
+      "code": "nsp",
+      "name": "Nepali Sign Language",
+      "native": "नेपाली सांकेतिक भाषा",
+      "hf_codes": [
+        "nsp"
+      ],
+      "search_terms": [
+        "nepali sign language",
+        "nepal sign language"
+      ],
+      "family": "Sign language",
+      "branch": "Sign language",
+      "scripts": [
+        "(signed)"
+      ],
+      "speakers_2021": null,
+      "region": "Nationwide (Deaf community)",
+      "lat": 27.68,
+      "lng": 85.45,
+      "vitality": "national",
+      "provinces": [
+        "Koshi",
+        "Madhesh",
+        "Bagmati",
+        "Gandaki",
+        "Lumbini",
+        "Karnali",
+        "Sudurpashchim"
+      ],
+      "stats": {
+        "total": 8,
+        "focused": 3,
+        "focused_data": 3,
+        "focused_models": 0,
+        "community": 0,
+        "papers": 2,
+        "licensed": 6,
+        "documented": 2,
+        "audio": 0,
+        "audio_hours": 0,
+        "types": {
+          "dataset": 6,
+          "paper": 2
+        },
+        "tasks": {
+          "translation": 2,
+          "video-classification": 3
+        },
+        "downloads": 11507
+      }
+    }
+  ]
+}

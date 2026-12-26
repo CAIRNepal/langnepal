@@ -1,0 +1,356 @@
+{
+  "id": "hf:viai957/omnivoxtral-data",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "OmniVoxtral Data (Indic speech-LM corpus, working backup)",
+  "hf_id": "viai957/omnivoxtral-data",
+  "url": "https://huggingface.co/datasets/viai957/omnivoxtral-data",
+  "author": "viai957",
+  "description": "OmniVoxtral Data This repository is the working-data backup of the OmniVoxtral project, a multilingual speech language model for Indic languages and English. The base model is Mistral-7B-v0.3, extended with a Mimi-codec audio vocabulary and a depth transformer. The repository holds three kinds of material: Training-ready token shards (tokens_v2): 155,861 interleaved text and audio sequences of 20 s each, with JSON sidecars. The VAD-chunked audio they were built from (chunks_v2…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 14,
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition",
+    "text-to-speech"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "other",
+  "gated": false,
+  "downloads": 1905,
+  "likes": 0,
+  "created_at": "2026-06-04T22:35:47.000Z",
+  "last_modified": "2026-11-04T05:07:40.000Z",
+  "upstream_sha": "e8caf6b5f32c395a64a1289772901bdb0fa9f3b5",
+  "arxiv": [
+    "2205.12446",
+    "2403.01926",
+    "2410.00037",
+    "2212.04356",
+    "2305.13516"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/viai957/omnivoxtral-data",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "e8caf6b5f32c395a64a1289772901bdb0fa9f3b5",
+    "upstream_last_modified": "2026-11-04T05:07:40.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha e8caf6b)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/viai957/omnivoxtral-data",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This repository has no single licence, so the YAML uses `license: other`.\n\n- **YouTube-derived material** (`chunks_indic_yt`, `chunks_v2`, `chunks_v2_quarantine`, `tokens_v2/yt`, `indic_urls*.txt`). Copyright remains with the original rights holders, and the project holds no licence to redistribute it. It is research-only. The project's own guidance for this material is that it stays private.\n- **IndicVoices-derived material** (`tokens_v2/iv`, `chunks_indic*`, `chunks_g*_batch2`). CC-BY-4.0, © AI4Bharat. Attribution required.\n- **FLEURS-derived material** (`tokens_v2/fleurs`, `data/tokenizer/training_corpus.txt`). CC-BY-4.0, © Google. Attribution required.\n- **Project-created material** (benchmarks, tokenizer model, scripts, ledgers, split files). Released by the project. The upstream OmniVoxtral/Voxtral code is MIT.\n- **Mimi codec** (Kyutai), used to produce the audio tokens: see the Kyutai model licence.",
+      "source": "https://huggingface.co/datasets/viai957/omnivoxtral-data/raw/e8caf6b5f32c395a64a1289772901bdb0fa9f3b5/README.md",
+      "via": "dataset card § Licence and rights"
+    },
+    "curators": {
+      "value": [
+        "viai957"
+      ],
+      "source": "https://huggingface.co/datasets/viai957/omnivoxtral-data",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "machine-generated"
+      ],
+      "source": "https://huggingface.co/datasets/viai957/omnivoxtral-data/raw/e8caf6b5f32c395a64a1289772901bdb0fa9f3b5/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "google/fleurs",
+        "ai4bharat/IndicVoices",
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/viai957/omnivoxtral-data/raw/e8caf6b5f32c395a64a1289772901bdb0fa9f3b5/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": {
+      "value": "**Intended use.** This is an internal research backup for reproducing OmniVoxtral speech-LM experiments: inspecting the token format, reproducing the reference runs, and auditing the pipeline.\n\n**Out of scope.** Do not use it for:\n\n- redistributing the YouTube-derived audio or transcripts;\n- commercial training;\n- evaluating ASR quality, since the labels are machine-generated;\n- speaker identification or any use that profiles individuals.\n\n**Limitations.**\n\n- Machine transcripts only.\n- Weak language labels: LID comes from audio, and the `chunks_v2` sidecars carry `language: null`.\n- No speaker, gender or dialect metadata.\n- `source_url` is null, so YouTube provenance is not recoverable per clip.\n- No SNR or music filtering applied.\n- The val split is not source-disjoint.\n- Nine Tier-1 languages are missing from tokens: san, sin, snd, bod, doi, kok, mni, sat, kas.\n\n**Risks.**\n\n- **Copyright.** The YouTube audio belongs to third parties. Hosting it publicly redistributes it.\n- **Privacy.** The recordings contain identifiable voices of people who did not consent to inclusion.\n- **Bias.** The corpus is skewed toward the content and speakers of 217 recordings.\n- **Mislabelled licences.** FLEURS sidecars carry `apache`, while the upstream licence is CC-BY-4.0.\n\n---",
+      "source": "https://huggingface.co/datasets/viai957/omnivoxtral-data/raw/e8caf6b5f32c395a64a1289772901bdb0fa9f3b5/README.md",
+      "via": "dataset card § 8. Intended use, limitations, risks"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition",
+        "text-to-speech"
+      ],
+      "source": "https://huggingface.co/datasets/viai957/omnivoxtral-data",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{omnivoxtral_data_2026,\n  title        = {OmniVoxtral Data: interleaved Mimi/SentencePiece token corpus for Indic speech-language modelling (working backup)},\n  author       = {{viai957}},\n  year         = {2026},\n  howpublished = {\\url{https://huggingface.co/datasets/viai957/omnivoxtral-data}},\n  note         = {Revision f16d88f183131794ceb6b206c1e7bf7722fbff37}\n}\n@article{conneau2022fleurs,\n  title   = {FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech},\n  author  = {Conneau, Alexis and Ma, Min and Khanuja, Simran and Zhang, Yu and Axelrod, Vera and Dalmia, Siddharth and Riesa, Jason and Rivera, Clara and Bapna, Ankur},\n  journal = {arXiv preprint arXiv:2205.12446}, year = {2022}\n}\n@article{javed2024indicvoices,\n  title   = {IndicVoices: Towards building an Inclusive Multilingual Speech Dataset for Indian Languages},\n  author  = {Javed, Tahir and others},\n  journal = {arXiv preprint arXiv:2403.01926}, year = {2024}\n}\n@article{defossez2024moshi,\n  title   = {Moshi: a speech-text foundation model for real-time dialogue},\n  author  = {D{\\'e}fossez, Alexandre and others},\n  journal = {arXiv preprint arXiv:2410.00037}, year = {2024}\n}\n@article{radford2022whisper,\n  title   = {Robust Speech Recognition via Large-Scale Weak Supervision},\n  author  = {Radford, Alec and Kim, Jong Wook and Xu, Tao and Brockman, Greg and McLeavey, Christine and Sutskever, Ilya},\n  journal = {arXiv preprint arXiv:2212.04356}, year = {2022}\n}\n@article{pratap2023mms,\n  title   = {Scaling Speech Technology to 1,000+ Languages},\n  author  = {Pratap, Vineel and others},\n  journal = {arXiv preprint arXiv:2305.13516}, year = {2023}\n}",
+      "source": "https://huggingface.co/datasets/viai957/omnivoxtral-data/raw/e8caf6b5f32c395a64a1289772901bdb0fa9f3b5/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/viai957/omnivoxtral-data/raw/e8caf6b5f32c395a64a1289772901bdb0fa9f3b5/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:25:04.314Z",
+      "upstream_sha": "e8caf6b5f32c395a64a1289772901bdb0fa9f3b5"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "collection"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2205.12446",
+      "title": "FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech",
+      "year": 2022,
+      "authors": [
+        "Alexis Conneau",
+        "Min Ma",
+        "Simran Khanuja",
+        "Yu Zhang",
+        "Vera Axelrod",
+        "Siddharth Dalmia",
+        "Jason Riesa",
+        "Clara Rivera"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2205.12446",
+      "pdf": "https://arxiv.org/pdf/2205.12446",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/viai957/omnivoxtral-data",
+          "https://huggingface.co/datasets/viai957/omnivoxtral-data/raw/e8caf6b5f32c395a64a1289772901bdb0fa9f3b5/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2212.04356",
+      "title": "Robust Speech Recognition via Large-Scale Weak Supervision",
+      "year": 2022,
+      "authors": [
+        "Alec Radford",
+        "Jong Wook Kim",
+        "Tao Xu",
+        "Greg Brockman",
+        "Christine McLeavey",
+        "Ilya Sutskever"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2212.04356",
+      "pdf": "https://arxiv.org/pdf/2212.04356",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/viai957/omnivoxtral-data",
+          "https://huggingface.co/datasets/viai957/omnivoxtral-data/raw/e8caf6b5f32c395a64a1289772901bdb0fa9f3b5/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2305.13516",
+      "title": "Scaling Speech Technology to 1,000+ Languages",
+      "year": 2023,
+      "authors": [
+        "Vineel Pratap",
+        "Andros Tjandra",
+        "Bowen Shi",
+        "Paden Tomasello",
+        "Arun Babu",
+        "Sayani Kundu",
+        "Ali Elkahky",
+        "Zhaoheng Ni"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2305.13516",
+      "pdf": "https://arxiv.org/pdf/2305.13516",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.991Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/viai957/omnivoxtral-data",
+          "https://huggingface.co/datasets/viai957/omnivoxtral-data/raw/e8caf6b5f32c395a64a1289772901bdb0fa9f3b5/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2403.01926",
+      "title": "IndicVoices: Towards building an Inclusive Multilingual Speech Dataset for Indian Languages",
+      "year": 2024,
+      "authors": [
+        "Tahir Javed",
+        "Janki Atul Nawale",
+        "Eldho Ittan George",
+        "Sakshi Joshi",
+        "Kaushal Santosh Bhogale",
+        "Deovrat Mehendale",
+        "Ishvinder Virender Sethi",
+        "Aparna Ananthanarayanan"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2403.01926",
+      "pdf": "https://arxiv.org/pdf/2403.01926",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/viai957/omnivoxtral-data",
+          "https://huggingface.co/datasets/viai957/omnivoxtral-data/raw/e8caf6b5f32c395a64a1289772901bdb0fa9f3b5/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2410.00037",
+      "title": "Moshi: a speech-text foundation model for real-time dialogue",
+      "year": 2024,
+      "authors": [
+        "Alexandre Défossez",
+        "Laurent Mazaré",
+        "Manu Orsini",
+        "Amélie Royer",
+        "Patrick Pérez",
+        "Hervé Jégou",
+        "Edouard Grave",
+        "Neil Zeghidour"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2410.00037",
+      "pdf": "https://arxiv.org/pdf/2410.00037",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.990Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/viai957/omnivoxtral-data",
+          "https://huggingface.co/datasets/viai957/omnivoxtral-data/raw/e8caf6b5f32c395a64a1289772901bdb0fa9f3b5/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

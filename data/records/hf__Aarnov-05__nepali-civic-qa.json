@@ -1,0 +1,131 @@
+{
+  "id": "hf:Aarnov-05/nepali-civic-qa",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali Civic Services Multi-Script QA & Discourse Corpus",
+  "hf_id": "Aarnov-05/nepali-civic-qa",
+  "url": "https://huggingface.co/datasets/Aarnov-05/nepali-civic-qa",
+  "author": "Aarnov-05",
+  "description": "Nepali Civic Services Multi-Script QA & Discourse Corpus A multi-script Nepali civic-services dataset covering questions and public discussion related to Citizenship, Driving Licence, and Social Security Allowance (SSA). It includes Devanagari Nepali, Romanized Nepali (Nepglish), Nepali-English code-mixed text, and English. Dataset contents Configuration Split File Records gold_test test gold_test_clusters.jsonl 200 parent clusters / 1,072 child…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "question-answering",
+    "text-classification",
+    "text-retrieval"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc-by-nc-4.0",
+  "gated": false,
+  "downloads": 126,
+  "likes": 1,
+  "created_at": "2026-12-12T09:30:06.000Z",
+  "last_modified": "2026-12-12T09:30:08.000Z",
+  "upstream_sha": "32881d8f57bd6a78f2cb54fd89a8b2d99fba2533",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Aarnov-05/nepali-civic-qa",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-12T18:17:23.607Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "32881d8f57bd6a78f2cb54fd89a8b2d99fba2533",
+    "upstream_last_modified": "2026-12-12T09:30:08.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-12T18:17:23.607Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 32881d8)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49008890092"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-nc-4.0",
+      "source": "https://huggingface.co/datasets/Aarnov-05/nepali-civic-qa",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This dataset is released under **Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)**. See the [license](https://creativecommons.org/licenses/by-nc/4.0/) for the terms.",
+      "source": "https://huggingface.co/datasets/Aarnov-05/nepali-civic-qa/raw/32881d8f57bd6a78f2cb54fd89a8b2d99fba2533/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "Aarnov-05"
+      ],
+      "source": "https://huggingface.co/datasets/Aarnov-05/nepali-civic-qa",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering",
+        "text-classification",
+        "text-retrieval"
+      ],
+      "source": "https://huggingface.co/datasets/Aarnov-05/nepali-civic-qa",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": {
+      "value": "The raw corpus is anonymized. Personal names and channel identifiers were removed. Recognized sensitive values are replaced with the following markers:\n\n- `[PHONE_REDACTED]`\n- `[ID_REDACTED]`\n- `[NUMBER_REDACTED]`\n- `[EMAIL_REDACTED]`\n\nPlease treat the corpus as public-discussion data and avoid attempting to re-identify individuals.",
+      "source": "https://huggingface.co/datasets/Aarnov-05/nepali-civic-qa/raw/32881d8f57bd6a78f2cb54fd89a8b2d99fba2533/README.md",
+      "via": "dataset card § Privacy and anonymization"
+    },
+    "citation": {
+      "value": "@misc{adhikari2026nepalicivicqa,\n  title={Nepali Civic Services Multi-Script QA & Discourse Corpus},\n  author={Adhikari, Aarnov},\n  year={2026},\n  note={Human-verified multi-script benchmark for Citizenship, Driving Licence, and Social Security Allowance QA}\n}",
+      "source": "https://huggingface.co/datasets/Aarnov-05/nepali-civic-qa/raw/32881d8f57bd6a78f2cb54fd89a8b2d99fba2533/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Aarnov-05/nepali-civic-qa/raw/32881d8f57bd6a78f2cb54fd89a8b2d99fba2533/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-12T18:17:48.719Z",
+      "upstream_sha": "32881d8f57bd6a78f2cb54fd89a8b2d99fba2533"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

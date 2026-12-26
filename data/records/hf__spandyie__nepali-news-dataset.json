@@ -1,0 +1,115 @@
+{
+  "id": "hf:spandyie/nepali-news-dataset",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali News Dataset",
+  "hf_id": "spandyie/nepali-news-dataset",
+  "url": "https://huggingface.co/datasets/spandyie/nepali-news-dataset",
+  "author": "spandyie",
+  "description": "Nepali News Dataset A large collection of Nepali news articles scraped from Baahrakhari and other Nepali news sources, with cleaned category labels. Dataset Summary Language: Nepali (ne) Total articles: ~2.76 million Format: Parquet (snappy compressed) Features Column Type Description category string Original Nepali category label heading string Article headline text string Full article body date string Publication date (Nepali…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "other",
+  "gated": false,
+  "downloads": 355,
+  "likes": 2,
+  "created_at": "2026-02-23T03:53:07.000Z",
+  "last_modified": "2026-02-23T04:01:25.000Z",
+  "upstream_sha": "b29be358db5b7c20d15de8fa0ae160d9dfd848e6",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/spandyie/nepali-news-dataset",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "b29be358db5b7c20d15de8fa0ae160d9dfd848e6",
+    "upstream_last_modified": "2026-02-23T04:01:25.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha b29be35)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/spandyie/nepali-news-dataset",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "spandyie"
+      ],
+      "source": "https://huggingface.co/datasets/spandyie/nepali-news-dataset",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/spandyie/nepali-news-dataset",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/spandyie/nepali-news-dataset/raw/b29be358db5b7c20d15de8fa0ae160d9dfd848e6/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:14:31.765Z",
+      "upstream_sha": "b29be358db5b7c20d15de8fa0ae160d9dfd848e6"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

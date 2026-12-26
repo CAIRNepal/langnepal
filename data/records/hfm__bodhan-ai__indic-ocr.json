@@ -1,0 +1,117 @@
+{
+  "id": "hfm:bodhan-ai/indic-ocr",
+  "type": "model",
+  "source": "huggingface",
+  "title": "indic-ocr",
+  "hf_id": "bodhan-ai/indic-ocr",
+  "url": "https://huggingface.co/bodhan-ai/indic-ocr",
+  "author": "bodhan-ai",
+  "description": "",
+  "languages": [
+    "npi",
+    "mai",
+    "sat"
+  ],
+  "language_count": 23,
+  "scope": "multilingual",
+  "tasks": [
+    "image-to-text"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": null,
+  "base_model": [],
+  "datasets_used": [],
+  "license": "other",
+  "gated": true,
+  "downloads": 1794,
+  "likes": 100,
+  "created_at": "2026-08-07T06:53:31.000Z",
+  "last_modified": "2026-12-22T22:14:11.000Z",
+  "upstream_sha": "4dc2b074d0550f4780be7648894ed4ba4a29368e",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/bodhan-ai/indic-ocr",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:mai",
+      "model-tag:ne",
+      "model-tag:sat"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "4dc2b074d0550f4780be7648894ed4ba4a29368e",
+    "upstream_last_modified": "2026-12-22T22:14:11.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha cd50d30)",
+        "run_url": null
+      },
+      {
+        "at": "2026-12-23T10:04:09.311Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha cd50d30 → 4dc2b07",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51304642896"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/bodhan-ai/indic-ocr",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "bodhan-ai"
+      ],
+      "source": "https://huggingface.co/bodhan-ai/indic-ocr",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "image-to-text"
+      ],
+      "source": "https://huggingface.co/bodhan-ai/indic-ocr",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

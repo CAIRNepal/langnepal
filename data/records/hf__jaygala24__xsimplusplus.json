@@ -1,0 +1,165 @@
+{
+  "id": "hf:jaygala24/xsimplusplus",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "xsimplusplus",
+  "hf_id": "jaygala24/xsimplusplus",
+  "url": "https://huggingface.co/datasets/jaygala24/xsimplusplus",
+  "author": "jaygala24",
+  "description": "xSIM++ is an extension of xSIM. In comparison to xSIM, this evaluates using target-side data with additional synthetic, hard-to-distinguish examples. You can find more details about it in the publication: xSIM++: An Improved Proxy to Bitext Mining Performance for Low-Resource Languages.",
+  "languages": [
+    "awa",
+    "bho",
+    "mag",
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 196,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "cc0-1.0",
+  "gated": false,
+  "downloads": 1492,
+  "likes": 1,
+  "created_at": "2024-04-29T11:23:43.000Z",
+  "last_modified": "2024-05-01T03:45:35.000Z",
+  "upstream_sha": "67d739657845d42aeed8169189254a788ab60f17",
+  "arxiv": [
+    "2306.12907"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/jaygala24/xsimplusplus",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bho",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:npi",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "67d739657845d42aeed8169189254a788ab60f17",
+    "upstream_last_modified": "2024-05-01T03:45:35.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 67d7396)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc0-1.0",
+      "source": "https://huggingface.co/datasets/jaygala24/xsimplusplus",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "jaygala24"
+      ],
+      "source": "https://huggingface.co/datasets/jaygala24/xsimplusplus",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "derived"
+      ],
+      "source": "https://huggingface.co/datasets/jaygala24/xsimplusplus/raw/67d739657845d42aeed8169189254a788ab60f17/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/jaygala24/xsimplusplus/raw/67d739657845d42aeed8169189254a788ab60f17/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:34.193Z",
+      "upstream_sha": "67d739657845d42aeed8169189254a788ab60f17"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2306.12907",
+      "title": "xSIM++: An Improved Proxy to Bitext Mining Performance for Low-Resource Languages",
+      "year": 2023,
+      "authors": [
+        "Mingda Chen",
+        "Kevin Heffernan",
+        "Onur Çelebi",
+        "Alex Mourachko",
+        "Holger Schwenk"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2306.12907",
+      "pdf": "https://arxiv.org/pdf/2306.12907",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/jaygala24/xsimplusplus",
+          "https://huggingface.co/datasets/jaygala24/xsimplusplus/raw/67d739657845d42aeed8169189254a788ab60f17/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

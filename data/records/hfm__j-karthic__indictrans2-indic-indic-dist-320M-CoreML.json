@@ -1,0 +1,116 @@
+{
+  "id": "hfm:j-karthic/indictrans2-indic-indic-dist-320M-CoreML",
+  "type": "model",
+  "source": "huggingface",
+  "title": "indictrans2-indic-indic-dist-320M-CoreML",
+  "hf_id": "j-karthic/indictrans2-indic-indic-dist-320M-CoreML",
+  "url": "https://huggingface.co/j-karthic/indictrans2-indic-indic-dist-320M-CoreML",
+  "author": "j-karthic",
+  "description": "",
+  "languages": [
+    "npi",
+    "mai",
+    "sat"
+  ],
+  "language_count": 22,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "coreml",
+  "base_model": [
+    "ai4bharat/indictrans2-indic-indic-dist-320M"
+  ],
+  "datasets_used": [
+    "flores-200",
+    "IN22-Gen",
+    "IN22-Conv"
+  ],
+  "license": "mit",
+  "gated": false,
+  "downloads": 127,
+  "likes": 0,
+  "created_at": "2026-12-20T16:36:50.000Z",
+  "last_modified": "2026-12-21T04:27:32.000Z",
+  "upstream_sha": "1ac48156f96dfe0d6d85837f1ba145df66143df1",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/j-karthic/indictrans2-indic-indic-dist-320M-CoreML",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:mai",
+      "model-tag:ne",
+      "model-tag:sat"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-12-21T10:38:40.525Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "1ac48156f96dfe0d6d85837f1ba145df66143df1",
+    "upstream_last_modified": "2026-12-21T04:27:32.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-12-21T10:38:40.525Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 1ac4815)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50782055557"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/j-karthic/indictrans2-indic-indic-dist-320M-CoreML",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "j-karthic"
+      ],
+      "source": "https://huggingface.co/j-karthic/indictrans2-indic-indic-dist-320M-CoreML",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/j-karthic/indictrans2-indic-indic-dist-320M-CoreML",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

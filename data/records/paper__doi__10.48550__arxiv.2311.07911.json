@@ -1,0 +1,69 @@
+{
+  "id": "paper:doi:10.48550/arxiv.2311.07911",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Instruction-Following Evaluation for Large Language Models",
+  "url": "https://arxiv.org/abs/2311.07911",
+  "author": "Jeffrey Zhou, Tianjian Lu, Swaroop Mishra et al.",
+  "description": "One core capability of Large Language Models (LLMs) is to follow natural language instructions. However, the evaluation of such abilities is not standardized: Human evaluations are expensive, slow, and not objectively reproducible, while LLM-based auto-evaluation is potentially biased or limited by the ability of the evaluator LLM. To overcome these issues, we introduce Instruction-Following Eval (IFEval) for large language models. IFEval is a straightforward and easy-to-reproduce evaluation benchmark. It focuses on a set of \"verifiable instructions\" such as \"write in more than 400 words\" and \"mention the keyword of AI at least 3 times\". We identified 25 types of those verifiable instructions and constructed around 500 prompts, with each prompt containing one or more verifiable instructions. We show evaluation results of two widely available LLMs on the market. Our code and data can be f",
+  "languages": [
+    "awa",
+    "dty",
+    "mai",
+    "npi",
+    "new",
+    "sat"
+  ],
+  "scope": "multilingual",
+  "tasks": [],
+  "year": 2023,
+  "license": null,
+  "paper": {
+    "id": "doi:10.48550/arxiv.2311.07911",
+    "status": "resolved",
+    "resolved_via": "https://doi.org/10.48550/arxiv.2311.07911",
+    "title": "Instruction-Following Evaluation for Large Language Models",
+    "authors": [
+      "Jeffrey Zhou",
+      "Tianjian Lu",
+      "Swaroop Mishra",
+      "Siddhartha Brahma",
+      "Sujoy Basu",
+      "Yi Luan",
+      "Denny Zhou",
+      "Le Hou"
+    ],
+    "year": 2023,
+    "venue": "arXiv",
+    "abstract": "One core capability of Large Language Models (LLMs) is to follow natural language instructions. However, the evaluation of such abilities is not standardized: Human evaluations are expensive, slow, and not objectively reproducible, while LLM-based auto-evaluation is potentially biased or limited by the ability of the evaluator LLM. To overcome these issues, we introduce Instruction-Following Eval (IFEval) for large language models. IFEval is a straightforward and easy-to-reproduce evaluation benchmark. It focuses on a set of \"verifiable instructions\" such as \"write in more than 400 words\" and \"mention the keyword of AI at least 3 times\". We identified 25 types of those verifiable instructions and constructed around 500 prompts, with each prompt containing one or more verifiable instructions. We show evaluation results of two widely available LLMs on the market. Our code and data can be found at https://github.com/google-research/google-research/tree/master/instruction_following_eval",
+    "url": "https://arxiv.org/abs/2311.07911",
+    "doi": "10.48550/arxiv.2311.07911",
+    "type": "article",
+    "fetched_at": "2026-11-27T06:21:40.203Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:danish-foundation-models/multi-ifeval",
+      "f": "hf__danish-foundation-models__multi-ifeval",
+      "title": "multi-ifeval",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://doi.org/10.48550/arxiv.2311.07911",
+    "resolved_via": "https://doi.org/10.48550/arxiv.2311.07911",
+    "fetched_at": "2026-11-27T06:21:40.203Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:40.203Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from doi.org",
+        "ref": "https://doi.org/10.48550/arxiv.2311.07911"
+      }
+    ]
+  }
+}

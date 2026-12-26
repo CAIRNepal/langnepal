@@ -1,0 +1,117 @@
+{
+  "id": "hf:ai4bharat/indic-swe-bench",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "indic-swe-bench",
+  "hf_id": "ai4bharat/indic-swe-bench",
+  "url": "https://huggingface.co/datasets/ai4bharat/indic-swe-bench",
+  "author": "ai4bharat",
+  "description": "indic-swe-bench SWE-bench tests whether a system can resolve real GitHub issues: given a Python repository at a base commit and the issue text, it must produce a patch that makes the issue's failing tests pass without breaking the others. SWE-bench Verified is the 500-instance subset whose issues and tests were validated by human annotators. The issue text is translated; code, patches and tests are unchanged. indic-swe-bench is SWE-bench Verified translated into 14 Indian…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 14,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 144,
+  "likes": 0,
+  "created_at": "2026-09-22T14:31:37.000Z",
+  "last_modified": "2026-11-23T04:48:38.000Z",
+  "upstream_sha": "a2afb86e539ce26f506a8311c18a42e3fd8d62af",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/ai4bharat/indic-swe-bench",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "a2afb86e539ce26f506a8311c18a42e3fd8d62af",
+    "upstream_last_modified": "2026-11-23T04:48:38.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha a2afb86)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/ai4bharat/indic-swe-bench",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ai4bharat"
+      ],
+      "source": "https://huggingface.co/datasets/ai4bharat/indic-swe-bench",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/ai4bharat/indic-swe-bench",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{indicllmevalsuite2026blog,\n  title        = {Introducing Indic-LLM-Eval-Suite: Better Indic Models Need Better Benchmarks},\n  author       = {Kunchukuttan, Anoop and Kamath, Anusha and Khapra, Mitesh M. and\n                  Khan, Mohammed Safi Ur Rahman and Agarwal, Niket and Thethy, Rajpreet and\n                  Akkati, Ramani and Joshi, Raviraj and Murthy, Rudra and\n                  Jayakumar, Thanmay and Vaidya, Utkarsh},\n  year         = {2026},\n  month        = oct,\n  howpublished = {\\url{https://ai4bharat.github.io/indic-llm-eval-suite-blog/}},\n  note         = {AI4Bharat, IIT Madras and NVIDIA}\n}",
+      "source": "https://huggingface.co/datasets/ai4bharat/indic-swe-bench/raw/a2afb86e539ce26f506a8311c18a42e3fd8d62af/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/ai4bharat/indic-swe-bench/raw/a2afb86e539ce26f506a8311c18a42e3fd8d62af/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:12.849Z",
+      "upstream_sha": "a2afb86e539ce26f506a8311c18a42e3fd8d62af"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

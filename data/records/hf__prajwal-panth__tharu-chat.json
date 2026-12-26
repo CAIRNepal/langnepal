@@ -1,0 +1,126 @@
+{
+  "id": "hf:prajwal-panth/tharu-chat",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "TharuChat",
+  "hf_id": "prajwal-panth/tharu-chat",
+  "url": "https://huggingface.co/datasets/prajwal-panth/tharu-chat",
+  "author": "prajwal-panth",
+  "description": "Tharu Chat Dataset Overview The Tharu Chat is a conversational dataset designed to support the development of Large Language Models (LLMs) for the Tharu language, a low-resource Indo-Aryan language spoken across Nepal and India. This dataset is designed for Supervised Fine-Tuning (SFT) and addresses the digital exclusion of low-resource languages, particularly Tharu, by enabling the development of conversational AI systems grounded in real linguistic usage. This…",
+  "languages": [
+    "thl",
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [
+    "conversational"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "mit",
+  "gated": false,
+  "downloads": 60,
+  "likes": 0,
+  "created_at": "2026-03-17T08:30:18.000Z",
+  "last_modified": "2026-03-17T12:03:56.000Z",
+  "upstream_sha": "13cb33cf769b253c1ac4edbbe4366e852afe49dc",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/prajwal-panth/tharu-chat",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:tharu=>thl",
+      "tag:language:ne",
+      "tag:language:thl"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "13cb33cf769b253c1ac4edbbe4366e852afe49dc",
+    "upstream_last_modified": "2026-03-17T12:03:56.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 13cb33c)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/prajwal-panth/tharu-chat",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": "**Prajwal Panth**\n\n---",
+      "source": "https://huggingface.co/datasets/prajwal-panth/tharu-chat/raw/13cb33cf769b253c1ac4edbbe4366e852afe49dc/README.md",
+      "via": "dataset card § Author"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "* Fine-tuning conversational LLMs\n* Low-resource NLP research\n* Linguistic experimentation\n\n---",
+      "source": "https://huggingface.co/datasets/prajwal-panth/tharu-chat/raw/13cb33cf769b253c1ac4edbbe4366e852afe49dc/README.md",
+      "via": "dataset card § Intended Use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/prajwal-panth/tharu-chat",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "* Mixed dialect responses may occur\n* Residual Hindi/Awadhi influence\n* Domain-specific knowledge scope\n\n---",
+      "source": "https://huggingface.co/datasets/prajwal-panth/tharu-chat/raw/13cb33cf769b253c1ac4edbbe4366e852afe49dc/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "If you use this dataset, please cite:\n\nPanth, P. (2026).\n*TharuChat: Bootstrapping Large Language Models for a Low-Resource Language via Synthetic Data and Human Validation.*",
+      "source": "https://huggingface.co/datasets/prajwal-panth/tharu-chat/raw/13cb33cf769b253c1ac4edbbe4366e852afe49dc/README.md",
+      "via": "dataset card § Citation"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/prajwal-panth/tharu-chat/raw/13cb33cf769b253c1ac4edbbe4366e852afe49dc/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:03.689Z",
+      "upstream_sha": "13cb33cf769b253c1ac4edbbe4366e852afe49dc"
+    },
+    "landing_page": null,
+    "score": 4,
+    "missing": [
+      "collection"
+    ]
+  }
+}

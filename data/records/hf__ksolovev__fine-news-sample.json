@@ -1,0 +1,177 @@
+{
+  "id": "hf:ksolovev/fine-news-sample",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Fine-News Sample",
+  "hf_id": "ksolovev/fine-news-sample",
+  "url": "https://huggingface.co/datasets/ksolovev/fine-news-sample",
+  "author": "ksolovev",
+  "description": "Fine-News Sample Fine-News Sample contains 1,000,000 rows sampled from the Fine-News corpus. The sample covers all 117 capture months and 388 language-and-script labels in that corpus. Each selected row preserves its article text, source metadata, and sampling weight. The full corpus derives from INFINI-NEWS, which extracts article text from Common Crawl News web archives. At a glance Measure Value Rows 1,000,000 Distinct document IDs 1,000,000 Sum…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 61,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "text-classification",
+    "text-retrieval"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text",
+    "tabular"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": null,
+  "gated": false,
+  "downloads": 10080,
+  "likes": 0,
+  "created_at": "2026-03-10T11:51:11.000Z",
+  "last_modified": "2026-10-08T16:40:37.000Z",
+  "upstream_sha": "90dc8c7971ad40ab7ce8e3ff0348f985112d9d4c",
+  "arxiv": [
+    "2605.18337",
+    "2605.18337"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/ksolovev/fine-news-sample",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:npi"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "90dc8c7971ad40ab7ce8e3ff0348f985112d9d4c",
+    "upstream_last_modified": "2026-10-08T16:40:37.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 90dc8c7)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ksolovev"
+      ],
+      "source": "https://huggingface.co/datasets/ksolovev/fine-news-sample",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "machine-generated"
+      ],
+      "source": "https://huggingface.co/datasets/ksolovev/fine-news-sample/raw/90dc8c7971ad40ab7ce8e3ff0348f985112d9d4c/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "ksolovev/fine-news"
+      ],
+      "source": "https://huggingface.co/datasets/ksolovev/fine-news-sample/raw/90dc8c7971ad40ab7ce8e3ff0348f985112d9d4c/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "text-classification",
+        "text-retrieval"
+      ],
+      "source": "https://huggingface.co/datasets/ksolovev/fine-news-sample",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "Coverage, language classification, and filtering vary across publishers, languages, and time.\nStratified sampling preserves month and language coverage; the sample's representativeness requires separate evidence.\nArticle text can contain personal information, errors, and harmful content.\nThe [Fine-News card](https://huggingface.co/datasets/ksolovev/fine-news/blob/v2/README.md) describes the source corpus's filtering and duplicate removal.",
+      "source": "https://huggingface.co/datasets/ksolovev/fine-news-sample/raw/90dc8c7971ad40ab7ce8e3ff0348f985112d9d4c/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{solovev2026finenewssample,\n  author = {Solovev, Kirill},\n  title = {{Fine-News Sample}},\n  year = {2026},\n  version = {2},\n  publisher = {Hugging Face},\n  url = {https://huggingface.co/datasets/ksolovev/fine-news-sample}\n}",
+      "source": "https://huggingface.co/datasets/ksolovev/fine-news-sample/raw/90dc8c7971ad40ab7ce8e3ff0348f985112d9d4c/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/ksolovev/fine-news-sample/raw/90dc8c7971ad40ab7ce8e3ff0348f985112d9d4c/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:24.901Z",
+      "upstream_sha": "90dc8c7971ad40ab7ce8e3ff0348f985112d9d4c"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2605.18337",
+      "title": "Infini-News: Efficiently Queryable Access to 1.3 Billion Processed Common Crawl News Articles",
+      "year": 2026,
+      "authors": [
+        "Ruggero Marino Lazzaroni",
+        "Jana Lasser",
+        "Kirill Solovev"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2605.18337",
+      "pdf": "https://arxiv.org/pdf/2605.18337",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/ksolovev/fine-news-sample",
+          "https://huggingface.co/datasets/ksolovev/fine-news-sample/raw/90dc8c7971ad40ab7ce8e3ff0348f985112d9d4c/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "hf:Helsinki-NLP/tatoeba_mt",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "The Tatoeba Translation Challenge",
+  "hf_id": "Helsinki-NLP/tatoeba_mt",
+  "url": "https://huggingface.co/datasets/Helsinki-NLP/tatoeba_mt",
+  "author": "Helsinki-NLP",
+  "description": "Dataset Card for The Tatoeba Translation Challenge Please note that this dataset is intended strictly for evaluation and benchmarking purposes. Training models on this dataset, or including it in automatically collected web-scale training corpora, may lead to benchmark contamination and invalidate evaluation results. Dataset Summary The Tatoeba Translation Challenge is a multilingual data set of machine translation benchmarks derived from user-contributed…",
+  "languages": [
+    "awa",
+    "sat"
+  ],
+  "language_count": 177,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "translation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10M<n<100M",
+  "license": "cc-by-2.0",
+  "gated": true,
+  "downloads": 8798,
+  "likes": 100,
+  "created_at": "2022-03-02T23:29:22.000Z",
+  "last_modified": "2026-11-14T10:58:30.000Z",
+  "upstream_sha": "f337793bd1dbb50077995b8df53e16bc58451f33",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Helsinki-NLP/tatoeba_mt",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "f337793bd1dbb50077995b8df53e16bc58451f33",
+    "upstream_last_modified": "2026-11-14T10:58:30.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha f337793)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-2.0",
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/tatoeba_mt",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Helsinki-NLP"
+      ],
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/tatoeba_mt",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "translation"
+      ],
+      "source": "https://huggingface.co/datasets/Helsinki-NLP/tatoeba_mt",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Helsinki-NLP/tatoeba_mt/raw/f337793bd1dbb50077995b8df53e16bc58451f33/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:26.488Z",
+      "upstream_sha": "f337793bd1dbb50077995b8df53e16bc58451f33"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

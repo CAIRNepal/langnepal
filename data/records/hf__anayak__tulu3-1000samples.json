@@ -1,0 +1,140 @@
+{
+  "id": "hf:anayak/tulu3-1000samples",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "tulu3-1000samples",
+  "hf_id": "anayak/tulu3-1000samples",
+  "url": "https://huggingface.co/datasets/anayak/tulu3-1000samples",
+  "author": "anayak",
+  "description": "Dataset This dataset contains 1000 samples from the Tulu 3 SFT Mixture. Dataset Structure Each example in the dataset contains the standard instruction-tuning data points as follow: id (str): a unique identifier messages (list): message format used for supervised fine-tuning (this contains user prompt and assistant responses) source (str): the source dataset for the given sample License This dataset is licensed under ODC-BY-1.0. It is intended for…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 70,
+  "scope": "multilingual",
+  "tasks": [
+    "other"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 1000,
+      "bytes": 0
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": null,
+  "license": "odc-by",
+  "gated": false,
+  "downloads": 31,
+  "likes": 0,
+  "created_at": "2025-03-25T14:39:21.000Z",
+  "last_modified": "2025-03-25T15:05:44.000Z",
+  "upstream_sha": "8b8dfc30961a7d81d42b766e27efd34c60987174",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/anayak/tulu3-1000samples",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:nep"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "8b8dfc30961a7d81d42b766e27efd34c60987174",
+    "upstream_last_modified": "2025-03-25T15:05:44.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 8b8dfc3)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "odc-by",
+      "source": "https://huggingface.co/datasets/anayak/tulu3-1000samples",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This dataset is licensed under ODC-BY-1.0. It is intended for research and educational use in accordance with Ai2's [Responsible Use Guidelines](https://allenai.org/responsible-use). This dataset includes output data generated from third party models that are subject to separate terms governing their use. For more information on license and terms, consult each subset linked above.",
+      "source": "https://huggingface.co/datasets/anayak/tulu3-1000samples/raw/8b8dfc30961a7d81d42b766e27efd34c60987174/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "anayak"
+      ],
+      "source": "https://huggingface.co/datasets/anayak/tulu3-1000samples",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "crowdsourced",
+        "expert-generated",
+        "machine-generated"
+      ],
+      "source": "https://huggingface.co/datasets/anayak/tulu3-1000samples/raw/8b8dfc30961a7d81d42b766e27efd34c60987174/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "allenai/tulu-3-sft-mixture"
+      ],
+      "source": "https://huggingface.co/datasets/anayak/tulu3-1000samples/raw/8b8dfc30961a7d81d42b766e27efd34c60987174/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "other"
+      ],
+      "source": "https://huggingface.co/datasets/anayak/tulu3-1000samples",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{lambert2024tulu3,\n  title = {Tülu 3: Pushing Frontiers in Open Language Model Post-Training},\n  author = {\n    Nathan Lambert and \n    Jacob Morrison and \n    Valentina Pyatkin and \n    Shengyi Huang and \n    Hamish Ivison and \n    Faeze Brahman and \n    Lester James V. Miranda and \n    Alisa Liu and \n    Nouha Dziri and \n    Shane Lyu and \n    Yuling Gu and \n    Saumya Malik and \n    Victoria Graf and \n    Jena D. Hwang and \n    Jiangjiang Yang and\n    Ronan Le Bras and\n    Oyvind Tafjord and\n    Chris Wilhelm and\n    Luca Soldaini and \n    Noah A. Smith and \n    Yizhong Wang and \n    Pradeep Dasigi and \n    Hannaneh Hajishirzi\n  },\n  year = {2024},\n  email = {tulu@allenai.org}\n}",
+      "source": "https://huggingface.co/datasets/anayak/tulu3-1000samples/raw/8b8dfc30961a7d81d42b766e27efd34c60987174/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/anayak/tulu3-1000samples/raw/8b8dfc30961a7d81d42b766e27efd34c60987174/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:20:38.857Z",
+      "upstream_sha": "8b8dfc30961a7d81d42b766e27efd34c60987174"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

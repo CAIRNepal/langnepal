@@ -1,0 +1,207 @@
+{
+  "id": "hf:cis-lmu/GlotStoryBook",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "GlotStoryBook Corpus",
+  "hf_id": "cis-lmu/GlotStoryBook",
+  "url": "https://huggingface.co/datasets/cis-lmu/GlotStoryBook",
+  "author": "cis-lmu",
+  "description": "Dataset Description Story Books for 180 ISO-639-3 codes. The Parallel ID or parallel_id can be used to find the parallel documents in different languages and build a parallel dataset. This dataset consists of 2 subsets: default, which consists of 4 publishers: asp: African Storybook pb: Pratham Books lcb: Little Cree Books lida: LIDA Stories nalibali, which comes from Nal'ibali stories. Usage (HF Loader) default: from datasets import load_dataset dataset…",
+  "languages": [
+    "kru",
+    "npi"
+  ],
+  "language_count": 178,
+  "scope": "multilingual",
+  "tasks": [
+    "translation",
+    "text-generation",
+    "summarization"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "cc",
+  "gated": false,
+  "downloads": 472,
+  "likes": 9,
+  "created_at": "2023-10-13T11:13:40.000Z",
+  "last_modified": "2026-09-22T11:16:12.000Z",
+  "upstream_sha": "ad913a24f4a912cc0cd49a5f69e2055eba483d1f",
+  "arxiv": [
+    "2309.13320",
+    "2310.16248"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/cis-lmu/GlotStoryBook",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:kru",
+      "tag:language:nep"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "ad913a24f4a912cc0cd49a5f69e2055eba483d1f",
+    "upstream_last_modified": "2026-09-22T11:16:12.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha ad913a2)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc",
+      "source": "https://huggingface.co/datasets/cis-lmu/GlotStoryBook",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "- default: \n\nWe do not own any of the text from which these data has been extracted.\nAll the files are collected from the repository located at https://github.com/global-asp/.\nThe source repository for each text and file is stored in the dataset.\nEach file in the dataset is associated with one license from the CC family.\nThe licenses include 'CC BY', 'CC BY-NC', 'CC BY-NC-SA', 'CC-BY', 'CC-BY-NC', and 'Public Domain'.\nWe also license the code, actual packaging and the metadata of these data under the cc0-1.0.\n\n- nalibali:\n\nWe do not own any of the text from which these data has been extracted.\nAll the files are collected from [https://nalibali.org](https://nalibali.org/story-resources/multilingual-stories) under the [nalibali term of use](https://nalibali.org/terms-use):\n> Material on this website may be freely downloaded, shared and reprinted. In fact, we welcome the circulation and sharing of Nal’ibali resources, provided it adheres to the following guidelines: It is credited to the Nal’ibali initiative, and retains the Nal’ibali logo and web address wherever possible; it is for personal, educational and developmental purposes only; it may not be sold, used or distributed commercially or for a fee.\nWe also license the code, actual packaging and the metadata of these data under the cc0-1.0.",
+      "source": "https://huggingface.co/datasets/cis-lmu/GlotStoryBook/raw/ad913a24f4a912cc0cd49a5f69e2055eba483d1f/README.md",
+      "via": "dataset card § License and Copyright"
+    },
+    "curators": {
+      "value": [
+        "cis-lmu"
+      ],
+      "source": "https://huggingface.co/datasets/cis-lmu/GlotStoryBook",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation",
+        "text-generation",
+        "summarization"
+      ],
+      "source": "https://huggingface.co/datasets/cis-lmu/GlotStoryBook",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{\n  kargaran2023glotlid,\n  title={{GlotLID}: Language Identification for Low-Resource Languages},\n  author={Kargaran, Amir Hossein and Imani, Ayyoob and Yvon, Fran{\\c{c}}ois and Sch{\\\"u}tze, Hinrich},\n  booktitle={The 2023 Conference on Empirical Methods in Natural Language Processing},\n  year={2023},\n  url={https://openreview.net/forum?id=dl4e3EBz5j}\n}",
+      "source": "https://huggingface.co/datasets/cis-lmu/GlotStoryBook/raw/ad913a24f4a912cc0cd49a5f69e2055eba483d1f/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/cis-lmu/GlotStoryBook/raw/ad913a24f4a912cc0cd49a5f69e2055eba483d1f/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:26.602Z",
+      "upstream_sha": "ad913a24f4a912cc0cd49a5f69e2055eba483d1f"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2309.13320",
+      "title": "GlotScript: A Resource and Tool for Low Resource Writing System Identification",
+      "year": 2023,
+      "authors": [
+        "Amir Hossein Kargaran",
+        "François Yvon",
+        "Hinrich Schütze"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2309.13320",
+      "pdf": "https://arxiv.org/pdf/2309.13320",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/cis-lmu/GlotStoryBook",
+          "https://huggingface.co/datasets/cis-lmu/GlotStoryBook/raw/ad913a24f4a912cc0cd49a5f69e2055eba483d1f/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2310.16248",
+      "title": "GlotLID: Language Identification for Low-Resource Languages",
+      "year": 2023,
+      "authors": [
+        "Amir Hossein Kargaran",
+        "Ayyoob Imani",
+        "François Yvon",
+        "Hinrich Schütze"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2310.16248",
+      "pdf": "https://arxiv.org/pdf/2310.16248",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/cis-lmu/GlotStoryBook",
+          "https://huggingface.co/datasets/cis-lmu/GlotStoryBook/raw/ad913a24f4a912cc0cd49a5f69e2055eba483d1f/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

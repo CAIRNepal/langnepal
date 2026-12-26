@@ -1,0 +1,121 @@
+{
+  "id": "hf:chhatramani/nepal_legal_acts_corpus_nepali",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepal_legal_acts_corpus_nepali",
+  "hf_id": "chhatramani/nepal_legal_acts_corpus_nepali",
+  "url": "https://huggingface.co/datasets/chhatramani/nepal_legal_acts_corpus_nepali",
+  "author": "chhatramani",
+  "description": "Nepal_legal_acts_corpus_nepali Nepali Acts corpus — official legal documents of Nepal in Nepali language. This dataset is a cleaned, chunked text corpus (approx. 400–500 words per chunk) constructed from official Nepali legal documents.It is designed for tokenizer training and for continued pre‑training of language models in the legal domain. Source The original documents were collected from: नेपाल सरकार, कानून, न्याय तथा संसदीय मामिला मन्त्रालय(Government of…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 5960,
+      "bytes": 16215606
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1K<n<10K",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 74,
+  "likes": 0,
+  "created_at": "2026-07-16T18:21:15.000Z",
+  "last_modified": "2026-07-26T17:13:15.000Z",
+  "upstream_sha": "73bc94e962dcf2679e94dd77240c6f64c230b04f",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/nepal_legal_acts_corpus_nepali",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "73bc94e962dcf2679e94dd77240c6f64c230b04f",
+    "upstream_last_modified": "2026-07-26T17:13:15.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 73bc94e)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal_legal_acts_corpus_nepali",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "These documents are publicly available government materials;",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal_legal_acts_corpus_nepali/raw/73bc94e962dcf2679e94dd77240c6f64c230b04f/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepal_legal_acts_corpus_nepali",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{nepal_legal_corpus_2026,\n  author = {Chhatramani Yadav},\n  title = {Nepal Legal Corpus: Cleaned and Chunked Legal Documents},\n  year = {2026},\n  publisher = {Hugging Face},\n  howpublished = {\\url{https://huggingface.co/datasets/chhatramani/nepal_legal_acts_corpus_nepali}}\n}",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal_legal_acts_corpus_nepali/raw/73bc94e962dcf2679e94dd77240c6f64c230b04f/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/nepal_legal_acts_corpus_nepali/raw/73bc94e962dcf2679e94dd77240c6f64c230b04f/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:29.006Z",
+      "upstream_sha": "73bc94e962dcf2679e94dd77240c6f64c230b04f"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

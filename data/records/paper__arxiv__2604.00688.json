@@ -1,0 +1,689 @@
+{
+  "id": "paper:arxiv:2604.00688",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "OmniVoice: Towards Omnilingual Zero-Shot Text-to-Speech with Diffusion Language Models",
+  "url": "https://arxiv.org/abs/2604.00688",
+  "author": "Han Zhu, Lingxuan Ye, Wei Kang et al.",
+  "description": "We present OmniVoice, a massively multilingual zero-shot text-to-speech (TTS) model that scales to over 600 languages. At its core is a novel diffusion language model-style discrete non-autoregressive (NAR) architecture. Unlike conventional discrete NAR models that suffer from performance bottlenecks in complex two-stage (text-to-semantic-to-acoustic) pipelines, OmniVoice directly maps text to multi-codebook acoustic tokens. This simplified approach is facilitated by two key technical innovations: (1) a full-codebook random masking strategy for efficient training, and (2) initialization from a pre-trained LLM to ensure superior intelligibility. By leveraging a 581k-hour multilingual dataset curated entirely from open-source data, OmniVoice achieves the broadest language coverage to date and delivers state-of-the-art performance across Chinese, English, and diverse multilingual benchmarks",
+  "languages": [
+    "npi",
+    "mai",
+    "bho",
+    "thl",
+    "dty",
+    "gvr",
+    "sat"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "text-to-speech"
+  ],
+  "year": 2026,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2604.00688",
+    "arxiv": "2604.00688",
+    "title": "OmniVoice: Towards Omnilingual Zero-Shot Text-to-Speech with Diffusion Language Models",
+    "abstract": "We present OmniVoice, a massively multilingual zero-shot text-to-speech (TTS) model that scales to over 600 languages. At its core is a novel diffusion language model-style discrete non-autoregressive (NAR) architecture. Unlike conventional discrete NAR models that suffer from performance bottlenecks in complex two-stage (text-to-semantic-to-acoustic) pipelines, OmniVoice directly maps text to multi-codebook acoustic tokens. This simplified approach is facilitated by two key technical innovations: (1) a full-codebook random masking strategy for efficient training, and (2) initialization from a pre-trained LLM to ensure superior intelligibility. By leveraging a 581k-hour multilingual dataset curated entirely from open-source data, OmniVoice achieves the broadest language coverage to date and delivers state-of-the-art performance across Chinese, English, and diverse multilingual benchmarks. Our code and pre-trained models are publicly available at https://github.com/k2-fsa/OmniVoice.",
+    "authors": [
+      "Han Zhu",
+      "Lingxuan Ye",
+      "Wei Kang",
+      "Zengwei Yao",
+      "Liyong Guo",
+      "Fangjun Kuang",
+      "Zhifeng Han",
+      "Weiji Zhuang",
+      "Long Lin",
+      "Daniel Povey"
+    ],
+    "published": "2026-04-01T09:45:51Z",
+    "year": 2026,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL",
+      "eess.AS"
+    ],
+    "url": "https://arxiv.org/abs/2604.00688",
+    "pdf": "https://arxiv.org/pdf/2604.00688",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:27:54.542Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:AbhishekDelMundu/OmniVoice",
+      "f": "hfm__AbhishekDelMundu__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Aliados/OmniVoice-bf16",
+      "f": "hfm__Aliados__OmniVoice-bf16",
+      "title": "OmniVoice-bf16",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Allinsama/k2-fsa__OmniVoice",
+      "f": "hfm__Allinsama__k2-fsa__OmniVoice",
+      "title": "k2-fsa__OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Arsilan/OmniVoice",
+      "f": "hfm__Arsilan__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Artemmmmmmmmmmmmmmmmmmm/OmniVoice",
+      "f": "hfm__Artemmmmmmmmmmmmmmmmmmm__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Batuka0901/OmniVoice",
+      "f": "hfm__Batuka0901__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Bgeorge/OmniVoice",
+      "f": "hfm__Bgeorge__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Braiv/Higgs-Audio-2-OmniVoice-v1.5",
+      "f": "hfm__Braiv__Higgs-Audio-2-OmniVoice-v1.5",
+      "title": "Higgs-Audio-2-OmniVoice-v1.5",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:BrexitCapital/OmniVoice",
+      "f": "hfm__BrexitCapital__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Buyaka/OmniVoice",
+      "f": "hfm__Buyaka__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Citrus-777/OmniVoice",
+      "f": "hfm__Citrus-777__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:EBINSHAJI1999/OmniVoice",
+      "f": "hfm__EBINSHAJI1999__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:FenomAI/OmniVoice",
+      "f": "hfm__FenomAI__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:FligVM/OmniVoice",
+      "f": "hfm__FligVM__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Ggghv/homo",
+      "f": "hfm__Ggghv__homo",
+      "title": "homo",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:GuidenAI/genpio_voice",
+      "f": "hfm__GuidenAI__genpio_voice",
+      "title": "genpio_voice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Hacht/omnivoice-vietnamese",
+      "f": "hfm__Hacht__omnivoice-vietnamese",
+      "title": "omnivoice-vietnamese",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Iam-marigold06/OmniVoice",
+      "f": "hfm__Iam-marigold06__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Infinix-ai/OmniVoice",
+      "f": "hfm__Infinix-ai__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Kosmaster/OmniVoice",
+      "f": "hfm__Kosmaster__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:LeeAeron/OmniVoice",
+      "f": "hfm__LeeAeron__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Manish993135/OmniVoice",
+      "f": "hfm__Manish993135__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Mihanh27/omnivoice-base",
+      "f": "hfm__Mihanh27__omnivoice-base",
+      "title": "omnivoice-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Mihanh27/omnivoice-vietnamese",
+      "f": "hfm__Mihanh27__omnivoice-vietnamese",
+      "title": "omnivoice-vietnamese",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:NeuralCodecs/OmniVoice-ONNX",
+      "f": "hfm__NeuralCodecs__OmniVoice-ONNX",
+      "title": "OmniVoice-ONNX",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Neuronix12314585/OmniVoice",
+      "f": "hfm__Neuronix12314585__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:OjikSenpai/OmniVoice",
+      "f": "hfm__OjikSenpai__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:OrpheraAI/OmniVoice",
+      "f": "hfm__OrpheraAI__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Prince-1/OmniVoice",
+      "f": "hfm__Prince-1__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Salahuddin1234/omnidoctor-omnivoice",
+      "f": "hfm__Salahuddin1234__omnidoctor-omnivoice",
+      "title": "omnidoctor-omnivoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Shriramnag/Shiv-AI-Voice-Cloning",
+      "f": "hfm__Shriramnag__Shiv-AI-Voice-Cloning",
+      "title": "Shiv-AI-Voice-Cloning",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Sigtunnel/omnivoice-tts",
+      "f": "hfm__Sigtunnel__omnivoice-tts",
+      "title": "omnivoice-tts",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:StevenLewis79/OmniVoice",
+      "f": "hfm__StevenLewis79__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Supbatomic/OmniVoice-bf16",
+      "f": "hfm__Supbatomic__OmniVoice-bf16",
+      "title": "OmniVoice-bf16",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Supbatomic/omnivoice-vietnamese",
+      "f": "hfm__Supbatomic__omnivoice-vietnamese",
+      "title": "omnivoice-vietnamese",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:TopherAU/OmniVoice",
+      "f": "hfm__TopherAU__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:WANJIAX2197/OmniVoice",
+      "f": "hfm__WANJIAX2197__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Zsage0/OmniVoice",
+      "f": "hfm__Zsage0__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:afifaimran/menochat-omnivoice-full-ref01",
+      "f": "hfm__afifaimran__menochat-omnivoice-full-ref01",
+      "title": "menochat-omnivoice-full-ref01",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:aoiandroid/mirror-drbaph-OmniVoice-bf16",
+      "f": "hfm__aoiandroid__mirror-drbaph-OmniVoice-bf16",
+      "title": "mirror-drbaph-OmniVoice-bf16",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:aoiandroid/mirror-k2-fsa-OmniVoice",
+      "f": "hfm__aoiandroid__mirror-k2-fsa-OmniVoice",
+      "title": "mirror-k2-fsa-OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:arthurhenriqueabreu/OmniVoice",
+      "f": "hfm__arthurhenriqueabreu__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:atraq/OmniVoice",
+      "f": "hfm__atraq__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bilalRHCH/Arabic-text-to-speech",
+      "f": "hfm__bilalRHCH__Arabic-text-to-speech",
+      "title": "Arabic-text-to-speech",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:buihuubac1985/magicvoice",
+      "f": "hfm__buihuubac1985__magicvoice",
+      "title": "magicvoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:dkXKwPKhQc50W/OmniVoice",
+      "f": "hfm__dkXKwPKhQc50W__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:doannv/OmniVoice",
+      "f": "hfm__doannv__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:drbaph/OmniVoice-bf16",
+      "f": "hfm__drbaph__OmniVoice-bf16",
+      "title": "OmniVoice-bf16",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:egazo/OmniVoice",
+      "f": "hfm__egazo__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ekanshbfoe/omnivoice-engine",
+      "f": "hfm__ekanshbfoe__omnivoice-engine",
+      "title": "omnivoice-engine",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:erenyeager-1/OmniVoice",
+      "f": "hfm__erenyeager-1__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ex510/OmniVoice",
+      "f": "hfm__ex510__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:gluschenko/omnivoice-onnx",
+      "f": "hfm__gluschenko__omnivoice-onnx",
+      "title": "omnivoice-onnx",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:gubernac/OmniVoice",
+      "f": "hfm__gubernac__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:hackoffice/OmniVoicev2",
+      "f": "hfm__hackoffice__OmniVoicev2",
+      "title": "OmniVoicev2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:harsha7286/OmniVoice",
+      "f": "hfm__harsha7286__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:hb123xyz/OmniVoice-bf16",
+      "f": "hfm__hb123xyz__OmniVoice-bf16",
+      "title": "OmniVoice-bf16",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:hoanglinhn0/OmniVoice_k2",
+      "f": "hfm__hoanglinhn0__OmniVoice_k2",
+      "title": "OmniVoice_k2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:justmeeandy/OmniVoice",
+      "f": "hfm__justmeeandy__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:k2-fsa/OmniVoice",
+      "f": "hfm__k2-fsa__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:kongwang/OmniVoice",
+      "f": "hfm__kongwang__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:lisatthu35/OmniVoice",
+      "f": "hfm__lisatthu35__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:lopho/OmniVoice",
+      "f": "hfm__lopho__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:maanka2/OmniVoice",
+      "f": "hfm__maanka2__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:mubarak123456/Omni",
+      "f": "hfm__mubarak123456__Omni",
+      "title": "Omni",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:mubarak2026s/OmnITTS_OFFLINE",
+      "f": "hfm__mubarak2026s__OmnITTS_OFFLINE",
+      "title": "OmnITTS_OFFLINE",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:np-deploys/OmniVoice",
+      "f": "hfm__np-deploys__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:phucpx247/OmniVoice",
+      "f": "hfm__phucpx247__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:pravinuxd/OmniVoice",
+      "f": "hfm__pravinuxd__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:preference1/OmniVoice",
+      "f": "hfm__preference1__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:razi08/OmniVoice",
+      "f": "hfm__razi08__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:renyuqnchao/OmniVoice",
+      "f": "hfm__renyuqnchao__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:riasatsk/OmniVoice",
+      "f": "hfm__riasatsk__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:riasatsk/TTS",
+      "f": "hfm__riasatsk__TTS",
+      "title": "TTS",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:rifailabs/km-tts-v2",
+      "f": "hfm__rifailabs__km-tts-v2",
+      "title": "km-tts-v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:shaikayany/OmniVoice",
+      "f": "hfm__shaikayany__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:splendor1811/omnivoice-vietnamese",
+      "f": "hfm__splendor1811__omnivoice-vietnamese",
+      "title": "omnivoice-vietnamese",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:theoracleguy/OmniVoice-4bit",
+      "f": "hfm__theoracleguy__OmniVoice-4bit",
+      "title": "OmniVoice-4bit",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:theoracleguy/OmniVoice-8bit",
+      "f": "hfm__theoracleguy__OmniVoice-8bit",
+      "title": "OmniVoice-8bit",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:theoracleguy/OmniVoice-bf16",
+      "f": "hfm__theoracleguy__OmniVoice-bf16",
+      "title": "OmniVoice-bf16",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:thy025/OmniVoice",
+      "f": "hfm__thy025__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:voiceunlimited/vpm",
+      "f": "hfm__voiceunlimited__vpm",
+      "title": "vpm",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:vongocanhthi/omnivoice-vietnamese",
+      "f": "hfm__vongocanhthi__omnivoice-vietnamese",
+      "title": "omnivoice-vietnamese",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:walydevelopers/OmniVoice",
+      "f": "hfm__walydevelopers__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:wannaphong/OmniVoice",
+      "f": "hfm__wannaphong__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:warttren/OmniVoice",
+      "f": "hfm__warttren__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:xiaoxiaodong1/OmniVoice",
+      "f": "hfm__xiaoxiaodong1__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:yash3120/OmniVoice",
+      "f": "hfm__yash3120__OmniVoice",
+      "title": "OmniVoice",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "fetched_at": "2026-11-27T06:27:54.542Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:27:54.542Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50"
+      }
+    ]
+  }
+}

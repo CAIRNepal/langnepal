@@ -1,0 +1,152 @@
+{
+  "id": "hfm:alphaedge-ai/multilingual-e5-base-nep-16384",
+  "type": "model",
+  "source": "huggingface",
+  "title": "multilingual-e5-base-nep-16384",
+  "hf_id": "alphaedge-ai/multilingual-e5-base-nep-16384",
+  "url": "https://huggingface.co/alphaedge-ai/multilingual-e5-base-nep-16384",
+  "author": "alphaedge-ai",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "sentence-similarity"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "sentence-transformers",
+  "base_model": [
+    "intfloat/multilingual-e5-base"
+  ],
+  "datasets_used": [
+    "lbourdois/fineweb-2-trimming"
+  ],
+  "license": "mit",
+  "gated": false,
+  "downloads": 11,
+  "likes": 0,
+  "created_at": "2026-03-16T20:22:43.000Z",
+  "last_modified": "2026-11-18T11:07:19.000Z",
+  "upstream_sha": "ee3b814419c5605ab7d67382199dde439d89394c",
+  "arxiv": [
+    "2402.05672"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/alphaedge-ai/multilingual-e5-base-nep-16384",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "ee3b814419c5605ab7d67382199dde439d89394c",
+    "upstream_last_modified": "2026-11-18T11:07:19.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha ee3b814)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/alphaedge-ai/multilingual-e5-base-nep-16384",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "alphaedge-ai"
+      ],
+      "source": "https://huggingface.co/alphaedge-ai/multilingual-e5-base-nep-16384",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "sentence-similarity"
+      ],
+      "source": "https://huggingface.co/alphaedge-ai/multilingual-e5-base-nep-16384",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2402.05672",
+      "title": "Multilingual E5 Text Embeddings: A Technical Report",
+      "year": 2024,
+      "authors": [
+        "Liang Wang",
+        "Nan Yang",
+        "Xiaolong Huang",
+        "Linjun Yang",
+        "Rangan Majumder",
+        "Furu Wei"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2402.05672",
+      "pdf": "https://arxiv.org/pdf/2402.05672",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.995Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/alphaedge-ai/multilingual-e5-base-nep-16384"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

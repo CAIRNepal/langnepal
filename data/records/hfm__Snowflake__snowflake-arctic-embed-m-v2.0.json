@@ -1,0 +1,146 @@
+{
+  "id": "hfm:Snowflake/snowflake-arctic-embed-m-v2.0",
+  "type": "model",
+  "source": "huggingface",
+  "title": "snowflake-arctic-embed-m-v2.0",
+  "hf_id": "Snowflake/snowflake-arctic-embed-m-v2.0",
+  "url": "https://huggingface.co/Snowflake/snowflake-arctic-embed-m-v2.0",
+  "author": "Snowflake",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 74,
+  "scope": "multilingual",
+  "tasks": [
+    "sentence-similarity"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "sentence-transformers",
+  "base_model": [],
+  "datasets_used": [],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 58085,
+  "likes": 115,
+  "created_at": "2024-11-08T16:52:25.000Z",
+  "last_modified": "2025-04-24T17:37:05.000Z",
+  "upstream_sha": "95c2741480856aa9666782eb4afe11959938017f",
+  "arxiv": [
+    "2412.04506"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/Snowflake/snowflake-arctic-embed-m-v2.0",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "95c2741480856aa9666782eb4afe11959938017f",
+    "upstream_last_modified": "2025-04-24T17:37:05.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 95c2741)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/Snowflake/snowflake-arctic-embed-m-v2.0",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Snowflake"
+      ],
+      "source": "https://huggingface.co/Snowflake/snowflake-arctic-embed-m-v2.0",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "sentence-similarity"
+      ],
+      "source": "https://huggingface.co/Snowflake/snowflake-arctic-embed-m-v2.0",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2412.04506",
+      "title": "Arctic-Embed 2.0: Multilingual Retrieval Without Compromise",
+      "year": 2024,
+      "authors": [
+        "Puxuan Yu",
+        "Luke Merrick",
+        "Gaurav Nuti",
+        "Daniel Campos"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2412.04506",
+      "pdf": "https://arxiv.org/pdf/2412.04506",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.994Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/Snowflake/snowflake-arctic-embed-m-v2.0"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

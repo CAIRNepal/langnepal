@@ -1,0 +1,140 @@
+{
+  "id": "hf:Tamazight-NLP/Weblate-Translations",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Weblate Translations",
+  "hf_id": "Tamazight-NLP/Weblate-Translations",
+  "url": "https://huggingface.co/datasets/Tamazight-NLP/Weblate-Translations",
+  "author": "Tamazight-NLP",
+  "description": "Dataset Card for Weblate Translations A dataset containing strings from projects hosted on Weblate and their translations into other languages. Please consider donating or contributing to Weblate if you find this dataset useful. Dataset Details Dataset Description Curated by: Mohamed Aymane Farhi Funded by [optional]: [More Information Needed] Shared by [optional]: [More Information Needed] Language(s) (NLP): Check the README YAML metadata…",
+  "languages": [
+    "awa",
+    "bho",
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 380,
+  "scope": "multilingual",
+  "tasks": [
+    "translation",
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10M<n<100M",
+  "license": "other",
+  "gated": false,
+  "downloads": 727,
+  "likes": 5,
+  "created_at": "2024-01-02T01:01:43.000Z",
+  "last_modified": "2026-06-23T20:37:18.000Z",
+  "upstream_sha": "ffc9c3c810f0a5511b2ac22931beea97b38df3ef",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Tamazight-NLP/Weblate-Translations",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bho",
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "ffc9c3c810f0a5511b2ac22931beea97b38df3ef",
+    "upstream_last_modified": "2026-06-23T20:37:18.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha ffc9c3c)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/Tamazight-NLP/Weblate-Translations",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Tamazight-NLP"
+      ],
+      "source": "https://huggingface.co/datasets/Tamazight-NLP/Weblate-Translations",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "- `source`/`target` pairs with empty or missing elements were dropped.\n- For each config, rows were deduplicated based on all columns. This means that a single config might contain two identical `source`/`target` pairs with different licenses for example. Two different configs might contain the exact same row (most likely two different variants/dialects of the same language).",
+      "source": "https://huggingface.co/datasets/Tamazight-NLP/Weblate-Translations/raw/ffc9c3c810f0a5511b2ac22931beea97b38df3ef/README.md",
+      "via": "dataset card § Data Collection and Processing"
+    },
+    "source_producers": {
+      "value": "The source data was created by Weblate contributors and translators.",
+      "source": "https://huggingface.co/datasets/Tamazight-NLP/Weblate-Translations/raw/ffc9c3c810f0a5511b2ac22931beea97b38df3ef/README.md",
+      "via": "dataset card § Who are the source data producers?"
+    },
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "crowdsourced"
+      ],
+      "source": "https://huggingface.co/datasets/Tamazight-NLP/Weblate-Translations/raw/ffc9c3c810f0a5511b2ac22931beea97b38df3ef/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "- Machine Translation\n- Language Identification",
+      "source": "https://huggingface.co/datasets/Tamazight-NLP/Weblate-Translations/raw/ffc9c3c810f0a5511b2ac22931beea97b38df3ef/README.md",
+      "via": "dataset card § Uses"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation",
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/Tamazight-NLP/Weblate-Translations",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Tamazight-NLP/Weblate-Translations/raw/ffc9c3c810f0a5511b2ac22931beea97b38df3ef/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:01.238Z",
+      "upstream_sha": "ffc9c3c810f0a5511b2ac22931beea97b38df3ef"
+    },
+    "landing_page": null,
+    "score": 3,
+    "missing": [
+      "curators",
+      "citation"
+    ]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "hf:jangedoo/sanoir-general",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "sanoir-general",
+  "hf_id": "jangedoo/sanoir-general",
+  "url": "https://huggingface.co/datasets/jangedoo/sanoir-general",
+  "author": "jangedoo",
+  "description": "SanoIR-General is a synthetic retrieval dataset designed for training and evaluating embedding models for various domains in Nepali/English and mixed languages with diverse style. Each example contains a query written in Nepali/English, one relevant and four negative passages in Nepali. The dataset covers 15 diverse domains and includes a challenge test split mined using multilingual-e5-small. The dataset was created using the following approach: Using seed of domain and sub-domain, an LLM…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "text-retrieval",
+    "text-ranking"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 6421,
+      "bytes": 22320024
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1K<n<10K",
+  "license": null,
+  "gated": false,
+  "downloads": 36,
+  "likes": 0,
+  "created_at": "2026-07-15T13:28:25.000Z",
+  "last_modified": "2026-07-15T14:31:14.000Z",
+  "upstream_sha": "7e53250964a040dbad2aa11d95855548a7c6717e",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/jangedoo/sanoir-general",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "7e53250964a040dbad2aa11d95855548a7c6717e",
+    "upstream_last_modified": "2026-07-15T14:31:14.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 7e53250)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "jangedoo"
+      ],
+      "source": "https://huggingface.co/datasets/jangedoo/sanoir-general",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-retrieval",
+        "text-ranking"
+      ],
+      "source": "https://huggingface.co/datasets/jangedoo/sanoir-general",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/jangedoo/sanoir-general/raw/7e53250964a040dbad2aa11d95855548a7c6717e/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:16:07.012Z",
+      "upstream_sha": "7e53250964a040dbad2aa11d95855548a7c6717e"
+    },
+    "landing_page": null,
+    "score": 0,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "id": "hfm:epfml/FineWeb2-HQ-PlusPlus-Classifier",
+  "type": "model",
+  "source": "huggingface",
+  "title": "FineWeb2-HQ-PlusPlus-Classifier",
+  "hf_id": "epfml/FineWeb2-HQ-PlusPlus-Classifier",
+  "url": "https://huggingface.co/epfml/FineWeb2-HQ-PlusPlus-Classifier",
+  "author": "epfml",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 101,
+  "scope": "multilingual",
+  "tasks": [],
+  "modalities": [],
+  "media": "text",
+  "library": null,
+  "base_model": [],
+  "datasets_used": [],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 0,
+  "likes": 0,
+  "created_at": "2026-10-07T07:20:16.000Z",
+  "last_modified": "2026-10-09T07:39:42.000Z",
+  "upstream_sha": "d66455806e468f9fb71a54fca4f980eac3e6e723",
+  "arxiv": [
+    "2610.11585"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/epfml/FineWeb2-HQ-PlusPlus-Classifier",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:npi"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "d66455806e468f9fb71a54fca4f980eac3e6e723",
+    "upstream_last_modified": "2026-10-09T07:39:42.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha d664558)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/epfml/FineWeb2-HQ-PlusPlus-Classifier",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "epfml"
+      ],
+      "source": "https://huggingface.co/epfml/FineWeb2-HQ-PlusPlus-Classifier",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2610.11585",
+      "title": "Adapting English Quality Classifiers for Multilingual LLM Pretraining Data Selection",
+      "year": 2026,
+      "authors": [
+        "Vinko Sabolčec",
+        "Bettina Messmer",
+        "Yassine Turki",
+        "Martin Jaggi"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2610.11585",
+      "pdf": "https://arxiv.org/pdf/2610.11585",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.997Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/epfml/FineWeb2-HQ-PlusPlus-Classifier"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

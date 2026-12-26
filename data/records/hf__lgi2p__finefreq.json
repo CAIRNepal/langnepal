@@ -1,0 +1,179 @@
+{
+  "id": "hf:lgi2p/finefreq",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "FineFreq",
+  "hf_id": "lgi2p/finefreq",
+  "url": "https://huggingface.co/datasets/lgi2p/finefreq",
+  "author": "lgi2p",
+  "description": "FineFreq is a large-scale multilingual character frequency dataset derived from 96.6 trillion characters across 1900+ languages, built from the FineWeb and FineWeb2 corpora. It provides per-language frequency tables with year-level temporal resolution, covering the period 2013–2025. Dataset Structure Each file (per language-script pair) contains fields as follows: Column Description iso_639_3 ISO 639‑3 language code script Unicode script (e.g. Latn, Cyrl, Hani)…",
+  "languages": [
+    "awa",
+    "bho",
+    "dty",
+    "kle",
+    "kru",
+    "lif",
+    "mag",
+    "mai",
+    "new",
+    "npi",
+    "rjs",
+    "sat",
+    "suz",
+    "taj",
+    "thl",
+    "xsr"
+  ],
+  "language_count": 1814,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 746,
+  "likes": 1,
+  "created_at": "2025-12-09T16:01:21.000Z",
+  "last_modified": "2025-12-11T12:58:08.000Z",
+  "upstream_sha": "d632365ef1c86c734960caa962eaa2d4038c715a",
+  "arxiv": [
+    "2512.09701"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/lgi2p/finefreq",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bho",
+      "tag:language:dty",
+      "tag:language:kle",
+      "tag:language:kru",
+      "tag:language:lif",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:new",
+      "tag:language:npi",
+      "tag:language:rjs",
+      "tag:language:sat",
+      "tag:language:suz",
+      "tag:language:taj",
+      "tag:language:thl",
+      "tag:language:xsr"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "d632365ef1c86c734960caa962eaa2d4038c715a",
+    "upstream_last_modified": "2025-12-11T12:58:08.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha d632365)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/lgi2p/finefreq",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "lgi2p"
+      ],
+      "source": "https://huggingface.co/datasets/lgi2p/finefreq",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{Xu2025finefreq,\n  title={FineFreq: A Multilingual Character Frequency Dataset from Web-Scale Text},\n  author={Binbin Xu},\n  journal={arXiv preprint arXiv:2512.09701},\n  year={2025}, \n  url = {https://arxiv.org/abs/2512.09701}\n}",
+      "source": "https://huggingface.co/datasets/lgi2p/finefreq/raw/d632365ef1c86c734960caa962eaa2d4038c715a/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/lgi2p/finefreq/raw/d632365ef1c86c734960caa962eaa2d4038c715a/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:46.021Z",
+      "upstream_sha": "d632365ef1c86c734960caa962eaa2d4038c715a"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2512.09701",
+      "title": "FineFreq: A Multilingual Character Frequency Dataset from Web-Scale Text",
+      "year": 2025,
+      "authors": [
+        "Binbin Xu"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2512.09701",
+      "pdf": "https://arxiv.org/pdf/2512.09701",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/lgi2p/finefreq",
+          "https://huggingface.co/datasets/lgi2p/finefreq/raw/d632365ef1c86c734960caa962eaa2d4038c715a/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

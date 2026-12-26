@@ -1,0 +1,119 @@
+{
+  "id": "hf:Sagar32/NepaliDevanagariSentimentAnalysis",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali Sentiment Dataset",
+  "hf_id": "Sagar32/NepaliDevanagariSentimentAnalysis",
+  "url": "https://huggingface.co/datasets/Sagar32/NepaliDevanagariSentimentAnalysis",
+  "author": "Sagar32",
+  "description": "Nepali Sentiment Dataset (Devanagari) Dataset Summary This dataset contains Nepali sentences in Devanagari script labeled with sentiment classes: Negative, Neutral, and Positive. Supported Tasks Sentiment analysis / text classification Languages Nepali (ne) — Devanagari script Dataset Structure Data Instances Each example contains: text: Nepali sentence (string) label: one of {negative, neutral…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [
+    "sentiment-analysis"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "mit",
+  "gated": false,
+  "downloads": 122,
+  "likes": 1,
+  "created_at": "2025-12-20T15:58:15.000Z",
+  "last_modified": "2025-12-20T16:17:42.000Z",
+  "upstream_sha": "077a05bae91e99012b8d96b8da02dda83bab4a91",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Sagar32/NepaliDevanagariSentimentAnalysis",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "077a05bae91e99012b8d96b8da02dda83bab4a91",
+    "upstream_last_modified": "2025-12-20T16:17:42.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 077a05b)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/Sagar32/NepaliDevanagariSentimentAnalysis",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Sagar32"
+      ],
+      "source": "https://huggingface.co/datasets/Sagar32/NepaliDevanagariSentimentAnalysis",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "- Sentiment analysis / text classification",
+      "source": "https://huggingface.co/datasets/Sagar32/NepaliDevanagariSentimentAnalysis/raw/077a05bae91e99012b8d96b8da02dda83bab4a91/README.md",
+      "via": "dataset card § Supported Tasks"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/Sagar32/NepaliDevanagariSentimentAnalysis",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Sagar32/NepaliDevanagariSentimentAnalysis/raw/077a05bae91e99012b8d96b8da02dda83bab4a91/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:26.075Z",
+      "upstream_sha": "077a05bae91e99012b8d96b8da02dda83bab4a91"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "citation"
+    ]
+  }
+}

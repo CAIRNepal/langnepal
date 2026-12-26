@@ -1,0 +1,124 @@
+{
+  "id": "hf:OpenVoiceOS/hass-intent-templates",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "OVOS Hass Intent Templates",
+  "hf_id": "OpenVoiceOS/hass-intent-templates",
+  "url": "https://huggingface.co/datasets/OpenVoiceOS/hass-intent-templates",
+  "author": "OpenVoiceOS",
+  "description": "Purpose. This dataset was collected specifically for intent-parser benchmarking, independently from any OVOS skill. Skill-derived utterances tend to overfit the exact phrasings a plugin was tuned on; this data is drawn from a disjoint source so it measures whether an OVOS intent plugin generalizes rather than memorizes. It is part of the OVOS intent-classification datasets used by the OVOS Plugin Arena intent benchmark. Funding Developed by TigreGotico for OpenVoiceOS as part…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 57,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [
+    "intent-classification",
+    "slot-filling"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 155,
+  "likes": 0,
+  "created_at": "2026-06-02T09:05:35.000Z",
+  "last_modified": "2026-06-13T00:58:51.000Z",
+  "upstream_sha": "6d2c98660596082a3c989a201d7fb56691103cda",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/OpenVoiceOS/hass-intent-templates",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "6d2c98660596082a3c989a201d7fb56691103cda",
+    "upstream_last_modified": "2026-06-13T00:58:51.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 6d2c986)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/OpenVoiceOS/hass-intent-templates",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Same as upstream Home Assistant `intents` repository: Apache-2.0.",
+      "source": "https://huggingface.co/datasets/OpenVoiceOS/hass-intent-templates/raw/6d2c98660596082a3c989a201d7fb56691103cda/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "OpenVoiceOS"
+      ],
+      "source": "https://huggingface.co/datasets/OpenVoiceOS/hass-intent-templates",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": {
+      "value": "1. **Source**: `hassil` YAML grammar files from the Home Assistant\n   `intents` repository (upstream community translations).\n2. **Grammar rewrite**: `hassil` rules → OVOS-INTENT-2 `.intent` / `.voc` / `.entity`.\n3. **Sample expansion**: A bounded depth-first traversal (≤ 20 000 paths) flattens\n   the grammar into concrete test utterances; slot values are inlined from\n   `.entity` files.\n4. **Drops audited**: 2 279 rows were dropped during expansion—1 014 because\n   all expansion paths were invalid, 756 due to cartesian explosion past the\n   20 k cap, and 509 because the template contained Jinja response-only\n   interpolations that cannot be statically flattened.",
+      "source": "https://huggingface.co/datasets/OpenVoiceOS/hass-intent-templates/raw/6d2c98660596082a3c989a201d7fb56691103cda/README.md",
+      "via": "dataset card § Conversion methodology"
+    },
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/OpenVoiceOS/hass-intent-templates",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/OpenVoiceOS/hass-intent-templates/raw/6d2c98660596082a3c989a201d7fb56691103cda/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:59.739Z",
+      "upstream_sha": "6d2c98660596082a3c989a201d7fb56691103cda"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "uses",
+      "citation"
+    ]
+  }
+}

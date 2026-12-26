@@ -1,0 +1,120 @@
+{
+  "id": "hf:nishaantshah/nepglish-banking-dataset",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepglish-banking-dataset",
+  "hf_id": "nishaantshah/nepglish-banking-dataset",
+  "url": "https://huggingface.co/datasets/nishaantshah/nepglish-banking-dataset",
+  "author": "nishaantshah",
+  "description": "NepGlish Banking NLU Dataset 3,157 synthetic NepGlish (Nepali–English code-switched) banking queries annotated with 20 intent classes and 6 slot types, designed for fine-tuning LLMs on financial NLU tasks in the Nepali context. Dataset Statistics Split Samples Train 2,848 Validation 147 Test 162 Total 3,157 Slot types: recipient, amount (integer NPR), frequency (daily / weekly / monthly), card_number, biller, account_type (SAVINGS / CURRENT).…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "text-classification",
+    "token-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 43,
+  "likes": 0,
+  "created_at": "2026-07-08T00:06:49.000Z",
+  "last_modified": "2026-09-15T09:51:43.000Z",
+  "upstream_sha": "f12c3d69dab4e3ce70d80f38336d434cf5802d1f",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/nishaantshah/nepglish-banking-dataset",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "f12c3d69dab4e3ce70d80f38336d434cf5802d1f",
+    "upstream_last_modified": "2026-09-15T09:51:43.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha f12c3d6)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/nishaantshah/nepglish-banking-dataset",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "nishaantshah"
+      ],
+      "source": "https://huggingface.co/datasets/nishaantshah/nepglish-banking-dataset",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification",
+        "token-classification"
+      ],
+      "source": "https://huggingface.co/datasets/nishaantshah/nepglish-banking-dataset",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- Queries are generated from templates plus noise/romanisation augmentation, not collected from\n  users. 69 % of test queries share a template skeleton with a training query, so results on this\n  test set measure in-distribution performance.\n- Class balance is skewed: `fund_transfer` + `recurring_transfer` are 62 % of train; several\n  intents have only 2–3 test examples.\n- Uploads before 2026-09-14 had corrupted `frequency` and `account_type` labels (the value was drawn\n  at random instead of read from the query); 362 labels were repaired in this version.",
+      "source": "https://huggingface.co/datasets/nishaantshah/nepglish-banking-dataset/raw/f12c3d69dab4e3ce70d80f38336d434cf5802d1f/README.md",
+      "via": "dataset card § Known limitations"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/nishaantshah/nepglish-banking-dataset/raw/f12c3d69dab4e3ce70d80f38336d434cf5802d1f/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:25.871Z",
+      "upstream_sha": "f12c3d69dab4e3ce70d80f38336d434cf5802d1f"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

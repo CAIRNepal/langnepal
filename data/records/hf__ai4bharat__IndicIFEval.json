@@ -1,0 +1,174 @@
+{
+  "id": "hf:ai4bharat/IndicIFEval",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "IndicIFEval",
+  "hf_id": "ai4bharat/IndicIFEval",
+  "url": "https://huggingface.co/datasets/ai4bharat/IndicIFEval",
+  "author": "ai4bharat",
+  "description": "IndicIFEval Paper | GitHub Instruction-following benchmarks remain predominantly English-centric, leaving a critical evaluation gap for the hundreds of millions of Indic language speakers. We introduce IndicIFEval, a benchmark evaluating constrained generation of LLMs across 14 Indic languages using automatically verifiable, rule-based instructions. It combines two complementary tracks: IndicIFEval-Trans, translated prompts from IFEval carefully localized for Indic…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 15,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 24538,
+      "bytes": 12870090
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10K<n<100K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 2187,
+  "likes": 4,
+  "created_at": "2026-02-23T21:58:26.000Z",
+  "last_modified": "2026-12-01T17:24:38.000Z",
+  "upstream_sha": "fed97cb8bb6bc5cc3236352f4e4c3d16c4db28c9",
+  "arxiv": [
+    "2602.22125"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/ai4bharat/IndicIFEval",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "fed97cb8bb6bc5cc3236352f4e4c3d16c4db28c9",
+    "upstream_last_modified": "2026-12-01T17:24:38.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 4343c1b)",
+        "run_url": null
+      },
+      {
+        "at": "2026-12-01T21:08:41.990Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 4343c1b → fed97cb",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/46745413978"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/ai4bharat/IndicIFEval",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ai4bharat"
+      ],
+      "source": "https://huggingface.co/datasets/ai4bharat/IndicIFEval",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/ai4bharat/IndicIFEval",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{jayakumar2026indicifeval,\n      title={IndicIFEval: A Benchmark for Verifiable Instruction-Following Evaluation in 14 Indic Languages}, \n      author={Thanmay Jayakumar and Mohammed Safi Ur Rahman Khan and Raj Dabre and Ratish Puduppully and Anoop Kunchukuttan},\n      year={2026},\n      eprint={2602.22125},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2602.22125}, \n}",
+      "source": "https://huggingface.co/datasets/ai4bharat/IndicIFEval/raw/fed97cb8bb6bc5cc3236352f4e4c3d16c4db28c9/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/ai4bharat/IndicIFEval/raw/fed97cb8bb6bc5cc3236352f4e4c3d16c4db28c9/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-01T21:09:09.297Z",
+      "upstream_sha": "fed97cb8bb6bc5cc3236352f4e4c3d16c4db28c9"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2602.22125",
+      "title": "IndicIFEval: A Benchmark for Verifiable Instruction-Following Evaluation in 14 Indic Languages",
+      "year": 2026,
+      "authors": [
+        "Thanmay Jayakumar",
+        "Mohammed Safi Ur Rahman Khan",
+        "Raj Dabre",
+        "Ratish Puduppully",
+        "Anoop Kunchukuttan"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2602.22125",
+      "pdf": "https://arxiv.org/pdf/2602.22125",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.988Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/ai4bharat/IndicIFEval",
+          "https://huggingface.co/datasets/ai4bharat/IndicIFEval/raw/fed97cb8bb6bc5cc3236352f4e4c3d16c4db28c9/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

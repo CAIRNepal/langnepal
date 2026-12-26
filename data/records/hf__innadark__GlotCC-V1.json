@@ -1,0 +1,182 @@
+{
+  "id": "hf:innadark/GlotCC-V1",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "GlotCC-V1",
+  "hf_id": "innadark/GlotCC-V1",
+  "url": "https://huggingface.co/datasets/innadark/GlotCC-V1",
+  "author": "innadark",
+  "description": "Dataset Summary GlotCC-V1.0 is a document-level, general domain dataset derived from CommonCrawl, covering more than 1000 languages.It is built using the GlotLID language identification and Ungoliant pipeline from CommonCrawl.We release our pipeline as open-source at https://github.com/cisnlp/GlotCC. List of Languages: See https://datasets-server.huggingface.co/splits?dataset=cis-lmu/GlotCC-V1 to get the list of splits available. Usage (Huggingface Hub --…",
+  "languages": [
+    "awa",
+    "bho",
+    "kru",
+    "lif",
+    "mag",
+    "mai",
+    "npi",
+    "new",
+    "rjs",
+    "sat",
+    "suz",
+    "taj",
+    "thl",
+    "xsr"
+  ],
+  "language_count": 1397,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1B<n<10B",
+  "license": "cc0-1.0",
+  "gated": false,
+  "downloads": 278,
+  "likes": 2,
+  "created_at": "2026-01-09T14:59:22.000Z",
+  "last_modified": "2026-01-09T14:59:24.000Z",
+  "upstream_sha": "9c882a3c259df67f988998be5cc2ba5059bfed2f",
+  "arxiv": [
+    "2410.23825"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/innadark/GlotCC-V1",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:awa",
+      "tag:language:bho",
+      "tag:language:kru",
+      "tag:language:lif",
+      "tag:language:mag",
+      "tag:language:mai",
+      "tag:language:nep",
+      "tag:language:new",
+      "tag:language:npi",
+      "tag:language:rjs",
+      "tag:language:sat",
+      "tag:language:suz",
+      "tag:language:taj",
+      "tag:language:thl",
+      "tag:language:xsr"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "9c882a3c259df67f988998be5cc2ba5059bfed2f",
+    "upstream_last_modified": "2026-01-09T14:59:24.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 9c882a3)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc0-1.0",
+      "source": "https://huggingface.co/datasets/innadark/GlotCC-V1",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "GlotCC data is released under the following licensing scheme: We do not own any of the text from which this data has been extracted. The data is licensed under the terms of the CommonCrawl [Terms of Use](https://commoncrawl.org/terms-of-use). We license the actual packaging, metadata, and annotations of this data under the Creative Commons [CC0 license](https://github.com/cisnlp/GlotCC/blob/main/LICENSE).",
+      "source": "https://huggingface.co/datasets/innadark/GlotCC-V1/raw/9c882a3c259df67f988998be5cc2ba5059bfed2f/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "innadark"
+      ],
+      "source": "https://huggingface.co/datasets/innadark/GlotCC-V1",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{kargaran2024glotcc,\n  title     = {Glot{CC}: An Open Broad-Coverage CommonCrawl Corpus and Pipeline for Minority Languages},\n  author    = {Kargaran, Amir Hossein and Yvon, Fran{\\c{c}}ois and Sch{\\\"u}tze, Hinrich},\n  journal   = {Advances in Neural Information Processing Systems},\n  year      = {2024},\n  url       = {https://arxiv.org/abs/2410.23825}\n}",
+      "source": "https://huggingface.co/datasets/innadark/GlotCC-V1/raw/9c882a3c259df67f988998be5cc2ba5059bfed2f/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/innadark/GlotCC-V1/raw/9c882a3c259df67f988998be5cc2ba5059bfed2f/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:41.701Z",
+      "upstream_sha": "9c882a3c259df67f988998be5cc2ba5059bfed2f"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2410.23825",
+      "title": "GlotCC: An Open Broad-Coverage CommonCrawl Corpus and Pipeline for Minority Languages",
+      "year": 2024,
+      "authors": [
+        "Amir Hossein Kargaran",
+        "François Yvon",
+        "Hinrich Schütze"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2410.23825",
+      "pdf": "https://arxiv.org/pdf/2410.23825",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.989Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/innadark/GlotCC-V1",
+          "https://huggingface.co/datasets/innadark/GlotCC-V1/raw/9c882a3c259df67f988998be5cc2ba5059bfed2f/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "id": "hf:ahelk/ccaligned_multilingual",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "CCAligned",
+  "hf_id": "ahelk/ccaligned_multilingual",
+  "url": "https://huggingface.co/datasets/ahelk/ccaligned_multilingual",
+  "author": "ahelk",
+  "description": "CCAligned consists of parallel or comparable web-document pairs in 137 languages aligned with English. These web-document pairs were constructed by performing language identification on raw web-documents, and ensuring corresponding language codes were corresponding in the URLs of web documents. This pattern matching approach yielded more than 100 million aligned documents paired with English. Recognizing that each English document was often aligned to mulitple documents in different target language, we can join on English documents to obtain aligned documents that directly pair two non-English documents (e.g., Arabic-French).",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 126,
+  "scope": "multilingual",
+  "tasks": [
+    "other"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 839,
+      "bytes": 11491928
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "n<1K",
+  "license": "unknown",
+  "gated": false,
+  "downloads": 295,
+  "likes": 9,
+  "created_at": "2022-03-02T23:29:22.000Z",
+  "last_modified": "2024-01-18T11:02:11.000Z",
+  "upstream_sha": "732e0c60b22e16ea2fddcf7b10e4eeff64f88caa",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/ahelk/ccaligned_multilingual",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "732e0c60b22e16ea2fddcf7b10e4eeff64f88caa",
+    "upstream_last_modified": "2024-01-18T11:02:11.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 732e0c6)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "unknown",
+      "source": "https://huggingface.co/datasets/ahelk/ccaligned_multilingual",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "ahelk"
+      ],
+      "source": "https://huggingface.co/datasets/ahelk/ccaligned_multilingual",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "no-annotation"
+      ],
+      "source": "https://huggingface.co/datasets/ahelk/ccaligned_multilingual/raw/732e0c60b22e16ea2fddcf7b10e4eeff64f88caa/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/ahelk/ccaligned_multilingual/raw/732e0c60b22e16ea2fddcf7b10e4eeff64f88caa/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/ahelk/ccaligned_multilingual/raw/732e0c60b22e16ea2fddcf7b10e4eeff64f88caa/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "other"
+      ],
+      "source": "https://huggingface.co/datasets/ahelk/ccaligned_multilingual",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": {
+      "value": "The dataset consists of people who have donated their voice online. You agree to not attempt to determine the identity of speakers in this dataset.",
+      "source": "https://huggingface.co/datasets/ahelk/ccaligned_multilingual/raw/732e0c60b22e16ea2fddcf7b10e4eeff64f88caa/README.md",
+      "via": "dataset card § Personal and Sensitive Information"
+    },
+    "citation": {
+      "value": "@inproceedings{elkishky_ccaligned_2020,\n author = {El-Kishky, Ahmed and Chaudhary, Vishrav and Guzm{\\'a}n, Francisco and Koehn, Philipp},\n booktitle = {Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP 2020)},\n month = {November},\n title = {{CCAligned}: A Massive Collection of Cross-lingual Web-Document Pairs},\n year = {2020}\n address = \"Online\",\n publisher = \"Association for Computational Linguistics\",\n url = \"https://www.aclweb.org/anthology/2020.emnlp-main.480\",\n doi = \"10.18653/v1/2020.emnlp-main.480\",\n pages = \"5960--5969\"\n}",
+      "source": "https://huggingface.co/datasets/ahelk/ccaligned_multilingual/raw/732e0c60b22e16ea2fddcf7b10e4eeff64f88caa/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/ahelk/ccaligned_multilingual/raw/732e0c60b22e16ea2fddcf7b10e4eeff64f88caa/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:36.723Z",
+      "upstream_sha": "732e0c60b22e16ea2fddcf7b10e4eeff64f88caa"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.18653/v1/2020.emnlp-main.480",
+      "title": "CCAligned: A Massive Collection of Cross-Lingual Web-Document Pairs",
+      "year": 2020,
+      "authors": [
+        "Ahmed El-Kishky",
+        "Vishrav Chaudhary",
+        "Francisco Guzmán",
+        "Philipp Koehn"
+      ],
+      "venue": "Proceedings of the 2020 Conference on Empirical Methods in Natural Language Processing (EMNLP)",
+      "url": "http://dx.doi.org/10.18653/v1/2020.emnlp-main.480",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:58.004Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/ahelk/ccaligned_multilingual/raw/732e0c60b22e16ea2fddcf7b10e4eeff64f88caa/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

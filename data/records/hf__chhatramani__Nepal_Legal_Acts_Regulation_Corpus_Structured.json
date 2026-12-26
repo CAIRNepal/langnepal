@@ -1,0 +1,120 @@
+{
+  "id": "hf:chhatramani/Nepal_Legal_Acts_Regulation_Corpus_Structured",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepal_Legal_Acts_Regulation_Corpus_Structured",
+  "hf_id": "chhatramani/Nepal_Legal_Acts_Regulation_Corpus_Structured",
+  "url": "https://huggingface.co/datasets/chhatramani/Nepal_Legal_Acts_Regulation_Corpus_Structured",
+  "author": "chhatramani",
+  "description": "Nepal Legal Section‑Wise Pre‑training Corpus (2048‑Context SLM Edition) A high‑quality, section/Dafa‑wise corpus of Nepalese Acts (ऐन) and Regulations (नियमावली / नियमहरू), engineered for small language models that operate with a 2048‑token context window. 📊 Dataset Summary Metric Value Total Documents 1,054 – Nepali Acts (act, ne) 369 – English Acts (act, en) 366 – Nepali Regulations (regulation, ne) 319 Total Units (Sections / Rules /…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "text-generation",
+    "fill-mask"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 180,
+  "likes": 0,
+  "created_at": "2026-11-29T05:25:48.000Z",
+  "last_modified": "2026-11-29T05:56:57.000Z",
+  "upstream_sha": "319a5d97c06f0b67b3f0794625b25d77ee359ff8",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/Nepal_Legal_Acts_Regulation_Corpus_Structured",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-29T11:58:58.710Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "319a5d97c06f0b67b3f0794625b25d77ee359ff8",
+    "upstream_last_modified": "2026-11-29T05:56:57.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-29T11:58:58.710Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 319a5d9)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/46259810090"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/chhatramani/Nepal_Legal_Acts_Regulation_Corpus_Structured",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/Nepal_Legal_Acts_Regulation_Corpus_Structured",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "fill-mask"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/Nepal_Legal_Acts_Regulation_Corpus_Structured",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{chhatramani2026nepal_legal_sectionwise,\r\n  title        = {Nepal Legal Section‑Wise Pre‑training Corpus (2048‑Context SLM Edition)},\r\n  publisher    = {Hugging Face},\r\n  year         = 2026,\r\n  month        = nov,\r\n  version      = {v1.0},\r\n  url          = {[https://huggingface.co/datasets/chhatramani/Nepal_Legal_Acts_Regulation_Corpus_Structured](https://huggingface.co/datasets/chhatramani/Nepal_Legal_Acts_Regulation_Corpus_Structured)},\r\n  doi          = {10.57967/hf/xxxxxx},\r\n  note         = {CC‑BY‑4.0}\r\n}",
+      "source": "https://huggingface.co/datasets/chhatramani/Nepal_Legal_Acts_Regulation_Corpus_Structured/raw/319a5d97c06f0b67b3f0794625b25d77ee359ff8/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/Nepal_Legal_Acts_Regulation_Corpus_Structured/raw/319a5d97c06f0b67b3f0794625b25d77ee359ff8/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-29T11:59:30.082Z",
+      "upstream_sha": "319a5d97c06f0b67b3f0794625b25d77ee359ff8"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

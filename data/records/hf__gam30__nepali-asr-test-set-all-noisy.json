@@ -1,0 +1,128 @@
+{
+  "id": "hf:gam30/nepali-asr-test-set-all-noisy",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepali-asr-test-set-all-noisy",
+  "hf_id": "gam30/nepali-asr-test-set-all-noisy",
+  "url": "https://huggingface.co/datasets/gam30/nepali-asr-test-set-all-noisy",
+  "author": "gam30",
+  "description": "Nepali ASR Test Set - All Noisy A curated dataset of Nepali speech with synthetic noise for automatic speech recognition (ASR) research and testing. Dataset Overview This dataset contains 726 audio samples of Nepali speech with noise augmentation, derived from the FLEURS (Google Federated Learning for Emoji Recognition via Speech) test set. Key Characteristics Property Value Language Nepali Source FLEURS Google Test Set Number of…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 0,
+  "scope": "focused",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text",
+    "audio"
+  ],
+  "media": "audio",
+  "volume": {
+    "total": {
+      "rows": 726,
+      "bytes": 261808
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "n<1K",
+  "license": null,
+  "gated": false,
+  "downloads": 22,
+  "likes": 0,
+  "created_at": "2026-03-31T14:25:54.000Z",
+  "last_modified": "2026-04-06T13:34:53.000Z",
+  "upstream_sha": "578e14d388ebecceebe7f95c015ec5eecd7b89e2",
+  "arxiv": [],
+  "doi": null,
+  "inferred_languages": [
+    "npi"
+  ],
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/gam30/nepali-asr-test-set-all-noisy",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "578e14d388ebecceebe7f95c015ec5eecd7b89e2",
+    "upstream_last_modified": "2026-04-06T13:34:53.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 578e14d)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": {
+      "value": "This dataset inherits the license from FLEURS: **CC-BY-4.0**\n\nYou are free to:\n- Share and use the dataset\n- Adapt and modify the data\n- Use for commercial purposes\n\nWith the condition:\n- Attribution to the original FLEURS dataset and creators",
+      "source": "https://huggingface.co/datasets/gam30/nepali-asr-test-set-all-noisy/raw/578e14d388ebecceebe7f95c015ec5eecd7b89e2/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "gam30"
+      ],
+      "source": "https://huggingface.co/datasets/gam30/nepali-asr-test-set-all-noisy",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "This dataset is suitable for:\n\n1. **Robust ASR Model Training** - Training models on noisy speech\n2. **Noise Robustness Testing** - Evaluating ASR systems on noisy conditions\n3. **Domain Adaptation** - Fine-tuning pre-trained models on Nepali\n4. **Benchmark Evaluation** - Creating fairness and robustness benchmarks\n5. **Speech Enhancement Research** - Testing denoising techniques",
+      "source": "https://huggingface.co/datasets/gam30/nepali-asr-test-set-all-noisy/raw/578e14d388ebecceebe7f95c015ec5eecd7b89e2/README.md",
+      "via": "dataset card § Use Cases"
+    },
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@dataset{nepali_asr_noisy_2024,\n  title={Nepali ASR Test Set - All Noisy},\n  author={sangam},\n  year={2026},\n  publisher={Hugging Face},\n  url={https://huggingface.co/datasets/gam30/nepali-asr-test-set-all-noisy}\n}",
+      "source": "https://huggingface.co/datasets/gam30/nepali-asr-test-set-all-noisy/raw/578e14d388ebecceebe7f95c015ec5eecd7b89e2/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": {
+      "value": 2.28,
+      "source": "https://huggingface.co/datasets/gam30/nepali-asr-test-set-all-noisy/raw/578e14d388ebecceebe7f95c015ec5eecd7b89e2/README.md",
+      "via": "dataset card text: “es ## Dataset Statistics - **Total Samples**: 726 - **Total Audio Duration**: ~2.28 hours - **Average Duration**: ~22.4 seconds per sample - **Minimum Duration**: ~9.6 s”"
+    },
+    "card": {
+      "url": "https://huggingface.co/datasets/gam30/nepali-asr-test-set-all-noisy/raw/578e14d388ebecceebe7f95c015ec5eecd7b89e2/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:24:40.243Z",
+      "upstream_sha": "578e14d388ebecceebe7f95c015ec5eecd7b89e2"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "license",
+      "curators",
+      "collection"
+    ]
+  }
+}

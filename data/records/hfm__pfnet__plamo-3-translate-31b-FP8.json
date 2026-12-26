@@ -1,0 +1,115 @@
+{
+  "id": "hfm:pfnet/plamo-3-translate-31b-FP8",
+  "type": "model",
+  "source": "huggingface",
+  "title": "plamo-3-translate-31b-FP8",
+  "hf_id": "pfnet/plamo-3-translate-31b-FP8",
+  "url": "https://huggingface.co/pfnet/plamo-3-translate-31b-FP8",
+  "author": "pfnet",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 52,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [
+    "pfnet/plamo-3-translate-31b"
+  ],
+  "datasets_used": [],
+  "license": "other",
+  "gated": false,
+  "downloads": 182,
+  "likes": 4,
+  "created_at": "2026-10-27T06:55:57.000Z",
+  "last_modified": "2026-12-09T04:51:47.000Z",
+  "upstream_sha": "42fabcce2701f49b4c216a24d9db92664f171182",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/pfnet/plamo-3-translate-31b-FP8",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "42fabcce2701f49b4c216a24d9db92664f171182",
+    "upstream_last_modified": "2026-12-09T04:51:47.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 0589537)",
+        "run_url": null
+      },
+      {
+        "at": "2026-12-09T16:48:11.208Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 0589537 → 42fabcc",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48353458412"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/pfnet/plamo-3-translate-31b-FP8",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "pfnet"
+      ],
+      "source": "https://huggingface.co/pfnet/plamo-3-translate-31b-FP8",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/pfnet/plamo-3-translate-31b-FP8",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

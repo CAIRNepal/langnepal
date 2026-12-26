@@ -1,0 +1,121 @@
+{
+  "id": "hf:Somtharu181coder/Annex_7_Educational_Indicators_2024-2025",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Grounded Educational Indicators — Nepali SFT Dataset",
+  "hf_id": "Somtharu181coder/Annex_7_Educational_Indicators_2024-2025",
+  "url": "https://huggingface.co/datasets/Somtharu181coder/Annex_7_Educational_Indicators_2024-2025",
+  "author": "Somtharu181coder",
+  "description": "Grounded Educational Indicators — Nepali SFT Dataset File: grounded_education_indicators_nepali_sft.jsonl Records: 10,091 Language: Nepali (ne / ISO 639-3 npi), Devanagari script License: Apache-2.0 (permissive) Format: JSON Lines, ShareGPT-style conversational (human / gpt turns) Task type: Grounded question answering over structured (tabular) educational statistics Size on disk: ~15.5 MB 1. Overview This dataset is a supervised fine-tuning (SFT) corpus of 10…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "question-answering"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "10K<n<100K",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 43,
+  "likes": 0,
+  "created_at": "2026-08-30T04:50:35.000Z",
+  "last_modified": "2026-08-30T05:27:52.000Z",
+  "upstream_sha": "5a8b38227d3da3bf4fbfacaff27a740f3e4b3e24",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Somtharu181coder/Annex_7_Educational_Indicators_2024-2025",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "5a8b38227d3da3bf4fbfacaff27a740f3e4b3e24",
+    "upstream_last_modified": "2026-08-30T05:27:52.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 5a8b382)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/Somtharu181coder/Annex_7_Educational_Indicators_2024-2025",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Somtharu181coder"
+      ],
+      "source": "https://huggingface.co/datasets/Somtharu181coder/Annex_7_Educational_Indicators_2024-2025",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "question-answering"
+      ],
+      "source": "https://huggingface.co/datasets/Somtharu181coder/Annex_7_Educational_Indicators_2024-2025",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "1. **Local-unit name corruption.** Across all 724 distinct municipality/rural-municipality names detected in the dataset, **none contain a conjunct/halant character (्)**, while ordinary Nepali vocabulary in the same records does. This indicates the place names were corrupted upstream (most likely during extraction from the source Excel file, e.g. a legacy-font-to-Unicode mapping issue), producing misspelled place names such as \"एकदर गाउँपालिका\" where the correct form is likely \"एकडारा गाउँपालिका.\" **Numeric values and indicator terminology are not affected** — only proper place names. Downstream users should treat place-name strings as approximate and, if exact spelling matters, cross-reference against an official gazette of Nepal's 753 local levels before deployment.\n2. **Single source, single time period.** All records derive from one workbook covering FY 2024–2025. There is no temporal variation (no year-over-year trend questions) and no cross-source verification.\n3. **Template-visible generation.** Answers closely mirror question phrasing (by design, for grounded QA), so a model trained solely on this data may over-fit to this phrasing style; consider mixing with paraphrase-diverse data for robustness.\n4. **No negative/unanswerable examples.** Every question has a directly retrievable answer in the source table; the dataset does not teach a model to recognize when data is missing or a question is out of scope.\n5. **Coverage skew.** 89.5% of records are at the local (mun…",
+      "source": "https://huggingface.co/datasets/Somtharu181coder/Annex_7_Educational_Indicators_2024-2025/raw/5a8b38227d3da3bf4fbfacaff27a740f3e4b3e24/README.md",
+      "via": "dataset card § 6. Known Limitations (see AUDITREPORT.md for full detail)"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "When redistributing, retain the original provenance metadata (`source`, `source_name`, `source_revision`, `source_row_id`) so that any downstream consumer can trace an answer back to \"Annex 7 Educational Indicators, 2024–2025,\" row/sheet level.\n\n---\n\n*This README was generated from a direct structural and statistical audit of the dataset file — see `AUDIT_REPORT.md` for the full methodology and findings.*",
+      "source": "https://huggingface.co/datasets/Somtharu181coder/Annex_7_Educational_Indicators_2024-2025/raw/5a8b38227d3da3bf4fbfacaff27a740f3e4b3e24/README.md",
+      "via": "dataset card § 8. Suggested Citation / Provenance Note"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Somtharu181coder/Annex_7_Educational_Indicators_2024-2025/raw/5a8b38227d3da3bf4fbfacaff27a740f3e4b3e24/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:15:16.210Z",
+      "upstream_sha": "5a8b38227d3da3bf4fbfacaff27a740f3e4b3e24"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

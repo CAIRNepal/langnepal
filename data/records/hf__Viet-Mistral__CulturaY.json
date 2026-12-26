@@ -1,0 +1,140 @@
+{
+  "id": "hf:Viet-Mistral/CulturaY",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "CulturaY",
+  "hf_id": "Viet-Mistral/CulturaY",
+  "url": "https://huggingface.co/datasets/Viet-Mistral/CulturaY",
+  "author": "Viet-Mistral",
+  "description": "CulturaY: A Large Cleaned Multilingual Dataset of 75 Languages Dataset Summary From the team that brought you CulturaX, we present CulturaY, another substantial multilingual dataset of 15TB (uncompressed)/3TB (zstd-compressed) that applies the same dataset cleaning methodology to the HPLT v1.1 dataset. Please note that HPLT v1.2 has also been released and is an alternative verison with different cleaning methodolgies. This data was used in part to train our SOTA…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 75,
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "fill-mask"
+  ],
+  "task_ids": [
+    "language-modeling",
+    "masked-language-modeling"
+  ],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1B<n<10B",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 50909,
+  "likes": 42,
+  "created_at": "2024-02-08T12:10:31.000Z",
+  "last_modified": "2024-03-30T23:07:37.000Z",
+  "upstream_sha": "dc71d24f9289f16d253a7458b0f9a9f1ce4a4b2f",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Viet-Mistral/CulturaY",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "dc71d24f9289f16d253a7458b0f9a9f1ce4a4b2f",
+    "upstream_last_modified": "2024-03-30T23:07:37.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha dc71d24)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/Viet-Mistral/CulturaY",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Viet-Mistral"
+      ],
+      "source": "https://huggingface.co/datasets/Viet-Mistral/CulturaY",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "no-annotation"
+      ],
+      "source": "https://huggingface.co/datasets/Viet-Mistral/CulturaY/raw/dc71d24f9289f16d253a7458b0f9a9f1ce4a4b2f/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": {
+      "value": [
+        "found"
+      ],
+      "source": "https://huggingface.co/datasets/Viet-Mistral/CulturaY/raw/dc71d24f9289f16d253a7458b0f9a9f1ce4a4b2f/README.md",
+      "via": "dataset card metadata"
+    },
+    "source_datasets": {
+      "value": [
+        "original"
+      ],
+      "source": "https://huggingface.co/datasets/Viet-Mistral/CulturaY/raw/dc71d24f9289f16d253a7458b0f9a9f1ce4a4b2f/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation",
+        "fill-mask"
+      ],
+      "source": "https://huggingface.co/datasets/Viet-Mistral/CulturaY",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{nguyen2024culturay,\n      title={CulturaY: A Large Cleaned Multilingual Dataset of 75 Languages}, \n      author={Thuat Nguyen, Huu Nguyen and Thien Nguyen},\n      year={2024},\n}",
+      "source": "https://huggingface.co/datasets/Viet-Mistral/CulturaY/raw/dc71d24f9289f16d253a7458b0f9a9f1ce4a4b2f/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Viet-Mistral/CulturaY/raw/dc71d24f9289f16d253a7458b0f9a9f1ce4a4b2f/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:18:27.565Z",
+      "upstream_sha": "dc71d24f9289f16d253a7458b0f9a9f1ce4a4b2f"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

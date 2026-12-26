@@ -1,0 +1,108 @@
+{
+  "id": "hfm:IsumiAI/Hy-MT3-1.8B-oQ4e",
+  "type": "model",
+  "source": "huggingface",
+  "title": "Hy-MT3-1.8B-oQ4e",
+  "hf_id": "IsumiAI/Hy-MT3-1.8B-oQ4e",
+  "url": "https://huggingface.co/IsumiAI/Hy-MT3-1.8B-oQ4e",
+  "author": "IsumiAI",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 99,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "mlx",
+  "base_model": [
+    "tencent/Hy-MT3-1.8B"
+  ],
+  "datasets_used": [],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 42,
+  "likes": 0,
+  "created_at": "2026-12-11T07:13:32.000Z",
+  "last_modified": "2026-12-11T07:15:18.000Z",
+  "upstream_sha": "4a839c5989df4f7f28d271b079d868534c7e5d21",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/IsumiAI/Hy-MT3-1.8B-oQ4e",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-12-11T19:38:03.761Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "4a839c5989df4f7f28d271b079d868534c7e5d21",
+    "upstream_last_modified": "2026-12-11T07:15:18.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-12-11T19:38:03.761Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 4a839c5)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/48860087093"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/IsumiAI/Hy-MT3-1.8B-oQ4e",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "IsumiAI"
+      ],
+      "source": "https://huggingface.co/IsumiAI/Hy-MT3-1.8B-oQ4e",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/IsumiAI/Hy-MT3-1.8B-oQ4e",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "id": "hf:diwass/nepali-english-bilingual-tts",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali-English Bilingual TTS Speech (Single Speaker)",
+  "hf_id": "diwass/nepali-english-bilingual-tts",
+  "url": "https://huggingface.co/datasets/diwass/nepali-english-bilingual-tts",
+  "author": "diwass",
+  "description": "Nepali-English Bilingual TTS Speech (Single Speaker) 1,122 read-speech recordings (1.39 hours) of one bilingual speaker reading both Nepali and English, recorded for text-to-speech. Every transcript is given in Devanagari, including the English sentences, which are written the way the English words sound to a Nepali speaker. The English clips also include the original English sentence. It was recorded to build the Nepali-English code-mixed VITS model, following the approach of…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "text-to-speech"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 171,
+  "likes": 0,
+  "created_at": "2026-12-01T08:35:44.000Z",
+  "last_modified": "2026-12-01T08:39:00.000Z",
+  "upstream_sha": "19cfc2d83395605d5b23d24d80e35dd25ebeee52",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/diwass/nepali-english-bilingual-tts",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-01T21:08:41.990Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "19cfc2d83395605d5b23d24d80e35dd25ebeee52",
+    "upstream_last_modified": "2026-12-01T08:39:00.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-01T21:08:41.990Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 19cfc2d)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/46745413978"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/diwass/nepali-english-bilingual-tts",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "**CC BY-SA 4.0.** The Nepali sentences come from Nepali Wikipedia, whose text is licensed\r\nCC BY-SA 4.0; credit goes to the Nepali Wikipedia contributors. Derived work must use the\r\nsame licence.",
+      "source": "https://huggingface.co/datasets/diwass/nepali-english-bilingual-tts/raw/19cfc2d83395605d5b23d24d80e35dd25ebeee52/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": "Diwas Shrestha, Aagav Ojha and Aabartan Man Karmacharya: Pulchowk Campus, Institute of\r\nEngineering, Tribhuvan University. Supervised by Asst. Prof. Sanjivan Satyal.",
+      "source": "https://huggingface.co/datasets/diwass/nepali-english-bilingual-tts/raw/19cfc2d83395605d5b23d24d80e35dd25ebeee52/README.md",
+      "via": "dataset card § Authors"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": {
+      "value": "The speaker is one of the authors and consents to releasing these recordings under the\r\nlicence below for research and education. Please do **not** use this data to clone or\r\nimpersonate the speaker for deceptive purposes or to create misleading audio.",
+      "source": "https://huggingface.co/datasets/diwass/nepali-english-bilingual-tts/raw/19cfc2d83395605d5b23d24d80e35dd25ebeee52/README.md",
+      "via": "dataset card § Consent and intended use"
+    },
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-to-speech"
+      ],
+      "source": "https://huggingface.co/datasets/diwass/nepali-english-bilingual-tts",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **One speaker** and about 1.39 hours: suited to voice adaptation of a pretrained\r\n  model, not to training a TTS model from scratch.\r\n- **Non-standard Devanagari spellings for some English words** (e.g. काल for *call*,\r\n  लाटे for *late*). They are kept because they are what was read and what the model was\r\n  trained on; the original English is in `english_text`.\r\n- **English sentences are template-based** and repetitive in structure.\r\n- **Nepali text comes from Wikipedia**, so it is formal and written-style rather than\r\n  conversational. A few transcripts keep small source quirks, such as a space before the\r\n  final \".\".\r\n- No code-mixed sentences are included.",
+      "source": "https://huggingface.co/datasets/diwass/nepali-english-bilingual-tts/raw/19cfc2d83395605d5b23d24d80e35dd25ebeee52/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{nepali_english_bilingual_tts_2026,\r\n  title  = {Nepali-English Bilingual TTS Speech (Single Speaker)},\r\n  author = {Diwas Shrestha and Aagav Ojha and Aabartan Man Karmacharya},\r\n  year   = {2026},\r\n  note   = {Pulchowk Campus, Institute of Engineering, Tribhuvan University},\r\n  url    = {https://huggingface.co/datasets/diwass/nepali-english-bilingual-tts}\r\n}",
+      "source": "https://huggingface.co/datasets/diwass/nepali-english-bilingual-tts/raw/19cfc2d83395605d5b23d24d80e35dd25ebeee52/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": {
+      "value": 1.39,
+      "source": "https://huggingface.co/datasets/diwass/nepali-english-bilingual-tts/raw/19cfc2d83395605d5b23d24d80e35dd25ebeee52/README.md",
+      "via": "dataset card text: “-English Bilingual TTS Speech (Single Speaker) 1,122 read-speech recordings (1.39 hours) of **one bilingual speaker reading both Nepali and English**, recorded for te”"
+    },
+    "card": {
+      "url": "https://huggingface.co/datasets/diwass/nepali-english-bilingual-tts/raw/19cfc2d83395605d5b23d24d80e35dd25ebeee52/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-01T21:09:08.583Z",
+      "upstream_sha": "19cfc2d83395605d5b23d24d80e35dd25ebeee52"
+    },
+    "landing_page": null,
+    "score": 4,
+    "missing": [
+      "collection"
+    ]
+  }
+}

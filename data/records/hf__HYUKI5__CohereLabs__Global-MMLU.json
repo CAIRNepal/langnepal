@@ -1,0 +1,188 @@
+{
+  "id": "hf:HYUKI5/CohereLabs__Global-MMLU",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "CohereLabs/Global-MMLU (mirror)",
+  "hf_id": "HYUKI5/CohereLabs__Global-MMLU",
+  "url": "https://huggingface.co/datasets/HYUKI5/CohereLabs__Global-MMLU",
+  "author": "HYUKI5",
+  "description": "CohereLabs/Global-MMLU（複製） データの内容 英語を含む 42 言語で、MMLU の多肢選択問題を訳したデータ。1 行が 1 問で、question に問題文、option_a から option_d に選択肢、answer に正解（A から D）が入る。subject と subject_category で分野が分かり、一部の問題には cultural_sensitivity_label で文化に依存する問題か中立な問題かの注釈が付く。翻訳は機械翻訳に、プロの翻訳者とクラウドソーシングによる事後編集を組み合わせて作られ、ライセンスは Apache 2.0。 データの概要 項目 値 行数 601,734（42 構成・84 分割の合計） 列数 17 容量 199.72 MB（ファイル 87 本） ファイルの形式 parquet 84、jpg 1 言語 en, ar, bn, es, fr, hi, ru, de, id, it, ja…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 42,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 601734,
+      "bytes": 464404005
+    },
+    "per_language": {
+      "npi": {
+        "rows": 14327,
+        "bytes": 17266900,
+        "configs": [
+          "ne"
+        ]
+      }
+    },
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100K<n<1M",
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 331,
+  "likes": 0,
+  "created_at": "2026-11-11T03:05:43.000Z",
+  "last_modified": "2026-11-12T07:14:34.000Z",
+  "upstream_sha": "fbc1e80131f9bcd88cfb45193de1cfb6491285e6",
+  "arxiv": [
+    "2412.03304"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/HYUKI5/CohereLabs__Global-MMLU",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "fbc1e80131f9bcd88cfb45193de1cfb6491285e6",
+    "upstream_last_modified": "2026-11-12T07:14:34.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha fbc1e80)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/datasets/HYUKI5/CohereLabs__Global-MMLU",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "This dataset can be used for any purpose, under the terms of the [Apache 2.0](https://opensource.org/license/apache-2-0) License.",
+      "source": "https://huggingface.co/datasets/HYUKI5/CohereLabs__Global-MMLU/raw/fbc1e80131f9bcd88cfb45193de1cfb6491285e6/README.md",
+      "via": "dataset card § Licensing Information"
+    },
+    "curators": {
+      "value": [
+        "HYUKI5"
+      ],
+      "source": "https://huggingface.co/datasets/HYUKI5/CohereLabs__Global-MMLU",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": {
+      "value": "The following is the breakdown of CS🗽, CA⚖️ and MA📝 samples in the final dataset.\n\n| Type of Annotation | Instances per language | No. of languages | Total instances\n|--------------------|------------------------|------------------|----------------|\n| Culturally Sensitive 🗽 | 792 | 42 | 33,264 |\n| Culturally Agnostic ⚖️ | 2058 |42 | 86,436 |\n| MMLU Annotated 📝| 2850 |42 | 119,700 |",
+      "source": "https://huggingface.co/datasets/HYUKI5/CohereLabs__Global-MMLU/raw/fbc1e80131f9bcd88cfb45193de1cfb6491285e6/README.md",
+      "via": "dataset card § Annotation Types"
+    },
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "CohereLabs/Global-MMLU"
+      ],
+      "source": "https://huggingface.co/datasets/HYUKI5/CohereLabs__Global-MMLU/raw/fbc1e80131f9bcd88cfb45193de1cfb6491285e6/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": {
+      "value": "A brief overview of limitations of this dataset is provided below.\n\n show limitations \n  \n- **Language and dialect coverage:** Global-MMLU focusses on 42 languages. However, this is still only a tiny fraction of the world’s linguistic diversity. Future work is needed to continue to improve evaluations beyond these 42 languages and take into account how technology serves different dialects.\n- **Uneven distribution of contributions:** The dataset contains translation post-edits from community volunteers, with a 'long tail' of volunteers making only one or two contributions. Similarly, there is a huge gap between languages with the highest number of contributions and ones with the lowest number of contributions. \n- **Toxic or offensive speech:** Our annotation process did not focus on flagging for toxic,harmful, or offensive speech, so it is possible that Global-MMLU contains some data that could be considered harmful. We believe this is of relatively low risk because of the nature of the original MMLU and the focus on examination material.\n- **Region Category Assignment:** For the annotation of geographically sensitive questions, we classified regions into six geographic regions (Africa, Asia, Europe, North America, Oceania,and South America). However, based upon discussions we would going forward recommend switching to the taxonomy proposed by the World Bank which is more granular and includes separate designations for Central America and Sub-Saharan Africa.\n- **Identifying c…",
+      "source": "https://huggingface.co/datasets/HYUKI5/CohereLabs__Global-MMLU/raw/fbc1e80131f9bcd88cfb45193de1cfb6491285e6/README.md",
+      "via": "dataset card § Known Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{singh2024globalmmluunderstandingaddressing,\n      title={Global MMLU: Understanding and Addressing Cultural and Linguistic Biases in Multilingual Evaluation}, \n      author={Shivalika Singh and Angelika Romanou and Clémentine Fourrier and David I. Adelani and Jian Gang Ngui and Daniel Vila-Suero and Peerat Limkonchotiwat and Kelly Marchisio and Wei Qi Leong and Yosephine Susanto and Raymond Ng and Shayne Longpre and Wei-Yin Ko and Madeline Smith and Antoine Bosselut and Alice Oh and Andre F. T. Martins and Leshem Choshen and Daphne Ippolito and Enzo Ferrante and Marzieh Fadaee and Beyza Ermis and Sara Hooker},\n      year={2024},\n      eprint={2412.03304},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2412.03304}, \n}",
+      "source": "https://huggingface.co/datasets/HYUKI5/CohereLabs__Global-MMLU/raw/fbc1e80131f9bcd88cfb45193de1cfb6491285e6/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/HYUKI5/CohereLabs__Global-MMLU/raw/fbc1e80131f9bcd88cfb45193de1cfb6491285e6/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-11-27T06:19:51.924Z",
+      "upstream_sha": "fbc1e80131f9bcd88cfb45193de1cfb6491285e6"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2412.03304",
+      "title": "Global MMLU: Understanding and Addressing Cultural and Linguistic Biases in Multilingual Evaluation",
+      "year": 2024,
+      "authors": [
+        "Shivalika Singh",
+        "Angelika Romanou",
+        "Clémentine Fourrier",
+        "David I. Adelani",
+        "Jian Gang Ngui",
+        "Daniel Vila-Suero",
+        "Peerat Limkonchotiwat",
+        "Kelly Marchisio"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2412.03304",
+      "pdf": "https://arxiv.org/pdf/2412.03304",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2026-12-26T10:02:57.987Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+        "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/HYUKI5/CohereLabs__Global-MMLU",
+          "https://huggingface.co/datasets/HYUKI5/CohereLabs__Global-MMLU/raw/fbc1e80131f9bcd88cfb45193de1cfb6491285e6/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

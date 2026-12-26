@@ -1,0 +1,108 @@
+{
+  "id": "hfm:TheStageAI/Elastic-whisper-large-v3-turbo",
+  "type": "model",
+  "source": "huggingface",
+  "title": "Elastic-whisper-large-v3-turbo",
+  "hf_id": "TheStageAI/Elastic-whisper-large-v3-turbo",
+  "url": "https://huggingface.co/TheStageAI/Elastic-whisper-large-v3-turbo",
+  "author": "TheStageAI",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 100,
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "modalities": [],
+  "media": "audio",
+  "library": null,
+  "base_model": [
+    "openai/whisper-large-v3-turbo"
+  ],
+  "datasets_used": [],
+  "license": "other",
+  "gated": false,
+  "downloads": 30,
+  "likes": 3,
+  "created_at": "2025-08-24T14:54:16.000Z",
+  "last_modified": "2026-10-19T17:43:13.000Z",
+  "upstream_sha": "9cb0bbfe0c89ed1250492f04bae5262c4d894387",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/TheStageAI/Elastic-whisper-large-v3-turbo",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "9cb0bbfe0c89ed1250492f04bae5262c4d894387",
+    "upstream_last_modified": "2026-10-19T17:43:13.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 9cb0bbf)",
+        "run_url": null
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/TheStageAI/Elastic-whisper-large-v3-turbo",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "TheStageAI"
+      ],
+      "source": "https://huggingface.co/TheStageAI/Elastic-whisper-large-v3-turbo",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/TheStageAI/Elastic-whisper-large-v3-turbo",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

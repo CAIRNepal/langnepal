@@ -1,0 +1,128 @@
+{
+  "id": "hfm:Horizon-Labs/language-detection-small",
+  "type": "model",
+  "source": "huggingface",
+  "title": "language-detection-small",
+  "hf_id": "Horizon-Labs/language-detection-small",
+  "url": "https://huggingface.co/Horizon-Labs/language-detection-small",
+  "author": "Horizon-Labs",
+  "description": "",
+  "languages": [
+    "npi",
+    "mai",
+    "bho",
+    "awa",
+    "mag",
+    "sat"
+  ],
+  "language_count": 181,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [
+    "jhu-clsp/mmBERT-small"
+  ],
+  "datasets_used": [
+    "HuggingFaceFW/fineweb-2",
+    "HuggingFaceFW/fineweb"
+  ],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 253,
+  "likes": 0,
+  "created_at": "2026-09-30T16:47:07.000Z",
+  "last_modified": "2026-11-29T23:17:05.000Z",
+  "upstream_sha": "f4bc3631fbc766b2ce1be9cfccb9707bad74ab09",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/Horizon-Labs/language-detection-small",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:awa",
+      "model-tag:bho",
+      "model-tag:mag",
+      "model-tag:mai",
+      "model-tag:npi",
+      "model-tag:sat"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "f4bc3631fbc766b2ce1be9cfccb9707bad74ab09",
+    "upstream_last_modified": "2026-11-29T23:17:05.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha ed87f19)",
+        "run_url": null
+      },
+      {
+        "at": "2026-11-30T13:44:16.849Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha ed87f19 → f4bc363",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/46431274653"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/Horizon-Labs/language-detection-small",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Horizon-Labs"
+      ],
+      "source": "https://huggingface.co/Horizon-Labs/language-detection-small",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/Horizon-Labs/language-detection-small",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

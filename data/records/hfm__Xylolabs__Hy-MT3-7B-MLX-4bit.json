@@ -1,0 +1,213 @@
+{
+  "id": "hfm:Xylolabs/Hy-MT3-7B-MLX-4bit",
+  "type": "model",
+  "source": "huggingface",
+  "title": "Hy-MT3-7B-MLX-4bit",
+  "hf_id": "Xylolabs/Hy-MT3-7B-MLX-4bit",
+  "url": "https://huggingface.co/Xylolabs/Hy-MT3-7B-MLX-4bit",
+  "author": "Xylolabs",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 99,
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "mlx",
+  "base_model": [
+    "tencent/Hy-MT3-7B"
+  ],
+  "datasets_used": [],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 615,
+  "likes": 0,
+  "created_at": "2026-11-26T10:52:37.000Z",
+  "last_modified": "2026-12-26T08:43:06.000Z",
+  "upstream_sha": "ebade4c1d3d03cb708d0c9c6464da2ac1c97062a",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/Xylolabs/Hy-MT3-7B-MLX-4bit",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "ebade4c1d3d03cb708d0c9c6464da2ac1c97062a",
+    "upstream_last_modified": "2026-12-26T08:43:06.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 75ef6b2)",
+        "run_url": null
+      },
+      {
+        "at": "2026-11-28T11:48:31.006Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 75ef6b2 → ed2fd45",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/46141522818"
+      },
+      {
+        "at": "2026-11-29T11:58:58.710Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha ed2fd45 → 9a7ec50",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/46259810090"
+      },
+      {
+        "at": "2026-12-03T02:21:14.076Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 9a7ec50 → 18b6eb5",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47018902133"
+      },
+      {
+        "at": "2026-12-05T11:59:46.756Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 18b6eb5 → 59b7302",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47517207492"
+      },
+      {
+        "at": "2026-12-06T11:58:11.952Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 59b7302 → 9310c80",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/47646525554"
+      },
+      {
+        "at": "2026-12-14T19:19:59.718Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 9310c80 → 58cdcf8",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49371011821"
+      },
+      {
+        "at": "2026-12-16T14:26:22.782Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 58cdcf8 → a2cb38e",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49819322498"
+      },
+      {
+        "at": "2026-12-18T09:39:42.074Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha a2cb38e → 03256ee",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50268160170"
+      },
+      {
+        "at": "2026-12-19T09:16:01.014Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 03256ee → 488ff14",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50469582805"
+      },
+      {
+        "at": "2026-12-20T09:25:37.504Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 488ff14 → 161e2a5",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50607284075"
+      },
+      {
+        "at": "2026-12-21T10:38:40.525Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 161e2a5 → 7356fdb",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50782055557"
+      },
+      {
+        "at": "2026-12-22T10:17:11.225Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 7356fdb → 1cdca17",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51031764282"
+      },
+      {
+        "at": "2026-12-24T10:26:07.011Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 1cdca17 → ef46b63",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51565167111"
+      },
+      {
+        "at": "2026-12-25T10:36:41.804Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha ef46b63 → 6fee7f6",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51771461777"
+      },
+      {
+        "at": "2026-12-26T10:02:26.516Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 6fee7f6 → ebade4c",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/Xylolabs/Hy-MT3-7B-MLX-4bit",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Xylolabs"
+      ],
+      "source": "https://huggingface.co/Xylolabs/Hy-MT3-7B-MLX-4bit",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/Xylolabs/Hy-MT3-7B-MLX-4bit",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

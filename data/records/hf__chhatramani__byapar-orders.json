@@ -1,0 +1,116 @@
+{
+  "id": "hf:chhatramani/byapar-orders",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "byapar-orders",
+  "hf_id": "chhatramani/byapar-orders",
+  "url": "https://huggingface.co/datasets/chhatramani/byapar-orders",
+  "author": "chhatramani",
+  "description": "Byapar Orders • 200,000 fictional messages Chhatramani Yadav. Self-generated retail messages using the seeded generator. No customer chats. 180,000 training, 10,000 development and 10,000 test. Each JSONL record contains an id, text, aligned whitespace tags, intent, items, nullable location and payment. Items describe mentioned products even for inquiries, edits and cancellations. Missing attributes are omitted. JSON arrays have one to three items. The splits use different…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "token-classification",
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "100K<n<1M",
+  "license": "mit",
+  "gated": false,
+  "downloads": 48,
+  "likes": 0,
+  "created_at": "2026-12-16T13:07:36.000Z",
+  "last_modified": "2026-12-16T13:07:40.000Z",
+  "upstream_sha": "f66ef0dc8e36d986359c3427cad4d8b30f6af1a8",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/byapar-orders",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-16T14:26:22.782Z",
+    "last_verified_at": "2026-12-26T10:02:26.516Z",
+    "upstream_sha": "f66ef0dc8e36d986359c3427cad4d8b30f6af1a8",
+    "upstream_last_modified": "2026-12-16T13:07:40.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690",
+      "actor": "tekrajchhetri",
+      "code_version": "11230fe3059348ef9b9e9daed8207d6d471995df"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-16T14:26:22.782Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha f66ef0d)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49819322498"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/datasets/chhatramani/byapar-orders",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/byapar-orders",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "token-classification",
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/byapar-orders",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/byapar-orders/raw/f66ef0dc8e36d986359c3427cad4d8b30f6af1a8/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-16T14:26:56.152Z",
+      "upstream_sha": "f66ef0dc8e36d986359c3427cad4d8b30f6af1a8"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}
