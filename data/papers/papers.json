@@ -2,11 +2,11 @@
   "_provenance": {
     "description": "Papers referenced by catalog records, resolved via the arXiv API, doi.org (CSL-JSON content negotiation) and optionally Semantic Scholar. resolved_via holds the exact request URL.",
     "generated_by": "langnepal.enrich",
-    "updated_at": "2026-12-28T11:34:46.541Z",
+    "updated_at": "2026-12-29T11:01:16.598Z",
     "workflow": "Sync Hugging Face",
-    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/52286265035",
+    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/52506133986",
     "actor": "tekrajchhetri",
-    "code_version": "a4d01232ec9bb4d0db4410809a8880df7a5df780"
+    "code_version": "20bc19c43c107b4d8f205202494b3fb0c3dc8ab1"
   },
   "papers": {
     "arxiv:1607.01759": {
@@ -6747,7 +6747,7 @@
       "id": "doi:10.1162/tacl_a_00595/117438/miracl-a-multilingual-retrieval-dataset-covering",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.1162/tacl_a_00595/117438/miracl-a-multilingual-retrieval-dataset-covering",
-      "fetched_at": "2026-12-28T11:34:43.839Z"
+      "fetched_at": "2026-12-29T11:01:14.025Z"
     },
     "doi:10.57967/hf/6575": {
       "id": "doi:10.57967/hf/6575",
@@ -7028,7 +7028,7 @@
       "id": "doi:10.1016/j.dib.2024.109986",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.1016/j.dib.2024.109986",
-      "fetched_at": "2026-12-28T11:34:44.182Z"
+      "fetched_at": "2026-12-29T11:01:14.372Z"
     },
     "doi:10.21437/sltu.2018-11": {
       "id": "doi:10.21437/sltu.2018-11",
@@ -14606,7 +14606,7 @@
       "id": "doi:10.5281/zenodo.24710413.svg",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.5281/zenodo.24710413.svg",
-      "fetched_at": "2026-12-28T11:34:44.618Z"
+      "fetched_at": "2026-12-29T11:01:14.881Z"
     },
     "doi:10.5281/zenodo.24710413": {
       "id": "doi:10.5281/zenodo.24710413",
@@ -15356,7 +15356,7 @@
       "id": "doi:10.5281/zenodo.25332013`",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.5281/zenodo.25332013%60",
-      "fetched_at": "2026-12-28T11:34:45.055Z"
+      "fetched_at": "2026-12-29T11:01:15.317Z"
     },
     "doi:10.5281/zenodo.25332013": {
       "id": "doi:10.5281/zenodo.25332013",
@@ -15378,7 +15378,7 @@
       "id": "doi:10.6084/m9.figshare.35360467`",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.6084/m9.figshare.35360467%60",
-      "fetched_at": "2026-12-28T11:34:45.581Z"
+      "fetched_at": "2026-12-29T11:01:15.758Z"
     },
     "doi:10.6084/m9.figshare.35360467": {
       "id": "doi:10.6084/m9.figshare.35360467",
@@ -15432,7 +15432,7 @@
       "id": "doi:10.7910/dvn/cxqc77",
       "status": "http_404",
       "resolved_via": "https://doi.org/10.7910/dvn/cxqc77",
-      "fetched_at": "2026-12-28T11:34:46.156Z"
+      "fetched_at": "2026-12-29T11:01:16.199Z"
     },
     "arxiv:2606.21408": {
       "id": "arxiv:2606.21408",
@@ -15934,6 +15934,95 @@
       "status": "link_only",
       "url": "https://aclanthology.org/2020.lrec-1.520",
       "fetched_at": "2026-12-27T10:20:22.678Z"
+    },
+    "arxiv:2611.02134": {
+      "id": "arxiv:2611.02134",
+      "arxiv": "2611.02134",
+      "title": "HaloGuard 2.0: An Open-Weights Constitutional Output Guard for Multilingual Response Safety",
+      "abstract": "An input guard decides whether a request reaches the model, but never sees what the model says. Harm that emerges during generation, because a jailbreak passed the input layer or a benign request drifted into operational detail, is visible only on the output side and only as tokens arrive. We present HaloGuard 2.0, an open-weight streaming output guard that assigns a safe/unsafe probability to every response token in a single forward pass, so a deployment can stop the stream once harm is confirmed. The guard reuses the constitution of HaloGuard 1.0, our input guard, to organise a 478,532-response training corpus, and supervises each token from the point where the response becomes harmful. We find that a guard trained on conventionally shaped data learns a shortcut specific to streaming: it judges the prompt instead of the response, and handles only 13.9% of matched safe/unsafe response pairs correctly. We correct this with a second phase on 106,043 counterfactual responses built around the base guard's own failure modes, and release the equal-weight average of the base and corrective models. On six English response-safety benchmarks, HaloGuard 2.0-0.8B reaches a macro F1 of 83.6 (83.3 on held-out halves of the decision-rule search), up from 72.8, with 38% fewer false positives. It matches the strongest full-response guards with 5-10x fewer parameters and is 2.6 points above the strongest streaming guard, Qwen3Guard-Stream-4B. A multilingual variant, HaloGuard 2.0-Poly-0.8B, trained on PolyGuardMix, reaches 83.1 F1 on the response labels of PolyGuardPrompts across 17 languages, 5.0 points above the strongest baseline. On one H100 the guard costs 0.37 ms per token per stream when moderating 64 concurrent responses. Both guards are hardened continuously through the weekly red-teaming protocol of HaloGuard 1.0, extended here to the output layer.",
+      "authors": [
+        "Ashmiya Lenin",
+        "Navaneeth Sangameswaran",
+        "Preetham S"
+      ],
+      "published": "2026-11-01T19:09:12Z",
+      "year": 2026,
+      "doi": null,
+      "venue": null,
+      "categories": [
+        "cs.CL",
+        "cs.CR"
+      ],
+      "url": "https://arxiv.org/abs/2611.02134",
+      "pdf": "https://arxiv.org/pdf/2611.02134",
+      "resolved_via": "https://export.arxiv.org/api/query?id_list=2611.02134,2406.11235,2307.13304&max_results=3",
+      "status": "resolved",
+      "fetched_at": "2026-12-29T11:01:12.975Z"
+    },
+    "arxiv:2406.11235": {
+      "id": "arxiv:2406.11235",
+      "arxiv": "2406.11235",
+      "title": "QTIP: Quantization with Trellises and Incoherence Processing",
+      "abstract": "Post-training quantization (PTQ) reduces the memory footprint of LLMs by quantizing weights to low-precision datatypes. Since LLM inference is usually memory-bound, PTQ methods can improve inference throughput. Recent state-of-the-art PTQ approaches use vector quantization (VQ) to quantize multiple weights at once, which improves information utilization through better shaping. However, VQ requires a codebook with size exponential in the dimension. This limits current VQ-based PTQ works to low VQ dimensions ($\\le 8$) that in turn limit quantization quality. Here, we introduce QTIP, which instead uses trellis coded quantization (TCQ) to achieve ultra-high-dimensional quantization. TCQ uses a stateful decoder that separates the codebook size from the bitrate and effective dimension. QTIP introduces a spectrum of lookup-only to computed lookup-free trellis codes designed for a hardware-efficient \"bitshift\" trellis structure; these codes achieve state-of-the-art results in both quantization quality and inference speed.",
+      "authors": [
+        "Albert Tseng",
+        "Qingyao Sun",
+        "David Hou",
+        "Christopher De Sa"
+      ],
+      "published": "2024-06-17T06:03:13Z",
+      "year": 2024,
+      "doi": null,
+      "venue": null,
+      "categories": [
+        "cs.LG"
+      ],
+      "url": "https://arxiv.org/abs/2406.11235",
+      "pdf": "https://arxiv.org/pdf/2406.11235",
+      "resolved_via": "https://export.arxiv.org/api/query?id_list=2611.02134,2406.11235,2307.13304&max_results=3",
+      "status": "resolved",
+      "fetched_at": "2026-12-29T11:01:12.975Z"
+    },
+    "arxiv:2307.13304": {
+      "id": "arxiv:2307.13304",
+      "arxiv": "2307.13304",
+      "title": "QuIP: 2-Bit Quantization of Large Language Models With Guarantees",
+      "abstract": "This work studies post-training parameter quantization in large language models (LLMs). We introduce quantization with incoherence processing (QuIP), a new method based on the insight that quantization benefits from $\\textit{incoherent}$ weight and Hessian matrices, i.e., from the weights being even in magnitude and the directions in which it is important to round them accurately being unaligned with the coordinate axes. QuIP consists of two steps: (1) an adaptive rounding procedure minimizing a quadratic proxy objective; (2) efficient pre- and post-processing that ensures weight and Hessian incoherence via multiplication by random orthogonal matrices. We complement QuIP with the first theoretical analysis for an LLM-scale quantization algorithm, and show that our theory also applies to an existing method, OPTQ. Empirically, we find that our incoherence preprocessing improves several existing quantization algorithms and yields the first LLM quantization methods that produce viable results using only two bits per weight. Our code can be found at https://github.com/Cornell-RelaxML/QuIP.",
+      "authors": [
+        "Jerry Chee",
+        "Yaohui Cai",
+        "Volodymyr Kuleshov",
+        "Christopher De Sa"
+      ],
+      "published": "2023-07-25T07:44:06Z",
+      "year": 2023,
+      "doi": null,
+      "venue": null,
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "url": "https://arxiv.org/abs/2307.13304",
+      "pdf": "https://arxiv.org/pdf/2307.13304",
+      "resolved_via": "https://export.arxiv.org/api/query?id_list=2611.02134,2406.11235,2307.13304&max_results=3",
+      "status": "resolved",
+      "fetched_at": "2026-12-29T11:01:12.975Z"
+    },
+    "doi:10.57967/hf/12855": {
+      "id": "doi:10.57967/hf/12855",
+      "status": "resolved",
+      "resolved_via": "https://doi.org/10.57967/hf/12855",
+      "title": "nepal-election-2026-fptp-candidates-results",
+      "authors": [
+        "Dev Raj Gautam"
+      ],
+      "year": 2026,
+      "venue": "Hugging Face",
+      "abstract": null,
+      "url": "https://huggingface.co/datasets/alchemist8848/nepal-election-2026-fptp-candidates-results",
+      "doi": "10.57967/hf/12855",
+      "type": "dataset",
+      "fetched_at": "2026-12-29T11:01:13.669Z"
     }
   }
 }
