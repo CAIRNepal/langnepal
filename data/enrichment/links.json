@@ -2,11 +2,11 @@
   "_provenance": {
     "description": "Facts extracted from record URLs and Hugging Face dataset cards. Each entry records the exact URL fetched (cards pinned to the upstream commit sha), HTTP status, time, and extractor.",
     "generated_by": "langnepal.enrich",
-    "updated_at": "2026-12-29T11:01:16.514Z",
+    "updated_at": "2026-12-30T10:48:42.436Z",
     "workflow": "Sync Hugging Face",
-    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/52506133986",
+    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/52733937253",
     "actor": "tekrajchhetri",
-    "code_version": "20bc19c43c107b4d8f205202494b3fb0c3dc8ab1"
+    "code_version": "39faffad6dade7545d043448bbf29698c184669e"
   },
   "records": {
     "hf:syraxzzz/maithili_data": {
@@ -700,11 +700,11 @@
     },
     "hf:thegauravgiri/nepali-news-dataset": {
       "card": {
-        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/59a74dd2a044201baa663fde886a06d0d7783589/README.md",
-        "fetched_at": "2026-12-29T11:01:07.897Z",
+        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/505c8a68435b93f3cb8ea668e624ec2a732b0106/README.md",
+        "fetched_at": "2026-12-30T10:48:26.901Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "59a74dd2a044201baa663fde886a06d0d7783589",
+        "upstream_sha": "505c8a68435b93f3cb8ea668e624ec2a732b0106",
         "facts": {
           "pretty_name": "Nepali News Dataset & Corpus",
           "source_datasets": [
@@ -5378,11 +5378,11 @@
     },
     "hf:InfoBayAI/Nepali_Call_Center_Audio_Dataset_Dual_Channel": {
       "card": {
-        "url": "https://huggingface.co/datasets/InfoBayAI/Nepali_Call_Center_Audio_Dataset_Dual_Channel/raw/cbb86d8fed4234d0490857dee90e7f96404cfd10/README.md",
-        "fetched_at": "2026-11-27T06:24:13.196Z",
+        "url": "https://huggingface.co/datasets/InfoBayAI/Nepali_Call_Center_Audio_Dataset_Dual_Channel/raw/a99589a27bcf0e554621c675fbd73650805e1580/README.md",
+        "fetched_at": "2026-12-30T10:48:27.074Z",
         "extractor": "hf-dataset-card",
         "status": 401,
-        "upstream_sha": "cbb86d8fed4234d0490857dee90e7f96404cfd10",
+        "upstream_sha": "a99589a27bcf0e554621c675fbd73650805e1580",
         "facts": {
           "missing": false
         },
@@ -43549,11 +43549,11 @@
     },
     "hf:MLCQA/MLCQA-dataset": {
       "card": {
-        "url": "https://huggingface.co/datasets/MLCQA/MLCQA-dataset/raw/2bf5f650e88be51291699e7922e3e75d6424bcf9/README.md",
-        "fetched_at": "2026-11-27T06:19:45.427Z",
+        "url": "https://huggingface.co/datasets/MLCQA/MLCQA-dataset/raw/4f1eb38110676ea7d534f06ae921e99d39d5cd51/README.md",
+        "fetched_at": "2026-12-30T10:48:28.306Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "2bf5f650e88be51291699e7922e3e75d6424bcf9",
+        "upstream_sha": "4f1eb38110676ea7d534f06ae921e99d39d5cd51",
         "facts": {
           "pretty_name": null,
           "source_datasets": [],
@@ -43563,17 +43563,29 @@
           "license": "cc-by-4.0",
           "license_name": null,
           "license_link": null,
-          "card_length": 2788,
-          "has_citation": false,
-          "sections": {}
+          "card_length": 3536,
+          "has_citation": true,
+          "sections": {
+            "citation": {
+              "heading": "Citation",
+              "text": "If you use this dataset in your research, please cite our EuroVis 2026 work,\n[MLCQA: A Large-Scale Multilingual Chart Question-Answering Dataset](https://doi.org/10.2312/evpd.20261018).\n\n```bibtex\n@inproceedings{kagathara2026mlcqa,\n  title     = {{MLCQA}: A Large-Scale Multilingual Chart Question-Answering Dataset},\n  author    = {Kagathara, Vaibhav and Mukherjea, Sougata},\n  booktitle = {EuroVis 2026 - Posters and Demos},\n  publisher = {The Eurographics Association},\n  year      = {2026},\n  isbn      = {978-3-03868-305-6},\n  doi       = {10.2312/evpd.20261018}\n}\n```"
+            },
+            "licensing": {
+              "heading": "License",
+              "text": "MLCQA v1 is released under the\n[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)\nlicense."
+            }
+          },
+          "hours": null
         },
         "refs": {
           "arxiv": [],
-          "doi": [],
+          "doi": [
+            "10.2312/evpd.20261018"
+          ],
           "acl": [],
           "github": [],
           "zenodo": [],
-          "bibtex": null
+          "bibtex": "@inproceedings{kagathara2026mlcqa,\n  title     = {{MLCQA}: A Large-Scale Multilingual Chart Question-Answering Dataset},\n  author    = {Kagathara, Vaibhav and Mukherjea, Sougata},\n  booktitle = {EuroVis 2026 - Posters and Demos},\n  publisher = {The Eurographics Association},\n  year      = {2026},\n  isbn      = {978-3-03868-305-6},\n  doi       = {10.2312/evpd.20261018}\n}"
         }
       }
     },
@@ -55377,11 +55389,11 @@
     },
     "hf:kernovantresearch/pansophia": {
       "card": {
-        "url": "https://huggingface.co/datasets/kernovantresearch/pansophia/raw/16ddd40c936a00422bdea3297e74df170ea982b5/README.md",
-        "fetched_at": "2026-12-08T14:30:10.985Z",
+        "url": "https://huggingface.co/datasets/kernovantresearch/pansophia/raw/4cc7c29483f73e7eb0f0fea4f12e7edea958e5fc/README.md",
+        "fetched_at": "2026-12-30T10:48:27.933Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "16ddd40c936a00422bdea3297e74df170ea982b5",
+        "upstream_sha": "4cc7c29483f73e7eb0f0fea4f12e7edea958e5fc",
         "facts": {
           "pretty_name": "Pansophia",
           "source_datasets": [
@@ -55427,7 +55439,7 @@
           "license": "other",
           "license_name": null,
           "license_link": null,
-          "card_length": 25710,
+          "card_length": 25737,
           "has_citation": false,
           "sections": {},
           "hours": null
@@ -58385,11 +58397,11 @@
     },
     "hf:ampixa/text-lake": {
       "card": {
-        "url": "https://huggingface.co/datasets/ampixa/text-lake/raw/209889aac12dcfde6bc27f2af3a68cc63aad3960/README.md",
-        "fetched_at": "2026-12-29T11:01:07.697Z",
+        "url": "https://huggingface.co/datasets/ampixa/text-lake/raw/299635a98937e3b2b1bf224bffec16b98bc899cf/README.md",
+        "fetched_at": "2026-12-30T10:48:26.727Z",
         "extractor": "hf-dataset-card",
         "status": 401,
-        "upstream_sha": "209889aac12dcfde6bc27f2af3a68cc63aad3960",
+        "upstream_sha": "299635a98937e3b2b1bf224bffec16b98bc899cf",
         "facts": {
           "missing": false
         },
@@ -58623,11 +58635,11 @@
     },
     "hf:voidash/ocr-lake": {
       "card": {
-        "url": "https://huggingface.co/datasets/voidash/ocr-lake/raw/bd2505aa7aab2069a1d5c09aa76588be0d719cfe/README.md",
-        "fetched_at": "2026-12-29T11:01:08.847Z",
+        "url": "https://huggingface.co/datasets/voidash/ocr-lake/raw/ed30f77a9c4a1cc2e55eeecfeca295918c701aed/README.md",
+        "fetched_at": "2026-12-30T10:48:27.584Z",
         "extractor": "hf-dataset-card",
         "status": 401,
-        "upstream_sha": "bd2505aa7aab2069a1d5c09aa76588be0d719cfe",
+        "upstream_sha": "ed30f77a9c4a1cc2e55eeecfeca295918c701aed",
         "facts": {
           "missing": false
         },
@@ -58636,11 +58648,11 @@
     },
     "hf:chhatramani/nepal-court-judgements": {
       "card": {
-        "url": "https://huggingface.co/datasets/chhatramani/nepal-court-judgements/raw/59939b5a0320816520ac9ba3de009c16a3cc217d/README.md",
-        "fetched_at": "2026-12-29T11:01:07.502Z",
+        "url": "https://huggingface.co/datasets/chhatramani/nepal-court-judgements/raw/4dbaae215b87ea649cc74916f56640cb284b9002/README.md",
+        "fetched_at": "2026-12-30T10:48:26.560Z",
         "extractor": "hf-dataset-card",
         "status": 401,
-        "upstream_sha": "59939b5a0320816520ac9ba3de009c16a3cc217d",
+        "upstream_sha": "4dbaae215b87ea649cc74916f56640cb284b9002",
         "facts": {
           "missing": false
         },
@@ -58950,11 +58962,11 @@
     },
     "hf:mteb/CommonVoiceMicro21T2ARetrieval": {
       "card": {
-        "url": "https://huggingface.co/datasets/mteb/CommonVoiceMicro21T2ARetrieval/raw/e7708ffb5ab01b9dfee4af36fc6bf2a9525be6f2/README.md",
-        "fetched_at": "2026-12-28T11:34:43.480Z",
+        "url": "https://huggingface.co/datasets/mteb/CommonVoiceMicro21T2ARetrieval/raw/c7e0cd9ce4598c3762ffd6ba3cd119aa6c3e4102/README.md",
+        "fetched_at": "2026-12-30T10:48:28.478Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "e7708ffb5ab01b9dfee4af36fc6bf2a9525be6f2",
+        "upstream_sha": "c7e0cd9ce4598c3762ffd6ba3cd119aa6c3e4102",
         "facts": {
           "pretty_name": null,
           "source_datasets": [
@@ -58970,7 +58982,7 @@
           "license": "cc0-1.0",
           "license_name": null,
           "license_link": null,
-          "card_length": 8679,
+          "card_length": 8912,
           "has_citation": true,
           "sections": {
             "citation": {
@@ -59159,6 +59171,176 @@
           "github": [],
           "zenodo": [],
           "bibtex": null
+        }
+      }
+    },
+    "hf:helloboyn/MMLoSo25-IT2-BT5-ES-MT": {
+      "card": {
+        "url": "https://huggingface.co/datasets/helloboyn/MMLoSo25-IT2-BT5-ES-MT/raw/9804d4bf158f366a3747537a73bffbda49b2c380/README.md",
+        "fetched_at": "2026-12-30T10:48:27.243Z",
+        "extractor": "hf-dataset-card",
+        "status": 401,
+        "upstream_sha": "9804d4bf158f366a3747537a73bffbda49b2c380",
+        "facts": {
+          "missing": false
+        },
+        "refs": {}
+      }
+    },
+    "hf:ndot002/nepali-image-caption-dataset": {
+      "card": {
+        "url": "https://huggingface.co/datasets/ndot002/nepali-image-caption-dataset/raw/0bdcb02b797e5a70e05c6674d8ab83159adc1245/README.md",
+        "fetched_at": "2026-12-30T10:48:27.414Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "0bdcb02b797e5a70e05c6674d8ab83159adc1245",
+        "facts": {
+          "pretty_name": null,
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": null,
+          "license_name": null,
+          "license_link": null,
+          "card_length": 533,
+          "has_citation": false,
+          "sections": {},
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": null
+        }
+      }
+    },
+    "hf:sealresearchlab/BLUFF": {
+      "card": {
+        "url": "https://huggingface.co/datasets/sealresearchlab/BLUFF/raw/b9db4fc4e70814ea52c6beaec4e02c90c287e2cf/README.md",
+        "fetched_at": "2026-12-30T10:48:27.758Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "b9db4fc4e70814ea52c6beaec4e02c90c287e2cf",
+        "facts": {
+          "pretty_name": "'BLUFF: Benchmark for Linguistic Understanding of Fake-news Forensics'",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-nc-sa-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 7165,
+          "has_citation": true,
+          "sections": {
+            "citation": {
+              "heading": "Citation",
+              "text": "If you use BLUFF, please cite our KDD 2026 paper:\n\n```bibtex\n@inproceedings{lucas2026bluff,\n  title     = {BLUFF: Benchmarking the Detection of False and Synthetic Content across 58 Low-Resource Languages},\n  author    = {Lucas, Jason and Murtagh-White, Matt and Uchendu, Adaku and Al-Lawati, Ali and Yamashita, Michiharu and Macko, Dominik and Srba, Ivan and Moro, Robert and Lee, Dongwon},\n  booktitle = {Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2 (KDD '26)},\n  year      = {2026},\n  pages     = {9498--9509},\n  publisher = {Association for Computing Machinery},\n  doi       = {10.1145/3770855.3817546}\n}\n```\n\n---"
+            },
+            "licensing": {
+              "heading": "License",
+              "text": "- **Code:** [MIT License](https://github.com/jsl5710/BLUFF/blob/main/LICENSE)\n- **Dataset:** [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)"
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [
+            "10.1145/3770855.3817546"
+          ],
+          "acl": [],
+          "github": [
+            "jsl5710/BLUFF"
+          ],
+          "zenodo": [],
+          "bibtex": "@inproceedings{lucas2026bluff,\n  title     = {BLUFF: Benchmarking the Detection of False and Synthetic Content across 58 Low-Resource Languages},\n  author    = {Lucas, Jason and Murtagh-White, Matt and Uchendu, Adaku and Al-Lawati, Ali and Yamashita, Michiharu and Macko, Dominik and Srba, Ivan and Moro, Robert and Lee, Dongwon},\n  booktitle = {Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2 (KDD '26)},\n  year      = {2026},\n  pages     = {9498--9509},\n  publisher = {Association for Computing Machinery},\n  doi       = {10.1145/3770855.3817546}\n}"
+        }
+      }
+    },
+    "hf:youssef-mahesh/alfurqan_dataset": {
+      "card": {
+        "url": "https://huggingface.co/datasets/youssef-mahesh/alfurqan_dataset/raw/0bde11164a80f6fde0ce6f130324efe7f7cb3d82/README.md",
+        "fetched_at": "2026-12-30T10:48:28.118Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "0bde11164a80f6fde0ce6f130324efe7f7cb3d82",
+        "facts": {
+          "pretty_name": "Alfurkan Dataset",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "apache-2.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 77061,
+          "has_citation": true,
+          "sections": {
+            "limitations": {
+              "heading": "Known issues and limitations",
+              "text": "Every item below was checked against the files themselves on 2026-12-24.\n\n**1. Three files hold a different language than their name says.**\n\n| File | Filename says | Records say | Text actually is |\n|---|---|---|---|\n| `tafsirs/fr-tafsir-as-saadi.json` | `fr` | `persian`, `language_id` 43 | Persian, `` |\n| `translations/fr-hussein-taji.json` | `fr` | `persian`, `language_id` 43 | Persian, `Hussein Taji Kal Dari` |\n| `translations/ml-shaikh-aboobakr-ibrahim-ali.json` | `ml` | `divehi`, `language_id` 34 | Divehi, Thaana script |\n\nTrust `language_name` and the text, not the prefix, for these three.\n\n**2. Twelve translation files name no language.** Their `language_name` is an empty string and their `language_id` appears in no other file, so there is no name to join to. The list is at the end of the catalog above; the source name usually gives the language away.\n\n**3. `language_name` casing is not consistent.** The same language can appear as `Kurdish` and `kurdish`, `Dutch` and `dutch`, `Bulgarian` and `bulgarian`, `Romanian` and `romanian`. Lowercase before grouping or filtering.\n\n**4. Two `resource_name` values end with a tab character**, in `tafsirs/ar-tafsir-as-saadi.json` and `tafsirs/tr-tafsir-ibne-kathir.json`. Strip whitespace before comparing names.\n\n**5. The `language` field in `inventory.json` is a filename-prefix guess, not a parsed value.** It holds ISO prefixes (`ar`, `en`) while the records hold names (`arabic`, `english`), so it never joins directly. On 31 entr…"
+            },
+            "citation": {
+              "heading": "Citation, versioning and maintenance",
+              "text": "```bibtex\n@misc{alfurkan_dataset,\n  author       = {Youssef Mahesh},\n  title        = {Alfurkan Dataset: Qur'an translations, tafsir, and word-level resources},\n  year         = {2026},\n  howpublished = {Hugging Face Datasets},\n  url          = {https://huggingface.co/datasets/youssef-mahesh/alfurkan_dataset},\n  note         = {Commit 7675a929dc47366559493412de92adc15cc46e80}\n}\n```\n\nThe repository has no tags and no releases, and `main` moves. To pin an exact state, use the commit in the URL:\n\n```text\nhttps://huggingface.co/datasets/youssef-mahesh/alfurkan_dataset/resolve/7675a929dc47366559493412de92adc15cc46e80/tafsirs/ar-tafsir-muyassar.json\n```\n\nWhen you cite a specific edition, cite the original work as well. The `resource_name` and `resource_id` in the record identify it, and the provider named in `NOTICE` is the one to credit."
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": "@misc{alfurkan_dataset,\n  author       = {Youssef Mahesh},\n  title        = {Alfurkan Dataset: Qur'an translations, tafsir, and word-level resources},\n  year         = {2026},\n  howpublished = {Hugging Face Datasets},\n  url          = {https://huggingface.co/datasets/youssef-mahesh/alfurkan_dataset},\n  note         = {Commit 7675a929dc47366559493412de92adc15cc46e80}\n}"
+        }
+      }
+    },
+    "hf:sameerchoudhary67/IndicLangClassification.v2": {
+      "card": {
+        "url": "https://huggingface.co/datasets/sameerchoudhary67/IndicLangClassification.v2/raw/4df2e20e223fa0b612bc9779775e3fd5d4aebc75/README.md",
+        "fetched_at": "2026-12-30T10:48:28.653Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "4df2e20e223fa0b612bc9779775e3fd5d4aebc75",
+        "facts": {
+          "pretty_name": null,
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": null,
+          "license_name": null,
+          "license_link": null,
+          "card_length": 3467,
+          "has_citation": true,
+          "sections": {
+            "citation": {
+              "heading": "Citation",
+              "text": "```bibtex\r\n@inproceedings{madhani_bhasa-abhijnaanam_2023,\r\n  address = {Toronto, Canada},\r\n  author = {Madhani, Yash and Khapra, Mitesh M. and Kunchukuttan, Anoop},\r\n  booktitle = {Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers)},\r\n  doi = {10.18653/v1/2023.acl-short.71},\r\n  month = jul,\r\n  pages = {816--826},\r\n  publisher = {Association for Computational Linguistics},\r\n  title = {Bhasa-Abhijnaanam: Native-script and romanized Language Identification for 22 {I}ndic languages},\r\n  url = {https://aclanthology.org/2023.acl-short.71},\r\n  year = {2023},\r\n}\r\n```"
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [
+            "10.18653/v1/2023.acl-short.71"
+          ],
+          "acl": [
+            "2023.acl-short.71"
+          ],
+          "github": [
+            "embeddings-benchmark/mteb"
+          ],
+          "zenodo": [],
+          "bibtex": "@inproceedings{madhani_bhasa-abhijnaanam_2023,\r\n  address = {Toronto, Canada},\r\n  author = {Madhani, Yash and Khapra, Mitesh M. and Kunchukuttan, Anoop},\r\n  booktitle = {Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers)},\r\n  doi = {10.18653/v1/2023.acl-short.71},\r\n  month = jul,\r\n  pages = {816--826},\r\n  publisher = {Association for Computational Linguistics},\r\n  title = {Bhasa-Abhijnaanam: Native-script and romanized Language Identification for 22 {I}ndic languages},\r\n  url = {https://aclanthology.org/2023.acl-short.71},\r\n  year = {2023},\r\n}"
         }
       }
     }
