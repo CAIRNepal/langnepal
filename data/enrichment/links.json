@@ -2,11 +2,11 @@
   "_provenance": {
     "description": "Facts extracted from record URLs and Hugging Face dataset cards. Each entry records the exact URL fetched (cards pinned to the upstream commit sha), HTTP status, time, and extractor.",
     "generated_by": "langnepal.enrich",
-    "updated_at": "2026-12-30T10:48:42.436Z",
+    "updated_at": "2026-12-31T10:59:34.046Z",
     "workflow": "Sync Hugging Face",
-    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/52733937253",
+    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/52952160502",
     "actor": "tekrajchhetri",
-    "code_version": "39faffad6dade7545d043448bbf29698c184669e"
+    "code_version": "e2996c600fff29bc33198f87a822039e04b26c27"
   },
   "records": {
     "hf:syraxzzz/maithili_data": {
@@ -700,11 +700,11 @@
     },
     "hf:thegauravgiri/nepali-news-dataset": {
       "card": {
-        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/505c8a68435b93f3cb8ea668e624ec2a732b0106/README.md",
-        "fetched_at": "2026-12-30T10:48:26.901Z",
+        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/29e950b932a880cf965edc19ecbe8ab2cb36a492/README.md",
+        "fetched_at": "2026-12-31T10:59:24.594Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "505c8a68435b93f3cb8ea668e624ec2a732b0106",
+        "upstream_sha": "29e950b932a880cf965edc19ecbe8ab2cb36a492",
         "facts": {
           "pretty_name": "Nepali News Dataset & Corpus",
           "source_datasets": [
@@ -16237,11 +16237,11 @@
     },
     "hf:InfoBayAI/Nepali-STEM-Textbook-Dataset": {
       "card": {
-        "url": "https://huggingface.co/datasets/InfoBayAI/Nepali-STEM-Textbook-Dataset/raw/30fafa385c3580a13228da8423f1ee2a1156015e/README.md",
-        "fetched_at": "2026-11-27T06:16:02.521Z",
+        "url": "https://huggingface.co/datasets/InfoBayAI/Nepali-STEM-Textbook-Dataset/raw/4f0f88f642118b7b4728c15b9276e3841585bc74/README.md",
+        "fetched_at": "2026-12-31T10:59:25.038Z",
         "extractor": "hf-dataset-card",
         "status": 401,
-        "upstream_sha": "30fafa385c3580a13228da8423f1ee2a1156015e",
+        "upstream_sha": "4f0f88f642118b7b4728c15b9276e3841585bc74",
         "facts": {
           "missing": false
         },
@@ -17417,11 +17417,11 @@
     },
     "hf:InfoBayAI/Nepali-Non-STEM-Textbook-Dataset": {
       "card": {
-        "url": "https://huggingface.co/datasets/InfoBayAI/Nepali-Non-STEM-Textbook-Dataset/raw/7eadad64ae9bf27e7245d4534db0144aa9804791/README.md",
-        "fetched_at": "2026-11-27T06:16:10.905Z",
+        "url": "https://huggingface.co/datasets/InfoBayAI/Nepali-Non-STEM-Textbook-Dataset/raw/80d5db204b2eeaa872ddd19275ee1a9ba18133ea/README.md",
+        "fetched_at": "2026-12-31T10:59:24.815Z",
         "extractor": "hf-dataset-card",
         "status": 401,
-        "upstream_sha": "7eadad64ae9bf27e7245d4534db0144aa9804791",
+        "upstream_sha": "80d5db204b2eeaa872ddd19275ee1a9ba18133ea",
         "facts": {
           "missing": false
         },
@@ -57451,11 +57451,11 @@
     },
     "hf:NoeFlandre/PAMPA-Corpus": {
       "card": {
-        "url": "https://huggingface.co/datasets/NoeFlandre/PAMPA-Corpus/raw/5b6def74885f8ae498a9b20b24518d552fab8e21/README.md",
-        "fetched_at": "2026-12-29T11:01:08.647Z",
+        "url": "https://huggingface.co/datasets/NoeFlandre/PAMPA-Corpus/raw/363c4b44ea56105da92b420fdeb07955b0212a29/README.md",
+        "fetched_at": "2026-12-31T10:59:25.485Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "5b6def74885f8ae498a9b20b24518d552fab8e21",
+        "upstream_sha": "363c4b44ea56105da92b420fdeb07955b0212a29",
         "facts": {
           "pretty_name": "PAMPA Corpus",
           "source_datasets": [],
@@ -57465,7 +57465,7 @@
           "license": "- odbl",
           "license_name": null,
           "license_link": null,
-          "card_length": 29897,
+          "card_length": 31082,
           "has_citation": true,
           "sections": {
             "licensing": {
@@ -57474,13 +57474,15 @@
             },
             "citation": {
               "heading": "Citation",
-              "text": "```bibtex\n@misc{flandre2026pampacorpus,\n  author       = {Flandre, No{\\'e} Y. and Aniraj, Ananthu and Interdonato, Roberto and Riffaud de Turckheim, Hugo and Beery, Sara and Lobry, Sylvain and Marcos, Diego},\n  title        = {PAMPA Corpus},\n  year         = {2026},\n  publisher    = {Hugging Face},\n  howpublished = {\\url{https://huggingface.co/datasets/NoeFlandre/PAMPA-Corpus}}\n}\n```"
+              "text": "Paper: [PAMPA: Photos And Multilingual Polygon Annotations](https://arxiv.org/abs/2612.48898)\n\n```bibtex\n@misc{flandre2026pampacorpus,\n  author       = {Flandre, No{\\'e} Y. and Aniraj, Ananthu and Interdonato, Roberto and Riffaud de Turckheim, Hugo and Beery, Sara and Lobry, Sylvain and Marcos, Diego},\n  title        = {PAMPA Corpus},\n  year         = {2026},\n  publisher    = {Hugging Face},\n  howpublished = {\\url{https://huggingface.co/datasets/NoeFlandre/PAMPA-Corpus}}\n}\n```"
             }
           },
           "hours": null
         },
         "refs": {
-          "arxiv": [],
+          "arxiv": [
+            "2612.48898"
+          ],
           "doi": [],
           "acl": [],
           "github": [
@@ -58648,11 +58650,11 @@
     },
     "hf:chhatramani/nepal-court-judgements": {
       "card": {
-        "url": "https://huggingface.co/datasets/chhatramani/nepal-court-judgements/raw/4dbaae215b87ea649cc74916f56640cb284b9002/README.md",
-        "fetched_at": "2026-12-30T10:48:26.560Z",
+        "url": "https://huggingface.co/datasets/chhatramani/nepal-court-judgements/raw/fa635983d344647d1952674ff5d6c63a3dd4efa3/README.md",
+        "fetched_at": "2026-12-31T10:59:24.314Z",
         "extractor": "hf-dataset-card",
         "status": 401,
-        "upstream_sha": "4dbaae215b87ea649cc74916f56640cb284b9002",
+        "upstream_sha": "fa635983d344647d1952674ff5d6c63a3dd4efa3",
         "facts": {
           "missing": false
         },
@@ -58962,11 +58964,11 @@
     },
     "hf:mteb/CommonVoiceMicro21T2ARetrieval": {
       "card": {
-        "url": "https://huggingface.co/datasets/mteb/CommonVoiceMicro21T2ARetrieval/raw/c7e0cd9ce4598c3762ffd6ba3cd119aa6c3e4102/README.md",
-        "fetched_at": "2026-12-30T10:48:28.478Z",
+        "url": "https://huggingface.co/datasets/mteb/CommonVoiceMicro21T2ARetrieval/raw/d56011fbd172ead99dfdaa60f4750eace5fad527/README.md",
+        "fetched_at": "2026-12-31T10:59:25.714Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "c7e0cd9ce4598c3762ffd6ba3cd119aa6c3e4102",
+        "upstream_sha": "d56011fbd172ead99dfdaa60f4750eace5fad527",
         "facts": {
           "pretty_name": null,
           "source_datasets": [
@@ -58982,7 +58984,7 @@
           "license": "cc0-1.0",
           "license_name": null,
           "license_link": null,
-          "card_length": 8912,
+          "card_length": 9013,
           "has_citation": true,
           "sections": {
             "citation": {
@@ -59341,6 +59343,181 @@
           ],
           "zenodo": [],
           "bibtex": "@inproceedings{madhani_bhasa-abhijnaanam_2023,\r\n  address = {Toronto, Canada},\r\n  author = {Madhani, Yash and Khapra, Mitesh M. and Kunchukuttan, Anoop},\r\n  booktitle = {Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers)},\r\n  doi = {10.18653/v1/2023.acl-short.71},\r\n  month = jul,\r\n  pages = {816--826},\r\n  publisher = {Association for Computational Linguistics},\r\n  title = {Bhasa-Abhijnaanam: Native-script and romanized Language Identification for 22 {I}ndic languages},\r\n  url = {https://aclanthology.org/2023.acl-short.71},\r\n  year = {2023},\r\n}"
+        }
+      }
+    },
+    "hf:chhatramani/Nepali-ASR-Cleaned": {
+      "card": {
+        "url": "https://huggingface.co/datasets/chhatramani/Nepali-ASR-Cleaned/raw/0858e4a4e013e5c2bf80cc31d8eb9546e372c84a/README.md",
+        "fetched_at": "2026-12-31T10:59:25.259Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "0858e4a4e013e5c2bf80cc31d8eb9546e372c84a",
+        "facts": {
+          "pretty_name": "Nepali ASR Cleaned",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 1721,
+          "has_citation": false,
+          "sections": {
+            "licensing": {
+              "heading": "License segregation (read first)",
+              "text": "This repo never mixes licences in one config:\n- `cc-by` config: IndicVoices / Rasa / Vaani derived manifests (CC BY 4.0,\n  attribution per row in `source`/`licence` columns). Gated upstream audio is\n  fetched from the original repos after accepting their terms; this repo ships\n  manifests + cleaning scripts for gated sources.\n- `cc-by-sa` config: OpenSLR54/43 derived data (CC BY-SA 4.0, ShareAlike).\n- NC sources (saileshbro/nepali-cs-asr, WorldSpeech) and benchmark sets\n  (FLEURS test, SamaFiroz code-mix podcasts, Common Voice test) are NOT\n  redistributed here and were NOT trained on for the commercial manifest."
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": null
+        }
+      }
+    },
+    "hf:mteb/SoundWikiQAAT2TRetrieval": {
+      "card": {
+        "url": "https://huggingface.co/datasets/mteb/SoundWikiQAAT2TRetrieval/raw/a9065fe95ce8ba65122729c539ef0c072631fdc5/README.md",
+        "fetched_at": "2026-12-31T10:59:25.940Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "a9065fe95ce8ba65122729c539ef0c072631fdc5",
+        "facts": {
+          "pretty_name": null,
+          "source_datasets": [
+            "HuggingFaceFW/finewiki",
+            "google/fleurs",
+            "Fhrozen/FSD50k"
+          ],
+          "annotations_creators": [
+            "LM-generated"
+          ],
+          "language_creators": [],
+          "multilinguality": [
+            "multilingual"
+          ],
+          "license": "- cc-by-sa-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 11868,
+          "has_citation": true,
+          "sections": {
+            "citation": {
+              "heading": "Citation",
+              "text": "If you use this dataset, please cite the dataset as well as [mteb](https://github.com/embeddings-benchmark/mteb), as this dataset likely includes additional processing as a part of the [MMTEB Contribution](https://huggingface.co/papers/2502.13595).\n\n```bibtex\n\n@article{fonseca_fsd50k_2022,\n  author = {Fonseca, Eduardo and Favory, Xavier and Pons, Jordi and Font, Frederic and Serra, Xavier},\n  doi = {10.1109/TASLP.2021.3133208},\n  journal = {IEEE/ACM Transactions on Audio, Speech, and Language Processing},\n  keywords = {Videos;Task analysis;Labeling;Vocabulary;Speech recognition;Ontologies;Benchmark testing;Audio dataset;sound event;recognition;classification;tagging;data collection;environmental sound},\n  number = {},\n  pages = {829-852},\n  title = {FSD50K: An Open Dataset of Human-Labeled Sound Events},\n  volume = {30},\n  year = {2022},\n}\n\n@inproceedings{conneau_fleurs_2023,\n  author = {Conneau, Alexis and Ma, Min and Khanuja, Simran and Zhang, Yu and Axelrod, Vera and Dalmia, Siddharth and Riesa, Jason and Rivera, Clara and Bapna, Ankur},\n  booktitle = {2022 IEEE Spoken Language Technology Workshop (SLT)},\n  organization = {IEEE},\n  pages = {798--805},\n  title = {Fleurs: Few-shot learning evaluation of universal representations of speech},\n  year = {2023},\n}\n\n@article{enevoldsen_mmteb_2025,\n  title={MMTEB: Massive Multilingual Text Embedding Benchmark},\n  author={Kenneth Enevoldsen and Isaac Chung and Imene Kerboua and Márton Kardos and Ashwin Mathur and David Stap and Jay…"
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [
+            "2010.00475",
+            "2205.12446",
+            "2502.13595",
+            "2210.07316"
+          ],
+          "doi": [
+            "10.1109/TASLP.2021.3133208",
+            "10.48550/arXiv.2502.13595",
+            "10.48550/ARXIV.2210.07316"
+          ],
+          "acl": [],
+          "github": [
+            "embeddings-benchmark/mteb"
+          ],
+          "zenodo": [
+            "4060432"
+          ],
+          "bibtex": "@article{fonseca_fsd50k_2022,\n  author = {Fonseca, Eduardo and Favory, Xavier and Pons, Jordi and Font, Frederic and Serra, Xavier},\n  doi = {10.1109/TASLP.2021.3133208},\n  journal = {IEEE/ACM Transactions on Audio, Speech, and Language Processing},\n  keywords = {Videos;Task analysis;Labeling;Vocabulary;Speech recognition;Ontologies;Benchmark testing;Audio dataset;sound event;recognition;classification;tagging;data collection;environmental sound},\n  number = {},\n  pages = {829-852},\n  title = {FSD50K: An Open Dataset of Human-Labeled Sound Events},\n  volume = {30},\n  year = {2022},\n}\n\n@inproceedings{conneau_fleurs_2023,\n  author = {Conneau, Alexis and Ma, Min and Khanuja, Simran and Zhang, Yu and Axelrod, Vera and Dalmia, Siddharth and Riesa, Jason and Rivera, Clara and Bapna, Ankur},\n  booktitle = {2022 IEEE Spoken Language Technology Workshop (SLT)},\n  organization = {IEEE},\n  pages = {798--805},\n  title = {Fleurs: Few-shot learning evaluation of universal representations of speech},\n  year = {2023},\n}\n\n\n@article{enevoldsen_mmteb_2025,\n  title={MMTEB: Massive Multilingual Text Embedding Benchmark},\n  author={Kenneth Enevoldsen and Isaac Chung and Imene Kerboua and Márton Kardos and Ashwin Mathur and David Stap and Jay Gala and Wissam Siblini and Dominik Krzemiński and Genta Indra Winata and Saba Sturua and Saiteja Utpala and Mathieu Ciancone and Marion Schaeffer and Gabriel Sequeira and Diganta Misra and Shreeya Dhakal and Jonathan Rystrøm and Roman Solomatin and Ömer Çağatan and Akash Kundu and Martin Bernstorff and Shitao Xiao and Akshita Sukhlecha and Bhavish Pahwa and Rafał Poświata and Kranthi Kiran GV and Shawon Ashraf and Daniel Auras and Björn Plüster and Jan Philipp Harries and Loïc Magne and Isabelle Mohr and Mariya Hendriksen and Dawei Zhu and Hippolyte Gisserot-Boukhlef and Tom Aarsen and Jan Kostkan and Konrad Wojtasik and Taemin Lee and Marek Šuppa and Crystina Zhang and Roberta Rocca and Mohammed Hamdy and Andrianos Michail and John Yang and Manuel Faysse and Aleksei Vatolin and Nandan Thakur and Manan Dey and Dipam Vasani and Pranjal Chitale and Simone Tedeschi and Nguyen Tai and Artem Snegirev and Michael Günther and Mengzhou Xia and Weijia Shi and Xing Han Lù and Jordan Clive and Gayatri Krishnakumar and Anna Maksimova and Silvan Wehrli and Maria Tikhonova and Henil Panchal and Aleksandr Abramov and Malte Ostendorff and Zheng Liu and Simon Clematide and Lester James Miranda and Alena Fenogenova and Guangyu Song and Ruqiya Bin Safi and Wen-Ding Li and Alessia Borghini and Federico Cassano and Hongjin Su and Jimmy Lin and Howard Yen and Lasse Hansen and Sara Hooker and Chenghao Xiao and Vaibhav Adlakha and Orion Weller and Siva Reddy and Niklas Muennighoff},\n  publisher = {arXiv},\n  journal={arXiv preprint arXiv:2502.13595},\n  year={2025},\n  url={https://arxiv.org/abs/2502.13595},\n  doi = {10.48550/arXiv.2502.13595},\n}\n\n@article{muennighoff_mteb_2022,\n  author = {Muennighoff, Niklas and Tazi, Nouamane and Magne, Loïc and Reimers, Nils},\n  title = {MTEB: Massive Text Embedding Benchmark},\n  publisher = {arXiv},\n  journal={arXiv preprint arXiv:2210.07316},\n  year = {2022}\n  url = {https://arxiv.org/abs/2210.07316},\n  doi = {10.48550/ARXIV.2210.07316},\n}"
+        }
+      }
+    },
+    "hf:openislamicrepo/openislamicrepo": {
+      "card": {
+        "url": "https://huggingface.co/datasets/openislamicrepo/openislamicrepo/raw/366939d2ce42386944591b31e486a7e5a8f1635d/README.md",
+        "fetched_at": "2026-12-31T10:59:26.164Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "366939d2ce42386944591b31e486a7e5a8f1635d",
+        "facts": {
+          "pretty_name": "\"Open Islamic Repo\"",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "other",
+          "license_name": "per-text",
+          "license_link": "https://huggingface.co/datasets/openislamicrepo/openislamicrepo#licence",
+          "card_length": 11840,
+          "has_citation": false,
+          "sections": {
+            "licensing": {
+              "heading": "Licence",
+              "text": "The catalog records and schemas are released under [CC BY 4.0](LICENSE).\n\n**The works themselves are not covered by that licence.** Each edition keeps the terms given in its own `license` field. The files in `text/openiti/`, `text/ganjoor/` and `text/works/` are under CC BY-NC-SA 4.0: they may not be used commercially, and adaptations must be shared under the same licence. The Quran texts of the Tanzil Project may be copied only without any change, with credit and a link to [tanzil.net](https://tanzil.net).\n\nIf you hold the rights to a text here and object to it, write to info@openislamicrepo.com."
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [
+            "openislamicrepo/openislamicrepo",
+            "spa5k/tafsir_api",
+            "mhashim6/Open-Hadith-Data",
+            "fawazahmed0/hadith-api",
+            "risan/quran-json"
+          ],
+          "zenodo": [],
+          "bibtex": null
+        }
+      }
+    },
+    "hf:openworldrepo/openworldrepo": {
+      "card": {
+        "url": "https://huggingface.co/datasets/openworldrepo/openworldrepo/raw/643ac3d169ad413cf570d0bf13ca69e2e6344619/README.md",
+        "fetched_at": "2026-12-31T10:59:26.395Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "643ac3d169ad413cf570d0bf13ca69e2e6344619",
+        "facts": {
+          "pretty_name": "\"Open World Repo\"",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "other",
+          "license_name": "per-text",
+          "license_link": "https://huggingface.co/datasets/openworldrepo/openworldrepo#licence",
+          "card_length": 10547,
+          "has_citation": false,
+          "sections": {
+            "licensing": {
+              "heading": "Licence",
+              "text": "The catalog records and schemas are released under [CC BY 4.0](LICENSE).\n\n**The works themselves are not covered by that licence.** Each edition keeps the terms given in its own `license` field. Most ask for credit, and those under CC BY-SA also ask that adaptations are shared under the same licence. 1,977 plays in French and English may not be used commercially; their `commercial_use` is `false`.\n\nIf you hold the rights to a text here and object to it, open an [issue](https://github.com/openworldrepo/openworldrepo/issues)."
+            }
+          },
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [
+            "openworldrepo/openworldrepo",
+            "openworldrepo/text-east-asia",
+            "Esukhia/derge-kangyur"
+          ],
+          "zenodo": [],
+          "bibtex": null
         }
       }
     }
