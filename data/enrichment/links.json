@@ -2,11 +2,11 @@
   "_provenance": {
     "description": "Facts extracted from record URLs and Hugging Face dataset cards. Each entry records the exact URL fetched (cards pinned to the upstream commit sha), HTTP status, time, and extractor.",
     "generated_by": "langnepal.enrich",
-    "updated_at": "2026-12-31T10:59:34.046Z",
+    "updated_at": "2027-01-01T11:08:39.687Z",
     "workflow": "Sync Hugging Face",
-    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/52952160502",
+    "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53129764535",
     "actor": "tekrajchhetri",
-    "code_version": "e2996c600fff29bc33198f87a822039e04b26c27"
+    "code_version": "d3e435cd234bf2fa3bacfce69fbabca38e111ffc"
   },
   "records": {
     "hf:syraxzzz/maithili_data": {
@@ -700,11 +700,11 @@
     },
     "hf:thegauravgiri/nepali-news-dataset": {
       "card": {
-        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/29e950b932a880cf965edc19ecbe8ab2cb36a492/README.md",
-        "fetched_at": "2026-12-31T10:59:24.594Z",
+        "url": "https://huggingface.co/datasets/thegauravgiri/nepali-news-dataset/raw/2325b876711f468fb6dad93dbd2420724b27668e/README.md",
+        "fetched_at": "2027-01-01T11:08:35.683Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "29e950b932a880cf965edc19ecbe8ab2cb36a492",
+        "upstream_sha": "2325b876711f468fb6dad93dbd2420724b27668e",
         "facts": {
           "pretty_name": "Nepali News Dataset & Corpus",
           "source_datasets": [
@@ -23152,15 +23152,44 @@
     },
     "hf:paudelapil/nepali_asr_data": {
       "card": {
-        "url": "https://huggingface.co/datasets/paudelapil/nepali_asr_data/raw/49603f17ad6978470f532dd9d09e686512f7f52a/README.md",
-        "fetched_at": "2026-11-27T06:24:45.468Z",
+        "url": "https://huggingface.co/datasets/paudelapil/nepali_asr_data/raw/667b9004d7c05f0923d0f195cb24965a81c613dd/README.md",
+        "fetched_at": "2027-01-01T11:08:35.882Z",
         "extractor": "hf-dataset-card",
-        "status": 404,
-        "upstream_sha": "49603f17ad6978470f532dd9d09e686512f7f52a",
+        "status": 200,
+        "upstream_sha": "667b9004d7c05f0923d0f195cb24965a81c613dd",
         "facts": {
-          "missing": true
+          "pretty_name": "Nepali ASR data (part of OpenSLR 54)",
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": "cc-by-sa-4.0",
+          "license_name": null,
+          "license_link": null,
+          "card_length": 1988,
+          "has_citation": false,
+          "sections": {
+            "licensing": {
+              "heading": "License and credit",
+              "text": "[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), the same as OpenSLR 54. If you\nshare this data or something adapted from it, credit the source and keep the same license.\n\nIf you use it, please cite the original authors:\n\n*Kjartansson, O., Sarin, S., Pipatsrisawat, K., Jansche, M., Ha, L. (2018). Crowd-Sourced Speech\nCorpora for Javanese, Sundanese, Sinhala, Nepali, and Bangladeshi Bengali. Proc. SLTU 2018,\npp. 52–55. [doi:10.21437/SLTU.2018-11](https://doi.org/10.21437/SLTU.2018-11)*"
+            }
+          },
+          "hours": {
+            "value": 9.8,
+            "snippet": "# Nepali ASR data (part of OpenSLR 54) 9,995 short clips of Nepali speech, 9.8 hours in total, as 16 kHz mono 16-bit WAV files. Every clip comes from [OpenSLR 54](",
+            "mentions": 1
+          }
         },
-        "refs": {}
+        "refs": {
+          "arxiv": [],
+          "doi": [
+            "10.21437/SLTU.2018-11"
+          ],
+          "acl": [],
+          "github": [],
+          "zenodo": [],
+          "bibtex": null
+        }
       }
     },
     "hf:ritesh-07/nepali_sevabot_dataset_01": {
@@ -55305,11 +55334,11 @@
     },
     "hf:herimor/voxtream3-prompts": {
       "card": {
-        "url": "https://huggingface.co/datasets/herimor/voxtream3-prompts/raw/4a5ec4e45db13c1f0c27c9b406fbe7f96dcc82e4/README.md",
-        "fetched_at": "2026-12-07T13:31:03.351Z",
+        "url": "https://huggingface.co/datasets/herimor/voxtream3-prompts/raw/0c7bb9d6deea9d0f35b22a3c35c4c06f175e7bf1/README.md",
+        "fetched_at": "2027-01-01T11:08:36.077Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "4a5ec4e45db13c1f0c27c9b406fbe7f96dcc82e4",
+        "upstream_sha": "0c7bb9d6deea9d0f35b22a3c35c4c06f175e7bf1",
         "facts": {
           "pretty_name": null,
           "source_datasets": [],
@@ -55319,12 +55348,12 @@
           "license": "cc-by-4.0",
           "license_name": null,
           "license_link": null,
-          "card_length": 6146,
+          "card_length": 7418,
           "has_citation": false,
           "sections": {
             "licensing": {
               "heading": "License",
-              "text": "The dataset is released under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/).\nIts clips are modified versions of the source recordings: silence at the edges trimmed,\nresampled to 24 kHz and loudness-normalized. When you use it, credit the sources:\n\n- FLEURS-R (CC-BY-4.0): M. Ma, Y. Koizumi, S. Karita, H. Zen, J. Riesa, H. Ishikawa and\n  M. Bacchiani, \"FLEURS-R: A Restored Multilingual Speech Corpus for Generation Tasks\",\n  Interspeech 2024; built on FLEURS: A. Conneau et al., \"FLEURS: Few-Shot Learning\n  Evaluation of Universal Representations of Speech\", IEEE SLT 2022.\n- Common Voice 22 (CC0-1.0, released here under CC-BY-4.0 with the rest): R. Ardila et\n  al., \"Common Voice: A Massively-Multilingual Speech Corpus\", LREC 2020; restored with\n  Sidon: W. Nakata, Y. Saito, Y. Ueda and H. Saruwatari, \"Sidon: Fast and Robust\n  Open-Source Multilingual Speech Restoration for Large-Scale Dataset Cleansing\",\n  ICASSP 2026.\n\nCommon Voice speakers are anonymous: do not attempt to determine their identity."
+              "text": "The dataset is released under [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/).\nIts clips are modified versions of the source recordings: silence at the edges trimmed,\nresampled to 24 kHz and loudness-normalized; the short prompts are cut from them. When you use it, credit the sources:\n\n- FLEURS-R (CC-BY-4.0): M. Ma, Y. Koizumi, S. Karita, H. Zen, J. Riesa, H. Ishikawa and\n  M. Bacchiani, \"FLEURS-R: A Restored Multilingual Speech Corpus for Generation Tasks\",\n  Interspeech 2024; built on FLEURS: A. Conneau et al., \"FLEURS: Few-Shot Learning\n  Evaluation of Universal Representations of Speech\", IEEE SLT 2022.\n- Common Voice 22 (CC0-1.0, released here under CC-BY-4.0 with the rest): R. Ardila et\n  al., \"Common Voice: A Massively-Multilingual Speech Corpus\", LREC 2020; restored with\n  Sidon: W. Nakata, Y. Saito, Y. Ueda and H. Saruwatari, \"Sidon: Fast and Robust\n  Open-Source Multilingual Speech Restoration for Large-Scale Dataset Cleansing\",\n  ICASSP 2026.\n\nCommon Voice speakers are anonymous: do not attempt to determine their identity."
             }
           },
           "hours": null
@@ -58650,11 +58679,11 @@
     },
     "hf:chhatramani/nepal-court-judgements": {
       "card": {
-        "url": "https://huggingface.co/datasets/chhatramani/nepal-court-judgements/raw/fa635983d344647d1952674ff5d6c63a3dd4efa3/README.md",
-        "fetched_at": "2026-12-31T10:59:24.314Z",
+        "url": "https://huggingface.co/datasets/chhatramani/nepal-court-judgements/raw/22618c6909d4e0bb0f255eba22610a8c64577387/README.md",
+        "fetched_at": "2027-01-01T11:08:35.472Z",
         "extractor": "hf-dataset-card",
         "status": 401,
-        "upstream_sha": "fa635983d344647d1952674ff5d6c63a3dd4efa3",
+        "upstream_sha": "22618c6909d4e0bb0f255eba22610a8c64577387",
         "facts": {
           "missing": false
         },
@@ -59384,11 +59413,11 @@
     },
     "hf:mteb/SoundWikiQAAT2TRetrieval": {
       "card": {
-        "url": "https://huggingface.co/datasets/mteb/SoundWikiQAAT2TRetrieval/raw/a9065fe95ce8ba65122729c539ef0c072631fdc5/README.md",
-        "fetched_at": "2026-12-31T10:59:25.940Z",
+        "url": "https://huggingface.co/datasets/mteb/SoundWikiQAAT2TRetrieval/raw/c889286fed54f3aa1233baae69fb54f491fe4d43/README.md",
+        "fetched_at": "2027-01-01T11:08:36.276Z",
         "extractor": "hf-dataset-card",
         "status": 200,
-        "upstream_sha": "a9065fe95ce8ba65122729c539ef0c072631fdc5",
+        "upstream_sha": "c889286fed54f3aa1233baae69fb54f491fe4d43",
         "facts": {
           "pretty_name": null,
           "source_datasets": [
@@ -59516,6 +59545,37 @@
             "openworldrepo/text-east-asia",
             "Esukhia/derge-kangyur"
           ],
+          "zenodo": [],
+          "bibtex": null
+        }
+      }
+    },
+    "hf:YamRail/openwaldo-multilingual-corpus-candidates-2026": {
+      "card": {
+        "url": "https://huggingface.co/datasets/YamRail/openwaldo-multilingual-corpus-candidates-2026/raw/c714035b1d2cbbad5c2606b718090e754db7f8c7/README.md",
+        "fetched_at": "2027-01-01T11:08:36.485Z",
+        "extractor": "hf-dataset-card",
+        "status": 200,
+        "upstream_sha": "c714035b1d2cbbad5c2606b718090e754db7f8c7",
+        "facts": {
+          "pretty_name": null,
+          "source_datasets": [],
+          "annotations_creators": [],
+          "language_creators": [],
+          "multilinguality": [],
+          "license": null,
+          "license_name": null,
+          "license_link": null,
+          "card_length": 7358,
+          "has_citation": false,
+          "sections": {},
+          "hours": null
+        },
+        "refs": {
+          "arxiv": [],
+          "doi": [],
+          "acl": [],
+          "github": [],
           "zenodo": [],
           "bibtex": null
         }
