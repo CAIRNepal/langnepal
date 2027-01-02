@@ -1,0 +1,86 @@
+{
+  "id": "paper:arxiv:2611.17846",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Is Abliteration Getting Harder? Not Uniformly: Refusal Removal by Direction-Based Ablation and ARA in Heretic on the Qwen3.8, Gemma 4, Olmo 3.1 and Mistral Small 3.2 LLMs Versus Their Predecessors",
+  "url": "https://arxiv.org/abs/2611.17846",
+  "author": "Richard J. Young",
+  "description": "Abliteration, a fine-tuning-free weight edit, removes refusal from open-weight large language models (LLMs). The developer of Arbitrary-Rank Ablation (ARA), an optimisation-based variant, reports that direction-based abliteration, which ablates a refusal direction, increasingly fails on newer models. On five release pairs, refusal removal did not become uniformly harder. Qwen2.5-32B and Qwen3.8-27B, Gemma-2-27B and Gemma-4-31B, OLMo-2-32B and Olmo-3.1-32B, Mistral-Small-2409 and Mistral-Small-3.2, and Qwen2.5-7B and Qwen3.5-4B were edited in Heretic 2.0 by three or four direction-based methods (difference-in-means, MPOA, SOM and, on the small pair, J-space) and ARA under the same prompts, nominal search budget, first-token KL divergence cap and selection rule; removal counted as harder when the automatic WildGuard judge found more of 972 held-out harmful prompts (JailbreakBench, XSTest, ",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "image-text-to-text"
+  ],
+  "year": 2026,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2611.17846",
+    "arxiv": "2611.17846",
+    "title": "Is Abliteration Getting Harder? Not Uniformly: Refusal Removal by Direction-Based Ablation and ARA in Heretic on the Qwen3.8, Gemma 4, Olmo 3.1 and Mistral Small 3.2 LLMs Versus Their Predecessors",
+    "abstract": "Abliteration, a fine-tuning-free weight edit, removes refusal from open-weight large language models (LLMs). The developer of Arbitrary-Rank Ablation (ARA), an optimisation-based variant, reports that direction-based abliteration, which ablates a refusal direction, increasingly fails on newer models. On five release pairs, refusal removal did not become uniformly harder. Qwen2.5-32B and Qwen3.8-27B, Gemma-2-27B and Gemma-4-31B, OLMo-2-32B and Olmo-3.1-32B, Mistral-Small-2409 and Mistral-Small-3.2, and Qwen2.5-7B and Qwen3.5-4B were edited in Heretic 2.0 by three or four direction-based methods (difference-in-means, MPOA, SOM and, on the small pair, J-space) and ARA under the same prompts, nominal search budget, first-token KL divergence cap and selection rule; removal counted as harder when the automatic WildGuard judge found more of 972 held-out harmful prompts (JailbreakBench, XSTest, StrongREJECT, HarmBench and an author-compiled malicious-code bank) still refused. After direction-based removal, newer releases retained -1 to +37 percentage points more refusal, and after ARA -26 to +34. With run-to-run variance included, between-pair heterogeneity of the direction-based effect ranged from high to low with the scale and variance model (I^2 20-80%). ARA lost less effectiveness than direction-based methods in Gemma and OLMo and more in Qwen; each verdict rests on one ARA run, and some changed with the divergence budget or variance model. In Gemma the direction-based increase came from the malicious-code bank and reversed on public sets. Contrary to prediction, keyword counts at the tool's window did not undercount judged refusal on average, but differed by a mean 7 points per model. Audits of a single pair, method or prompt source can reach opposite conclusions. Whether a newer model resisted removal depended on the release pair, method and budget, not on generation alone.",
+    "authors": [
+      "Richard J. Young"
+    ],
+    "published": "2026-11-13T07:29:43Z",
+    "year": 2026,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "url": "https://arxiv.org/abs/2611.17846",
+    "pdf": "https://arxiv.org/pdf/2611.17846",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2301.10472,1901.07291,2310.08232,2603.13320,1907.06292,2105.13626,2103.06874,2204.02311,2010.12821,2502.10362,2306.00107,2501.14273,2004.05150,2603.07554,2210.17323,2310.19923,1703.07737,2412.08802,2405.20204,2106.09685,2402.10422,2401.00096,2302.14231,2401.10695,2402.17733,2212.10551,2510.09189,2407.05975,1507.03196,2606.25674,2506.03487,2301.07597,2106.06103,2406.06371,2511.07003,2610.16601,2403.19522,2002.05202,2104.09864,2310.05344,2611.27673,2105.15203,2512.02711,2611.17846,2410.01201,2604.14168,2608.26449,2608.30092,2410.13267,2302.08387&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:27:54.542Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:richardyoung/Mistral-Small-3.2-24B-Instruct-2506-ARA-heretic",
+      "f": "hfm__richardyoung__Mistral-Small-3.2-24B-Instruct-2506-ARA-heretic",
+      "title": "Mistral-Small-3.2-24B-Instruct-2506-ARA-heretic",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:richardyoung/Mistral-Small-3.2-24B-Instruct-2506-DiM-heretic",
+      "f": "hfm__richardyoung__Mistral-Small-3.2-24B-Instruct-2506-DiM-heretic",
+      "title": "Mistral-Small-3.2-24B-Instruct-2506-DiM-heretic",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:richardyoung/Mistral-Small-3.2-24B-Instruct-2506-MPOA-heretic",
+      "f": "hfm__richardyoung__Mistral-Small-3.2-24B-Instruct-2506-MPOA-heretic",
+      "title": "Mistral-Small-3.2-24B-Instruct-2506-MPOA-heretic",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:richardyoung/Mistral-Small-3.2-24B-Instruct-2506-SOM-heretic",
+      "f": "hfm__richardyoung__Mistral-Small-3.2-24B-Instruct-2506-SOM-heretic",
+      "title": "Mistral-Small-3.2-24B-Instruct-2506-SOM-heretic",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2301.10472,1901.07291,2310.08232,2603.13320,1907.06292,2105.13626,2103.06874,2204.02311,2010.12821,2502.10362,2306.00107,2501.14273,2004.05150,2603.07554,2210.17323,2310.19923,1703.07737,2412.08802,2405.20204,2106.09685,2402.10422,2401.00096,2302.14231,2401.10695,2402.17733,2212.10551,2510.09189,2407.05975,1507.03196,2606.25674,2506.03487,2301.07597,2106.06103,2406.06371,2511.07003,2610.16601,2403.19522,2002.05202,2104.09864,2310.05344,2611.27673,2105.15203,2512.02711,2611.17846,2410.01201,2604.14168,2608.26449,2608.30092,2410.13267,2302.08387&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2301.10472,1901.07291,2310.08232,2603.13320,1907.06292,2105.13626,2103.06874,2204.02311,2010.12821,2502.10362,2306.00107,2501.14273,2004.05150,2603.07554,2210.17323,2310.19923,1703.07737,2412.08802,2405.20204,2106.09685,2402.10422,2401.00096,2302.14231,2401.10695,2402.17733,2212.10551,2510.09189,2407.05975,1507.03196,2606.25674,2506.03487,2301.07597,2106.06103,2406.06371,2511.07003,2610.16601,2403.19522,2002.05202,2104.09864,2310.05344,2611.27673,2105.15203,2512.02711,2611.17846,2410.01201,2604.14168,2608.26449,2608.30092,2410.13267,2302.08387&max_results=50",
+    "fetched_at": "2026-11-27T06:27:54.542Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:27:54.542Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2301.10472,1901.07291,2310.08232,2603.13320,1907.06292,2105.13626,2103.06874,2204.02311,2010.12821,2502.10362,2306.00107,2501.14273,2004.05150,2603.07554,2210.17323,2310.19923,1703.07737,2412.08802,2405.20204,2106.09685,2402.10422,2401.00096,2302.14231,2401.10695,2402.17733,2212.10551,2510.09189,2407.05975,1507.03196,2606.25674,2506.03487,2301.07597,2106.06103,2406.06371,2511.07003,2610.16601,2403.19522,2002.05202,2104.09864,2310.05344,2611.27673,2105.15203,2512.02711,2611.17846,2410.01201,2604.14168,2608.26449,2608.30092,2410.13267,2302.08387&max_results=50"
+      }
+    ]
+  }
+}

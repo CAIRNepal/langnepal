@@ -1,0 +1,69 @@
+{
+  "id": "paper:arxiv:2602.08600",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Beyond Scalar Scores: Reinforcement Learning for Error-Aware Quality Estimation of Machine Translation",
+  "url": "https://arxiv.org/abs/2602.08600",
+  "author": "Archchana Sindhujan, Girish A. Koushik, Shenbin Qian et al.",
+  "description": "Quality Estimation (QE) aims to assess the quality of machine translation (MT) outputs without relying on reference translations, making it essential for real-world, large-scale MT evaluation. Large Language Models (LLMs) have shown significant promise in advancing the field of quality estimation of machine translation. However, most of the QE approaches solely rely on scalar quality scores, offering no explicit information about the translation errors that should drive these judgments. Moreover, for low-resource languages where annotated QE data is limited, existing approaches struggle to achieve reliable performance. To address these challenges, we introduce the first segment-level QE dataset for English to Malayalam, a severely resource-scarce language pair in the QE domain, comprising human-annotated Direct Assessment (DA) scores and Translation Quality Remarks (TQR), which are short",
+  "languages": [
+    "npi"
+  ],
+  "scope": "focused",
+  "tasks": [
+    "translation",
+    "text-classification"
+  ],
+  "year": 2026,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2602.08600",
+    "arxiv": "2602.08600",
+    "title": "Beyond Scalar Scores: Reinforcement Learning for Error-Aware Quality Estimation of Machine Translation",
+    "abstract": "Quality Estimation (QE) aims to assess the quality of machine translation (MT) outputs without relying on reference translations, making it essential for real-world, large-scale MT evaluation. Large Language Models (LLMs) have shown significant promise in advancing the field of quality estimation of machine translation. However, most of the QE approaches solely rely on scalar quality scores, offering no explicit information about the translation errors that should drive these judgments. Moreover, for low-resource languages where annotated QE data is limited, existing approaches struggle to achieve reliable performance. To address these challenges, we introduce the first segment-level QE dataset for English to Malayalam, a severely resource-scarce language pair in the QE domain, comprising human-annotated Direct Assessment (DA) scores and Translation Quality Remarks (TQR), which are short, contextual, free-form annotator comments that describe translation errors. We further introduce ALOPE-RL, a policy-based reinforcement learning framework that trains efficient adapters based on policy rewards derived from DA score and TQR. Integrating error-aware rewards with ALOPE-RL, enables LLMs to reason about translation quality beyond numeric scores. Despite being trained on a small-scale QE dataset, ALOPE-RL achieves state-of-the-art performance on English to Malayalam QE using compact LLMs (&lt;=4B parameters}) fine-tuned with LoRA and 4-bit quantization, outperforming both larger LLM-based baselines and leading encoder-based QE models. Our results demonstrate that error-aware, policy-based learning can deliver strong QE performance under limited data and compute budgets. We release our dataset, code, and trained models to support future research.",
+    "authors": [
+      "Archchana Sindhujan",
+      "Girish A. Koushik",
+      "Shenbin Qian",
+      "Diptesh Kanojia",
+      "Constantin Orăsan"
+    ],
+    "published": "2026-02-09T12:42:41Z",
+    "year": 2026,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL"
+    ],
+    "url": "https://arxiv.org/abs/2602.08600",
+    "pdf": "https://arxiv.org/pdf/2602.08600",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2406.16783,2412.13860,2601.18536,2308.11596,1911.02116,1911.00359,2608.16344,2410.17973,2602.08600,2610.40516,2611.34785,2406.13748,2407.13435,2209.07562,2406.15481,2103.01913,1512.03385,1905.00641,2403.01926,2410.00037,2212.04356,2309.01859,2004.09813,1907.05791,2512.13884,2502.12852,2501.06117,1911.04944,2010.11125,2507.11832&max_results=30",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:21:09.038Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:surrey-nlp/IndicQE-APE",
+      "f": "hf__surrey-nlp__IndicQE-APE",
+      "title": "IndicQE-APE",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2406.16783,2412.13860,2601.18536,2308.11596,1911.02116,1911.00359,2608.16344,2410.17973,2602.08600,2610.40516,2611.34785,2406.13748,2407.13435,2209.07562,2406.15481,2103.01913,1512.03385,1905.00641,2403.01926,2410.00037,2212.04356,2309.01859,2004.09813,1907.05791,2512.13884,2502.12852,2501.06117,1911.04944,2010.11125,2507.11832&max_results=30",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2406.16783,2412.13860,2601.18536,2308.11596,1911.02116,1911.00359,2608.16344,2410.17973,2602.08600,2610.40516,2611.34785,2406.13748,2407.13435,2209.07562,2406.15481,2103.01913,1512.03385,1905.00641,2403.01926,2410.00037,2212.04356,2309.01859,2004.09813,1907.05791,2512.13884,2502.12852,2501.06117,1911.04944,2010.11125,2507.11832&max_results=30",
+    "fetched_at": "2026-11-27T06:21:09.038Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:09.038Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2406.16783,2412.13860,2601.18536,2308.11596,1911.02116,1911.00359,2608.16344,2410.17973,2602.08600,2610.40516,2611.34785,2406.13748,2407.13435,2209.07562,2406.15481,2103.01913,1512.03385,1905.00641,2403.01926,2410.00037,2212.04356,2309.01859,2004.09813,1907.05791,2512.13884,2502.12852,2501.06117,1911.04944,2010.11125,2507.11832&max_results=30"
+      }
+    ]
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "id": "hf:sameerchoudhary67/IndicLangClassification.v2",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "IndicLangClassification.v2",
+  "hf_id": "sameerchoudhary67/IndicLangClassification.v2",
+  "url": "https://huggingface.co/datasets/sameerchoudhary67/IndicLangClassification.v2",
+  "author": "sameerchoudhary67",
+  "description": "IndicLangClassification.v2 Language identification for native-script text in 22 Indic languages. Kashmiri and Manipuri appear in two scripts, which gives 24 classes. The sentences and labels are the work of AI4Bharat. They come from Bhasha-Abhijnaanam (Madhani, Khapra and Kunchukuttan, ACL 2023), revision c54a95d9b9d62c891a03bd5da60715df7176b097, released under CC0 1.0. This repository only selects, cleans and splits that data for MTEB. Why v2…",
+  "languages": [
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "language_count": 22,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": {
+    "total": {
+      "rows": 87768,
+      "bytes": 24041720
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "10K<n<100K",
+  "license": "cc0-1.0",
+  "gated": false,
+  "downloads": 82,
+  "likes": 1,
+  "created_at": "2026-12-29T14:34:07.000Z",
+  "last_modified": "2026-12-29T15:28:21.000Z",
+  "upstream_sha": "4df2e20e223fa0b612bc9779775e3fd5d4aebc75",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/sameerchoudhary67/IndicLangClassification.v2",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:mai",
+      "tag:language:ne",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-12-30T10:48:00.955Z",
+    "last_verified_at": "2027-01-02T10:26:23.874Z",
+    "upstream_sha": "4df2e20e223fa0b612bc9779775e3fd5d4aebc75",
+    "upstream_last_modified": "2026-12-29T15:28:21.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+      "actor": "tekrajchhetri",
+      "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-30T10:48:00.955Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 4df2e20)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/52733937253"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc0-1.0",
+      "source": "https://huggingface.co/datasets/sameerchoudhary67/IndicLangClassification.v2",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "sameerchoudhary67"
+      ],
+      "source": "https://huggingface.co/datasets/sameerchoudhary67/IndicLangClassification.v2",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/datasets/sameerchoudhary67/IndicLangClassification.v2",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{madhani_bhasa-abhijnaanam_2023,\r\n  address = {Toronto, Canada},\r\n  author = {Madhani, Yash and Khapra, Mitesh M. and Kunchukuttan, Anoop},\r\n  booktitle = {Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers)},\r\n  doi = {10.18653/v1/2023.acl-short.71},\r\n  month = jul,\r\n  pages = {816--826},\r\n  publisher = {Association for Computational Linguistics},\r\n  title = {Bhasa-Abhijnaanam: Native-script and romanized Language Identification for 22 {I}ndic languages},\r\n  url = {https://aclanthology.org/2023.acl-short.71},\r\n  year = {2023},\r\n}",
+      "source": "https://huggingface.co/datasets/sameerchoudhary67/IndicLangClassification.v2/raw/4df2e20e223fa0b612bc9779775e3fd5d4aebc75/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/sameerchoudhary67/IndicLangClassification.v2/raw/4df2e20e223fa0b612bc9779775e3fd5d4aebc75/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-30T10:48:28.653Z",
+      "upstream_sha": "4df2e20e223fa0b612bc9779775e3fd5d4aebc75"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "acl:2023.acl-short.71",
+      "title": "acl:2023.acl-short.71",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/2023.acl-short.71",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2027-01-02T10:27:12.353Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+        "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/sameerchoudhary67/IndicLangClassification.v2/raw/4df2e20e223fa0b612bc9779775e3fd5d4aebc75/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.18653/v1/2023.acl-short.71",
+      "title": "Bhasa-Abhijnaanam: Native-script and romanized Language Identification for 22 Indic languages",
+      "year": 2023,
+      "authors": [
+        "Yash Madhani",
+        "Mitesh M. Khapra",
+        "Anoop Kunchukuttan"
+      ],
+      "venue": "Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics (Volume 2: Short Papers)",
+      "url": "http://dx.doi.org/10.18653/v1/2023.acl-short.71",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2027-01-02T10:27:12.353Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+        "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/sameerchoudhary67/IndicLangClassification.v2/raw/4df2e20e223fa0b612bc9779775e3fd5d4aebc75/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": "hfm:apracv/kaveri-embedding-45m",
+  "type": "model",
+  "source": "huggingface",
+  "title": "kaveri-embedding-45m",
+  "hf_id": "apracv/kaveri-embedding-45m",
+  "url": "https://huggingface.co/apracv/kaveri-embedding-45m",
+  "author": "apracv",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 14,
+  "scope": "multilingual",
+  "tasks": [
+    "sentence-similarity"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "sentence-transformers",
+  "base_model": [
+    "cidcodes/indic-e5-small"
+  ],
+  "datasets_used": [],
+  "license": "mit",
+  "gated": false,
+  "downloads": 98,
+  "likes": 0,
+  "created_at": "2026-12-26T10:55:06.000Z",
+  "last_modified": "2026-12-26T11:50:27.000Z",
+  "upstream_sha": "e3a11bdd1c425dc527ccc855e1c7b3f549b108b1",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/apracv/kaveri-embedding-45m",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-12-27T10:19:51.401Z",
+    "last_verified_at": "2027-01-02T10:26:23.874Z",
+    "upstream_sha": "e3a11bdd1c425dc527ccc855e1c7b3f549b108b1",
+    "upstream_last_modified": "2026-12-26T11:50:27.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+      "actor": "tekrajchhetri",
+      "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+    },
+    "history": [
+      {
+        "at": "2026-12-27T10:19:51.401Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha e3a11bd)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/52093875155"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/apracv/kaveri-embedding-45m",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "apracv"
+      ],
+      "source": "https://huggingface.co/apracv/kaveri-embedding-45m",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "sentence-similarity"
+      ],
+      "source": "https://huggingface.co/apracv/kaveri-embedding-45m",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

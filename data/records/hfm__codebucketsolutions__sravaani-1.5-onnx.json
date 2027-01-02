@@ -1,0 +1,162 @@
+{
+  "id": "hfm:codebucketsolutions/sravaani-1.5-onnx",
+  "type": "model",
+  "source": "huggingface",
+  "title": "sravaani-1.5-onnx",
+  "hf_id": "codebucketsolutions/sravaani-1.5-onnx",
+  "url": "https://huggingface.co/codebucketsolutions/sravaani-1.5-onnx",
+  "author": "codebucketsolutions",
+  "description": "",
+  "languages": [
+    "npi",
+    "mai",
+    "bho",
+    "mag",
+    "sat"
+  ],
+  "language_count": 25,
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "modalities": [],
+  "media": "audio",
+  "library": "onnxruntime",
+  "base_model": [
+    "ARTPARK-IISc/SraVaani-1.5"
+  ],
+  "datasets_used": [
+    "ARTPARK-IISc/Vaani",
+    "ARTPARK-IISc/Vaani-transcription-part"
+  ],
+  "license": "mit",
+  "gated": false,
+  "downloads": 0,
+  "likes": 0,
+  "created_at": "2027-01-02T05:25:24.000Z",
+  "last_modified": "2027-01-02T07:18:15.000Z",
+  "upstream_sha": "947bd48faea670b2d72d73cb75e4e669cadfce99",
+  "arxiv": [
+    "2608.08235"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/codebucketsolutions/sravaani-1.5-onnx",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:bho",
+      "model-tag:mag",
+      "model-tag:mai",
+      "model-tag:ne",
+      "model-tag:sat"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2027-01-02T10:26:23.874Z",
+    "last_verified_at": "2027-01-02T10:26:23.874Z",
+    "upstream_sha": "947bd48faea670b2d72d73cb75e4e669cadfce99",
+    "upstream_last_modified": "2027-01-02T07:18:15.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+      "actor": "tekrajchhetri",
+      "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+    },
+    "history": [
+      {
+        "at": "2027-01-02T10:26:23.874Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 947bd48)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "mit",
+      "source": "https://huggingface.co/codebucketsolutions/sravaani-1.5-onnx",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "codebucketsolutions"
+      ],
+      "source": "https://huggingface.co/codebucketsolutions/sravaani-1.5-onnx",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/codebucketsolutions/sravaani-1.5-onnx",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2608.08235",
+      "title": "SraVaani 1.0: Scaling Inclusive Speech Recognition for Indic Languages",
+      "year": 2026,
+      "authors": [
+        "Sujith Pulikodan",
+        "Agneedh Basu",
+        "Pavan Kumar J",
+        "Pranav D Bhat",
+        "Suryansh Shukla",
+        "Nihar Desai",
+        "Prasanta Kumar Ghosh"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2608.08235",
+      "pdf": "https://arxiv.org/pdf/2608.08235",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2027-01-02T10:27:12.348Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+        "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/codebucketsolutions/sravaani-1.5-onnx"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

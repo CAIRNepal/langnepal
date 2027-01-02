@@ -1,0 +1,112 @@
+{
+  "id": "hf:Celarvel/BetterRecall-NER-2.0-data",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "BetterRecall-NER-2.0-data",
+  "hf_id": "Celarvel/BetterRecall-NER-2.0-data",
+  "url": "https://huggingface.co/datasets/Celarvel/BetterRecall-NER-2.0-data",
+  "author": "Celarvel",
+  "description": "BetterRecall NER 2.0: training and test data Data of BetterRecall NER 2.0: 872,717 documents in 41 languages, as JSON lines (gzip). Each line has text, lang and spans, the marked parts of the text with start, end and label. NONE marks text that must not be hidden. Files without spans have no labels; there the model copied an earlier model. In train/tatoeba and train/wikipedia, text outside the spans is not labelled, so it does not count as harmless. Files What it is…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 41,
+  "scope": "multilingual",
+  "tasks": [
+    "token-classification"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": null,
+  "license": "other",
+  "gated": false,
+  "downloads": 0,
+  "likes": 0,
+  "created_at": "2027-01-01T18:25:21.000Z",
+  "last_modified": "2027-01-01T18:25:42.000Z",
+  "upstream_sha": "56c49bb1e2810a8bcda0cd887def97bf9532ee54",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/Celarvel/BetterRecall-NER-2.0-data",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2027-01-02T10:26:23.874Z",
+    "last_verified_at": "2027-01-02T10:26:23.874Z",
+    "upstream_sha": "56c49bb1e2810a8bcda0cd887def97bf9532ee54",
+    "upstream_last_modified": "2027-01-01T18:25:42.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+      "actor": "tekrajchhetri",
+      "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2027-01-02T10:26:23.874Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 56c49bb)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/Celarvel/BetterRecall-NER-2.0-data",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Celarvel"
+      ],
+      "source": "https://huggingface.co/datasets/Celarvel/BetterRecall-NER-2.0-data",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "token-classification"
+      ],
+      "source": "https://huggingface.co/datasets/Celarvel/BetterRecall-NER-2.0-data",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/Celarvel/BetterRecall-NER-2.0-data/raw/56c49bb1e2810a8bcda0cd887def97bf9532ee54/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2027-01-02T10:26:52.042Z",
+      "upstream_sha": "56c49bb1e2810a8bcda0cd887def97bf9532ee54"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "paper:arxiv:2406.16783",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "M2Lingual: Enhancing Multilingual, Multi-Turn Instruction Alignment in Large Language Models",
+  "url": "https://arxiv.org/abs/2406.16783",
+  "author": "Rishabh Maheshwary, Vikas Yadav, Hoang Nguyen et al.",
+  "description": "Instruction finetuning (IFT) is critical for aligning Large Language Models (LLMs) to follow instructions. While many effective IFT datasets have been introduced recently, they predominantly focus on high-resource languages like English. To better align LLMs across a broad spectrum of languages and tasks, we propose a fully synthetic, novel taxonomy (Evol) guided Multilingual, Multi-turn instruction finetuning dataset, called M2Lingual. It is constructed by first selecting a diverse set of seed examples and then utilizing the proposed Evol taxonomy to convert these seeds into complex and challenging multi-turn instructions. We demonstrate the effectiveness of M2Lingual by training LLMs of varying sizes and showcasing the enhanced performance across a diverse set of languages. We contribute the 2 step Evol taxonomy with the guided generation code: https://github.com/ServiceNow/M2Lingual, ",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [],
+  "year": 2024,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2406.16783",
+    "arxiv": "2406.16783",
+    "title": "M2Lingual: Enhancing Multilingual, Multi-Turn Instruction Alignment in Large Language Models",
+    "abstract": "Instruction finetuning (IFT) is critical for aligning Large Language Models (LLMs) to follow instructions. While many effective IFT datasets have been introduced recently, they predominantly focus on high-resource languages like English. To better align LLMs across a broad spectrum of languages and tasks, we propose a fully synthetic, novel taxonomy (Evol) guided Multilingual, Multi-turn instruction finetuning dataset, called M2Lingual. It is constructed by first selecting a diverse set of seed examples and then utilizing the proposed Evol taxonomy to convert these seeds into complex and challenging multi-turn instructions. We demonstrate the effectiveness of M2Lingual by training LLMs of varying sizes and showcasing the enhanced performance across a diverse set of languages. We contribute the 2 step Evol taxonomy with the guided generation code: https://github.com/ServiceNow/M2Lingual, as well as the first fully synthetic, general and task-oriented, multi-turn, multilingual dataset built with Evol - M2Lingual: https://huggingface.co/datasets/ServiceNow-AI/ M2Lingual - containing 182K total IFT pairs, covering 70 languages and 17+ NLP tasks.",
+    "authors": [
+      "Rishabh Maheshwary",
+      "Vikas Yadav",
+      "Hoang Nguyen",
+      "Khyati Mahajan",
+      "Sathwik Tejaswi Madhusudhan"
+    ],
+    "published": "2024-06-24T16:45:13Z",
+    "year": 2024,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "url": "https://arxiv.org/abs/2406.16783",
+    "pdf": "https://arxiv.org/pdf/2406.16783",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2406.16783,2412.13860,2601.18536,2308.11596,1911.02116,1911.00359,2608.16344,2410.17973,2602.08600,2610.40516,2611.34785,2406.13748,2407.13435,2209.07562,2406.15481,2103.01913,1512.03385,1905.00641,2403.01926,2410.00037,2212.04356,2309.01859,2004.09813,1907.05791,2512.13884,2502.12852,2501.06117,1911.04944,2010.11125,2507.11832&max_results=30",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:21:09.038Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:ServiceNow-AI/M2Lingual",
+      "f": "hf__ServiceNow-AI__M2Lingual",
+      "title": "M2Lingual",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2406.16783,2412.13860,2601.18536,2308.11596,1911.02116,1911.00359,2608.16344,2410.17973,2602.08600,2610.40516,2611.34785,2406.13748,2407.13435,2209.07562,2406.15481,2103.01913,1512.03385,1905.00641,2403.01926,2410.00037,2212.04356,2309.01859,2004.09813,1907.05791,2512.13884,2502.12852,2501.06117,1911.04944,2010.11125,2507.11832&max_results=30",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2406.16783,2412.13860,2601.18536,2308.11596,1911.02116,1911.00359,2608.16344,2410.17973,2602.08600,2610.40516,2611.34785,2406.13748,2407.13435,2209.07562,2406.15481,2103.01913,1512.03385,1905.00641,2403.01926,2410.00037,2212.04356,2309.01859,2004.09813,1907.05791,2512.13884,2502.12852,2501.06117,1911.04944,2010.11125,2507.11832&max_results=30",
+    "fetched_at": "2026-11-27T06:21:09.038Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:09.038Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2406.16783,2412.13860,2601.18536,2308.11596,1911.02116,1911.00359,2608.16344,2410.17973,2602.08600,2610.40516,2611.34785,2406.13748,2407.13435,2209.07562,2406.15481,2103.01913,1512.03385,1905.00641,2403.01926,2410.00037,2212.04356,2309.01859,2004.09813,1907.05791,2512.13884,2502.12852,2501.06117,1911.04944,2010.11125,2507.11832&max_results=30"
+      }
+    ]
+  }
+}

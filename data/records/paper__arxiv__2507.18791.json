@@ -1,0 +1,75 @@
+{
+  "id": "paper:arxiv:2507.18791",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "CodeMixBench: Evaluating Code-Mixing Capabilities of LLMs Across 18 Languages",
+  "url": "https://arxiv.org/abs/2507.18791",
+  "author": "Yilun Yang, Yekun Chai",
+  "description": "Code-mixing, the practice of switching between languages within a conversation, poses unique challenges for traditional NLP. Existing benchmarks are limited by their narrow language pairs and tasks, failing to adequately assess large language models' (LLMs) code-mixing abilities. Despite the recognized importance of code-mixing for multilingual users, research on LLMs in this context remains sparse. Additionally, current techniques for synthesizing code-mixed data are underdeveloped to generate code-mixing. In response, we introduce CodeMixBench, a comprehensive benchmark covering eight tasks, including three specific to LLMs and five traditional NLP tasks, and 18 languages across seven language families. We also propose a new method for generating large-scale synthetic code-mixed texts by combining word substitution with GPT-4 prompting. Our evaluation reveals consistent underperformanc",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "question-answering",
+    "translation",
+    "text-classification"
+  ],
+  "year": 2025,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2507.18791",
+    "arxiv": "2507.18791",
+    "title": "CodeMixBench: Evaluating Code-Mixing Capabilities of LLMs Across 18 Languages",
+    "abstract": "Code-mixing, the practice of switching between languages within a conversation, poses unique challenges for traditional NLP. Existing benchmarks are limited by their narrow language pairs and tasks, failing to adequately assess large language models' (LLMs) code-mixing abilities. Despite the recognized importance of code-mixing for multilingual users, research on LLMs in this context remains sparse. Additionally, current techniques for synthesizing code-mixed data are underdeveloped to generate code-mixing. In response, we introduce CodeMixBench, a comprehensive benchmark covering eight tasks, including three specific to LLMs and five traditional NLP tasks, and 18 languages across seven language families. We also propose a new method for generating large-scale synthetic code-mixed texts by combining word substitution with GPT-4 prompting. Our evaluation reveals consistent underperformance of LLMs on code-mixed datasets involving different language families. Enhancements in training data size, model scale, and few-shot learning could improve their performance. The code and dataset are available at https://github.com/Jeromeyluck/CodeMixBench.",
+    "authors": [
+      "Yilun Yang",
+      "Yekun Chai"
+    ],
+    "published": "2025-07-24T20:24:33Z",
+    "year": 2025,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL"
+    ],
+    "url": "https://arxiv.org/abs/2507.18791",
+    "pdf": "https://arxiv.org/pdf/2507.18791",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:21:09.038Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:CodeMixBench/CodeMixBench",
+      "f": "hf__CodeMixBench__CodeMixBench",
+      "title": "CodeMixBench",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:Tanushreeeeee/CodeMixBench",
+      "f": "hf__Tanushreeeeee__CodeMixBench",
+      "title": "CodeMixBench",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50",
+    "fetched_at": "2026-11-27T06:21:09.038Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:09.038Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50"
+      }
+    ]
+  }
+}

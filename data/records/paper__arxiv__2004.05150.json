@@ -1,0 +1,87 @@
+{
+  "id": "paper:arxiv:2004.05150",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Longformer: The Long-Document Transformer",
+  "url": "https://arxiv.org/abs/2004.05150",
+  "author": "Iz Beltagy, Matthew E. Peters, Arman Cohan",
+  "description": "Transformer-based models are unable to process long sequences due to their self-attention operation, which scales quadratically with the sequence length. To address this limitation, we introduce the Longformer with an attention mechanism that scales linearly with sequence length, making it easy to process documents of thousands of tokens or longer. Longformer's attention mechanism is a drop-in replacement for the standard self-attention and combines a local windowed attention with a task motivated global attention. Following prior work on long-sequence transformers, we evaluate Longformer on character-level language modeling and achieve state-of-the-art results on text8 and enwik8. In contrast to most prior work, we also pretrain Longformer and finetune it on a variety of downstream tasks. Our pretrained Longformer consistently outperforms RoBERTa on long document tasks and sets new stat",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "feature-extraction"
+  ],
+  "year": 2020,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2004.05150",
+    "arxiv": "2004.05150",
+    "title": "Longformer: The Long-Document Transformer",
+    "abstract": "Transformer-based models are unable to process long sequences due to their self-attention operation, which scales quadratically with the sequence length. To address this limitation, we introduce the Longformer with an attention mechanism that scales linearly with sequence length, making it easy to process documents of thousands of tokens or longer. Longformer's attention mechanism is a drop-in replacement for the standard self-attention and combines a local windowed attention with a task motivated global attention. Following prior work on long-sequence transformers, we evaluate Longformer on character-level language modeling and achieve state-of-the-art results on text8 and enwik8. In contrast to most prior work, we also pretrain Longformer and finetune it on a variety of downstream tasks. Our pretrained Longformer consistently outperforms RoBERTa on long document tasks and sets new state-of-the-art results on WikiHop and TriviaQA. We finally introduce the Longformer-Encoder-Decoder (LED), a Longformer variant for supporting long document generative sequence-to-sequence tasks, and demonstrate its effectiveness on the arXiv summarization dataset.",
+    "authors": [
+      "Iz Beltagy",
+      "Matthew E. Peters",
+      "Arman Cohan"
+    ],
+    "published": "2020-04-10T17:54:09Z",
+    "year": 2020,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL"
+    ],
+    "url": "https://arxiv.org/abs/2004.05150",
+    "pdf": "https://arxiv.org/pdf/2004.05150",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2301.10472,1901.07291,2310.08232,2603.13320,1907.06292,2105.13626,2103.06874,2204.02311,2010.12821,2502.10362,2306.00107,2501.14273,2004.05150,2603.07554,2210.17323,2310.19923,1703.07737,2412.08802,2405.20204,2106.09685,2402.10422,2401.00096,2302.14231,2401.10695,2402.17733,2212.10551,2510.09189,2407.05975,1507.03196,2606.25674,2506.03487,2301.07597,2106.06103,2406.06371,2511.07003,2610.16601,2403.19522,2002.05202,2104.09864,2310.05344,2611.27673,2105.15203,2512.02711,2611.17846,2410.01201,2604.14168,2608.26449,2608.30092,2410.13267,2302.08387&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:27:54.542Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:hyperonym/xlm-roberta-longformer-base-16384",
+      "f": "hfm__hyperonym__xlm-roberta-longformer-base-16384",
+      "title": "xlm-roberta-longformer-base-16384",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:hyperonym/xlm-roberta-longformer-large-16384",
+      "f": "hfm__hyperonym__xlm-roberta-longformer-large-16384",
+      "title": "xlm-roberta-longformer-large-16384",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:severinsimmler/xlm-roberta-longformer-base-16384",
+      "f": "hfm__severinsimmler__xlm-roberta-longformer-base-16384",
+      "title": "xlm-roberta-longformer-base-16384",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:severinsimmler/xlm-roberta-longformer-large-16384",
+      "f": "hfm__severinsimmler__xlm-roberta-longformer-large-16384",
+      "title": "xlm-roberta-longformer-large-16384",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2301.10472,1901.07291,2310.08232,2603.13320,1907.06292,2105.13626,2103.06874,2204.02311,2010.12821,2502.10362,2306.00107,2501.14273,2004.05150,2603.07554,2210.17323,2310.19923,1703.07737,2412.08802,2405.20204,2106.09685,2402.10422,2401.00096,2302.14231,2401.10695,2402.17733,2212.10551,2510.09189,2407.05975,1507.03196,2606.25674,2506.03487,2301.07597,2106.06103,2406.06371,2511.07003,2610.16601,2403.19522,2002.05202,2104.09864,2310.05344,2611.27673,2105.15203,2512.02711,2611.17846,2410.01201,2604.14168,2608.26449,2608.30092,2410.13267,2302.08387&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2301.10472,1901.07291,2310.08232,2603.13320,1907.06292,2105.13626,2103.06874,2204.02311,2010.12821,2502.10362,2306.00107,2501.14273,2004.05150,2603.07554,2210.17323,2310.19923,1703.07737,2412.08802,2405.20204,2106.09685,2402.10422,2401.00096,2302.14231,2401.10695,2402.17733,2212.10551,2510.09189,2407.05975,1507.03196,2606.25674,2506.03487,2301.07597,2106.06103,2406.06371,2511.07003,2610.16601,2403.19522,2002.05202,2104.09864,2310.05344,2611.27673,2105.15203,2512.02711,2611.17846,2410.01201,2604.14168,2608.26449,2608.30092,2410.13267,2302.08387&max_results=50",
+    "fetched_at": "2026-11-27T06:27:54.542Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:27:54.542Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2301.10472,1901.07291,2310.08232,2603.13320,1907.06292,2105.13626,2103.06874,2204.02311,2010.12821,2502.10362,2306.00107,2501.14273,2004.05150,2603.07554,2210.17323,2310.19923,1703.07737,2412.08802,2405.20204,2106.09685,2402.10422,2401.00096,2302.14231,2401.10695,2402.17733,2212.10551,2510.09189,2407.05975,1507.03196,2606.25674,2506.03487,2301.07597,2106.06103,2406.06371,2511.07003,2610.16601,2403.19522,2002.05202,2104.09864,2310.05344,2611.27673,2105.15203,2512.02711,2611.17846,2410.01201,2604.14168,2608.26449,2608.30092,2410.13267,2302.08387&max_results=50"
+      }
+    ]
+  }
+}

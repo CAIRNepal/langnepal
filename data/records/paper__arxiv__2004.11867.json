@@ -1,0 +1,88 @@
+{
+  "id": "paper:arxiv:2004.11867",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Improving Massively Multilingual Neural Machine Translation and Zero-Shot Translation",
+  "url": "https://arxiv.org/abs/2004.11867",
+  "author": "Biao Zhang, Philip Williams, Ivan Titov et al.",
+  "description": "Massively multilingual models for neural machine translation (NMT) are theoretically attractive, but often underperform bilingual models and deliver poor zero-shot translations. In this paper, we explore ways to improve them. We argue that multilingual NMT requires stronger modeling capacity to support language pairs with varying typological characteristics, and overcome this bottleneck via language-specific components and deepening NMT architectures. We identify the off-target translation issue (i.e. translating into a wrong target language) as the major source of the inferior zero-shot performance, and propose random online backtranslation to enforce the translation of unseen training language pairs. Experiments on OPUS-100 (a novel multilingual dataset with 100 languages) show that our approach substantially narrows the performance gap with bilingual models in both one-to-many and man",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "year": 2020,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2004.11867",
+    "arxiv": "2004.11867",
+    "title": "Improving Massively Multilingual Neural Machine Translation and Zero-Shot Translation",
+    "abstract": "Massively multilingual models for neural machine translation (NMT) are theoretically attractive, but often underperform bilingual models and deliver poor zero-shot translations. In this paper, we explore ways to improve them. We argue that multilingual NMT requires stronger modeling capacity to support language pairs with varying typological characteristics, and overcome this bottleneck via language-specific components and deepening NMT architectures. We identify the off-target translation issue (i.e. translating into a wrong target language) as the major source of the inferior zero-shot performance, and propose random online backtranslation to enforce the translation of unseen training language pairs. Experiments on OPUS-100 (a novel multilingual dataset with 100 languages) show that our approach substantially narrows the performance gap with bilingual models in both one-to-many and many-to-many settings, and improves zero-shot performance by ~10 BLEU, approaching conventional pivot-based methods.",
+    "authors": [
+      "Biao Zhang",
+      "Philip Williams",
+      "Ivan Titov",
+      "Rico Sennrich"
+    ],
+    "published": "2020-04-24T17:21:32Z",
+    "year": 2020,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL"
+    ],
+    "url": "https://arxiv.org/abs/2004.11867",
+    "pdf": "https://arxiv.org/pdf/2004.11867",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2412.03304,2411.19799,2504.07072,2610.29968,2611.10044,2112.08804,2610.03367,2309.07445,2605.29637,2603.14563,2010.14571,2004.11867,1912.06670,2604.20549,2412.08274,2502.04314,2603.16309,2205.08533,2511.09690,2303.15265,2610.19190,2408.10441,2404.16816,2502.12301,2203.10752,2101.00390,2007.10310,2104.08524,2410.03115,2408.03326,2404.10690,2307.07049,2508.13079,2503.10267,2602.13139,2305.13820,2506.18421,2009.03300,2307.16039,1801.07779,2510.24081,2502.13595,2210.07316,2004.10643,2603.17512,2602.23940,2607.13081,2008.00401,2305.15011,2411.15734&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:21:09.038Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:Helsinki-NLP/opus-100",
+      "f": "hf__Helsinki-NLP__opus-100",
+      "title": "OPUS-100",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:Stevenjisu/opus-100",
+      "f": "hf__Stevenjisu__opus-100",
+      "title": "OPUS-100",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:ds123DDD/opus-100",
+      "f": "hf__ds123DDD__opus-100",
+      "title": "OPUS-100",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:hfxunlp/opus-100",
+      "f": "hf__hfxunlp__opus-100",
+      "title": "OPUS-100",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2412.03304,2411.19799,2504.07072,2610.29968,2611.10044,2112.08804,2610.03367,2309.07445,2605.29637,2603.14563,2010.14571,2004.11867,1912.06670,2604.20549,2412.08274,2502.04314,2603.16309,2205.08533,2511.09690,2303.15265,2610.19190,2408.10441,2404.16816,2502.12301,2203.10752,2101.00390,2007.10310,2104.08524,2410.03115,2408.03326,2404.10690,2307.07049,2508.13079,2503.10267,2602.13139,2305.13820,2506.18421,2009.03300,2307.16039,1801.07779,2510.24081,2502.13595,2210.07316,2004.10643,2603.17512,2602.23940,2607.13081,2008.00401,2305.15011,2411.15734&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2412.03304,2411.19799,2504.07072,2610.29968,2611.10044,2112.08804,2610.03367,2309.07445,2605.29637,2603.14563,2010.14571,2004.11867,1912.06670,2604.20549,2412.08274,2502.04314,2603.16309,2205.08533,2511.09690,2303.15265,2610.19190,2408.10441,2404.16816,2502.12301,2203.10752,2101.00390,2007.10310,2104.08524,2410.03115,2408.03326,2404.10690,2307.07049,2508.13079,2503.10267,2602.13139,2305.13820,2506.18421,2009.03300,2307.16039,1801.07779,2510.24081,2502.13595,2210.07316,2004.10643,2603.17512,2602.23940,2607.13081,2008.00401,2305.15011,2411.15734&max_results=50",
+    "fetched_at": "2026-11-27T06:21:09.038Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:09.038Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2412.03304,2411.19799,2504.07072,2610.29968,2611.10044,2112.08804,2610.03367,2309.07445,2605.29637,2603.14563,2010.14571,2004.11867,1912.06670,2604.20549,2412.08274,2502.04314,2603.16309,2205.08533,2511.09690,2303.15265,2610.19190,2408.10441,2404.16816,2502.12301,2203.10752,2101.00390,2007.10310,2104.08524,2410.03115,2408.03326,2404.10690,2307.07049,2508.13079,2503.10267,2602.13139,2305.13820,2506.18421,2009.03300,2307.16039,1801.07779,2510.24081,2502.13595,2210.07316,2004.10643,2603.17512,2602.23940,2607.13081,2008.00401,2305.15011,2411.15734&max_results=50"
+      }
+    ]
+  }
+}

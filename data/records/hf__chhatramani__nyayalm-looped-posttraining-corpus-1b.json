@@ -1,0 +1,119 @@
+{
+  "id": "hf:chhatramani/nyayalm-looped-posttraining-corpus-1b",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nyayalm-looped-posttraining-corpus-1b",
+  "hf_id": "chhatramani/nyayalm-looped-posttraining-corpus-1b",
+  "url": "https://huggingface.co/datasets/chhatramani/nyayalm-looped-posttraining-corpus-1b",
+  "author": "chhatramani",
+  "description": "NyayaLM Looped Post-Training Corpus — 1B Tokens Seen (SFT + Anneal, Nepali Legal, 32K Tokenizer) Post-training corpus for the NyayaLM looped-transformer model (~100M stored parameters), paired with chhatramani/nyayalm-looped-pretraining-corpus-3b and counted with the same included 32K Metaspace BPE tokenizer (tokenizer.json, specials <|system|>, <|user|>, <|assistant|>, <|legal|>). Train: 999,987,374 tokenizer-real tokens seen (1.000B), 802,279,822 unique. Validation (not…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "other",
+  "gated": false,
+  "downloads": 129,
+  "likes": 0,
+  "created_at": "2026-12-27T01:10:28.000Z",
+  "last_modified": "2026-12-27T01:25:09.000Z",
+  "upstream_sha": "7e9ecc586abdcb131e2ba93a052a7d84e5e60711",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/nyayalm-looped-posttraining-corpus-1b",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-27T10:19:51.401Z",
+    "last_verified_at": "2027-01-02T10:26:23.874Z",
+    "upstream_sha": "7e9ecc586abdcb131e2ba93a052a7d84e5e60711",
+    "upstream_last_modified": "2026-12-27T01:25:09.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+      "actor": "tekrajchhetri",
+      "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-27T10:19:51.401Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 7e9ecc5)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/52093875155"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/chhatramani/nyayalm-looped-posttraining-corpus-1b",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nyayalm-looped-posttraining-corpus-1b",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nyayalm-looped-posttraining-corpus-1b",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "Mixed licenses per row (`license` column): Apache-2.0 (smol-smoltalk\nsubsets, OASST, Aya), CC-BY-4.0 (IndicAlign MT, own sets, constitution),\nCC-BY-SA (Dolly, several own sets, Wikipedia facts), official Nepal\ngovernment/court text with no explicit open licence (judgements, acts,\ngated SFT — flagged per row), and other per-source terms inherited from the\npretraining corpus anneal slices. The corpus-level license is therefore\n`other`; check per-row licenses and get legal review before commercial\nredistribution, especially for court judgements (party names appear in\njudgement text; sensitive-category chunks were excluded upstream, but names\nare not anonymized) and gated synthetic SFT.\n\nLimitations: templated/derived answers teach quoting and format more than\nnew legal knowledge; IndicAlign Nepali is translationese; English share is\nlarge by necessity; 2-3 epochs on the core risks memorized phrasing at\n100M scale — consider training on epoch<=2 subsets (`epoch` column) as an\nablation. This corpus is training data, not legal advice.",
+      "source": "https://huggingface.co/datasets/chhatramani/nyayalm-looped-posttraining-corpus-1b/raw/7e9ecc586abdcb131e2ba93a052a7d84e5e60711/README.md",
+      "via": "dataset card § Licenses and limitations"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/nyayalm-looped-posttraining-corpus-1b/raw/7e9ecc586abdcb131e2ba93a052a7d84e5e60711/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-27T10:20:18.795Z",
+      "upstream_sha": "7e9ecc586abdcb131e2ba93a052a7d84e5e60711"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

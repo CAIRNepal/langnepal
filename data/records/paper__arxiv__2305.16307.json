@@ -1,0 +1,121 @@
+{
+  "id": "paper:arxiv:2305.16307",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "IndicTrans2: Towards High-Quality and Accessible Machine Translation Models for all 22 Scheduled Indian Languages",
+  "url": "https://arxiv.org/abs/2305.16307",
+  "author": "Jay Gala, Pranjal A. Chitale, Raghavan AK et al.",
+  "description": "India has a rich linguistic landscape with languages from 4 major language families spoken by over a billion people. 22 of these languages are listed in the Constitution of India (referred to as scheduled languages) are the focus of this work. Given the linguistic diversity, high-quality and accessible Machine Translation (MT) systems are essential in a country like India. Prior to this work, there was (i) no parallel training data spanning all 22 languages, (ii) no robust benchmarks covering all these languages and containing content relevant to India, and (iii) no existing translation models which support all the 22 scheduled languages of India. In this work, we aim to address this gap by focusing on the missing pieces required for enabling wide, easy, and open access to good machine translation systems for all 22 scheduled Indian languages. We identify four key areas of improvement: c",
+  "languages": [
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "year": 2023,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2305.16307",
+    "arxiv": "2305.16307",
+    "title": "IndicTrans2: Towards High-Quality and Accessible Machine Translation Models for all 22 Scheduled Indian Languages",
+    "abstract": "India has a rich linguistic landscape with languages from 4 major language families spoken by over a billion people. 22 of these languages are listed in the Constitution of India (referred to as scheduled languages) are the focus of this work. Given the linguistic diversity, high-quality and accessible Machine Translation (MT) systems are essential in a country like India. Prior to this work, there was (i) no parallel training data spanning all 22 languages, (ii) no robust benchmarks covering all these languages and containing content relevant to India, and (iii) no existing translation models which support all the 22 scheduled languages of India. In this work, we aim to address this gap by focusing on the missing pieces required for enabling wide, easy, and open access to good machine translation systems for all 22 scheduled Indian languages. We identify four key areas of improvement: curating and creating larger training datasets, creating diverse and high-quality benchmarks, training multilingual models, and releasing models with open access. Our first contribution is the release of the Bharat Parallel Corpus Collection (BPCC), the largest publicly available parallel corpora for Indic languages. BPCC contains a total of 230M bitext pairs, of which a total of 126M were newly added, including 644K manually translated sentence pairs created as part of this work. Our second contribution is the release of the first n-way parallel benchmark covering all 22 Indian languages, featuring diverse domains, Indian-origin content, and source-original test sets. Next, we present IndicTrans2, the first model to support all 22 languages, surpassing existing models on multiple existing and new benchmarks created as a part of this work. Lastly, to promote accessibility and collaboration, we release our models and associated data with permissive licenses at https://github.com/AI4Bharat/IndicTrans2.",
+    "authors": [
+      "Jay Gala",
+      "Pranjal A. Chitale",
+      "Raghavan AK",
+      "Varun Gumma",
+      "Sumanth Doddapaneni",
+      "Aswanth Kumar",
+      "Janki Nawale",
+      "Anupama Sujatha",
+      "Ratish Puduppully",
+      "Vivek Raghavan",
+      "Pratyush Kumar",
+      "Mitesh M. Khapra",
+      "Raj Dabre",
+      "Anoop Kunchukuttan"
+    ],
+    "published": "2023-05-25T17:57:43Z",
+    "year": 2023,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL"
+    ],
+    "url": "https://arxiv.org/abs/2305.16307",
+    "pdf": "https://arxiv.org/pdf/2305.16307",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:21:09.037Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:ai4bharat/IN22-Conv",
+      "f": "hf__ai4bharat__IN22-Conv",
+      "title": "in22-conv",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:ai4bharat/IN22-Gen",
+      "f": "hf__ai4bharat__IN22-Gen",
+      "title": "in22-gen",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:aarath97/mt5_final",
+      "f": "hfm__aarath97__mt5_final",
+      "title": "mt5_final",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ai4bharat/indictrans2-en-indic-1B",
+      "f": "hfm__ai4bharat__indictrans2-en-indic-1B",
+      "title": "indictrans2-en-indic-1B",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ai4bharat/indictrans2-indic-en-1B",
+      "f": "hfm__ai4bharat__indictrans2-indic-en-1B",
+      "title": "indictrans2-indic-en-1B",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:sumanthbvss/indic",
+      "f": "hfm__sumanthbvss__indic",
+      "title": "indic",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:vragipin/translation-model",
+      "f": "hfm__vragipin__translation-model",
+      "title": "translation-model",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50",
+    "fetched_at": "2026-11-27T06:21:09.037Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:09.037Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50"
+      }
+    ]
+  }
+}

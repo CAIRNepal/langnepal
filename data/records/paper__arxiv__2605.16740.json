@@ -1,0 +1,71 @@
+{
+  "id": "paper:arxiv:2605.16740",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "TRACE: Evidence Grounding-Guided Multi-Video Event Understanding and Claim Generation",
+  "url": "https://arxiv.org/abs/2605.16740",
+  "author": "Pengyu Yan, Akhil Gorugantu, Mahesh Bhosale et al.",
+  "description": "Multi-video event understanding demands models that can locate and attribute query-relevant evidence scattered across long, heterogeneous video corpora. Existing large vision-language models (LVLMs) often underperform in this regime because they quickly exhaust their context budget and struggle to precisely localize evidentially important segments, frequently missing dense informational cues such as broadcast graphics, subtitles, and scoreboards. We introduce TRACE, an evidence grounding-guided framework that follows a ground-before-reasoning strategy for multi-video event reasoning. Our approach first builds a structured, text-searchable timeline for each video using OCR and object detection. A text-only LLM then conducts query-aware evidence localization, selecting relevant moments prior to any downstream visual reasoning. The retrieved frames and their grounding summaries are subseque",
+  "languages": [
+    "npi"
+  ],
+  "scope": "focused",
+  "tasks": [
+    "visual-question-answering",
+    "video-text-to-text",
+    "text-generation"
+  ],
+  "year": 2026,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2605.16740",
+    "arxiv": "2605.16740",
+    "title": "TRACE: Evidence Grounding-Guided Multi-Video Event Understanding and Claim Generation",
+    "abstract": "Multi-video event understanding demands models that can locate and attribute query-relevant evidence scattered across long, heterogeneous video corpora. Existing large vision-language models (LVLMs) often underperform in this regime because they quickly exhaust their context budget and struggle to precisely localize evidentially important segments, frequently missing dense informational cues such as broadcast graphics, subtitles, and scoreboards. We introduce TRACE, an evidence grounding-guided framework that follows a ground-before-reasoning strategy for multi-video event reasoning. Our approach first builds a structured, text-searchable timeline for each video using OCR and object detection. A text-only LLM then conducts query-aware evidence localization, selecting relevant moments prior to any downstream visual reasoning. The retrieved frames and their grounding summaries are subsequently used to steer LVLM-based claim generation and cross-video citation consolidation. Experiments on MAGMaR 2026 and WikiVideo demonstrate that structured grounding markedly boosts factual completeness and attribution fidelity. On the MAGMaR validation split, TRACE raises macro-average MiRAGE F1 from 0.705 to 0.811 compared to an unguided Qwen3-VL-30B baseline, with especially strong improvements in citation recall from 0.440 to 0.628. The method also attains state-of-the-art results on the official MAGMaR 2026 leaderboard. Code is released at https://github.com/pengyu965/TRACE.",
+    "authors": [
+      "Pengyu Yan",
+      "Akhil Gorugantu",
+      "Mahesh Bhosale",
+      "Abdul Wasi",
+      "Vishvesh Trivedi",
+      "David Doermann"
+    ],
+    "published": "2026-05-16T01:37:10Z",
+    "year": 2026,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CV"
+    ],
+    "url": "https://arxiv.org/abs/2605.16740",
+    "pdf": "https://arxiv.org/pdf/2605.16740",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:21:09.037Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:akhilvssg/TRACE-MAGMaR-2026",
+      "f": "hf__akhilvssg__TRACE-MAGMaR-2026",
+      "title": "TRACE — MAGMaR 2026 release",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50",
+    "fetched_at": "2026-11-27T06:21:09.037Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:09.037Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50"
+      }
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "paper:arxiv:2111.09543",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "DeBERTaV3: Improving DeBERTa using ELECTRA-Style Pre-Training with Gradient-Disentangled Embedding Sharing",
+  "url": "https://arxiv.org/abs/2111.09543",
+  "author": "Pengcheng He, Jianfeng Gao, Weizhu Chen",
+  "description": "This paper presents a new pre-trained language model, DeBERTaV3, which improves the original DeBERTa model by replacing mask language modeling (MLM) with replaced token detection (RTD), a more sample-efficient pre-training task. Our analysis shows that vanilla embedding sharing in ELECTRA hurts training efficiency and model performance. This is because the training losses of the discriminator and the generator pull token embeddings in different directions, creating the \"tug-of-war\" dynamics. We thus propose a new gradient-disentangled embedding sharing method that avoids the tug-of-war dynamics, improving both training efficiency and the quality of the pre-trained model. We have pre-trained DeBERTaV3 using the same settings as DeBERTa to demonstrate its exceptional performance on a wide range of downstream natural language understanding (NLU) tasks. Taking the GLUE benchmark with eight t",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "question-answering"
+  ],
+  "year": 2021,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2111.09543",
+    "arxiv": "2111.09543",
+    "title": "DeBERTaV3: Improving DeBERTa using ELECTRA-Style Pre-Training with Gradient-Disentangled Embedding Sharing",
+    "abstract": "This paper presents a new pre-trained language model, DeBERTaV3, which improves the original DeBERTa model by replacing mask language modeling (MLM) with replaced token detection (RTD), a more sample-efficient pre-training task. Our analysis shows that vanilla embedding sharing in ELECTRA hurts training efficiency and model performance. This is because the training losses of the discriminator and the generator pull token embeddings in different directions, creating the \"tug-of-war\" dynamics. We thus propose a new gradient-disentangled embedding sharing method that avoids the tug-of-war dynamics, improving both training efficiency and the quality of the pre-trained model. We have pre-trained DeBERTaV3 using the same settings as DeBERTa to demonstrate its exceptional performance on a wide range of downstream natural language understanding (NLU) tasks. Taking the GLUE benchmark with eight tasks as an example, the DeBERTaV3 Large model achieves a 91.37% average score, which is 1.37% over DeBERTa and 1.91% over ELECTRA, setting a new state-of-the-art (SOTA) among the models with a similar structure. Furthermore, we have pre-trained a multi-lingual model mDeBERTa and observed a larger improvement over strong baselines compared to English models. For example, the mDeBERTa Base achieves a 79.8% zero-shot cross-lingual accuracy on XNLI and a 3.6% improvement over XLM-R Base, creating a new SOTA on this benchmark. We have made our pre-trained models and inference code publicly available at https://github.com/microsoft/DeBERTa.",
+    "authors": [
+      "Pengcheng He",
+      "Jianfeng Gao",
+      "Weizhu Chen"
+    ],
+    "published": "2021-11-18T06:48:00Z",
+    "year": 2021,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "url": "https://arxiv.org/abs/2111.09543",
+    "pdf": "https://arxiv.org/pdf/2111.09543",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2608.08235,2509.14882,2412.04003,2205.13147,2406.16678,1810.04805,2604.02045,2007.01852,2101.06983,1909.00161,2609.09554,2311.00430,2610.20327,2610.20263,2602.16516,2605.15081,2402.07827,2603.11510,2609.28826,2506.10910,2305.11442,2006.03654,2111.09543,2409.18193,2510.13580,2507.22608,2502.10140,1910.01108,2103.10730,2505.24722,2203.15556,2407.01290,2212.03533,2210.15497,2505.17589,2103.12528,2001.08210,2610.11585,2508.17148,2005.07143,2309.15317,1804.00015,2305.10615,2210.00077,2106.07447,2111.09296,1607.04606,1802.06893,1612.03651,2105.00572&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:27:54.542Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:dewdev/mdeberta-v3-base-squad2-onnx",
+      "f": "hfm__dewdev__mdeberta-v3-base-squad2-onnx",
+      "title": "mdeberta-v3-base-squad2-onnx",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:timpal0l/mdeberta-v3-base-squad2",
+      "f": "hfm__timpal0l__mdeberta-v3-base-squad2",
+      "title": "mdeberta-v3-base-squad2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2608.08235,2509.14882,2412.04003,2205.13147,2406.16678,1810.04805,2604.02045,2007.01852,2101.06983,1909.00161,2609.09554,2311.00430,2610.20327,2610.20263,2602.16516,2605.15081,2402.07827,2603.11510,2609.28826,2506.10910,2305.11442,2006.03654,2111.09543,2409.18193,2510.13580,2507.22608,2502.10140,1910.01108,2103.10730,2505.24722,2203.15556,2407.01290,2212.03533,2210.15497,2505.17589,2103.12528,2001.08210,2610.11585,2508.17148,2005.07143,2309.15317,1804.00015,2305.10615,2210.00077,2106.07447,2111.09296,1607.04606,1802.06893,1612.03651,2105.00572&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2608.08235,2509.14882,2412.04003,2205.13147,2406.16678,1810.04805,2604.02045,2007.01852,2101.06983,1909.00161,2609.09554,2311.00430,2610.20327,2610.20263,2602.16516,2605.15081,2402.07827,2603.11510,2609.28826,2506.10910,2305.11442,2006.03654,2111.09543,2409.18193,2510.13580,2507.22608,2502.10140,1910.01108,2103.10730,2505.24722,2203.15556,2407.01290,2212.03533,2210.15497,2505.17589,2103.12528,2001.08210,2610.11585,2508.17148,2005.07143,2309.15317,1804.00015,2305.10615,2210.00077,2106.07447,2111.09296,1607.04606,1802.06893,1612.03651,2105.00572&max_results=50",
+    "fetched_at": "2026-11-27T06:27:54.542Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:27:54.542Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2608.08235,2509.14882,2412.04003,2205.13147,2406.16678,1810.04805,2604.02045,2007.01852,2101.06983,1909.00161,2609.09554,2311.00430,2610.20327,2610.20263,2602.16516,2605.15081,2402.07827,2603.11510,2609.28826,2506.10910,2305.11442,2006.03654,2111.09543,2409.18193,2510.13580,2507.22608,2502.10140,1910.01108,2103.10730,2505.24722,2203.15556,2407.01290,2212.03533,2210.15497,2505.17589,2103.12528,2001.08210,2610.11585,2508.17148,2005.07143,2309.15317,1804.00015,2305.10615,2210.00077,2106.07447,2111.09296,1607.04606,1802.06893,1612.03651,2105.00572&max_results=50"
+      }
+    ]
+  }
+}

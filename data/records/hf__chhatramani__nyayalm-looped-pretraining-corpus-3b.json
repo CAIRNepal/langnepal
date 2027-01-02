@@ -1,0 +1,122 @@
+{
+  "id": "hf:chhatramani/nyayalm-looped-pretraining-corpus-3b",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nyayalm-looped-pretraining-corpus-3b",
+  "hf_id": "chhatramani/nyayalm-looped-pretraining-corpus-3b",
+  "url": "https://huggingface.co/datasets/chhatramani/nyayalm-looped-pretraining-corpus-3b",
+  "author": "chhatramani",
+  "description": "NyayaLM Looped Pretraining Corpus — 3B Tokens Seen (Nepali Legal + General, 32K Tokenizer) Pretraining corpus for the NyayaLM looped-transformer model (~100M stored parameters, 30 tokens/parameter). 2,999,692,611 tokenizer-real tokens seen (2,497,315,354 unique) counted with the included 32K Metaspace BPE tokenizer (tokenizer.json). Legal text is 28.0% of tokens seen; Nepal legal (court judgements, acts, dictionary, constitution) is 600,000,328 tokens seen. General Nepali is the…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1M<n<10M",
+  "license": "other",
+  "gated": false,
+  "downloads": 506,
+  "likes": 0,
+  "created_at": "2026-12-26T22:32:45.000Z",
+  "last_modified": "2026-12-26T23:20:05.000Z",
+  "upstream_sha": "a36cd930bef5e2a3967c9a4ee4d6799eba6535aa",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/nyayalm-looped-pretraining-corpus-3b",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-27T10:19:51.401Z",
+    "last_verified_at": "2027-01-02T10:26:23.874Z",
+    "upstream_sha": "a36cd930bef5e2a3967c9a4ee4d6799eba6535aa",
+    "upstream_last_modified": "2026-12-26T23:20:05.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+      "actor": "tekrajchhetri",
+      "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-27T10:19:51.401Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha a36cd93)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/52093875155"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/chhatramani/nyayalm-looped-pretraining-corpus-3b",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nyayalm-looped-pretraining-corpus-3b",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nyayalm-looped-pretraining-corpus-3b",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "Per-row `license` and `source_dataset` are preserved; this corpus is a\nmixture and the card licence is `other` for that reason. Notable flags:\nCC BY-SA material (Wikipedia-derived facts, some own sets) must stay\nsegregable for share-alike compliance; Nepal official-publication rows\n(acts, judgements) carry \"official public text; no explicit open licence\"\nflags and need legal review before commercial redistribution; IndicAlign\ncomponents include machine-translated and model-generated text whose\ngenerator terms are not addressed on its card. Transliterated Romanized rows\nare synthetic (formal-register source text in chat spellings — a register\napproximation; 28.0M of 36.0M Romanized unique tokens, the remainder being\nexisting Romanized sets from the base corpus). Dialogue and own SFT-style sets are\nAI-generated/AI-reviewed without human validation. Judgement text contains\nreal party names from public court publications; sensitive-category chunks\nwere excluded and contact details masked, but this is not anonymisation —\nreview before deploying a model trained on it for legal advice. The model\ntrained on this corpus is a research base model, not a source of legal advice.",
+      "source": "https://huggingface.co/datasets/chhatramani/nyayalm-looped-pretraining-corpus-3b/raw/a36cd930bef5e2a3967c9a4ee4d6799eba6535aa/README.md",
+      "via": "dataset card § Licences and limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "@misc{yadav2026nyayalmloopedpretraining,\n  title  = {NyayaLM Looped Pretraining Corpus: 3B Tokens Seen for a Nepali Legal Language Model},\n  author = {Yadav, Chhatramani},\n  year   = {2026},\n  howpublished = {Hugging Face dataset},\n  url    = {https://huggingface.co/datasets/chhatramani/nyayalm-looped-pretraining-corpus-3b}\n}",
+      "source": "https://huggingface.co/datasets/chhatramani/nyayalm-looped-pretraining-corpus-3b/raw/a36cd930bef5e2a3967c9a4ee4d6799eba6535aa/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/nyayalm-looped-pretraining-corpus-3b/raw/a36cd930bef5e2a3967c9a4ee4d6799eba6535aa/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-27T10:20:18.971Z",
+      "upstream_sha": "a36cd930bef5e2a3967c9a4ee4d6799eba6535aa"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

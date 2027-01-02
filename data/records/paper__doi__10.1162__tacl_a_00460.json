@@ -1,0 +1,68 @@
+{
+  "id": "paper:doi:10.1162/tacl_a_00460",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Multilingual Autoregressive Entity Linking",
+  "url": "http://dx.doi.org/10.1162/tacl_a_00460",
+  "author": "Nicola De Cao, Ledell Wu, Kashyap Popat et al.",
+  "description": "Abstract\n                  We present mGENRE, a sequence-to- sequence system for the Multilingual Entity Linking (MEL) problem—the task of resolving language-specific mentions to a multilingual Knowledge Base (KB). For a mention in a given language, mGENRE predicts the name of the target entity left-to-right, token-by-token in an autoregressive fashion. The autoregressive formulation allows us to effectively cross-encode mention string and entity names to capture more interactions than the standard dot product between mention and entity vectors. It also enables fast search within a large KB even for mentions that do not appear in mention tables and with no need for large-scale vector indices. While prior MEL works use a single representation for each entity, we match against entity names of as many languages as possible, which allows exploiting language connections between source input a",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "text-retrieval"
+  ],
+  "year": 2022,
+  "license": null,
+  "paper": {
+    "id": "doi:10.1162/tacl_a_00460",
+    "status": "resolved",
+    "resolved_via": "https://doi.org/10.1162/tacl_a_00460",
+    "title": "Multilingual Autoregressive Entity Linking",
+    "authors": [
+      "Nicola De Cao",
+      "Ledell Wu",
+      "Kashyap Popat",
+      "Mikel Artetxe",
+      "Naman Goyal",
+      "Mikhail Plekhanov",
+      "Luke Zettlemoyer",
+      "Nicola Cancedda",
+      "Sebastian Riedel",
+      "Fabio Petroni"
+    ],
+    "year": 2022,
+    "venue": "Transactions of the Association for Computational Linguistics",
+    "abstract": "Abstract\n                  We present mGENRE, a sequence-to- sequence system for the Multilingual Entity Linking (MEL) problem—the task of resolving language-specific mentions to a multilingual Knowledge Base (KB). For a mention in a given language, mGENRE predicts the name of the target entity left-to-right, token-by-token in an autoregressive fashion. The autoregressive formulation allows us to effectively cross-encode mention string and entity names to capture more interactions than the standard dot product between mention and entity vectors. It also enables fast search within a large KB even for mentions that do not appear in mention tables and with no need for large-scale vector indices. While prior MEL works use a single representation for each entity, we match against entity names of as many languages as possible, which allows exploiting language connections between source input and target name. Moreover, in a zero-shot setting on languages with no training data at all, mGENRE treats the target language as a latent variable that is marginalized at prediction time. This leads to over 50% improvements in average accuracy. We show the efficacy of our approach through extensive evaluation including experiments on three popular MEL benchmarks where we establish new state-of-the-art results. Source code available at https://github.com/facebookresearch/GENRE.",
+    "url": "http://dx.doi.org/10.1162/tacl_a_00460",
+    "doi": "10.1162/tacl_a_00460",
+    "type": "journal-article",
+    "fetched_at": "2026-11-27T06:21:47.397Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:impresso-project/nel-mgenre-trie",
+      "f": "hf__impresso-project__nel-mgenre-trie",
+      "title": "mGENRE title trie + Wikidata QID lookup + QID attributes + QID labels (impresso NEL assets)",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://doi.org/10.1162/tacl_a_00460",
+    "resolved_via": "https://doi.org/10.1162/tacl_a_00460",
+    "fetched_at": "2026-11-27T06:21:47.397Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:47.397Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from doi.org",
+        "ref": "https://doi.org/10.1162/tacl_a_00460"
+      }
+    ]
+  }
+}

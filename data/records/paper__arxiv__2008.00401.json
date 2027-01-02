@@ -1,0 +1,170 @@
+{
+  "id": "paper:arxiv:2008.00401",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Multilingual Translation with Extensible Multilingual Pretraining and Finetuning",
+  "url": "https://arxiv.org/abs/2008.00401",
+  "author": "Yuqing Tang, Chau Tran, Xian Li et al.",
+  "description": "Recent work demonstrates the potential of multilingual pretraining of creating one model that can be used for various tasks in different languages. Previous work in multilingual pretraining has demonstrated that machine translation systems can be created by finetuning on bitext. In this work, we show that multilingual translation models can be created through multilingual finetuning. Instead of finetuning on one direction, a pretrained model is finetuned on many directions at the same time. Compared to multilingual models trained from scratch, starting from pretrained models incorporates the benefits of large quantities of unlabeled monolingual data, which is particularly important for low resource languages where bitext is not available. We demonstrate that pretrained models can be extended to incorporate additional languages without loss of performance. We double the number of language",
+  "languages": [
+    "npi"
+  ],
+  "scope": "focused",
+  "tasks": [
+    "text-generation",
+    "translation"
+  ],
+  "year": 2020,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2008.00401",
+    "arxiv": "2008.00401",
+    "title": "Multilingual Translation with Extensible Multilingual Pretraining and Finetuning",
+    "abstract": "Recent work demonstrates the potential of multilingual pretraining of creating one model that can be used for various tasks in different languages. Previous work in multilingual pretraining has demonstrated that machine translation systems can be created by finetuning on bitext. In this work, we show that multilingual translation models can be created through multilingual finetuning. Instead of finetuning on one direction, a pretrained model is finetuned on many directions at the same time. Compared to multilingual models trained from scratch, starting from pretrained models incorporates the benefits of large quantities of unlabeled monolingual data, which is particularly important for low resource languages where bitext is not available. We demonstrate that pretrained models can be extended to incorporate additional languages without loss of performance. We double the number of languages in mBART to support multilingual machine translation models of 50 languages. Finally, we create the ML50 benchmark, covering low, mid, and high resource languages, to facilitate reproducible research by standardizing training and evaluation data. On ML50, we demonstrate that multilingual finetuning improves on average 1 BLEU over the strongest baselines (being either multilingual from scratch or bilingual finetuning) while improving 9.3 BLEU on average over bilingual baselines from scratch.",
+    "authors": [
+      "Yuqing Tang",
+      "Chau Tran",
+      "Xian Li",
+      "Peng-Jen Chen",
+      "Naman Goyal",
+      "Vishrav Chaudhary",
+      "Jiatao Gu",
+      "Angela Fan"
+    ],
+    "published": "2020-08-02T05:36:55Z",
+    "year": 2020,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL"
+    ],
+    "url": "https://arxiv.org/abs/2008.00401",
+    "pdf": "https://arxiv.org/pdf/2008.00401",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2412.03304,2411.19799,2504.07072,2610.29968,2611.10044,2112.08804,2610.03367,2309.07445,2605.29637,2603.14563,2010.14571,2004.11867,1912.06670,2604.20549,2412.08274,2502.04314,2603.16309,2205.08533,2511.09690,2303.15265,2610.19190,2408.10441,2404.16816,2502.12301,2203.10752,2101.00390,2007.10310,2104.08524,2410.03115,2408.03326,2404.10690,2307.07049,2508.13079,2503.10267,2602.13139,2305.13820,2506.18421,2009.03300,2307.16039,1801.07779,2510.24081,2502.13595,2210.07316,2004.10643,2603.17512,2602.23940,2607.13081,2008.00401,2305.15011,2411.15734&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:21:09.038Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:Inoka-32/Bactrian-X",
+      "f": "hf__Inoka-32__Bactrian-X",
+      "title": "Bactrian-X",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:MBZUAI/Bactrian-X",
+      "f": "hf__MBZUAI__Bactrian-X",
+      "title": "Bactrian-X",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Addy1008/adarsh-Codemixed-Hindi",
+      "f": "hfm__Addy1008__adarsh-Codemixed-Hindi",
+      "title": "adarsh-Codemixed-Hindi",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Patcharapron/translate",
+      "f": "hfm__Patcharapron__translate",
+      "title": "translate",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:SnypzZz/Llama2-13b-Language-translate",
+      "f": "hfm__SnypzZz__Llama2-13b-Language-translate",
+      "title": "Llama2-13b-Language-translate",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Varosa/mbart-many-to-many",
+      "f": "hfm__Varosa__mbart-many-to-many",
+      "title": "mbart-many-to-many",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:aloychow/facebook-mbart-large-50",
+      "f": "hfm__aloychow__facebook-mbart-large-50",
+      "title": "facebook-mbart-large-50",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/mbart-large-50-nep-16384",
+      "f": "hfm__alphaedge-ai__mbart-large-50-nep-16384",
+      "title": "mbart-large-50-nep-16384",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/mbart-large-50-nep-32768",
+      "f": "hfm__alphaedge-ai__mbart-large-50-nep-32768",
+      "title": "mbart-large-50-nep-32768",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:balaramas/mbart-large-finetune-eng-hin",
+      "f": "hfm__balaramas__mbart-large-finetune-eng-hin",
+      "title": "mbart-large-finetune-eng-hin",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:facebook/mbart-large-50-many-to-many-mmt",
+      "f": "hfm__facebook__mbart-large-50-many-to-many-mmt",
+      "title": "mbart-large-50-many-to-many-mmt",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:facebook/mbart-large-50-many-to-one-mmt",
+      "f": "hfm__facebook__mbart-large-50-many-to-one-mmt",
+      "title": "mbart-large-50-many-to-one-mmt",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:facebook/mbart-large-50-one-to-many-mmt",
+      "f": "hfm__facebook__mbart-large-50-one-to-many-mmt",
+      "title": "mbart-large-50-one-to-many-mmt",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:facebook/mbart-large-50",
+      "f": "hfm__facebook__mbart-large-50",
+      "title": "mbart-large-50",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:sanjitaa/mbart-many-to-many",
+      "f": "hfm__sanjitaa__mbart-many-to-many",
+      "title": "mbart-many-to-many",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2412.03304,2411.19799,2504.07072,2610.29968,2611.10044,2112.08804,2610.03367,2309.07445,2605.29637,2603.14563,2010.14571,2004.11867,1912.06670,2604.20549,2412.08274,2502.04314,2603.16309,2205.08533,2511.09690,2303.15265,2610.19190,2408.10441,2404.16816,2502.12301,2203.10752,2101.00390,2007.10310,2104.08524,2410.03115,2408.03326,2404.10690,2307.07049,2508.13079,2503.10267,2602.13139,2305.13820,2506.18421,2009.03300,2307.16039,1801.07779,2510.24081,2502.13595,2210.07316,2004.10643,2603.17512,2602.23940,2607.13081,2008.00401,2305.15011,2411.15734&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2412.03304,2411.19799,2504.07072,2610.29968,2611.10044,2112.08804,2610.03367,2309.07445,2605.29637,2603.14563,2010.14571,2004.11867,1912.06670,2604.20549,2412.08274,2502.04314,2603.16309,2205.08533,2511.09690,2303.15265,2610.19190,2408.10441,2404.16816,2502.12301,2203.10752,2101.00390,2007.10310,2104.08524,2410.03115,2408.03326,2404.10690,2307.07049,2508.13079,2503.10267,2602.13139,2305.13820,2506.18421,2009.03300,2307.16039,1801.07779,2510.24081,2502.13595,2210.07316,2004.10643,2603.17512,2602.23940,2607.13081,2008.00401,2305.15011,2411.15734&max_results=50",
+    "fetched_at": "2026-11-27T06:21:09.038Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:09.038Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2412.03304,2411.19799,2504.07072,2610.29968,2611.10044,2112.08804,2610.03367,2309.07445,2605.29637,2603.14563,2010.14571,2004.11867,1912.06670,2604.20549,2412.08274,2502.04314,2603.16309,2205.08533,2511.09690,2303.15265,2610.19190,2408.10441,2404.16816,2502.12301,2203.10752,2101.00390,2007.10310,2104.08524,2410.03115,2408.03326,2404.10690,2307.07049,2508.13079,2503.10267,2602.13139,2305.13820,2506.18421,2009.03300,2307.16039,1801.07779,2510.24081,2502.13595,2210.07316,2004.10643,2603.17512,2602.23940,2607.13081,2008.00401,2305.15011,2411.15734&max_results=50"
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "id": "paper:arxiv:2310.19923",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Jina Embeddings 2: 8192-Token General-Purpose Text Embeddings for Long Documents",
+  "url": "https://arxiv.org/abs/2310.19923",
+  "author": "Michael Günther, Jackmin Ong, Isabelle Mohr et al.",
+  "description": "Text embedding models have emerged as powerful tools for transforming sentences into fixed-sized feature vectors that encapsulate semantic information. While these models are essential for tasks like information retrieval, semantic clustering, and text re-ranking, most existing open-source models, especially those built on architectures like BERT, struggle to represent lengthy documents and often resort to truncation. One common approach to mitigate this challenge involves splitting documents into smaller paragraphs for embedding. However, this strategy results in a much larger set of vectors, consequently leading to increased memory consumption and computationally intensive vector searches with elevated latency. To address these challenges, we introduce Jina Embeddings 2, an open-source text embedding model capable of accommodating up to 8192 tokens. This model is designed to transcend ",
+  "languages": [
+    "npi"
+  ],
+  "scope": "focused",
+  "tasks": [
+    "sentence-similarity"
+  ],
+  "year": 2023,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2310.19923",
+    "arxiv": "2310.19923",
+    "title": "Jina Embeddings 2: 8192-Token General-Purpose Text Embeddings for Long Documents",
+    "abstract": "Text embedding models have emerged as powerful tools for transforming sentences into fixed-sized feature vectors that encapsulate semantic information. While these models are essential for tasks like information retrieval, semantic clustering, and text re-ranking, most existing open-source models, especially those built on architectures like BERT, struggle to represent lengthy documents and often resort to truncation. One common approach to mitigate this challenge involves splitting documents into smaller paragraphs for embedding. However, this strategy results in a much larger set of vectors, consequently leading to increased memory consumption and computationally intensive vector searches with elevated latency. To address these challenges, we introduce Jina Embeddings 2, an open-source text embedding model capable of accommodating up to 8192 tokens. This model is designed to transcend the conventional 512-token limit and adeptly process long documents. Jina Embeddings 2 not only achieves state-of-the-art performance on a range of embedding-related tasks in the MTEB benchmark but also matches the performance of OpenAI's proprietary ada-002 model. Additionally, our experiments indicate that an extended context can enhance performance in tasks such as NarrativeQA.",
+    "authors": [
+      "Michael Günther",
+      "Jackmin Ong",
+      "Isabelle Mohr",
+      "Alaeddine Abdessalem",
+      "Tanguy Abel",
+      "Mohammad Kalim Akram",
+      "Susana Guzman",
+      "Georgios Mastrapas",
+      "Saba Sturua",
+      "Bo Wang",
+      "Maximilian Werk",
+      "Nan Wang",
+      "Han Xiao"
+    ],
+    "published": "2023-10-30T18:35:30Z",
+    "year": 2023,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "url": "https://arxiv.org/abs/2310.19923",
+    "pdf": "https://arxiv.org/pdf/2310.19923",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2301.10472,1901.07291,2310.08232,2603.13320,1907.06292,2105.13626,2103.06874,2204.02311,2010.12821,2502.10362,2306.00107,2501.14273,2004.05150,2603.07554,2210.17323,2310.19923,1703.07737,2412.08802,2405.20204,2106.09685,2402.10422,2401.00096,2302.14231,2401.10695,2402.17733,2212.10551,2510.09189,2407.05975,1507.03196,2606.25674,2506.03487,2301.07597,2106.06103,2406.06371,2511.07003,2610.16601,2403.19522,2002.05202,2104.09864,2310.05344,2611.27673,2105.15203,2512.02711,2611.17846,2410.01201,2604.14168,2608.26449,2608.30092,2410.13267,2302.08387&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:27:54.542Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:jangedoo/all-miniLM-L6-v4-nepali",
+      "f": "hfm__jangedoo__all-miniLM-L6-v4-nepali",
+      "title": "all-miniLM-L6-v4-nepali",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:jangedoo/sanolm-v1",
+      "f": "hfm__jangedoo__sanolm-v1",
+      "title": "sanolm-v1",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2301.10472,1901.07291,2310.08232,2603.13320,1907.06292,2105.13626,2103.06874,2204.02311,2010.12821,2502.10362,2306.00107,2501.14273,2004.05150,2603.07554,2210.17323,2310.19923,1703.07737,2412.08802,2405.20204,2106.09685,2402.10422,2401.00096,2302.14231,2401.10695,2402.17733,2212.10551,2510.09189,2407.05975,1507.03196,2606.25674,2506.03487,2301.07597,2106.06103,2406.06371,2511.07003,2610.16601,2403.19522,2002.05202,2104.09864,2310.05344,2611.27673,2105.15203,2512.02711,2611.17846,2410.01201,2604.14168,2608.26449,2608.30092,2410.13267,2302.08387&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2301.10472,1901.07291,2310.08232,2603.13320,1907.06292,2105.13626,2103.06874,2204.02311,2010.12821,2502.10362,2306.00107,2501.14273,2004.05150,2603.07554,2210.17323,2310.19923,1703.07737,2412.08802,2405.20204,2106.09685,2402.10422,2401.00096,2302.14231,2401.10695,2402.17733,2212.10551,2510.09189,2407.05975,1507.03196,2606.25674,2506.03487,2301.07597,2106.06103,2406.06371,2511.07003,2610.16601,2403.19522,2002.05202,2104.09864,2310.05344,2611.27673,2105.15203,2512.02711,2611.17846,2410.01201,2604.14168,2608.26449,2608.30092,2410.13267,2302.08387&max_results=50",
+    "fetched_at": "2026-11-27T06:27:54.542Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:27:54.542Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2301.10472,1901.07291,2310.08232,2603.13320,1907.06292,2105.13626,2103.06874,2204.02311,2010.12821,2502.10362,2306.00107,2501.14273,2004.05150,2603.07554,2210.17323,2310.19923,1703.07737,2412.08802,2405.20204,2106.09685,2402.10422,2401.00096,2302.14231,2401.10695,2402.17733,2212.10551,2510.09189,2407.05975,1507.03196,2606.25674,2506.03487,2301.07597,2106.06103,2406.06371,2511.07003,2610.16601,2403.19522,2002.05202,2104.09864,2310.05344,2611.27673,2105.15203,2512.02711,2611.17846,2410.01201,2604.14168,2608.26449,2608.30092,2410.13267,2302.08387&max_results=50"
+      }
+    ]
+  }
+}

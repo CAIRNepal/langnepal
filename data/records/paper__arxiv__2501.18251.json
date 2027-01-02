@@ -1,0 +1,108 @@
+{
+  "id": "paper:arxiv:2501.18251",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "How to Select Datapoints for Efficient Human Evaluation of NLG Models?",
+  "url": "https://arxiv.org/abs/2501.18251",
+  "author": "Vilém Zouhar, Peng Cui, Mrinmaya Sachan",
+  "description": "Human evaluation is the gold standard for evaluating text generation models. However, it is expensive. In order to fit budgetary constraints, a random subset of the test data is often chosen in practice for human evaluation. However, randomly selected data may not accurately represent test performance, making this approach economically inefficient for model comparison. Thus, in this work, we develop and analyze a suite of selectors to get the most informative datapoints for human evaluation, taking the evaluation costs into account. We show that selectors based on variance in automated metric scores, diversity in model outputs, or Item Response Theory outperform random selection. We further develop an approach to distill these selectors to the scenario where the model outputs are not yet available. In particular, we introduce source-based estimators, which predict item usefulness for hum",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "translation"
+  ],
+  "year": 2025,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2501.18251",
+    "arxiv": "2501.18251",
+    "title": "How to Select Datapoints for Efficient Human Evaluation of NLG Models?",
+    "abstract": "Human evaluation is the gold standard for evaluating text generation models. However, it is expensive. In order to fit budgetary constraints, a random subset of the test data is often chosen in practice for human evaluation. However, randomly selected data may not accurately represent test performance, making this approach economically inefficient for model comparison. Thus, in this work, we develop and analyze a suite of selectors to get the most informative datapoints for human evaluation, taking the evaluation costs into account. We show that selectors based on variance in automated metric scores, diversity in model outputs, or Item Response Theory outperform random selection. We further develop an approach to distill these selectors to the scenario where the model outputs are not yet available. In particular, we introduce source-based estimators, which predict item usefulness for human evaluation just based on the source texts. We demonstrate the efficacy of our selectors in two common NLG tasks, machine translation and summarization, and show that only $\\sim$70\\% of the test data is needed to produce the same evaluation result as the entire data.",
+    "authors": [
+      "Vilém Zouhar",
+      "Peng Cui",
+      "Mrinmaya Sachan"
+    ],
+    "published": "2025-01-30T10:33:26Z",
+    "year": 2025,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL"
+    ],
+    "url": "https://arxiv.org/abs/2501.18251",
+    "pdf": "https://arxiv.org/pdf/2501.18251",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1907.11692,2307.08720,2303.10512,2512.04844,2601.03496,2508.01691,2307.07331,2403.10691,2305.11938,2608.12327,2406.01835,2406.19892,2601.09648,2212.04089,2305.11806,2309.11925,2310.10482,2608.24053,2310.08754,2312.00752,2211.15613,2208.07339,2502.14429,2501.18251,2305.13303&max_results=25",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:27:54.542Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:zouhar/PreCOMET-avg",
+      "f": "hfm__zouhar__PreCOMET-avg",
+      "title": "PreCOMET-avg",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:zouhar/PreCOMET-cons",
+      "f": "hfm__zouhar__PreCOMET-cons",
+      "title": "PreCOMET-cons",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:zouhar/PreCOMET-diff",
+      "f": "hfm__zouhar__PreCOMET-diff",
+      "title": "PreCOMET-diff",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:zouhar/PreCOMET-diffdisc_direct",
+      "f": "hfm__zouhar__PreCOMET-diffdisc_direct",
+      "title": "PreCOMET-diffdisc_direct",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:zouhar/PreCOMET-disc",
+      "f": "hfm__zouhar__PreCOMET-disc",
+      "title": "PreCOMET-disc",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:zouhar/PreCOMET-diversity",
+      "f": "hfm__zouhar__PreCOMET-diversity",
+      "title": "PreCOMET-diversity",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:zouhar/PreCOMET-var",
+      "f": "hfm__zouhar__PreCOMET-var",
+      "title": "PreCOMET-var",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=1907.11692,2307.08720,2303.10512,2512.04844,2601.03496,2508.01691,2307.07331,2403.10691,2305.11938,2608.12327,2406.01835,2406.19892,2601.09648,2212.04089,2305.11806,2309.11925,2310.10482,2608.24053,2310.08754,2312.00752,2211.15613,2208.07339,2502.14429,2501.18251,2305.13303&max_results=25",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1907.11692,2307.08720,2303.10512,2512.04844,2601.03496,2508.01691,2307.07331,2403.10691,2305.11938,2608.12327,2406.01835,2406.19892,2601.09648,2212.04089,2305.11806,2309.11925,2310.10482,2608.24053,2310.08754,2312.00752,2211.15613,2208.07339,2502.14429,2501.18251,2305.13303&max_results=25",
+    "fetched_at": "2026-11-27T06:27:54.542Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:27:54.542Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=1907.11692,2307.08720,2303.10512,2512.04844,2601.03496,2508.01691,2307.07331,2403.10691,2305.11938,2608.12327,2406.01835,2406.19892,2601.09648,2212.04089,2305.11806,2309.11925,2310.10482,2608.24053,2310.08754,2312.00752,2211.15613,2208.07339,2502.14429,2501.18251,2305.13303&max_results=25"
+      }
+    ]
+  }
+}

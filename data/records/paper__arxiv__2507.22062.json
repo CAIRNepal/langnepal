@@ -1,0 +1,157 @@
+{
+  "id": "paper:arxiv:2507.22062",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Meta CLIP 2: A Worldwide Scaling Recipe",
+  "url": "https://arxiv.org/abs/2507.22062",
+  "author": "Yung-Sung Chuang, Yang Li, Dong Wang et al.",
+  "description": "Contrastive Language-Image Pretraining (CLIP) is a popular foundation model, supporting from zero-shot classification, retrieval to encoders for multimodal large language models (MLLMs). Although CLIP is successfully trained on billion-scale image-text pairs from the English world, scaling CLIP's training further to learning from the worldwide web data is still challenging: (1) no curation method is available to handle data points from non-English world; (2) the English performance from existing multilingual CLIP is worse than its English-only counterpart, i.e., \"curse of multilinguality\" that is common in LLMs. Here, we present Meta CLIP 2, the first recipe training CLIP from scratch on worldwide web-scale image-text pairs. To generalize our findings, we conduct rigorous ablations with minimal changes that are necessary to address the above challenges and present a recipe enabling mutua",
+  "languages": [
+    "npi"
+  ],
+  "scope": "focused",
+  "tasks": [
+    "sentence-similarity"
+  ],
+  "year": 2025,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2507.22062",
+    "arxiv": "2507.22062",
+    "title": "Meta CLIP 2: A Worldwide Scaling Recipe",
+    "abstract": "Contrastive Language-Image Pretraining (CLIP) is a popular foundation model, supporting from zero-shot classification, retrieval to encoders for multimodal large language models (MLLMs). Although CLIP is successfully trained on billion-scale image-text pairs from the English world, scaling CLIP's training further to learning from the worldwide web data is still challenging: (1) no curation method is available to handle data points from non-English world; (2) the English performance from existing multilingual CLIP is worse than its English-only counterpart, i.e., \"curse of multilinguality\" that is common in LLMs. Here, we present Meta CLIP 2, the first recipe training CLIP from scratch on worldwide web-scale image-text pairs. To generalize our findings, we conduct rigorous ablations with minimal changes that are necessary to address the above challenges and present a recipe enabling mutual benefits from English and non-English world data. In zero-shot ImageNet classification, Meta CLIP 2 ViT-H/14 surpasses its English-only counterpart by 0.8% and mSigLIP by 0.7%, and surprisingly sets new state-of-the-art without system-level confounding factors (e.g., translation, bespoke architecture changes) on multilingual benchmarks, such as CVQA with 57.4%, Babel-ImageNet with 50.2% and XM3600 with 64.3% on image-to-text retrieval.",
+    "authors": [
+      "Yung-Sung Chuang",
+      "Yang Li",
+      "Dong Wang",
+      "Ching-Feng Yeh",
+      "Kehan Lyu",
+      "Ramya Raghavendra",
+      "James Glass",
+      "Lifei Huang",
+      "Jason Weston",
+      "Luke Zettlemoyer",
+      "Xinlei Chen",
+      "Zhuang Liu",
+      "Saining Xie",
+      "Wen-tau Yih",
+      "Shang-Wen Li",
+      "Hu Xu"
+    ],
+    "published": "2025-07-29T17:59:58Z",
+    "year": 2025,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CV",
+      "cs.CL"
+    ],
+    "url": "https://arxiv.org/abs/2507.22062",
+    "pdf": "https://arxiv.org/pdf/2507.22062",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:27:54.542Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:alphaedge-ai/metaclip-2-worldwide-b16-384-nep-16384",
+      "f": "hfm__alphaedge-ai__metaclip-2-worldwide-b16-384-nep-16384",
+      "title": "metaclip-2-worldwide-b16-384-nep-16384",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/metaclip-2-worldwide-b16-384-nep-32768",
+      "f": "hfm__alphaedge-ai__metaclip-2-worldwide-b16-384-nep-32768",
+      "title": "metaclip-2-worldwide-b16-384-nep-32768",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/metaclip-2-worldwide-giant-378-nep-16384",
+      "f": "hfm__alphaedge-ai__metaclip-2-worldwide-giant-378-nep-16384",
+      "title": "metaclip-2-worldwide-giant-378-nep-16384",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/metaclip-2-worldwide-giant-378-nep-32768",
+      "f": "hfm__alphaedge-ai__metaclip-2-worldwide-giant-378-nep-32768",
+      "title": "metaclip-2-worldwide-giant-378-nep-32768",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/metaclip-2-worldwide-huge-378-nep-16384",
+      "f": "hfm__alphaedge-ai__metaclip-2-worldwide-huge-378-nep-16384",
+      "title": "metaclip-2-worldwide-huge-378-nep-16384",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/metaclip-2-worldwide-huge-378-nep-32768",
+      "f": "hfm__alphaedge-ai__metaclip-2-worldwide-huge-378-nep-32768",
+      "title": "metaclip-2-worldwide-huge-378-nep-32768",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/metaclip-2-worldwide-l14-nep-16384",
+      "f": "hfm__alphaedge-ai__metaclip-2-worldwide-l14-nep-16384",
+      "title": "metaclip-2-worldwide-l14-nep-16384",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/metaclip-2-worldwide-l14-nep-32768",
+      "f": "hfm__alphaedge-ai__metaclip-2-worldwide-l14-nep-32768",
+      "title": "metaclip-2-worldwide-l14-nep-32768",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/metaclip-2-worldwide-m16-384-nep-16384",
+      "f": "hfm__alphaedge-ai__metaclip-2-worldwide-m16-384-nep-16384",
+      "title": "metaclip-2-worldwide-m16-384-nep-16384",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/metaclip-2-worldwide-m16-384-nep-32768",
+      "f": "hfm__alphaedge-ai__metaclip-2-worldwide-m16-384-nep-32768",
+      "title": "metaclip-2-worldwide-m16-384-nep-32768",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/metaclip-2-worldwide-s16-384-nep-16384",
+      "f": "hfm__alphaedge-ai__metaclip-2-worldwide-s16-384-nep-16384",
+      "title": "metaclip-2-worldwide-s16-384-nep-16384",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/metaclip-2-worldwide-s16-384-nep-32768",
+      "f": "hfm__alphaedge-ai__metaclip-2-worldwide-s16-384-nep-32768",
+      "title": "metaclip-2-worldwide-s16-384-nep-32768",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "fetched_at": "2026-11-27T06:27:54.542Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:27:54.542Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50"
+      }
+    ]
+  }
+}

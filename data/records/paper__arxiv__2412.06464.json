@@ -1,0 +1,95 @@
+{
+  "id": "paper:arxiv:2412.06464",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Gated Delta Networks: Improving Mamba2 with Delta Rule",
+  "url": "https://arxiv.org/abs/2412.06464",
+  "author": "Songlin Yang, Jan Kautz, Ali Hatamizadeh",
+  "description": "Linear Transformers have gained attention as efficient alternatives to standard Transformers, but their performance in retrieval and long-context tasks has been limited. To address these limitations, recent work has explored two distinct mechanisms: gating for adaptive memory control and the delta update rule for precise memory modifications. We observe that these mechanisms are complementary: gating enables rapid memory erasure while the delta rule facilitates targeted updates. Building on this insight, we introduce the gated delta rule and develop a parallel training algorithm optimized for modern hardware. Our proposed architecture, Gated DeltaNet, consistently surpasses existing models like Mamba2 and DeltaNet across multiple benchmarks, including language modeling, common-sense reasoning, in-context retrieval, length extrapolation, and long-context understanding. We further enhance ",
+  "languages": [
+    "npi",
+    "mai",
+    "bho",
+    "thl",
+    "awa",
+    "new",
+    "mag"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "fill-mask"
+  ],
+  "year": 2024,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2412.06464",
+    "arxiv": "2412.06464",
+    "title": "Gated Delta Networks: Improving Mamba2 with Delta Rule",
+    "abstract": "Linear Transformers have gained attention as efficient alternatives to standard Transformers, but their performance in retrieval and long-context tasks has been limited. To address these limitations, recent work has explored two distinct mechanisms: gating for adaptive memory control and the delta update rule for precise memory modifications. We observe that these mechanisms are complementary: gating enables rapid memory erasure while the delta rule facilitates targeted updates. Building on this insight, we introduce the gated delta rule and develop a parallel training algorithm optimized for modern hardware. Our proposed architecture, Gated DeltaNet, consistently surpasses existing models like Mamba2 and DeltaNet across multiple benchmarks, including language modeling, common-sense reasoning, in-context retrieval, length extrapolation, and long-context understanding. We further enhance performance by developing hybrid architectures that combine Gated DeltaNet layers with sliding window attention or Mamba2 layers, achieving both improved training efficiency and superior task performance.",
+    "authors": [
+      "Songlin Yang",
+      "Jan Kautz",
+      "Ali Hatamizadeh"
+    ],
+    "published": "2024-12-09T13:09:04Z",
+    "year": 2024,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "url": "https://arxiv.org/abs/2412.06464",
+    "pdf": "https://arxiv.org/pdf/2412.06464",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2412.06464&max_results=1",
+    "status": "resolved",
+    "fetched_at": "2026-12-06T11:58:48.828Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:olaverse/YellowMIST-Decoder-15M-AP",
+      "f": "hfm__olaverse__YellowMIST-Decoder-15M-AP",
+      "title": "YellowMIST-Decoder-15M-AP",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:olaverse/YellowMIST-Decoder-15M-INN",
+      "f": "hfm__olaverse__YellowMIST-Decoder-15M-INN",
+      "title": "YellowMIST-Decoder-15M-INN",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:olaverse/YellowMIST-Encoder-15M-AP",
+      "f": "hfm__olaverse__YellowMIST-Encoder-15M-AP",
+      "title": "YellowMIST-Encoder-15M-AP",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:olaverse/YellowMIST-Encoder-15M-INN",
+      "f": "hfm__olaverse__YellowMIST-Encoder-15M-INN",
+      "title": "YellowMIST-Encoder-15M-INN",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2412.06464&max_results=1",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2412.06464&max_results=1",
+    "fetched_at": "2026-12-06T11:58:48.828Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-12-06T11:58:48.828Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2412.06464&max_results=1"
+      }
+    ]
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "paper:arxiv:2510.06371",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "OASIS: A Multilingual and Multimodal Dataset for Culturally Grounded Spoken Visual QA",
+  "url": "https://arxiv.org/abs/2510.06371",
+  "author": "Firoj Alam, Ali Ezzat Shahroor, Md. Arid Hasan et al.",
+  "description": "Large-scale multimodal models achieve strong results on tasks like Visual Question Answering (VQA), but they are often limited when queries require cultural and visual information, everyday knowledge, particularly in low-resource and underrepresented languages. We introduce OASIS, a large-scale culturally grounded multimodal QA dataset covering images, text, and speech. OASIS is built with EverydayMMQA, a scalable semi-automatic framework for creating localized spoken and visual QA resources, supported by multi-stage human-in-the-loop validation. OASIS contains approximately 0.92M real images and 14.8M QA pairs, including 3.7M spoken questions, with 383 hours of human-recorded speech, and 20K hours of voice-cloned speech, from 42 speakers. It supports four input settings: text-only, speech-only, text+image, and speech+image. The dataset focuses on English and Arabic varieties across 18 c",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [],
+  "year": 2025,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2510.06371",
+    "arxiv": "2510.06371",
+    "title": "OASIS: A Multilingual and Multimodal Dataset for Culturally Grounded Spoken Visual QA",
+    "abstract": "Large-scale multimodal models achieve strong results on tasks like Visual Question Answering (VQA), but they are often limited when queries require cultural and visual information, everyday knowledge, particularly in low-resource and underrepresented languages. We introduce OASIS, a large-scale culturally grounded multimodal QA dataset covering images, text, and speech. OASIS is built with EverydayMMQA, a scalable semi-automatic framework for creating localized spoken and visual QA resources, supported by multi-stage human-in-the-loop validation. OASIS contains approximately 0.92M real images and 14.8M QA pairs, including 3.7M spoken questions, with 383 hours of human-recorded speech, and 20K hours of voice-cloned speech, from 42 speakers. It supports four input settings: text-only, speech-only, text+image, and speech+image. The dataset focuses on English and Arabic varieties across 18 countries, covering Modern Standard Arabic (MSA) as well as dialectal Arabic. It is designed to evaluate models beyond object recognition, targeting pragmatic, commonsense, and culturally grounded reasoning in real-world scenarios. We benchmark four closed-source models, three open-source models, and one fine-tuned model on OASIS. The framework and dataset will be made publicly available to the community. https://huggingface.co/datasets/QCRI/OASIS",
+    "authors": [
+      "Firoj Alam",
+      "Ali Ezzat Shahroor",
+      "Md. Arid Hasan",
+      "Zien Sheikh Ali",
+      "Hunzalah Hassan Bhatti",
+      "Mohamed Bayan Kmainasi",
+      "Shammur Absar Chowdhury",
+      "Basel Mousi",
+      "Fahim Dalvi",
+      "Nadir Durrani",
+      "Natasa Milic-Frayling"
+    ],
+    "published": "2025-10-07T18:37:32Z",
+    "year": 2025,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "url": "https://arxiv.org/abs/2510.06371",
+    "pdf": "https://arxiv.org/pdf/2510.06371",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2306.12907,2405.05376,2508.03828,1905.07830,2109.07958,2603.00634,2504.02768,2511.21322,2605.18337,2409.08706,2608.15535,2603.02364,2607.23808,2512.09701,2505.14256,2112.11446,2412.04351,2608.28508,2610.39302,2605.19075,2410.15037,2107.03374,2004.09095,2509.21294,2605.25263,2609.00319,2512.04765,1911.11641,2304.09919,2301.06527,2606.09553,2311.05800,2610.15705,2502.11546,2103.12028,2201.06642,2502.20936,1803.05457,2603.17915,2601.10161,2510.06371,2504.05995,2305.05858,2610.06778,2504.13615,2311.10797,2610.08778,2305.15425,2509.17052,2212.05409&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:21:09.038Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:QCRI/MMCQA-SemEval27",
+      "f": "hf__QCRI__MMCQA-SemEval27",
+      "title": "MMCultureQA-SemEval27",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2306.12907,2405.05376,2508.03828,1905.07830,2109.07958,2603.00634,2504.02768,2511.21322,2605.18337,2409.08706,2608.15535,2603.02364,2607.23808,2512.09701,2505.14256,2112.11446,2412.04351,2608.28508,2610.39302,2605.19075,2410.15037,2107.03374,2004.09095,2509.21294,2605.25263,2609.00319,2512.04765,1911.11641,2304.09919,2301.06527,2606.09553,2311.05800,2610.15705,2502.11546,2103.12028,2201.06642,2502.20936,1803.05457,2603.17915,2601.10161,2510.06371,2504.05995,2305.05858,2610.06778,2504.13615,2311.10797,2610.08778,2305.15425,2509.17052,2212.05409&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2306.12907,2405.05376,2508.03828,1905.07830,2109.07958,2603.00634,2504.02768,2511.21322,2605.18337,2409.08706,2608.15535,2603.02364,2607.23808,2512.09701,2505.14256,2112.11446,2412.04351,2608.28508,2610.39302,2605.19075,2410.15037,2107.03374,2004.09095,2509.21294,2605.25263,2609.00319,2512.04765,1911.11641,2304.09919,2301.06527,2606.09553,2311.05800,2610.15705,2502.11546,2103.12028,2201.06642,2502.20936,1803.05457,2603.17915,2601.10161,2510.06371,2504.05995,2305.05858,2610.06778,2504.13615,2311.10797,2610.08778,2305.15425,2509.17052,2212.05409&max_results=50",
+    "fetched_at": "2026-11-27T06:21:09.038Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:09.038Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2306.12907,2405.05376,2508.03828,1905.07830,2109.07958,2603.00634,2504.02768,2511.21322,2605.18337,2409.08706,2608.15535,2603.02364,2607.23808,2512.09701,2505.14256,2112.11446,2412.04351,2608.28508,2610.39302,2605.19075,2410.15037,2107.03374,2004.09095,2509.21294,2605.25263,2609.00319,2512.04765,1911.11641,2304.09919,2301.06527,2606.09553,2311.05800,2610.15705,2502.11546,2103.12028,2201.06642,2502.20936,1803.05457,2603.17915,2601.10161,2510.06371,2504.05995,2305.05858,2610.06778,2504.13615,2311.10797,2610.08778,2305.15425,2509.17052,2212.05409&max_results=50"
+      }
+    ]
+  }
+}

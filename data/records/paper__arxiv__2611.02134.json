@@ -1,0 +1,67 @@
+{
+  "id": "paper:arxiv:2611.02134",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "HaloGuard 2.0: An Open-Weights Constitutional Output Guard for Multilingual Response Safety",
+  "url": "https://arxiv.org/abs/2611.02134",
+  "author": "Ashmiya Lenin, Navaneeth Sangameswaran, Preetham S",
+  "description": "An input guard decides whether a request reaches the model, but never sees what the model says. Harm that emerges during generation, because a jailbreak passed the input layer or a benign request drifted into operational detail, is visible only on the output side and only as tokens arrive. We present HaloGuard 2.0, an open-weight streaming output guard that assigns a safe/unsafe probability to every response token in a single forward pass, so a deployment can stop the stream once harm is confirmed. The guard reuses the constitution of HaloGuard 1.0, our input guard, to organise a 478,532-response training corpus, and supervises each token from the point where the response becomes harmful. We find that a guard trained on conventionally shaped data learns a shortcut specific to streaming: it judges the prompt instead of the response, and handles only 13.9% of matched safe/unsafe response p",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification"
+  ],
+  "year": 2026,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2611.02134",
+    "arxiv": "2611.02134",
+    "title": "HaloGuard 2.0: An Open-Weights Constitutional Output Guard for Multilingual Response Safety",
+    "abstract": "An input guard decides whether a request reaches the model, but never sees what the model says. Harm that emerges during generation, because a jailbreak passed the input layer or a benign request drifted into operational detail, is visible only on the output side and only as tokens arrive. We present HaloGuard 2.0, an open-weight streaming output guard that assigns a safe/unsafe probability to every response token in a single forward pass, so a deployment can stop the stream once harm is confirmed. The guard reuses the constitution of HaloGuard 1.0, our input guard, to organise a 478,532-response training corpus, and supervises each token from the point where the response becomes harmful. We find that a guard trained on conventionally shaped data learns a shortcut specific to streaming: it judges the prompt instead of the response, and handles only 13.9% of matched safe/unsafe response pairs correctly. We correct this with a second phase on 106,043 counterfactual responses built around the base guard's own failure modes, and release the equal-weight average of the base and corrective models. On six English response-safety benchmarks, HaloGuard 2.0-0.8B reaches a macro F1 of 83.6 (83.3 on held-out halves of the decision-rule search), up from 72.8, with 38% fewer false positives. It matches the strongest full-response guards with 5-10x fewer parameters and is 2.6 points above the strongest streaming guard, Qwen3Guard-Stream-4B. A multilingual variant, HaloGuard 2.0-Poly-0.8B, trained on PolyGuardMix, reaches 83.1 F1 on the response labels of PolyGuardPrompts across 17 languages, 5.0 points above the strongest baseline. On one H100 the guard costs 0.37 ms per token per stream when moderating 64 concurrent responses. Both guards are hardened continuously through the weekly red-teaming protocol of HaloGuard 1.0, extended here to the output layer.",
+    "authors": [
+      "Ashmiya Lenin",
+      "Navaneeth Sangameswaran",
+      "Preetham S"
+    ],
+    "published": "2026-11-01T19:09:12Z",
+    "year": 2026,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL",
+      "cs.CR"
+    ],
+    "url": "https://arxiv.org/abs/2611.02134",
+    "pdf": "https://arxiv.org/pdf/2611.02134",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2611.02134,2406.11235,2307.13304&max_results=3",
+    "status": "resolved",
+    "fetched_at": "2026-12-29T11:01:12.975Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:astroware/HaloGuard2-Gen-0.8B",
+      "f": "hfm__astroware__HaloGuard2-Gen-0.8B",
+      "title": "HaloGuard2-Gen-0.8B",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2611.02134,2406.11235,2307.13304&max_results=3",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2611.02134,2406.11235,2307.13304&max_results=3",
+    "fetched_at": "2026-12-29T11:01:12.975Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-12-29T11:01:12.975Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2611.02134,2406.11235,2307.13304&max_results=3"
+      }
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "hfm:Jamshoot/ZONOS3-Small-3bit-MLX",
+  "type": "model",
+  "source": "huggingface",
+  "title": "ZONOS3-Small-3bit-MLX",
+  "hf_id": "Jamshoot/ZONOS3-Small-3bit-MLX",
+  "url": "https://huggingface.co/Jamshoot/ZONOS3-Small-3bit-MLX",
+  "author": "Jamshoot",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 128,
+  "scope": "multilingual",
+  "tasks": [
+    "text-to-speech"
+  ],
+  "modalities": [],
+  "media": "audio",
+  "library": "mlx-audio",
+  "base_model": [
+    "Zyphra/ZONOS3-Small"
+  ],
+  "datasets_used": [],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 54,
+  "likes": 17,
+  "created_at": "2026-12-28T16:13:57.000Z",
+  "last_modified": "2026-12-28T17:14:58.000Z",
+  "upstream_sha": "93e97524afd452c75a4817fa8ab03fd4c6843348",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/Jamshoot/ZONOS3-Small-3bit-MLX",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-12-29T11:00:39.719Z",
+    "last_verified_at": "2027-01-02T10:26:23.874Z",
+    "upstream_sha": "93e97524afd452c75a4817fa8ab03fd4c6843348",
+    "upstream_last_modified": "2026-12-28T17:14:58.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+      "actor": "tekrajchhetri",
+      "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+    },
+    "history": [
+      {
+        "at": "2026-12-29T11:00:39.719Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 93e9752)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/52506133986"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/Jamshoot/ZONOS3-Small-3bit-MLX",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Jamshoot"
+      ],
+      "source": "https://huggingface.co/Jamshoot/ZONOS3-Small-3bit-MLX",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-to-speech"
+      ],
+      "source": "https://huggingface.co/Jamshoot/ZONOS3-Small-3bit-MLX",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

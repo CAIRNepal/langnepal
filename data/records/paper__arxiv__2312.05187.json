@@ -1,0 +1,280 @@
+{
+  "id": "paper:arxiv:2312.05187",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Seamless: Multilingual Expressive and Streaming Speech Translation",
+  "url": "https://arxiv.org/abs/2312.05187",
+  "author": "Seamless Communication, Loïc Barrault, Yu-An Chung et al.",
+  "description": "Large-scale automatic speech translation systems today lack key features that help machine-mediated communication feel seamless when compared to human-to-human dialogue. In this work, we introduce a family of models that enable end-to-end expressive and multilingual translations in a streaming fashion. First, we contribute an improved version of the massively multilingual and multimodal SeamlessM4T model-SeamlessM4T v2. This newer model, incorporating an updated UnitY2 framework, was trained on more low-resource language data. SeamlessM4T v2 provides the foundation on which our next two models are initiated. SeamlessExpressive enables translation that preserves vocal styles and prosody. Compared to previous efforts in expressive speech research, our work addresses certain underexplored aspects of prosody, such as speech rate and pauses, while also preserving the style of one's voice. As ",
+  "languages": [
+    "npi",
+    "mai",
+    "bho",
+    "thl",
+    "taj",
+    "awa",
+    "new",
+    "mgp",
+    "dty",
+    "lif",
+    "gvr",
+    "bap",
+    "rjs",
+    "xsr",
+    "rab",
+    "mag",
+    "sat",
+    "suz",
+    "kle",
+    "tdh",
+    "ybh",
+    "klr",
+    "wme",
+    "ths",
+    "cdm",
+    "dhi",
+    "dhw",
+    "mjz",
+    "dry",
+    "kra",
+    "jul",
+    "scp",
+    "lep",
+    "kru",
+    "rji",
+    "bee",
+    "kif"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "text-to-speech",
+    "automatic-speech-recognition",
+    "feature-extraction"
+  ],
+  "year": 2023,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2312.05187",
+    "arxiv": "2312.05187",
+    "title": "Seamless: Multilingual Expressive and Streaming Speech Translation",
+    "abstract": "Large-scale automatic speech translation systems today lack key features that help machine-mediated communication feel seamless when compared to human-to-human dialogue. In this work, we introduce a family of models that enable end-to-end expressive and multilingual translations in a streaming fashion. First, we contribute an improved version of the massively multilingual and multimodal SeamlessM4T model-SeamlessM4T v2. This newer model, incorporating an updated UnitY2 framework, was trained on more low-resource language data. SeamlessM4T v2 provides the foundation on which our next two models are initiated. SeamlessExpressive enables translation that preserves vocal styles and prosody. Compared to previous efforts in expressive speech research, our work addresses certain underexplored aspects of prosody, such as speech rate and pauses, while also preserving the style of one's voice. As for SeamlessStreaming, our model leverages the Efficient Monotonic Multihead Attention mechanism to generate low-latency target translations without waiting for complete source utterances. As the first of its kind, SeamlessStreaming enables simultaneous speech-to-speech/text translation for multiple source and target languages. To ensure that our models can be used safely and responsibly, we implemented the first known red-teaming effort for multimodal machine translation, a system for the detection and mitigation of added toxicity, a systematic evaluation of gender bias, and an inaudible localized watermarking mechanism designed to dampen the impact of deepfakes. Consequently, we bring major components from SeamlessExpressive and SeamlessStreaming together to form Seamless, the first publicly available system that unlocks expressive cross-lingual communication in real-time. The contributions to this work are publicly released and accessible at https://github.com/facebookresearch/seamless_communication",
+    "authors": [
+      "Seamless Communication",
+      "Loïc Barrault",
+      "Yu-An Chung",
+      "Mariano Coria Meglioli",
+      "David Dale",
+      "Ning Dong",
+      "Mark Duppenthaler",
+      "Paul-Ambroise Duquenne",
+      "Brian Ellis",
+      "Hady Elsahar",
+      "Justin Haaheim",
+      "John Hoffman",
+      "Min-Jae Hwang",
+      "Hirofumi Inaguma",
+      "Christopher Klaiber",
+      "Ilia Kulikov",
+      "Pengwei Li",
+      "Daniel Licht",
+      "Jean Maillard",
+      "Ruslan Mavlyutov",
+      "Alice Rakotoarison",
+      "Kaushik Ram Sadagopan",
+      "Abinesh Ramakrishnan",
+      "Tuan Tran",
+      "Guillaume Wenzek",
+      "Yilin Yang",
+      "Ethan Ye",
+      "Ivan Evtimov",
+      "Pierre Fernandez",
+      "Cynthia Gao",
+      "Prangthip Hansanti",
+      "Elahe Kalbassi",
+      "Amanda Kallet",
+      "Artyom Kozhevnikov",
+      "Gabriel Mejia Gonzalez",
+      "Robin San Roman",
+      "Christophe Touret",
+      "Corinne Wong",
+      "Carleigh Wood",
+      "Bokai Yu",
+      "Pierre Andrews",
+      "Can Balioglu",
+      "Peng-Jen Chen",
+      "Marta R. Costa-jussà",
+      "Maha Elbayad",
+      "Hongyu Gong",
+      "Francisco Guzmán",
+      "Kevin Heffernan",
+      "Somya Jain",
+      "Justine Kao",
+      "Ann Lee",
+      "Xutai Ma",
+      "Alex Mourachko",
+      "Benjamin Peloquin",
+      "Juan Pino",
+      "Sravya Popuri",
+      "Christophe Ropers",
+      "Safiyyah Saleem",
+      "Holger Schwenk",
+      "Anna Sun",
+      "Paden Tomasello",
+      "Changhan Wang",
+      "Jeff Wang",
+      "Skyler Wang",
+      "Mary Williamson"
+    ],
+    "published": "2023-12-08T17:18:42Z",
+    "year": 2023,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL",
+      "cs.SD",
+      "eess.AS"
+    ],
+    "url": "https://arxiv.org/abs/2312.05187",
+    "pdf": "https://arxiv.org/pdf/2312.05187",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:27:54.542Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:Allinsama/facebook__w2v-bert-2.0",
+      "f": "hfm__Allinsama__facebook__w2v-bert-2.0",
+      "title": "facebook__w2v-bert-2.0",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:RedbeardNZ/w2v-bert-2.0",
+      "f": "hfm__RedbeardNZ__w2v-bert-2.0",
+      "title": "w2v-bert-2.0",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Tusitala/w2v-bert-2.0",
+      "f": "hfm__Tusitala__w2v-bert-2.0",
+      "title": "w2v-bert-2.0",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:VIMAL082/seamless-streaming",
+      "f": "hfm__VIMAL082__seamless-streaming",
+      "title": "seamless-streaming",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:WueNLP/seamless-m4t-v2-large-speech-encoder",
+      "f": "hfm__WueNLP__seamless-m4t-v2-large-speech-encoder",
+      "title": "seamless-m4t-v2-large-speech-encoder",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:aoiandroid/seamless-m4t-v2-large",
+      "f": "hfm__aoiandroid__seamless-m4t-v2-large",
+      "title": "seamless-m4t-v2-large",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:asdggbbb/w2v-bert-2.0",
+      "f": "hfm__asdggbbb__w2v-bert-2.0",
+      "title": "w2v-bert-2.0",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:dkXKwPKhQc50W/w2v-bert-2.0",
+      "f": "hfm__dkXKwPKhQc50W__w2v-bert-2.0",
+      "title": "w2v-bert-2.0",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:espnet/xeus",
+      "f": "hfm__espnet__xeus",
+      "title": "xeus",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:facebook/seamless-m4t-large",
+      "f": "hfm__facebook__seamless-m4t-large",
+      "title": "seamless-m4t-large",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:facebook/seamless-m4t-medium",
+      "f": "hfm__facebook__seamless-m4t-medium",
+      "title": "seamless-m4t-medium",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:facebook/seamless-m4t-v2-large",
+      "f": "hfm__facebook__seamless-m4t-v2-large",
+      "title": "seamless-m4t-v2-large",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:facebook/seamless-streaming",
+      "f": "hfm__facebook__seamless-streaming",
+      "title": "seamless-streaming",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:facebook/w2v-bert-2.0",
+      "f": "hfm__facebook__w2v-bert-2.0",
+      "title": "w2v-bert-2.0",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:key0303/seamless-streaming",
+      "f": "hfm__key0303__seamless-streaming",
+      "title": "seamless-streaming",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:nphearum/seamless-m4t-v2-large",
+      "f": "hfm__nphearum__seamless-m4t-v2-large",
+      "title": "seamless-m4t-v2-large",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:oneozerova/seamless-streaming",
+      "f": "hfm__oneozerova__seamless-streaming",
+      "title": "seamless-streaming",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "fetched_at": "2026-11-27T06:27:54.542Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:27:54.542Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50"
+      }
+    ]
+  }
+}

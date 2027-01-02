@@ -1,0 +1,67 @@
+{
+  "id": "paper:arxiv:2406.01835",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "An Open Multilingual System for Scoring Readability of Wikipedia",
+  "url": "https://arxiv.org/abs/2406.01835",
+  "author": "Mykola Trokhymovych, Indira Sen, Martin Gerlach",
+  "description": "With over 60M articles, Wikipedia has become the largest platform for open and freely accessible knowledge. While it has more than 15B monthly visits, its content is believed to be inaccessible to many readers due to the lack of readability of its text. However, previous investigations of the readability of Wikipedia have been restricted to English only, and there are currently no systems supporting the automatic readability assessment of the 300+ languages in Wikipedia. To bridge this gap, we develop a multilingual model to score the readability of Wikipedia articles. To train and evaluate this model, we create a novel multilingual dataset spanning 14 languages, by matching articles from Wikipedia to simplified Wikipedia and online children encyclopedias. We show that our model performs well in a zero-shot scenario, yielding a ranking accuracy of more than 80% across 14 languages and im",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification"
+  ],
+  "year": 2024,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2406.01835",
+    "arxiv": "2406.01835",
+    "title": "An Open Multilingual System for Scoring Readability of Wikipedia",
+    "abstract": "With over 60M articles, Wikipedia has become the largest platform for open and freely accessible knowledge. While it has more than 15B monthly visits, its content is believed to be inaccessible to many readers due to the lack of readability of its text. However, previous investigations of the readability of Wikipedia have been restricted to English only, and there are currently no systems supporting the automatic readability assessment of the 300+ languages in Wikipedia. To bridge this gap, we develop a multilingual model to score the readability of Wikipedia articles. To train and evaluate this model, we create a novel multilingual dataset spanning 14 languages, by matching articles from Wikipedia to simplified Wikipedia and online children encyclopedias. We show that our model performs well in a zero-shot scenario, yielding a ranking accuracy of more than 80% across 14 languages and improving upon previous benchmarks. These results demonstrate the applicability of the model at scale for languages in which there is no ground-truth data available for model fine-tuning. Furthermore, we provide the first overview on the state of readability in Wikipedia beyond English.",
+    "authors": [
+      "Mykola Trokhymovych",
+      "Indira Sen",
+      "Martin Gerlach"
+    ],
+    "published": "2024-06-03T23:07:18Z",
+    "year": 2024,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "url": "https://arxiv.org/abs/2406.01835",
+    "pdf": "https://arxiv.org/pdf/2406.01835",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1907.11692,2307.08720,2303.10512,2512.04844,2601.03496,2508.01691,2307.07331,2403.10691,2305.11938,2608.12327,2406.01835,2406.19892,2601.09648,2212.04089,2305.11806,2309.11925,2310.10482,2608.24053,2310.08754,2312.00752,2211.15613,2208.07339,2502.14429,2501.18251,2305.13303&max_results=25",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:27:54.542Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:trokhymovych/TRank_readability",
+      "f": "hfm__trokhymovych__TRank_readability",
+      "title": "TRank_readability",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=1907.11692,2307.08720,2303.10512,2512.04844,2601.03496,2508.01691,2307.07331,2403.10691,2305.11938,2608.12327,2406.01835,2406.19892,2601.09648,2212.04089,2305.11806,2309.11925,2310.10482,2608.24053,2310.08754,2312.00752,2211.15613,2208.07339,2502.14429,2501.18251,2305.13303&max_results=25",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1907.11692,2307.08720,2303.10512,2512.04844,2601.03496,2508.01691,2307.07331,2403.10691,2305.11938,2608.12327,2406.01835,2406.19892,2601.09648,2212.04089,2305.11806,2309.11925,2310.10482,2608.24053,2310.08754,2312.00752,2211.15613,2208.07339,2502.14429,2501.18251,2305.13303&max_results=25",
+    "fetched_at": "2026-11-27T06:27:54.542Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:27:54.542Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=1907.11692,2307.08720,2303.10512,2512.04844,2601.03496,2508.01691,2307.07331,2403.10691,2305.11938,2608.12327,2406.01835,2406.19892,2601.09648,2212.04089,2305.11806,2309.11925,2310.10482,2608.24053,2310.08754,2312.00752,2211.15613,2208.07339,2502.14429,2501.18251,2305.13303&max_results=25"
+      }
+    ]
+  }
+}

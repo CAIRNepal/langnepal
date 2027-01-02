@@ -1,0 +1,129 @@
+{
+  "id": "hf:trowa-lab/bhojpuri-tts-real-clean",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Bhojpuri TTS Real Clean (trowa-lab)",
+  "hf_id": "trowa-lab/bhojpuri-tts-real-clean",
+  "url": "https://huggingface.co/datasets/trowa-lab/bhojpuri-tts-real-clean",
+  "author": "trowa-lab",
+  "description": "Bhojpuri TTS Real Clean (trowa-lab) A multi-source, noise-filtered, loudness-standardized dataset of real human Bhojpuri speech (with a calibrated ~7% Hindi anchor) curated for fine-tuning and benchmarking F5-TTS / ai4bharat/IndicF5. All synthetic audio (train_synthetic) was completely excluded — every clip in this dataset is a real human recording. Built with the open-source curation pipeline: trowa-lab/bhojpuri-tts-clean. Dataset Summary (v1) Metric Value…",
+  "languages": [
+    "bho"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "text-to-speech",
+    "automatic-speech-recognition"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 0,
+  "likes": 0,
+  "created_at": "2027-01-02T06:30:55.000Z",
+  "last_modified": "2027-01-02T09:02:33.000Z",
+  "upstream_sha": "84de32c75102c7f1042caf11aee9cc9b035fbf1d",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/trowa-lab/bhojpuri-tts-real-clean",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:bhojpuri=>bho",
+      "tag:language:bho"
+    ],
+    "first_seen_at": "2027-01-02T10:26:23.874Z",
+    "last_verified_at": "2027-01-02T10:26:23.874Z",
+    "upstream_sha": "84de32c75102c7f1042caf11aee9cc9b035fbf1d",
+    "upstream_last_modified": "2027-01-02T09:02:33.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+      "actor": "tekrajchhetri",
+      "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2027-01-02T10:26:23.874Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 84de32c)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/trowa-lab/bhojpuri-tts-real-clean",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "Released under **[CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/)** in compliance with the share-alike requirement of `ai4bharat/Rural_Women_Bhojpuri`. Pipeline code is MIT-licensed at [trowa-lab/bhojpuri-tts-clean](https://github.com/trowa-lab/bhojpuri-tts-clean).",
+      "source": "https://huggingface.co/datasets/trowa-lab/bhojpuri-tts-real-clean/raw/84de32c75102c7f1042caf11aee9cc9b035fbf1d/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "trowa-lab"
+      ],
+      "source": "https://huggingface.co/datasets/trowa-lab/bhojpuri-tts-real-clean",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-to-speech",
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/datasets/trowa-lab/bhojpuri-tts-real-clean",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- **Upsampled audio:** Source recordings are predominantly native `16 kHz` (upsampled to `24 kHz` for F5-TTS/IndicF5 compatibility; frequencies above 8 kHz are not restored).\n- **Multi-speaker & field acoustics:** Includes `99` speakers across rural/conversational recordings (`Rural_Women_Bhojpuri` and `Vaani`). Ideal for multi-speaker or LoRA adaptation of pretrained Indic TTS models (`IndicF5`, `Indic-Parler-TTS`), less suited for single-speaker scratch VITS/Piper training.\n- **Speaker ID granularity:** `FLEURS` does not expose speaker IDs, so those `36` anchor rows share a grouped `fleurs_hi_in_unknown` ID.\n\n---",
+      "source": "https://huggingface.co/datasets/trowa-lab/bhojpuri-tts-real-clean/raw/84de32c75102c7f1042caf11aee9cc9b035fbf1d/README.md",
+      "via": "dataset card § Known Limitations"
+    },
+    "personal_info": null,
+    "citation": {
+      "value": "All credit for the original audio recordings belongs to the upstream creators:\n\n1. **AI4Bharat — Rural Women Bhojpuri (`CC-BY-SA-4.0`):**\n   > Sakshi Joshi, Eldho Ittan George, Tahir Javed, Kaushal Bhogale, Nikhil Narasimhan, and Mitesh M. Khapra. *\"Recognizing Every Voice: Towards Inclusive ASR for Rural Bhojpuri Women.\"* Interspeech.\n   > Dataset: [ai4bharat/Rural_Women_Bhojpuri](https://huggingface.co/datasets/ai4bharat/Rural_Women_Bhojpuri)\n2. **ARTPARK-IISc — Vaani (`CC-BY-4.0`):**\n   > Dataset: [ARTPARK-IISc/Vaani-transcription-part](https://huggingface.co/datasets/ARTPARK-IISc/Vaani-transcription-part)\n3. **Google — FLEURS (`CC-BY-4.0`):**\n   > Alexis Conneau et al. *\"FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech.\"* IEEE SLT.\n   > Dataset: [google/fleurs](https://huggingface.co/datasets/google/fleurs)",
+      "source": "https://huggingface.co/datasets/trowa-lab/bhojpuri-tts-real-clean/raw/84de32c75102c7f1042caf11aee9cc9b035fbf1d/README.md",
+      "via": "dataset card § Attribution & Citation"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/trowa-lab/bhojpuri-tts-real-clean/raw/84de32c75102c7f1042caf11aee9cc9b035fbf1d/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2027-01-02T10:26:51.482Z",
+      "upstream_sha": "84de32c75102c7f1042caf11aee9cc9b035fbf1d"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  }
+}

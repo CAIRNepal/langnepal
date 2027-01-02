@@ -1,0 +1,112 @@
+{
+  "id": "hfm:OnkarJ/sravaani-1.5-coreml",
+  "type": "model",
+  "source": "huggingface",
+  "title": "sravaani-1.5-coreml",
+  "hf_id": "OnkarJ/sravaani-1.5-coreml",
+  "url": "https://huggingface.co/OnkarJ/sravaani-1.5-coreml",
+  "author": "OnkarJ",
+  "description": "",
+  "languages": [
+    "npi",
+    "mai",
+    "sat"
+  ],
+  "language_count": 23,
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "modalities": [],
+  "media": "audio",
+  "library": "coreml",
+  "base_model": [
+    "ARTPARK-IISc/SraVaani-1.5"
+  ],
+  "datasets_used": [],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 0,
+  "likes": 1,
+  "created_at": "2027-01-01T14:06:28.000Z",
+  "last_modified": "2027-01-01T14:18:49.000Z",
+  "upstream_sha": "c86a2b11cfb2df73de60e15df32aabc4ae73137d",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/OnkarJ/sravaani-1.5-coreml",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:mai",
+      "model-tag:ne",
+      "model-tag:sat"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2027-01-02T10:26:23.874Z",
+    "last_verified_at": "2027-01-02T10:26:23.874Z",
+    "upstream_sha": "c86a2b11cfb2df73de60e15df32aabc4ae73137d",
+    "upstream_last_modified": "2027-01-01T14:18:49.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+      "actor": "tekrajchhetri",
+      "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+    },
+    "history": [
+      {
+        "at": "2027-01-02T10:26:23.874Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha c86a2b1)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/OnkarJ/sravaani-1.5-coreml",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "OnkarJ"
+      ],
+      "source": "https://huggingface.co/OnkarJ/sravaani-1.5-coreml",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/OnkarJ/sravaani-1.5-coreml",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

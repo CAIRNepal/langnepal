@@ -1,0 +1,176 @@
+{
+  "id": "paper:arxiv:2505.09388",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Qwen3 Technical Report",
+  "url": "https://arxiv.org/abs/2505.09388",
+  "author": "An Yang, Anfeng Li, Baosong Yang et al.",
+  "description": "In this work, we present Qwen3, the latest version of the Qwen model family. Qwen3 comprises a series of large language models (LLMs) designed to advance performance, efficiency, and multilingual capabilities. The Qwen3 series includes models of both dense and Mixture-of-Expert (MoE) architectures, with parameter scales ranging from 0.6 to 235 billion. A key innovation in Qwen3 is the integration of thinking mode (for complex, multi-step reasoning) and non-thinking mode (for rapid, context-driven responses) into a unified framework. This eliminates the need to switch between different models--such as chat-optimized models (e.g., GPT-4o) and dedicated reasoning models (e.g., QwQ-32B)--and enables dynamic mode switching based on user queries or chat templates. Meanwhile, Qwen3 introduces a thinking budget mechanism, allowing users to allocate computational resources adaptively during infer",
+  "languages": [
+    "npi",
+    "mai",
+    "bho",
+    "awa",
+    "mag"
+  ],
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "year": 2025,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2505.09388",
+    "arxiv": "2505.09388",
+    "title": "Qwen3 Technical Report",
+    "abstract": "In this work, we present Qwen3, the latest version of the Qwen model family. Qwen3 comprises a series of large language models (LLMs) designed to advance performance, efficiency, and multilingual capabilities. The Qwen3 series includes models of both dense and Mixture-of-Expert (MoE) architectures, with parameter scales ranging from 0.6 to 235 billion. A key innovation in Qwen3 is the integration of thinking mode (for complex, multi-step reasoning) and non-thinking mode (for rapid, context-driven responses) into a unified framework. This eliminates the need to switch between different models--such as chat-optimized models (e.g., GPT-4o) and dedicated reasoning models (e.g., QwQ-32B)--and enables dynamic mode switching based on user queries or chat templates. Meanwhile, Qwen3 introduces a thinking budget mechanism, allowing users to allocate computational resources adaptively during inference, thereby balancing latency and performance based on task complexity. Moreover, by leveraging the knowledge from the flagship models, we significantly reduce the computational resources required to build smaller-scale models, while ensuring their highly competitive performance. Empirical evaluations demonstrate that Qwen3 achieves state-of-the-art results across diverse benchmarks, including tasks in code generation, mathematical reasoning, agent tasks, etc., competitive against larger MoE models and proprietary models. Compared to its predecessor Qwen2.5, Qwen3 expands multilingual support from 29 to 119 languages and dialects, enhancing global accessibility through improved cross-lingual understanding and generation capabilities. To facilitate reproducibility and community-driven research and development, all Qwen3 models are publicly accessible under Apache 2.0.",
+    "authors": [
+      "An Yang",
+      "Anfeng Li",
+      "Baosong Yang",
+      "Beichen Zhang",
+      "Binyuan Hui",
+      "Bo Zheng",
+      "Bowen Yu",
+      "Chang Gao",
+      "Chengen Huang",
+      "Chenxu Lv",
+      "Chujie Zheng",
+      "Dayiheng Liu",
+      "Fan Zhou",
+      "Fei Huang",
+      "Feng Hu",
+      "Hao Ge",
+      "Haoran Wei",
+      "Huan Lin",
+      "Jialong Tang",
+      "Jian Yang",
+      "Jianhong Tu",
+      "Jianwei Zhang",
+      "Jianxin Yang",
+      "Jiaxi Yang",
+      "Jing Zhou",
+      "Jingren Zhou",
+      "Junyang Lin",
+      "Kai Dang",
+      "Keqin Bao",
+      "Kexin Yang",
+      "Le Yu",
+      "Lianghao Deng",
+      "Mei Li",
+      "Mingfeng Xue",
+      "Mingze Li",
+      "Pei Zhang",
+      "Peng Wang",
+      "Qin Zhu",
+      "Rui Men",
+      "Ruize Gao",
+      "Shixuan Liu",
+      "Shuang Luo",
+      "Tianhao Li",
+      "Tianyi Tang",
+      "Wenbiao Yin",
+      "Xingzhang Ren",
+      "Xinyu Wang",
+      "Xinyu Zhang",
+      "Xuancheng Ren",
+      "Yang Fan",
+      "Yang Su",
+      "Yichang Zhang",
+      "Yinger Zhang",
+      "Yu Wan",
+      "Yuqiong Liu",
+      "Zekun Wang",
+      "Zeyu Cui",
+      "Zhenru Zhang",
+      "Zhipeng Zhou",
+      "Zihan Qiu"
+    ],
+    "published": "2025-05-14T13:41:34Z",
+    "year": 2025,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL"
+    ],
+    "url": "https://arxiv.org/abs/2505.09388",
+    "pdf": "https://arxiv.org/pdf/2505.09388",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:27:54.542Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:RetentionLabs/PolyPlex-16B-Base-Dense",
+      "f": "hfm__RetentionLabs__PolyPlex-16B-Base-Dense",
+      "title": "PolyPlex-16B-Base-Dense",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:RetentionLabs/PolyPlex-16B-Base-Duplex-KE",
+      "f": "hfm__RetentionLabs__PolyPlex-16B-Base-Duplex-KE",
+      "title": "PolyPlex-16B-Base-Duplex-KE",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:RetentionLabs/PolyPlex-16B-Dense",
+      "f": "hfm__RetentionLabs__PolyPlex-16B-Dense",
+      "title": "PolyPlex-16B-Dense",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:RetentionLabs/PolyPlex-16B-Duplex-KE",
+      "f": "hfm__RetentionLabs__PolyPlex-16B-Duplex-KE",
+      "title": "PolyPlex-16B-Duplex-KE",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/Qwen3-0.6B-nep-16384",
+      "f": "hfm__alphaedge-ai__Qwen3-0.6B-nep-16384",
+      "title": "Qwen3-0.6B-nep-16384",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/Qwen3-0.6B-nep-32768",
+      "f": "hfm__alphaedge-ai__Qwen3-0.6B-nep-32768",
+      "title": "Qwen3-0.6B-nep-32768",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/Qwen3-1.7B-nep-16384",
+      "f": "hfm__alphaedge-ai__Qwen3-1.7B-nep-16384",
+      "title": "Qwen3-1.7B-nep-16384",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaedge-ai/Qwen3-1.7B-nep-32768",
+      "f": "hfm__alphaedge-ai__Qwen3-1.7B-nep-32768",
+      "title": "Qwen3-1.7B-nep-32768",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "fetched_at": "2026-11-27T06:27:54.542Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:27:54.542Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50"
+      }
+    ]
+  }
+}

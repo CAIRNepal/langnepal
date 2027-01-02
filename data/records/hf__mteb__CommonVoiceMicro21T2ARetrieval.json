@@ -1,0 +1,388 @@
+{
+  "id": "hf:mteb/CommonVoiceMicro21T2ARetrieval",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "CommonVoiceMicro21T2ARetrieval",
+  "hf_id": "mteb/CommonVoiceMicro21T2ARetrieval",
+  "url": "https://huggingface.co/datasets/mteb/CommonVoiceMicro21T2ARetrieval",
+  "author": "mteb",
+  "description": "How it was made A smaller version of the MTEB task CommonVoiceMini21T2ARetrieval. 50 random recordings for each of the 117 locales. Transcriptions that repeat within a locale are left out. Random choices use numpy.random.default_rng(0). The script is scripts/data/smaller_retrieval_tasks_2/create_data.py in the mteb repository. CommonVoiceMicro21T2ARetrieval An MTEB dataset Massive Text Embedding Benchmark A smaller version of CommonVoiceMini21T2ARetrieval with 50…",
+  "languages": [
+    "npi",
+    "sat"
+  ],
+  "language_count": 114,
+  "scope": "multilingual",
+  "tasks": [
+    "other",
+    "text-to-audio"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc0-1.0",
+  "gated": false,
+  "downloads": 240,
+  "likes": 0,
+  "created_at": "2026-12-27T06:55:31.000Z",
+  "last_modified": "2026-12-30T21:12:10.000Z",
+  "upstream_sha": "d56011fbd172ead99dfdaa60f4750eace5fad527",
+  "arxiv": [
+    "2502.13595",
+    "1912.06670",
+    "2210.07316"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/mteb/CommonVoiceMicro21T2ARetrieval",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:nep",
+      "tag:language:sat"
+    ],
+    "first_seen_at": "2026-12-27T10:19:51.401Z",
+    "last_verified_at": "2027-01-02T10:26:23.874Z",
+    "upstream_sha": "d56011fbd172ead99dfdaa60f4750eace5fad527",
+    "upstream_last_modified": "2026-12-30T21:12:10.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+      "actor": "tekrajchhetri",
+      "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-27T10:19:51.401Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha ff81f35)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/52093875155"
+      },
+      {
+        "at": "2026-12-28T11:34:13.425Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha ff81f35 → e7708ff",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/52286265035"
+      },
+      {
+        "at": "2026-12-30T10:48:00.955Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha e7708ff → c7e0cd9",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/52733937253"
+      },
+      {
+        "at": "2026-12-31T10:58:53.121Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha c7e0cd9 → d56011f",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/52952160502"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc0-1.0",
+      "source": "https://huggingface.co/datasets/mteb/CommonVoiceMicro21T2ARetrieval",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "mteb"
+      ],
+      "source": "https://huggingface.co/datasets/mteb/CommonVoiceMicro21T2ARetrieval",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "human-annotated"
+      ],
+      "source": "https://huggingface.co/datasets/mteb/CommonVoiceMicro21T2ARetrieval/raw/d56011fbd172ead99dfdaa60f4750eace5fad527/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "mteb/common_voice_21_0_mini"
+      ],
+      "source": "https://huggingface.co/datasets/mteb/CommonVoiceMicro21T2ARetrieval/raw/d56011fbd172ead99dfdaa60f4750eace5fad527/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "other",
+        "text-to-audio"
+      ],
+      "source": "https://huggingface.co/datasets/mteb/CommonVoiceMicro21T2ARetrieval",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{ardila_common_2020,\n  archiveprefix = {arXiv},\n  eprint = {1912.06670},\n  title = {Common Voice: A Massively-Multilingual Speech Corpus},\n  author = {Ardila, Rosana  and\n      Branson, Megan  and\n      Davis, Kelly  and\n      Kohler, Michael  and\n      Meyer, Josh  and\n      Henretty, Michael  and\n      Morais, Reuben  and\n      Saunders, Lindsay  and\n      Tyers, Francis  and\n      Weber, Gregor},\n  editor = {Calzolari, Nicoletta  and\n      B{\\'e}chet, Fr{\\'e}d{\\'e}ric  and\n      Blache, Philippe  and\n      Choukri, Khalid  and\n      Cieri, Christopher  and\n      Declerck, Thierry  and\n      Goggi, Sara  and\n      Isahara, Hitoshi  and\n      Maegaard, Bente  and\n      Mariani, Joseph  and\n      Mazo, H{\\'e}l{\\`e}ne  and\n      Moreno, Asuncion  and\n      Odijk, Jan  and\n      Piperidis, Stelios},\n  booktitle = {Proceedings of the Twelfth Language Resources and Evaluation Conference},\n  month = may,\n  year = {2020},\n  address = {Marseille, France},\n  publisher = {European Language Resources Association},\n  url = {https://aclanthology.org/2020.lrec-1.520/},\n  pages = {4218--4222},\n  language = {eng},\n  ISBN = {979-10-95546-34-4},\n}\n\n\n@article{enevoldsen_mmteb_2025,\n  title={MMTEB: Massive Multilingual Text Embedding Benchmark},\n  author={Kenneth Enevoldsen and Isaac Chung and Imene Kerboua and Márton Kardos and Ashwin Mathur and David Stap and Jay Gala and Wissam Siblini and Dominik Krzemiński and Genta Indra Winata and Saba Sturua and Saiteja Utpala and Mathieu Ciancone and Marion Schaeffer and Gabriel Sequeira and Diganta Misra and Shreeya Dhakal and Jonathan Rystrøm and Roman Solomatin and Ömer Çağatan and Akash Kundu and Martin Bernstorff and Shitao Xiao and Akshita Sukhlecha and Bhavish Pahwa and Rafał Poświata and Kranthi Kiran GV and Shawon Ashraf and Daniel Auras and Björn Plüster and Jan Philipp Harries and Loïc Magne and Isabelle Mohr and Mariya Hendriksen and Dawei Zhu and Hippolyte Gisserot-Boukhlef and Tom Aarsen and Jan Kostkan and Konrad Wojtasik and Taemin Lee and Marek Šuppa and Crystina Zhang and Roberta Rocca and Mohammed Hamdy and Andrianos Michail and John Yang and Manuel Faysse and Aleksei Vatolin and Nandan Thakur and Manan Dey and Dipam Vasani and Pranjal Chitale and Simone Tedeschi and Nguyen Tai and Artem Snegirev and Michael Günther and Mengzhou Xia and Weijia Shi and Xing Han Lù and Jordan Clive and Gayatri Krishnakumar and Anna Maksimova and Silvan Wehrli and Maria Tikhonova and Henil Panchal and Aleksandr Abramov and Malte Ostendorff and Zheng Liu and Simon Clematide and Lester James Miranda and Alena Fenogenova and Guangyu Song and Ruqiya Bin Safi and Wen-Ding Li and Alessia Borghini and Federico Cassano and Hongjin Su and Jimmy Lin and Howard Yen and Lasse Hansen and Sara Hooker and Chenghao Xiao and Vaibhav Adlakha and Orion Weller and Siva Reddy and Niklas Muennighoff},\n  publisher = {arXiv},\n  journal={arXiv preprint arXiv:2502.13595},\n  year={2025},\n  url={https://arxiv.org/abs/2502.13595},\n  doi = {10.48550/arXiv.2502.13595},\n}\n\n@article{muennighoff_mteb_2022,\n  author = {Muennighoff, Niklas and Tazi, Nouamane and Magne, Loïc and Reimers, Nils},\n  title = {MTEB: Massive Text Embedding Benchmark},\n  publisher = {arXiv},\n  journal={arXiv preprint arXiv:2210.07316},\n  year = {2022}\n  url = {https://arxiv.org/abs/2210.07316},\n  doi = {10.48550/ARXIV.2210.07316},\n}",
+      "source": "https://huggingface.co/datasets/mteb/CommonVoiceMicro21T2ARetrieval/raw/d56011fbd172ead99dfdaa60f4750eace5fad527/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/mteb/CommonVoiceMicro21T2ARetrieval/raw/d56011fbd172ead99dfdaa60f4750eace5fad527/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-31T10:59:25.714Z",
+      "upstream_sha": "d56011fbd172ead99dfdaa60f4750eace5fad527"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "acl:2020.lrec-1.520",
+      "title": "acl:2020.lrec-1.520",
+      "year": null,
+      "authors": [],
+      "venue": null,
+      "url": "https://aclanthology.org/2020.lrec-1.520",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2027-01-02T10:27:12.342Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+        "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/mteb/CommonVoiceMicro21T2ARetrieval/raw/d56011fbd172ead99dfdaa60f4750eace5fad527/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:acl-anthology-link"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:1912.06670",
+      "title": "Common Voice: A Massively-Multilingual Speech Corpus",
+      "year": 2019,
+      "authors": [
+        "Rosana Ardila",
+        "Megan Branson",
+        "Kelly Davis",
+        "Michael Henretty",
+        "Michael Kohler",
+        "Josh Meyer",
+        "Reuben Morais",
+        "Lindsay Saunders"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/1912.06670",
+      "pdf": "https://arxiv.org/pdf/1912.06670",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2027-01-02T10:27:12.342Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+        "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/mteb/CommonVoiceMicro21T2ARetrieval"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2210.07316",
+      "title": "MTEB: Massive Text Embedding Benchmark",
+      "year": 2022,
+      "authors": [
+        "Niklas Muennighoff",
+        "Nouamane Tazi",
+        "Loïc Magne",
+        "Nils Reimers"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2210.07316",
+      "pdf": "https://arxiv.org/pdf/2210.07316",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2027-01-02T10:27:12.342Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+        "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/mteb/CommonVoiceMicro21T2ARetrieval",
+          "https://huggingface.co/datasets/mteb/CommonVoiceMicro21T2ARetrieval/raw/d56011fbd172ead99dfdaa60f4750eace5fad527/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2502.13595",
+      "title": "MMTEB: Massive Multilingual Text Embedding Benchmark",
+      "year": 2025,
+      "authors": [
+        "Kenneth Enevoldsen",
+        "Isaac Chung",
+        "Imene Kerboua",
+        "Márton Kardos",
+        "Ashwin Mathur",
+        "David Stap",
+        "Jay Gala",
+        "Wissam Siblini"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2502.13595",
+      "pdf": "https://arxiv.org/pdf/2502.13595",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2027-01-02T10:27:12.342Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+        "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/mteb/CommonVoiceMicro21T2ARetrieval",
+          "https://huggingface.co/datasets/mteb/CommonVoiceMicro21T2ARetrieval/raw/d56011fbd172ead99dfdaa60f4750eace5fad527/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.48550/arxiv.2210.07316",
+      "title": "MTEB: Massive Text Embedding Benchmark",
+      "year": 2022,
+      "authors": [
+        "Niklas Muennighoff",
+        "Nouamane Tazi",
+        "Loïc Magne",
+        "Nils Reimers"
+      ],
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2210.07316",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2027-01-02T10:27:12.342Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+        "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/mteb/CommonVoiceMicro21T2ARetrieval/raw/d56011fbd172ead99dfdaa60f4750eace5fad527/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.48550/arxiv.2502.13595",
+      "title": "MMTEB: Massive Multilingual Text Embedding Benchmark",
+      "year": 2025,
+      "authors": [
+        "Kenneth Enevoldsen",
+        "Isaac Chung",
+        "Imene Kerboua",
+        "Márton Kardos",
+        "Ashwin Mathur",
+        "David Stap",
+        "Jay Gala",
+        "Wissam Siblini"
+      ],
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2502.13595",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2027-01-02T10:27:12.342Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+        "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/mteb/CommonVoiceMicro21T2ARetrieval/raw/d56011fbd172ead99dfdaa60f4750eace5fad527/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

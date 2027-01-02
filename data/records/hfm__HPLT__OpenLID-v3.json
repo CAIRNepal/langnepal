@@ -1,0 +1,205 @@
+{
+  "id": "hfm:HPLT/OpenLID-v3",
+  "type": "model",
+  "source": "huggingface",
+  "title": "OpenLID-v3",
+  "hf_id": "HPLT/OpenLID-v3",
+  "url": "https://huggingface.co/HPLT/OpenLID-v3",
+  "author": "HPLT",
+  "description": "",
+  "languages": [
+    "npi",
+    "mai",
+    "bho",
+    "awa",
+    "mag",
+    "sat"
+  ],
+  "language_count": 299,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "fasttext",
+  "base_model": [],
+  "datasets_used": [
+    "HPLT/OpenLID-v3"
+  ],
+  "license": "gpl-3.0",
+  "gated": false,
+  "downloads": 1291,
+  "likes": 8,
+  "created_at": "2026-02-13T15:29:15.000Z",
+  "last_modified": "2026-12-30T17:50:41.000Z",
+  "upstream_sha": "e9e1563989027c2b95cec84cffad525ee1be6f23",
+  "arxiv": [
+    "2602.13139",
+    "2305.13820"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/HPLT/OpenLID-v3",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:awa",
+      "model-tag:bho",
+      "model-tag:mag",
+      "model-tag:mai",
+      "model-tag:npi",
+      "model-tag:sat"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-11-27T06:30:52.112Z",
+    "last_verified_at": "2027-01-02T10:26:23.874Z",
+    "upstream_sha": "e9e1563989027c2b95cec84cffad525ee1be6f23",
+    "upstream_last_modified": "2026-12-30T17:50:41.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+      "actor": "tekrajchhetri",
+      "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+    },
+    "history": [
+      {
+        "at": "2026-11-27T06:30:52.112Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 6b95604)",
+        "run_url": null
+      },
+      {
+        "at": "2026-12-31T10:58:53.121Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 6b95604 → e9e1563",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/52952160502"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "gpl-3.0",
+      "source": "https://huggingface.co/HPLT/OpenLID-v3",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "HPLT"
+      ],
+      "source": "https://huggingface.co/HPLT/OpenLID-v3",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/HPLT/OpenLID-v3",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2305.13820",
+      "title": "An Open Dataset and Model for Language Identification",
+      "year": 2023,
+      "authors": [
+        "Laurie Burchell",
+        "Alexandra Birch",
+        "Nikolay Bogoychev",
+        "Kenneth Heafield"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2305.13820",
+      "pdf": "https://arxiv.org/pdf/2305.13820",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2027-01-02T10:27:12.345Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+        "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/HPLT/OpenLID-v3"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2602.13139",
+      "title": "OpenLID-v3: Improving the Precision of Closely Related Language Identification -- An Experience Report",
+      "year": 2026,
+      "authors": [
+        "Mariia Fedorova",
+        "Nikolay Arefyev",
+        "Maja Buljan",
+        "Jindřich Helcl",
+        "Stephan Oepen",
+        "Egil Rønningstad",
+        "Yves Scherrer"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2602.13139",
+      "pdf": "https://arxiv.org/pdf/2602.13139",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2027-01-02T10:27:12.345Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+        "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/HPLT/OpenLID-v3"
+        ],
+        "method": [
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

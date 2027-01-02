@@ -1,0 +1,123 @@
+{
+  "id": "hf:syubraj/stsb_nepali",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "STSb Nepali",
+  "hf_id": "syubraj/stsb_nepali",
+  "url": "https://huggingface.co/datasets/syubraj/stsb_nepali",
+  "author": "syubraj",
+  "description": "STSb Nepali Nepali sentence pairs with similarity scores, translated from stsb_multi_mt, a multilingual version of the STS Benchmark. Use it to train or evaluate Nepali sentence embedding models. Data One train split with 5,749 pairs, stored as a CSV file. Column Type Description sentence1 string First sentence, in Nepali sentence2 string Second sentence, in Nepali score float Similarity from 0 (unrelated) to 5 (same meaning) Example: {…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "sentence-similarity"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": null,
+  "gated": false,
+  "downloads": 76,
+  "likes": 3,
+  "created_at": "2024-08-05T16:46:02.000Z",
+  "last_modified": "2026-12-27T07:24:36.000Z",
+  "upstream_sha": "5f1a70ba5fd01db74280a139305f12ebbf29aea0",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/syubraj/stsb_nepali",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2027-01-02T10:26:23.874Z",
+    "upstream_sha": "5f1a70ba5fd01db74280a139305f12ebbf29aea0",
+    "upstream_last_modified": "2026-12-27T07:24:36.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+      "actor": "tekrajchhetri",
+      "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 4a36231)",
+        "run_url": null
+      },
+      {
+        "at": "2026-12-27T10:19:51.401Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 4a36231 → 5f1a70b",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/52093875155"
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "syubraj"
+      ],
+      "source": "https://huggingface.co/datasets/syubraj/stsb_nepali",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "sentence-similarity"
+      ],
+      "source": "https://huggingface.co/datasets/syubraj/stsb_nepali",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": {
+      "value": "- The sentences are translations, so some pairs may read unnaturally or shift in meaning.\n- The scores were carried over from the source dataset and were not re-rated for the Nepali text.\n- There is no validation or test split. Hold out your own rows for evaluation.",
+      "source": "https://huggingface.co/datasets/syubraj/stsb_nepali/raw/5f1a70ba5fd01db74280a139305f12ebbf29aea0/README.md",
+      "via": "dataset card § Limitations"
+    },
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/syubraj/stsb_nepali/raw/5f1a70ba5fd01db74280a139305f12ebbf29aea0/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-27T10:20:18.623Z",
+      "upstream_sha": "5f1a70ba5fd01db74280a139305f12ebbf29aea0"
+    },
+    "landing_page": null,
+    "score": 0,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

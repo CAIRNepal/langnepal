@@ -1,0 +1,157 @@
+{
+  "id": "paper:arxiv:2512.04844",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Mitigating Catastrophic Forgetting in Target Language Adaptation of LLMs via Source-Shielded Updates",
+  "url": "https://arxiv.org/abs/2512.04844",
+  "author": "Atsuki Yamaguchi, Terufumi Morishita, Aline Villavicencio et al.",
+  "description": "Expanding the linguistic diversity of instruct large language models (LLMs) is crucial for global accessibility but is often hindered by the reliance on costly specialized target language labeled data and catastrophic forgetting during adaptation. We tackle this challenge under a realistic, low-resource constraint: adapting instruct LLMs using only unlabeled target language data. We introduce Source-Shielded Updates (SSU), a selective parameter update strategy that proactively preserves source knowledge. Using a small set of source data and a parameter importance scoring method, SSU identifies parameters critical to maintaining source abilities. It then applies a column-wise freezing strategy to protect these parameters before adaptation. Experiments across five typologically diverse languages and 7B and 13B models demonstrate that SSU successfully mitigates catastrophic forgetting. It r",
+  "languages": [
+    "npi"
+  ],
+  "scope": "focused",
+  "tasks": [],
+  "year": 2025,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2512.04844",
+    "arxiv": "2512.04844",
+    "title": "Mitigating Catastrophic Forgetting in Target Language Adaptation of LLMs via Source-Shielded Updates",
+    "abstract": "Expanding the linguistic diversity of instruct large language models (LLMs) is crucial for global accessibility but is often hindered by the reliance on costly specialized target language labeled data and catastrophic forgetting during adaptation. We tackle this challenge under a realistic, low-resource constraint: adapting instruct LLMs using only unlabeled target language data. We introduce Source-Shielded Updates (SSU), a selective parameter update strategy that proactively preserves source knowledge. Using a small set of source data and a parameter importance scoring method, SSU identifies parameters critical to maintaining source abilities. It then applies a column-wise freezing strategy to protect these parameters before adaptation. Experiments across five typologically diverse languages and 7B and 13B models demonstrate that SSU successfully mitigates catastrophic forgetting. It reduces performance degradation on monolingual source tasks to just 3.4% (7B) and 2.8% (13B) on average, a stark contrast to the 20.3% and 22.3% from full fine-tuning. SSU also achieves target-language performance highly competitive with full fine-tuning, outperforming it on all benchmarks for 7B models and the majority for 13B models.",
+    "authors": [
+      "Atsuki Yamaguchi",
+      "Terufumi Morishita",
+      "Aline Villavicencio",
+      "Nikolaos Aletras"
+    ],
+    "published": "2025-12-04T14:28:14Z",
+    "year": 2025,
+    "doi": "10.18653/v1/2026.acl-long.865",
+    "venue": null,
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "url": "https://arxiv.org/abs/2512.04844",
+    "pdf": "https://arxiv.org/pdf/2512.04844",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1907.11692,2307.08720,2303.10512,2512.04844,2601.03496,2508.01691,2307.07331,2403.10691,2305.11938,2608.12327,2406.01835,2406.19892,2601.09648,2212.04089,2305.11806,2309.11925,2310.10482,2608.24053,2310.08754,2312.00752,2211.15613,2208.07339,2502.14429,2501.18251,2305.13303&max_results=25",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:27:54.542Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:ssu-project/OLMo-2-1124-13B-Instruct-ne-adalora",
+      "f": "hfm__ssu-project__OLMo-2-1124-13B-Instruct-ne-adalora",
+      "title": "OLMo-2-1124-13B-Instruct-ne-adalora",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ssu-project/OLMo-2-1124-13B-Instruct-ne-fft",
+      "f": "hfm__ssu-project__OLMo-2-1124-13B-Instruct-ne-fft",
+      "title": "OLMo-2-1124-13B-Instruct-ne-fft",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ssu-project/OLMo-2-1124-13B-Instruct-ne-gmt",
+      "f": "hfm__ssu-project__OLMo-2-1124-13B-Instruct-ne-gmt",
+      "title": "OLMo-2-1124-13B-Instruct-ne-gmt",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ssu-project/OLMo-2-1124-13B-Instruct-ne-hft",
+      "f": "hfm__ssu-project__OLMo-2-1124-13B-Instruct-ne-hft",
+      "title": "OLMo-2-1124-13B-Instruct-ne-hft",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ssu-project/OLMo-2-1124-13B-Instruct-ne-magnitude",
+      "f": "hfm__ssu-project__OLMo-2-1124-13B-Instruct-ne-magnitude",
+      "title": "OLMo-2-1124-13B-Instruct-ne-magnitude",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ssu-project/OLMo-2-1124-13B-Instruct-ne-random",
+      "f": "hfm__ssu-project__OLMo-2-1124-13B-Instruct-ne-random",
+      "title": "OLMo-2-1124-13B-Instruct-ne-random",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ssu-project/OLMo-2-1124-13B-Instruct-ne-ssu",
+      "f": "hfm__ssu-project__OLMo-2-1124-13B-Instruct-ne-ssu",
+      "title": "OLMo-2-1124-13B-Instruct-ne-ssu",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ssu-project/OLMo-2-1124-7B-Instruct-ne-adalora",
+      "f": "hfm__ssu-project__OLMo-2-1124-7B-Instruct-ne-adalora",
+      "title": "OLMo-2-1124-7B-Instruct-ne-adalora",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ssu-project/OLMo-2-1124-7B-Instruct-ne-fft",
+      "f": "hfm__ssu-project__OLMo-2-1124-7B-Instruct-ne-fft",
+      "title": "OLMo-2-1124-7B-Instruct-ne-fft",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ssu-project/OLMo-2-1124-7B-Instruct-ne-gmt",
+      "f": "hfm__ssu-project__OLMo-2-1124-7B-Instruct-ne-gmt",
+      "title": "OLMo-2-1124-7B-Instruct-ne-gmt",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ssu-project/OLMo-2-1124-7B-Instruct-ne-hft",
+      "f": "hfm__ssu-project__OLMo-2-1124-7B-Instruct-ne-hft",
+      "title": "OLMo-2-1124-7B-Instruct-ne-hft",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ssu-project/OLMo-2-1124-7B-Instruct-ne-magnitude",
+      "f": "hfm__ssu-project__OLMo-2-1124-7B-Instruct-ne-magnitude",
+      "title": "OLMo-2-1124-7B-Instruct-ne-magnitude",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ssu-project/OLMo-2-1124-7B-Instruct-ne-random",
+      "f": "hfm__ssu-project__OLMo-2-1124-7B-Instruct-ne-random",
+      "title": "OLMo-2-1124-7B-Instruct-ne-random",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ssu-project/OLMo-2-1124-7B-Instruct-ne-ssu",
+      "f": "hfm__ssu-project__OLMo-2-1124-7B-Instruct-ne-ssu",
+      "title": "OLMo-2-1124-7B-Instruct-ne-ssu",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=1907.11692,2307.08720,2303.10512,2512.04844,2601.03496,2508.01691,2307.07331,2403.10691,2305.11938,2608.12327,2406.01835,2406.19892,2601.09648,2212.04089,2305.11806,2309.11925,2310.10482,2608.24053,2310.08754,2312.00752,2211.15613,2208.07339,2502.14429,2501.18251,2305.13303&max_results=25",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1907.11692,2307.08720,2303.10512,2512.04844,2601.03496,2508.01691,2307.07331,2403.10691,2305.11938,2608.12327,2406.01835,2406.19892,2601.09648,2212.04089,2305.11806,2309.11925,2310.10482,2608.24053,2310.08754,2312.00752,2211.15613,2208.07339,2502.14429,2501.18251,2305.13303&max_results=25",
+    "fetched_at": "2026-11-27T06:27:54.542Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:27:54.542Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=1907.11692,2307.08720,2303.10512,2512.04844,2601.03496,2508.01691,2307.07331,2403.10691,2305.11938,2608.12327,2406.01835,2406.19892,2601.09648,2212.04089,2305.11806,2309.11925,2310.10482,2608.24053,2310.08754,2312.00752,2211.15613,2208.07339,2502.14429,2501.18251,2305.13303&max_results=25"
+      }
+    ]
+  }
+}

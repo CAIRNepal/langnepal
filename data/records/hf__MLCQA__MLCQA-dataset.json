@@ -1,0 +1,174 @@
+{
+  "id": "hf:MLCQA/MLCQA-dataset",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "MLCQA-dataset",
+  "hf_id": "MLCQA/MLCQA-dataset",
+  "url": "https://huggingface.co/datasets/MLCQA/MLCQA-dataset",
+  "author": "MLCQA",
+  "description": "MLCQA v1 Multilingual Language Chart Question Answering — A large-scale multilingual Chart VQA dataset covering 11 languages and 8 chart types. Dataset Summary Metric Count Total Images 440,000 Total QA Pairs 4,400,000 Languages 11 (bn, en, gu, hi, kn, ml, mr, ne, pa, ta, te) Chart Types 8 (area, donut, grouped_bar, horizontal_bar, line, pie, stacked_bar, vertical_bar) Questions per Image 10 Random Seed 22 Splits…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 11,
+  "scope": "multilingual",
+  "tasks": [
+    "visual-question-answering",
+    "image-to-text"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "image",
+    "text"
+  ],
+  "media": "image",
+  "volume": {
+    "total": {
+      "rows": 440000,
+      "bytes": 0
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "100K<n<1M",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 288,
+  "likes": 0,
+  "created_at": "2026-02-19T11:41:00.000Z",
+  "last_modified": "2026-12-30T05:47:14.000Z",
+  "upstream_sha": "4f1eb38110676ea7d534f06ae921e99d39d5cd51",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/MLCQA/MLCQA-dataset",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2027-01-02T10:26:23.874Z",
+    "upstream_sha": "4f1eb38110676ea7d534f06ae921e99d39d5cd51",
+    "upstream_last_modified": "2026-12-30T05:47:14.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+      "actor": "tekrajchhetri",
+      "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 2bf5f65)",
+        "run_url": null
+      },
+      {
+        "at": "2026-12-30T10:48:00.955Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 2bf5f65 → 4f1eb38",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/52733937253"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/MLCQA/MLCQA-dataset",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "MLCQA v1 is released under the\n[Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/)\nlicense.",
+      "source": "https://huggingface.co/datasets/MLCQA/MLCQA-dataset/raw/4f1eb38110676ea7d534f06ae921e99d39d5cd51/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "MLCQA"
+      ],
+      "source": "https://huggingface.co/datasets/MLCQA/MLCQA-dataset",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "visual-question-answering",
+        "image-to-text"
+      ],
+      "source": "https://huggingface.co/datasets/MLCQA/MLCQA-dataset",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@inproceedings{kagathara2026mlcqa,\n  title     = {{MLCQA}: A Large-Scale Multilingual Chart Question-Answering Dataset},\n  author    = {Kagathara, Vaibhav and Mukherjea, Sougata},\n  booktitle = {EuroVis 2026 - Posters and Demos},\n  publisher = {The Eurographics Association},\n  year      = {2026},\n  isbn      = {978-3-03868-305-6},\n  doi       = {10.2312/evpd.20261018}\n}",
+      "source": "https://huggingface.co/datasets/MLCQA/MLCQA-dataset/raw/4f1eb38110676ea7d534f06ae921e99d39d5cd51/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/MLCQA/MLCQA-dataset/raw/4f1eb38110676ea7d534f06ae921e99d39d5cd51/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-30T10:48:28.306Z",
+      "upstream_sha": "4f1eb38110676ea7d534f06ae921e99d39d5cd51"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.2312/evpd.20261018",
+      "title": "MLCQA: A Large-Scale Multilingual Chart Question-Answering Dataset",
+      "year": 2026,
+      "authors": [
+        "Vaibhav Kagathara",
+        "Sougata Mukherjea"
+      ],
+      "venue": "The Eurographics Association",
+      "url": "https://diglib.eg.org/handle/10.2312/evpd20261018",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2027-01-02T10:27:12.353Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+        "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/MLCQA/MLCQA-dataset/raw/4f1eb38110676ea7d534f06ae921e99d39d5cd51/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

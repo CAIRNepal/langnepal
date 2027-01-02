@@ -1,0 +1,66 @@
+{
+  "id": "paper:arxiv:2301.06527",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "XNLI 2.0: Improving XNLI dataset and performance on Cross Lingual Understanding (XLU)",
+  "url": "https://arxiv.org/abs/2301.06527",
+  "author": "Ankit Kumar Upadhyay, Harsit Kumar Upadhya",
+  "description": "Natural Language Processing systems are heavily dependent on the availability of annotated data to train practical models. Primarily, models are trained on English datasets. In recent times, significant advances have been made in multilingual understanding due to the steeply increasing necessity of working in different languages. One of the points that stands out is that since there are now so many pre-trained multilingual models, we can utilize them for cross-lingual understanding tasks. Using cross-lingual understanding and Natural Language Inference, it is possible to train models whose applications extend beyond the training language. We can leverage the power of machine translation to skip the tiresome part of translating datasets from one language to another. In this work, we focus on improving the original XNLI dataset by re-translating the MNLI dataset in all of the 14 different ",
+  "languages": [
+    "bho"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification"
+  ],
+  "year": 2023,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2301.06527",
+    "arxiv": "2301.06527",
+    "title": "XNLI 2.0: Improving XNLI dataset and performance on Cross Lingual Understanding (XLU)",
+    "abstract": "Natural Language Processing systems are heavily dependent on the availability of annotated data to train practical models. Primarily, models are trained on English datasets. In recent times, significant advances have been made in multilingual understanding due to the steeply increasing necessity of working in different languages. One of the points that stands out is that since there are now so many pre-trained multilingual models, we can utilize them for cross-lingual understanding tasks. Using cross-lingual understanding and Natural Language Inference, it is possible to train models whose applications extend beyond the training language. We can leverage the power of machine translation to skip the tiresome part of translating datasets from one language to another. In this work, we focus on improving the original XNLI dataset by re-translating the MNLI dataset in all of the 14 different languages present in XNLI, including the test and dev sets of XNLI using Google Translate. We also perform experiments by training models in all 15 languages and analyzing their performance on the task of natural language inference. We then expand our boundary to investigate if we could improve performance in low-resource languages such as Swahili and Urdu by training models in languages other than English.",
+    "authors": [
+      "Ankit Kumar Upadhyay",
+      "Harsit Kumar Upadhya"
+    ],
+    "published": "2023-01-16T17:24:57Z",
+    "year": 2023,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "url": "https://arxiv.org/abs/2301.06527",
+    "pdf": "https://arxiv.org/pdf/2301.06527",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2306.12907,2405.05376,2508.03828,1905.07830,2109.07958,2603.00634,2504.02768,2511.21322,2605.18337,2409.08706,2608.15535,2603.02364,2607.23808,2512.09701,2505.14256,2112.11446,2412.04351,2608.28508,2610.39302,2605.19075,2410.15037,2107.03374,2004.09095,2509.21294,2605.25263,2609.00319,2512.04765,1911.11641,2304.09919,2301.06527,2606.09553,2311.05800,2610.15705,2502.11546,2103.12028,2201.06642,2502.20936,1803.05457,2603.17915,2601.10161,2510.06371,2504.05995,2305.05858,2610.06778,2504.13615,2311.10797,2610.08778,2305.15425,2509.17052,2212.05409&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:21:09.038Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:mteb/XNLIV2",
+      "f": "hf__mteb__XNLIV2",
+      "title": "XNLIV2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2306.12907,2405.05376,2508.03828,1905.07830,2109.07958,2603.00634,2504.02768,2511.21322,2605.18337,2409.08706,2608.15535,2603.02364,2607.23808,2512.09701,2505.14256,2112.11446,2412.04351,2608.28508,2610.39302,2605.19075,2410.15037,2107.03374,2004.09095,2509.21294,2605.25263,2609.00319,2512.04765,1911.11641,2304.09919,2301.06527,2606.09553,2311.05800,2610.15705,2502.11546,2103.12028,2201.06642,2502.20936,1803.05457,2603.17915,2601.10161,2510.06371,2504.05995,2305.05858,2610.06778,2504.13615,2311.10797,2610.08778,2305.15425,2509.17052,2212.05409&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2306.12907,2405.05376,2508.03828,1905.07830,2109.07958,2603.00634,2504.02768,2511.21322,2605.18337,2409.08706,2608.15535,2603.02364,2607.23808,2512.09701,2505.14256,2112.11446,2412.04351,2608.28508,2610.39302,2605.19075,2410.15037,2107.03374,2004.09095,2509.21294,2605.25263,2609.00319,2512.04765,1911.11641,2304.09919,2301.06527,2606.09553,2311.05800,2610.15705,2502.11546,2103.12028,2201.06642,2502.20936,1803.05457,2603.17915,2601.10161,2510.06371,2504.05995,2305.05858,2610.06778,2504.13615,2311.10797,2610.08778,2305.15425,2509.17052,2212.05409&max_results=50",
+    "fetched_at": "2026-11-27T06:21:09.038Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:09.038Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2306.12907,2405.05376,2508.03828,1905.07830,2109.07958,2603.00634,2504.02768,2511.21322,2605.18337,2409.08706,2608.15535,2603.02364,2607.23808,2512.09701,2505.14256,2112.11446,2412.04351,2608.28508,2610.39302,2605.19075,2410.15037,2107.03374,2004.09095,2509.21294,2605.25263,2609.00319,2512.04765,1911.11641,2304.09919,2301.06527,2606.09553,2311.05800,2610.15705,2502.11546,2103.12028,2201.06642,2502.20936,1803.05457,2603.17915,2601.10161,2510.06371,2504.05995,2305.05858,2610.06778,2504.13615,2311.10797,2610.08778,2305.15425,2509.17052,2212.05409&max_results=50"
+      }
+    ]
+  }
+}

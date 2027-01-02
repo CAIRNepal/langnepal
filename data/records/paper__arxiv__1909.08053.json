@@ -1,0 +1,321 @@
+{
+  "id": "paper:arxiv:1909.08053",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism",
+  "url": "https://arxiv.org/abs/1909.08053",
+  "author": "Mohammad Shoeybi, Mostofa Patwary, Raul Puri et al.",
+  "description": "Recent work in language modeling demonstrates that training large transformer models advances the state of the art in Natural Language Processing applications. However, very large models can be quite difficult to train due to memory constraints. In this work, we present our techniques for training very large transformer models and implement a simple, efficient intra-layer model parallel approach that enables training transformer models with billions of parameters. Our approach does not require a new compiler or library changes, is orthogonal and complimentary to pipeline model parallelism, and can be fully implemented with the insertion of a few communication operations in native PyTorch. We illustrate this approach by converging transformer based models up to 8.3 billion parameters using 512 GPUs. We sustain 15.1 PetaFLOPs across the entire application with 76% scaling efficiency when c",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "year": 2019,
+  "license": null,
+  "paper": {
+    "id": "arxiv:1909.08053",
+    "arxiv": "1909.08053",
+    "title": "Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism",
+    "abstract": "Recent work in language modeling demonstrates that training large transformer models advances the state of the art in Natural Language Processing applications. However, very large models can be quite difficult to train due to memory constraints. In this work, we present our techniques for training very large transformer models and implement a simple, efficient intra-layer model parallel approach that enables training transformer models with billions of parameters. Our approach does not require a new compiler or library changes, is orthogonal and complimentary to pipeline model parallelism, and can be fully implemented with the insertion of a few communication operations in native PyTorch. We illustrate this approach by converging transformer based models up to 8.3 billion parameters using 512 GPUs. We sustain 15.1 PetaFLOPs across the entire application with 76% scaling efficiency when compared to a strong single GPU baseline that sustains 39 TeraFLOPs, which is 30% of peak FLOPs. To demonstrate that large language models can further advance the state of the art (SOTA), we train an 8.3 billion parameter transformer language model similar to GPT-2 and a 3.9 billion parameter model similar to BERT. We show that careful attention to the placement of layer normalization in BERT-like models is critical to achieving increased performance as the model size grows. Using the GPT-2 model we achieve SOTA results on the WikiText103 (10.8 compared to SOTA perplexity of 15.8) and LAMBADA (66.5% compared to SOTA accuracy of 63.2%) datasets. Our BERT model achieves SOTA results on the RACE dataset (90.9% compared to SOTA accuracy of 89.4%).",
+    "authors": [
+      "Mohammad Shoeybi",
+      "Mostofa Patwary",
+      "Raul Puri",
+      "Patrick LeGresley",
+      "Jared Casper",
+      "Bryan Catanzaro"
+    ],
+    "published": "2019-09-17T19:42:54Z",
+    "year": 2019,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL"
+    ],
+    "url": "https://arxiv.org/abs/1909.08053",
+    "pdf": "https://arxiv.org/pdf/1909.08053",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:27:54.542Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:0xtest1231/bloom-copy",
+      "f": "hfm__0xtest1231__bloom-copy",
+      "title": "bloom-copy",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:AbdulElahGwaith/bloom",
+      "f": "hfm__AbdulElahGwaith__bloom",
+      "title": "bloom",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:LazarusNLP/bloom-1b7-fp32",
+      "f": "hfm__LazarusNLP__bloom-1b7-fp32",
+      "title": "bloom-1b7-fp32",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:MisterAI/MAI01_bigscience_bloom-560m",
+      "f": "hfm__MisterAI__MAI01_bigscience_bloom-560m",
+      "title": "MAI01_bigscience_bloom-560m",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:MisterAI/bigscience_bloom-560m",
+      "f": "hfm__MisterAI__bigscience_bloom-560m",
+      "title": "bigscience_bloom-560m",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:QuantFactory/bloom-560m-GGUF",
+      "f": "hfm__QuantFactory__bloom-560m-GGUF",
+      "title": "bloom-560m-GGUF",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:QuantFactory/bloom-7b1-GGUF",
+      "f": "hfm__QuantFactory__bloom-7b1-GGUF",
+      "title": "bloom-7b1-GGUF",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Tiashell/bloom-560m",
+      "f": "hfm__Tiashell__bloom-560m",
+      "title": "bloom-560m",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:afrideva/bloom-560m-GGUF",
+      "f": "hfm__afrideva__bloom-560m-GGUF",
+      "title": "bloom-560m-GGUF",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:alphaqmoi/bloom-1b7",
+      "f": "hfm__alphaqmoi__bloom-1b7",
+      "title": "bloom-1b7",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bigscience/bloom-1b1-intermediate",
+      "f": "hfm__bigscience__bloom-1b1-intermediate",
+      "title": "bloom-1b1-intermediate",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bigscience/bloom-1b1",
+      "f": "hfm__bigscience__bloom-1b1",
+      "title": "bloom-1b1",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bigscience/bloom-1b7-intermediate",
+      "f": "hfm__bigscience__bloom-1b7-intermediate",
+      "title": "bloom-1b7-intermediate",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bigscience/bloom-1b7",
+      "f": "hfm__bigscience__bloom-1b7",
+      "title": "bloom-1b7",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bigscience/bloom-3b-intermediate",
+      "f": "hfm__bigscience__bloom-3b-intermediate",
+      "title": "bloom-3b-intermediate",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bigscience/bloom-3b",
+      "f": "hfm__bigscience__bloom-3b",
+      "title": "bloom-3b",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bigscience/bloom-560m-intermediate",
+      "f": "hfm__bigscience__bloom-560m-intermediate",
+      "title": "bloom-560m-intermediate",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bigscience/bloom-560m",
+      "f": "hfm__bigscience__bloom-560m",
+      "title": "bloom-560m",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bigscience/bloom-7b1-intermediate",
+      "f": "hfm__bigscience__bloom-7b1-intermediate",
+      "title": "bloom-7b1-intermediate",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bigscience/bloom-7b1",
+      "f": "hfm__bigscience__bloom-7b1",
+      "title": "bloom-7b1",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bigscience/bloom-intermediate",
+      "f": "hfm__bigscience__bloom-intermediate",
+      "title": "bloom-intermediate",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bigscience/bloom-optimizer-states",
+      "f": "hfm__bigscience__bloom-optimizer-states",
+      "title": "bloom-optimizer-states",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bigscience/bloom",
+      "f": "hfm__bigscience__bloom",
+      "title": "bloom",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bigscience/distill-bloom-1b3-10x",
+      "f": "hfm__bigscience__distill-bloom-1b3-10x",
+      "title": "distill-bloom-1b3-10x",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bigscience/distill-bloom-1b3",
+      "f": "hfm__bigscience__distill-bloom-1b3",
+      "title": "distill-bloom-1b3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:dwjj/bloom-560m",
+      "f": "hfm__dwjj__bloom-560m",
+      "title": "bloom-560m",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:itssarjunhere/bloom",
+      "f": "hfm__itssarjunhere__bloom",
+      "title": "bloom",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:medmekk/bloom-3b-bnb-4bit",
+      "f": "hfm__medmekk__bloom-3b-bnb-4bit",
+      "title": "bloom-3b-bnb-4bit",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:model-attribution-challenge/bloom-2b5",
+      "f": "hfm__model-attribution-challenge__bloom-2b5",
+      "title": "bloom-2b5",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:model-attribution-challenge/bloom-350m",
+      "f": "hfm__model-attribution-challenge__bloom-350m",
+      "title": "bloom-350m",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:model-attribution-challenge/bloom-560m",
+      "f": "hfm__model-attribution-challenge__bloom-560m",
+      "title": "bloom-560m",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:nvidia/GPT-2B-001",
+      "f": "hfm__nvidia__GPT-2B-001",
+      "title": "GPT-2B-001",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:papahawk/keya-560m",
+      "f": "hfm__papahawk__keya-560m",
+      "title": "keya-560m",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:raj090/bloom-560m",
+      "f": "hfm__raj090__bloom-560m",
+      "title": "bloom-560m",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:thanhnew2001/bloom7b1",
+      "f": "hfm__thanhnew2001__bloom7b1",
+      "title": "bloom7b1",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:thanhnew2001/ct2-bloom-7b1",
+      "f": "hfm__thanhnew2001__ct2-bloom-7b1",
+      "title": "ct2-bloom-7b1",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:xared1001/bloom-7b1_pytorch",
+      "f": "hfm__xared1001__bloom-7b1_pytorch",
+      "title": "bloom-7b1_pytorch",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "fetched_at": "2026-11-27T06:27:54.542Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:27:54.542Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50"
+      }
+    ]
+  }
+}

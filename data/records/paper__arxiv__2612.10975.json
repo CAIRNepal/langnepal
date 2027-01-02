@@ -1,0 +1,67 @@
+{
+  "id": "paper:arxiv:2612.10975",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "From Raw Text to Universal Dependencies Revisited: Monolingual Versus Multilingual Models Using Parameter-Efficient Training",
+  "url": "https://arxiv.org/abs/2612.10975",
+  "author": "Tiberiu Boros, Radu Chivereanu",
+  "description": "This paper revisits raw text processing to Universal Dependencies (UD) by evaluating DeBERTa-v3-large combined with parameter-efficient fine-tuning (PEFT). We implement an end-to-end pipeline, featuring a custom tokenizer, POS tagger, lemmatizer, and a biaffine dependency parser-enhanced by adapter modules. We investigate two core questions: (1) how effectively DeBERTa-v3-large performs with adapters on monolingual UD treebanks, and (2) whether adapter-based tuning enables unconditioned, fully automated language identification and cross-lingual annotation. While frameworks like Trankit lack DeBERTa-v3 integration and systems like Udify rely on full parameter fine-tuning, our modular architecture isolates task- and language-specific representations within frozen base models. Empirical results on UD benchmarks show that adapter-tuned DeBERTa-v3-large yields strong monolingual accuracy acro",
+  "languages": [
+    "npi",
+    "bho"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "feature-extraction"
+  ],
+  "year": 2026,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2612.10975",
+    "arxiv": "2612.10975",
+    "title": "From Raw Text to Universal Dependencies Revisited: Monolingual Versus Multilingual Models Using Parameter-Efficient Training",
+    "abstract": "This paper revisits raw text processing to Universal Dependencies (UD) by evaluating DeBERTa-v3-large combined with parameter-efficient fine-tuning (PEFT). We implement an end-to-end pipeline, featuring a custom tokenizer, POS tagger, lemmatizer, and a biaffine dependency parser-enhanced by adapter modules. We investigate two core questions: (1) how effectively DeBERTa-v3-large performs with adapters on monolingual UD treebanks, and (2) whether adapter-based tuning enables unconditioned, fully automated language identification and cross-lingual annotation. While frameworks like Trankit lack DeBERTa-v3 integration and systems like Udify rely on full parameter fine-tuning, our modular architecture isolates task- and language-specific representations within frozen base models. Empirical results on UD benchmarks show that adapter-tuned DeBERTa-v3-large yields strong monolingual accuracy across all processing stages while providing an efficient, scalable structure for multilingual transfer.",
+    "authors": [
+      "Tiberiu Boros",
+      "Radu Chivereanu"
+    ],
+    "published": "2026-12-07T12:40:54Z",
+    "year": 2026,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL",
+      "cs.LG"
+    ],
+    "url": "https://arxiv.org/abs/2612.10975",
+    "pdf": "https://arxiv.org/pdf/2612.10975",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2612.10975&max_results=1",
+    "status": "resolved",
+    "fetched_at": "2026-12-14T19:20:35.415Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:racai/borg",
+      "f": "hfm__racai__borg",
+      "title": "borg",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2612.10975&max_results=1",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2612.10975&max_results=1",
+    "fetched_at": "2026-12-14T19:20:35.415Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-12-14T19:20:35.415Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2612.10975&max_results=1"
+      }
+    ]
+  }
+}

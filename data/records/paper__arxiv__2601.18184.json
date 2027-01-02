@@ -1,0 +1,300 @@
+{
+  "id": "paper:arxiv:2601.18184",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "VIBEVOICE-ASR Technical Report",
+  "url": "https://arxiv.org/abs/2601.18184",
+  "author": "Zhiliang Peng, Jianwei Yu, Yaoyao Chang et al.",
+  "description": "This report presents VibeVoice-ASR, a general-purpose speech understanding framework built upon VibeVoice, designed to address the persistent challenges of context fragmentation and multi-speaker complexity in long-form audio (e.g., meetings, podcasts) that remain despite recent advancements in short-form speech recognition. Unlike traditional pipelined approaches that rely on audio chunking, VibeVoice-ASRsupports single-pass processing for up to 60 minutes of audio. It unifies Automatic Speech Recognition, Speaker Diarization, and Timestamping into a single end-to-end generation task. In addition, VibeVoice-ASR supports over 50 languages, requires no explicit language setting, and natively handles code-switching within and across utterances. Furthermore, we introduce a prompt-based context injection mechanism that allows users to supply customized conetxt, significantly improving accura",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition",
+    "audio-text-to-text"
+  ],
+  "year": 2026,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2601.18184",
+    "arxiv": "2601.18184",
+    "title": "VIBEVOICE-ASR Technical Report",
+    "abstract": "This report presents VibeVoice-ASR, a general-purpose speech understanding framework built upon VibeVoice, designed to address the persistent challenges of context fragmentation and multi-speaker complexity in long-form audio (e.g., meetings, podcasts) that remain despite recent advancements in short-form speech recognition. Unlike traditional pipelined approaches that rely on audio chunking, VibeVoice-ASRsupports single-pass processing for up to 60 minutes of audio. It unifies Automatic Speech Recognition, Speaker Diarization, and Timestamping into a single end-to-end generation task. In addition, VibeVoice-ASR supports over 50 languages, requires no explicit language setting, and natively handles code-switching within and across utterances. Furthermore, we introduce a prompt-based context injection mechanism that allows users to supply customized conetxt, significantly improving accuracy on domain-specific terminology and polyphonic character disambiguation.",
+    "authors": [
+      "Zhiliang Peng",
+      "Jianwei Yu",
+      "Yaoyao Chang",
+      "Zilong Wang",
+      "Li Dong",
+      "Yingbo Hao",
+      "Yujie Tu",
+      "Chenyu Yang",
+      "Wenhui Wang",
+      "Songchen Xu",
+      "Yutao Sun",
+      "Hangbo Bao",
+      "Weijiang Xu",
+      "Yi Zhu",
+      "Zehua Wang",
+      "Ting Song",
+      "Yan Xia",
+      "Zewen Chi",
+      "Shaohan Huang",
+      "Liang Wang",
+      "Chuang Ding",
+      "Shuai Wang",
+      "Xie Chen",
+      "Furu Wei"
+    ],
+    "published": "2026-01-26T06:11:51Z",
+    "year": 2026,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.SD",
+      "cs.AI",
+      "eess.AS"
+    ],
+    "url": "https://arxiv.org/abs/2601.18184",
+    "pdf": "https://arxiv.org/pdf/2601.18184",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:27:54.542Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:AestheticLabs/VibeVoice-ASR",
+      "f": "hfm__AestheticLabs__VibeVoice-ASR",
+      "title": "VibeVoice-ASR",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ArchiveStudio/VibeVoice-ASR-HF",
+      "f": "hfm__ArchiveStudio__VibeVoice-ASR-HF",
+      "title": "VibeVoice-ASR-HF",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ArchiveStudio/VibeVoice-ASR",
+      "f": "hfm__ArchiveStudio__VibeVoice-ASR",
+      "title": "VibeVoice-ASR",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Creador301/VibeVoice-ASR-HF",
+      "f": "hfm__Creador301__VibeVoice-ASR-HF",
+      "title": "VibeVoice-ASR-HF",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Dubedo/VibeVoice-ASR-AutoQ-INT8",
+      "f": "hfm__Dubedo__VibeVoice-ASR-AutoQ-INT8",
+      "title": "VibeVoice-ASR-AutoQ-INT8",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Matir/VibeVoice-ASR-HF",
+      "f": "hfm__Matir__VibeVoice-ASR-HF",
+      "title": "VibeVoice-ASR-HF",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:NARENTLLC/VibeVoice-ASR",
+      "f": "hfm__NARENTLLC__VibeVoice-ASR",
+      "title": "VibeVoice-ASR",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Nasro1/VibeVoice-ASR",
+      "f": "hfm__Nasro1__VibeVoice-ASR",
+      "title": "VibeVoice-ASR",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Niklao/VibeVoice-ASR",
+      "f": "hfm__Niklao__VibeVoice-ASR",
+      "title": "VibeVoice-ASR",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Prince-1/VibeVoice-ASR-HF-Onnx",
+      "f": "hfm__Prince-1__VibeVoice-ASR-HF-Onnx",
+      "title": "VibeVoice-ASR-HF-Onnx",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Prince-1/VibeVoice-ASR-Onnx",
+      "f": "hfm__Prince-1__VibeVoice-ASR-Onnx",
+      "title": "VibeVoice-ASR-Onnx",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Sherckuith/VibeVoice-ASR-HF",
+      "f": "hfm__Sherckuith__VibeVoice-ASR-HF",
+      "title": "VibeVoice-ASR-HF",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:TechnoBaptist/VibeVoice-ASR",
+      "f": "hfm__TechnoBaptist__VibeVoice-ASR",
+      "title": "VibeVoice-ASR",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:WTForbes/VibeVoice-ckpt",
+      "f": "hfm__WTForbes__VibeVoice-ckpt",
+      "title": "VibeVoice-ckpt",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:beaupi/VibeVoice-ASR-oQ3.5-fp16",
+      "f": "hfm__beaupi__VibeVoice-ASR-oQ3.5-fp16",
+      "title": "VibeVoice-ASR-oQ3.5-fp16",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:beaupi/VibeVoice-ASR-oQ4-fp16",
+      "f": "hfm__beaupi__VibeVoice-ASR-oQ4-fp16",
+      "title": "VibeVoice-ASR-oQ4-fp16",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:beaupi/VibeVoice-ASR-oQ4",
+      "f": "hfm__beaupi__VibeVoice-ASR-oQ4",
+      "title": "VibeVoice-ASR-oQ4",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:beaupi/VibeVoice-ASR-oQ6-fp16",
+      "f": "hfm__beaupi__VibeVoice-ASR-oQ6-fp16",
+      "title": "VibeVoice-ASR-oQ6-fp16",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:beaupi/VibeVoice-ASR-oQ8-fp16",
+      "f": "hfm__beaupi__VibeVoice-ASR-oQ8-fp16",
+      "title": "VibeVoice-ASR-oQ8-fp16",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:beaupi/VibeVoice-ASR-oQ8",
+      "f": "hfm__beaupi__VibeVoice-ASR-oQ8",
+      "title": "VibeVoice-ASR-oQ8",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bezzam/VibeVoice-ASR-7B",
+      "f": "hfm__bezzam__VibeVoice-ASR-7B",
+      "title": "VibeVoice-ASR-7B",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:cstr/vibevoice-asr-GGUF",
+      "f": "hfm__cstr__vibevoice-asr-GGUF",
+      "title": "vibevoice-asr-GGUF",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:dmartu/VibeVoice-ASR-HFI",
+      "f": "hfm__dmartu__VibeVoice-ASR-HFI",
+      "title": "VibeVoice-ASR-HFI",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:microsoft/VibeVoice-ASR-HF",
+      "f": "hfm__microsoft__VibeVoice-ASR-HF",
+      "title": "VibeVoice-ASR-HF",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:microsoft/VibeVoice-ASR",
+      "f": "hfm__microsoft__VibeVoice-ASR",
+      "title": "VibeVoice-ASR",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:newworldcrimson/vibe-voice-model",
+      "f": "hfm__newworldcrimson__vibe-voice-model",
+      "title": "vibe-voice-model",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:nivedithahn96/VibeVoice-ASR-HF-Fork",
+      "f": "hfm__nivedithahn96__VibeVoice-ASR-HF-Fork",
+      "title": "VibeVoice-ASR-HF-Fork",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:pitcany/VibeVoice-ASR",
+      "f": "hfm__pitcany__VibeVoice-ASR",
+      "title": "VibeVoice-ASR",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:sivalei/VibeVoice-ASR",
+      "f": "hfm__sivalei__VibeVoice-ASR",
+      "title": "VibeVoice-ASR",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:williamchangtw/VibeVoice-ASR",
+      "f": "hfm__williamchangtw__VibeVoice-ASR",
+      "title": "VibeVoice-ASR",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ytaliultra/VibeVoice-ASR",
+      "f": "hfm__ytaliultra__VibeVoice-ASR",
+      "title": "VibeVoice-ASR",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "fetched_at": "2026-11-27T06:27:54.542Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:27:54.542Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50"
+      }
+    ]
+  }
+}

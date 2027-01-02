@@ -1,0 +1,308 @@
+{
+  "id": "paper:arxiv:1911.02116",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Unsupervised Cross-lingual Representation Learning at Scale",
+  "url": "https://arxiv.org/abs/1911.02116",
+  "author": "Alexis Conneau, Kartikay Khandelwal, Naman Goyal et al.",
+  "description": "This paper shows that pretraining multilingual language models at scale leads to significant performance gains for a wide range of cross-lingual transfer tasks. We train a Transformer-based masked language model on one hundred languages, using more than two terabytes of filtered CommonCrawl data. Our model, dubbed XLM-R, significantly outperforms multilingual BERT (mBERT) on a variety of cross-lingual benchmarks, including +14.6% average accuracy on XNLI, +13% average F1 score on MLQA, and +2.4% F1 score on NER. XLM-R performs particularly well on low-resource languages, improving 15.7% in XNLI accuracy for Swahili and 11.4% for Urdu over previous XLM models. We also present a detailed empirical analysis of the key factors that are required to achieve these gains, including the trade-offs between (1) positive transfer and capacity dilution and (2) the performance of high and low resource",
+  "languages": [
+    "npi"
+  ],
+  "scope": "focused",
+  "tasks": [
+    "text-generation",
+    "fill-mask",
+    "token-classification",
+    "text-classification",
+    "feature-extraction"
+  ],
+  "year": 2019,
+  "license": null,
+  "paper": {
+    "id": "arxiv:1911.02116",
+    "arxiv": "1911.02116",
+    "title": "Unsupervised Cross-lingual Representation Learning at Scale",
+    "abstract": "This paper shows that pretraining multilingual language models at scale leads to significant performance gains for a wide range of cross-lingual transfer tasks. We train a Transformer-based masked language model on one hundred languages, using more than two terabytes of filtered CommonCrawl data. Our model, dubbed XLM-R, significantly outperforms multilingual BERT (mBERT) on a variety of cross-lingual benchmarks, including +14.6% average accuracy on XNLI, +13% average F1 score on MLQA, and +2.4% F1 score on NER. XLM-R performs particularly well on low-resource languages, improving 15.7% in XNLI accuracy for Swahili and 11.4% for Urdu over previous XLM models. We also present a detailed empirical analysis of the key factors that are required to achieve these gains, including the trade-offs between (1) positive transfer and capacity dilution and (2) the performance of high and low resource languages at scale. Finally, we show, for the first time, the possibility of multilingual modeling without sacrificing per-language performance; XLM-R is very competitive with strong monolingual models on the GLUE and XNLI benchmarks. We will make our code, data and models publicly available.",
+    "authors": [
+      "Alexis Conneau",
+      "Kartikay Khandelwal",
+      "Naman Goyal",
+      "Vishrav Chaudhary",
+      "Guillaume Wenzek",
+      "Francisco Guzmán",
+      "Edouard Grave",
+      "Myle Ott",
+      "Luke Zettlemoyer",
+      "Veselin Stoyanov"
+    ],
+    "published": "2019-11-05T22:42:00Z",
+    "year": 2019,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL"
+    ],
+    "url": "https://arxiv.org/abs/1911.02116",
+    "pdf": "https://arxiv.org/pdf/1911.02116",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2406.16783,2412.13860,2601.18536,2308.11596,1911.02116,1911.00359,2608.16344,2410.17973,2602.08600,2610.40516,2611.34785,2406.13748,2407.13435,2209.07562,2406.15481,2103.01913,1512.03385,1905.00641,2403.01926,2410.00037,2212.04356,2309.01859,2004.09813,1907.05791,2512.13884,2502.12852,2501.06117,1911.04944,2010.11125,2507.11832&max_results=30",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:21:09.038Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:statmt/cc100",
+      "f": "hf__statmt__cc100",
+      "title": "CC-100",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:51la5/roberta-large-NER",
+      "f": "hfm__51la5__roberta-large-NER",
+      "title": "roberta-large-NER",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:AurevinP/xlm-roberta-base-nepali-sentiment-v1",
+      "f": "hfm__AurevinP__xlm-roberta-base-nepali-sentiment-v1",
+      "title": "xlm-roberta-base-nepali-sentiment-v1",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:CollectionStudio/xlm-roberta-base",
+      "f": "hfm__CollectionStudio__xlm-roberta-base",
+      "title": "xlm-roberta-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:CollectionStudio/xlm-roberta-large",
+      "f": "hfm__CollectionStudio__xlm-roberta-large",
+      "title": "xlm-roberta-large",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Emmanuelrm100/xlm-roberta-base",
+      "f": "hfm__Emmanuelrm100__xlm-roberta-base",
+      "title": "xlm-roberta-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Ewel/FacebookAI_xlm_roberta_base",
+      "f": "hfm__Ewel__FacebookAI_xlm_roberta_base",
+      "title": "FacebookAI_xlm_roberta_base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ExclusiveMoviesOfficial/xlm-roberta-base",
+      "f": "hfm__ExclusiveMoviesOfficial__xlm-roberta-base",
+      "title": "xlm-roberta-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:FacebookAI/xlm-mlm-100-1280",
+      "f": "hfm__FacebookAI__xlm-mlm-100-1280",
+      "title": "xlm-mlm-100-1280",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:FacebookAI/xlm-roberta-base",
+      "f": "hfm__FacebookAI__xlm-roberta-base",
+      "title": "xlm-roberta-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:FacebookAI/xlm-roberta-large-finetuned-conll02-dutch",
+      "f": "hfm__FacebookAI__xlm-roberta-large-finetuned-conll02-dutch",
+      "title": "xlm-roberta-large-finetuned-conll02-dutch",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:FacebookAI/xlm-roberta-large-finetuned-conll02-spanish",
+      "f": "hfm__FacebookAI__xlm-roberta-large-finetuned-conll02-spanish",
+      "title": "xlm-roberta-large-finetuned-conll02-spanish",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:FacebookAI/xlm-roberta-large-finetuned-conll03-english",
+      "f": "hfm__FacebookAI__xlm-roberta-large-finetuned-conll03-english",
+      "title": "xlm-roberta-large-finetuned-conll03-english",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:FacebookAI/xlm-roberta-large-finetuned-conll03-german",
+      "f": "hfm__FacebookAI__xlm-roberta-large-finetuned-conll03-german",
+      "title": "xlm-roberta-large-finetuned-conll03-german",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:FacebookAI/xlm-roberta-large",
+      "f": "hfm__FacebookAI__xlm-roberta-large",
+      "title": "xlm-roberta-large",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:SIRIS-Lab/affilgood-NER-multilingual",
+      "f": "hfm__SIRIS-Lab__affilgood-NER-multilingual",
+      "title": "affilgood-NER-multilingual",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:axana-labs/xlm-roberta-base",
+      "f": "hfm__axana-labs__xlm-roberta-base",
+      "title": "xlm-roberta-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:dejanai/LinkBERT-XL",
+      "f": "hfm__dejanai__LinkBERT-XL",
+      "title": "LinkBERT-XL",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:fdemelo/xlm-roberta-ovos-intent-classifier",
+      "f": "hfm__fdemelo__xlm-roberta-ovos-intent-classifier",
+      "title": "xlm-roberta-ovos-intent-classifier",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:gorse-io/CLaMP3-SAAS-GGUF",
+      "f": "hfm__gorse-io__CLaMP3-SAAS-GGUF",
+      "title": "CLaMP3-SAAS-GGUF",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:harshit158/mlm_hf",
+      "f": "hfm__harshit158__mlm_hf",
+      "title": "mlm_hf",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:julian-schelb/roberta-ner-multilingual",
+      "f": "hfm__julian-schelb__roberta-ner-multilingual",
+      "title": "roberta-ner-multilingual",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:nicolauduran45/affilgood-ner-multilingual-v2",
+      "f": "hfm__nicolauduran45__affilgood-ner-multilingual-v2",
+      "title": "affilgood-ner-multilingual-v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:phjhk/hklegal-xlm-r-base-t",
+      "f": "hfm__phjhk__hklegal-xlm-r-base-t",
+      "title": "hklegal-xlm-r-base-t",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:phjhk/hklegal-xlm-r-base",
+      "f": "hfm__phjhk__hklegal-xlm-r-base",
+      "title": "hklegal-xlm-r-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:phjhk/hklegal-xlm-r-large-t",
+      "f": "hfm__phjhk__hklegal-xlm-r-large-t",
+      "title": "hklegal-xlm-r-large-t",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:phjhk/hklegal-xlm-r-large",
+      "f": "hfm__phjhk__hklegal-xlm-r-large",
+      "title": "hklegal-xlm-r-large",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:sander-wood/clamp3",
+      "f": "hfm__sander-wood__clamp3",
+      "title": "clamp3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:seamon67/Dewpoint",
+      "f": "hfm__seamon67__Dewpoint",
+      "title": "Dewpoint",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:seamon67/xlm-roberta-large",
+      "f": "hfm__seamon67__xlm-roberta-large",
+      "title": "xlm-roberta-large",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:vietan32/xlm-roberta-base-bnb-4bit",
+      "f": "hfm__vietan32__xlm-roberta-base-bnb-4bit",
+      "title": "xlm-roberta-base-bnb-4bit",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:wasannachai001/xlm-roberta-large",
+      "f": "hfm__wasannachai001__xlm-roberta-large",
+      "title": "xlm-roberta-large",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:zhao-liying/xlm-roberta-base",
+      "f": "hfm__zhao-liying__xlm-roberta-base",
+      "title": "xlm-roberta-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:zipnn/xlm-roberta-large-ZipNN",
+      "f": "hfm__zipnn__xlm-roberta-large-ZipNN",
+      "title": "xlm-roberta-large-ZipNN",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2406.16783,2412.13860,2601.18536,2308.11596,1911.02116,1911.00359,2608.16344,2410.17973,2602.08600,2610.40516,2611.34785,2406.13748,2407.13435,2209.07562,2406.15481,2103.01913,1512.03385,1905.00641,2403.01926,2410.00037,2212.04356,2309.01859,2004.09813,1907.05791,2512.13884,2502.12852,2501.06117,1911.04944,2010.11125,2507.11832&max_results=30",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2406.16783,2412.13860,2601.18536,2308.11596,1911.02116,1911.00359,2608.16344,2410.17973,2602.08600,2610.40516,2611.34785,2406.13748,2407.13435,2209.07562,2406.15481,2103.01913,1512.03385,1905.00641,2403.01926,2410.00037,2212.04356,2309.01859,2004.09813,1907.05791,2512.13884,2502.12852,2501.06117,1911.04944,2010.11125,2507.11832&max_results=30",
+    "fetched_at": "2026-11-27T06:21:09.038Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:09.038Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2406.16783,2412.13860,2601.18536,2308.11596,1911.02116,1911.00359,2608.16344,2410.17973,2602.08600,2610.40516,2611.34785,2406.13748,2407.13435,2209.07562,2406.15481,2103.01913,1512.03385,1905.00641,2403.01926,2410.00037,2212.04356,2309.01859,2004.09813,1907.05791,2512.13884,2502.12852,2501.06117,1911.04944,2010.11125,2507.11832&max_results=30"
+      }
+    ]
+  }
+}

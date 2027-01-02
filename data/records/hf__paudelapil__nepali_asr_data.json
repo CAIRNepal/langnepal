@@ -1,0 +1,169 @@
+{
+  "id": "hf:paudelapil/nepali_asr_data",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Nepali ASR data (part of OpenSLR 54)",
+  "hf_id": "paudelapil/nepali_asr_data",
+  "url": "https://huggingface.co/datasets/paudelapil/nepali_asr_data",
+  "author": "paudelapil",
+  "description": "Nepali ASR data (part of OpenSLR 54) 9,995 short clips of Nepali speech, 9.8 hours in total, as 16 kHz mono 16-bit WAV files. Every clip comes from OpenSLR 54, Google's Large Nepali ASR training data set, which has 157,905 utterances. This is a small part of it, not a new recording effort. The clips were converted to WAV and keep their original file names. It is part of the data used to fine-tune paudelapil/nepali_asr. Transcripts This repository has audio only.…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio"
+  ],
+  "media": "audio",
+  "volume": null,
+  "size_category": "1K<n<10K",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 48,
+  "likes": 1,
+  "created_at": "2026-08-07T04:08:16.000Z",
+  "last_modified": "2026-12-31T12:53:28.000Z",
+  "upstream_sha": "667b9004d7c05f0923d0f195cb24965a81c613dd",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/paudelapil/nepali_asr_data",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:nepali=>npi",
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-11-27T06:11:16.097Z",
+    "last_verified_at": "2027-01-02T10:26:23.874Z",
+    "upstream_sha": "667b9004d7c05f0923d0f195cb24965a81c613dd",
+    "upstream_last_modified": "2026-12-31T12:53:28.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+      "actor": "tekrajchhetri",
+      "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-11-27T06:11:16.097Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 49603f1)",
+        "run_url": null
+      },
+      {
+        "at": "2027-01-01T11:08:08.261Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 49603f1 → 667b900",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53129764535"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/paudelapil/nepali_asr_data",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), the same as OpenSLR 54. If you\nshare this data or something adapted from it, credit the source and keep the same license.\n\nIf you use it, please cite the original authors:\n\n*Kjartansson, O., Sarin, S., Pipatsrisawat, K., Jansche, M., Ha, L. (2018). Crowd-Sourced Speech\nCorpora for Javanese, Sundanese, Sinhala, Nepali, and Bangladeshi Bengali. Proc. SLTU 2018,\npp. 52–55. [doi:10.21437/SLTU.2018-11](https://doi.org/10.21437/SLTU.2018-11)*",
+      "source": "https://huggingface.co/datasets/paudelapil/nepali_asr_data/raw/667b9004d7c05f0923d0f195cb24965a81c613dd/README.md",
+      "via": "dataset card § License and credit"
+    },
+    "curators": {
+      "value": [
+        "paudelapil"
+      ],
+      "source": "https://huggingface.co/datasets/paudelapil/nepali_asr_data",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/datasets/paudelapil/nepali_asr_data",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": {
+      "value": 9.8,
+      "source": "https://huggingface.co/datasets/paudelapil/nepali_asr_data/raw/667b9004d7c05f0923d0f195cb24965a81c613dd/README.md",
+      "via": "dataset card text: “# Nepali ASR data (part of OpenSLR 54) 9,995 short clips of Nepali speech, 9.8 hours in total, as 16 kHz mono 16-bit WAV files. Every clip comes from [OpenSLR 54](”"
+    },
+    "card": {
+      "url": "https://huggingface.co/datasets/paudelapil/nepali_asr_data/raw/667b9004d7c05f0923d0f195cb24965a81c613dd/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2027-01-01T11:08:35.882Z",
+      "upstream_sha": "667b9004d7c05f0923d0f195cb24965a81c613dd"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.21437/sltu.2018-11",
+      "title": "Crowd-Sourced Speech Corpora for Javanese, Sundanese, Sinhala, Nepali, and Bangladeshi Bengali",
+      "year": 2018,
+      "authors": [
+        "Oddur Kjartansson",
+        "Supheakmungkol Sarin",
+        "Knot Pipatsrisawat",
+        "Martin Jansche",
+        "Linne Ha"
+      ],
+      "venue": "6th Workshop on Spoken Language Technologies for Under-Resourced Languages (SLTU 2018)",
+      "url": "http://dx.doi.org/10.21437/sltu.2018-11",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2027-01-02T10:27:12.353Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+        "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/paudelapil/nepali_asr_data/raw/667b9004d7c05f0923d0f195cb24965a81c613dd/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

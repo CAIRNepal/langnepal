@@ -1,0 +1,59 @@
+{
+  "id": "paper:doi:10.5281/zenodo.25154310",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Neplish-Bench: A Diagnostic Pilot on Code-Mixed Romanized Nepali Sentiment Across Lightweight Language Models",
+  "url": "https://zenodo.org/doi/10.5281/zenodo.25154310",
+  "author": "Sachin Pathak",
+  "description": "Most natural language processing benchmarks for Nepali focus on formal Devanagari script. In everyday texting across Nepal, however, people rarely type in Devanagari. Instead, they write in \"Neplish,\" an unstandardized mix of Nepali grammar, phonetic Roman spelling, and English loanwords. This pilot study introduces Neplish-Bench, a 100-sentence diagnostic test set split evenly across Casual Chat, E-Commerce, Customer Support, and Formal Civic feedback, with 25 sentences in each group. Six native Nepali speakers in Kathmandu independently labeled all 100 sentences as Positive, Neutral, or Negative. Overall Fleiss' kappa is 0.4536, with 64.87% observed agreement and 35.70% chance agreement.\n\nWe tested three local 2B to 3B open-weights models on consumer hardware using zero-shot and three-shot prompts: Meta LLaMA-3.2-3B, Google Gemma-2-2B, and Alibaba Qwen-2.5-3B. Against the six-rater cro",
+  "languages": [
+    "npi"
+  ],
+  "scope": "focused",
+  "tasks": [
+    "text-classification"
+  ],
+  "year": 2026,
+  "license": null,
+  "paper": {
+    "id": "doi:10.5281/zenodo.25154310",
+    "status": "resolved",
+    "resolved_via": "https://doi.org/10.5281/zenodo.25154310",
+    "title": "Neplish-Bench: A Diagnostic Pilot on Code-Mixed Romanized Nepali Sentiment Across Lightweight Language Models",
+    "authors": [
+      "Sachin Pathak"
+    ],
+    "year": 2026,
+    "venue": "Zenodo",
+    "abstract": "Most natural language processing benchmarks for Nepali focus on formal Devanagari script. In everyday texting across Nepal, however, people rarely type in Devanagari. Instead, they write in \"Neplish,\" an unstandardized mix of Nepali grammar, phonetic Roman spelling, and English loanwords. This pilot study introduces Neplish-Bench, a 100-sentence diagnostic test set split evenly across Casual Chat, E-Commerce, Customer Support, and Formal Civic feedback, with 25 sentences in each group. Six native Nepali speakers in Kathmandu independently labeled all 100 sentences as Positive, Neutral, or Negative. Overall Fleiss' kappa is 0.4536, with 64.87% observed agreement and 35.70% chance agreement.\n\nWe tested three local 2B to 3B open-weights models on consumer hardware using zero-shot and three-shot prompts: Meta LLaMA-3.2-3B, Google Gemma-2-2B, and Alibaba Qwen-2.5-3B. Against the six-rater crowd majority (N = 100), Qwen-2.5-3B reaches 70.0% accuracy in zero-shot and 69.0% in three-shot, ahead of Gemma-2-2B three-shot at 68.0% and LLaMA-3.2-3B zero-shot at 55.0%. Against a single-rater pragmatic audit that marks polite retail and civic complaints as negative, Qwen-2.5-3B three-shot reaches 80.0% accuracy (80/100, 95% CI [72%, 88%], Macro F1 = 0.8008), beating LLaMA-3.2-3B zero-shot at 64.0% (McNemar p = 0.0025). Confusion matrices and a three-order example test also show unstable neutral predictions in LLaMA-3.2-3B under three-shot prompting.\n\nRepository and code: https://github.com/sachinnpathakk/neplish-benchmark",
+    "url": "https://zenodo.org/doi/10.5281/zenodo.25154310",
+    "doi": "10.5281/zenodo.25154310",
+    "type": "article-journal",
+    "fetched_at": "2026-12-23T10:04:41.178Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:sachinnpathakk/neplish-bench",
+      "f": "hf__sachinnpathakk__neplish-bench",
+      "title": "neplish-bench",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://doi.org/10.5281/zenodo.25154310",
+    "resolved_via": "https://doi.org/10.5281/zenodo.25154310",
+    "fetched_at": "2026-12-23T10:04:41.178Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-12-23T10:04:41.178Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from doi.org",
+        "ref": "https://doi.org/10.5281/zenodo.25154310"
+      }
+    ]
+  }
+}

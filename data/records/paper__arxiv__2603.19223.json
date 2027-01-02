@@ -1,0 +1,233 @@
+{
+  "id": "paper:arxiv:2603.19223",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "F2LLM-v2: Inclusive, Performant, and Efficient Embeddings for a Multilingual World",
+  "url": "https://arxiv.org/abs/2603.19223",
+  "author": "Ziyin Zhang, Zihan Liao, Hang Yu et al.",
+  "description": "We present F2LLM-v2, a new family of general-purpose, multilingual embedding models in 8 distinct sizes ranging from 80M to 14B. Trained on a newly curated composite of 60 million publicly available high-quality data samples, F2LLM-v2 supports more than 200 languages, with a particular emphasis on previously underserved mid- and low-resource languages. By integrating a two-stage LLM-based embedding training pipeline with matryoshka learning, model pruning, and knowledge distillation techniques, we present models that are far more efficient than previous LLM-based embedding models while retaining competitive performances. Extensive evaluations confirm that F2LLM-v2-14B ranks first on 11 MTEB benchmarks, while the smaller models in the family also set a new state of the art for resource-constrained applications. To facilitate open-source embedding model research, we release all models, dat",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "text-retrieval",
+    "text-classification",
+    "sentence-similarity",
+    "feature-extraction"
+  ],
+  "year": 2026,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2603.19223",
+    "arxiv": "2603.19223",
+    "title": "F2LLM-v2: Inclusive, Performant, and Efficient Embeddings for a Multilingual World",
+    "abstract": "We present F2LLM-v2, a new family of general-purpose, multilingual embedding models in 8 distinct sizes ranging from 80M to 14B. Trained on a newly curated composite of 60 million publicly available high-quality data samples, F2LLM-v2 supports more than 200 languages, with a particular emphasis on previously underserved mid- and low-resource languages. By integrating a two-stage LLM-based embedding training pipeline with matryoshka learning, model pruning, and knowledge distillation techniques, we present models that are far more efficient than previous LLM-based embedding models while retaining competitive performances. Extensive evaluations confirm that F2LLM-v2-14B ranks first on 11 MTEB benchmarks, while the smaller models in the family also set a new state of the art for resource-constrained applications. To facilitate open-source embedding model research, we release all models, data, code, and intermediate checkpoints.",
+    "authors": [
+      "Ziyin Zhang",
+      "Zihan Liao",
+      "Hang Yu",
+      "Peng Di",
+      "Rui Wang"
+    ],
+    "published": "2026-03-19T17:59:21Z",
+    "year": 2026,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "url": "https://arxiv.org/abs/2603.19223",
+    "pdf": "https://arxiv.org/pdf/2603.19223",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:21:09.038Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:TiWu-Lab/f2llmv2-backup",
+      "f": "hf__TiWu-Lab__f2llmv2-backup",
+      "title": "f2llmv2-backup",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:codefuse-ai/F2LLM-v2",
+      "f": "hf__codefuse-ai__F2LLM-v2",
+      "title": "F2LLM-v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:codefuse-ai/F2LLM-v2-0.6B-Preview",
+      "f": "hfm__codefuse-ai__F2LLM-v2-0.6B-Preview",
+      "title": "F2LLM-v2-0.6B-Preview",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:codefuse-ai/F2LLM-v2-0.6B",
+      "f": "hfm__codefuse-ai__F2LLM-v2-0.6B",
+      "title": "F2LLM-v2-0.6B",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:codefuse-ai/F2LLM-v2-1.7B-Preview",
+      "f": "hfm__codefuse-ai__F2LLM-v2-1.7B-Preview",
+      "title": "F2LLM-v2-1.7B-Preview",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:codefuse-ai/F2LLM-v2-1.7B",
+      "f": "hfm__codefuse-ai__F2LLM-v2-1.7B",
+      "title": "F2LLM-v2-1.7B",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:codefuse-ai/F2LLM-v2-14B-Preview",
+      "f": "hfm__codefuse-ai__F2LLM-v2-14B-Preview",
+      "title": "F2LLM-v2-14B-Preview",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:codefuse-ai/F2LLM-v2-14B",
+      "f": "hfm__codefuse-ai__F2LLM-v2-14B",
+      "title": "F2LLM-v2-14B",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:codefuse-ai/F2LLM-v2-160M",
+      "f": "hfm__codefuse-ai__F2LLM-v2-160M",
+      "title": "F2LLM-v2-160M",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:codefuse-ai/F2LLM-v2-330M",
+      "f": "hfm__codefuse-ai__F2LLM-v2-330M",
+      "title": "F2LLM-v2-330M",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:codefuse-ai/F2LLM-v2-4B-Preview",
+      "f": "hfm__codefuse-ai__F2LLM-v2-4B-Preview",
+      "title": "F2LLM-v2-4B-Preview",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:codefuse-ai/F2LLM-v2-4B",
+      "f": "hfm__codefuse-ai__F2LLM-v2-4B",
+      "title": "F2LLM-v2-4B",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:codefuse-ai/F2LLM-v2-80M",
+      "f": "hfm__codefuse-ai__F2LLM-v2-80M",
+      "title": "F2LLM-v2-80M",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:codefuse-ai/F2LLM-v2-8B-Preview",
+      "f": "hfm__codefuse-ai__F2LLM-v2-8B-Preview",
+      "title": "F2LLM-v2-8B-Preview",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:codefuse-ai/F2LLM-v2-8B",
+      "f": "hfm__codefuse-ai__F2LLM-v2-8B",
+      "title": "F2LLM-v2-8B",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:fcmeyer/F2LLM-v2-0.6B-bf16-mlx",
+      "f": "hfm__fcmeyer__F2LLM-v2-0.6B-bf16-mlx",
+      "title": "F2LLM-v2-0.6B-bf16-mlx",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:gahabeen/F2LLM-v2-330M",
+      "f": "hfm__gahabeen__F2LLM-v2-330M",
+      "title": "F2LLM-v2-330M",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:onnx-community/F2LLM-v2-0.6B-ONNX",
+      "f": "hfm__onnx-community__F2LLM-v2-0.6B-ONNX",
+      "title": "F2LLM-v2-0.6B-ONNX",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:onnx-community/F2LLM-v2-160M-ONNX",
+      "f": "hfm__onnx-community__F2LLM-v2-160M-ONNX",
+      "title": "F2LLM-v2-160M-ONNX",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:onnx-community/F2LLM-v2-330M-ONNX",
+      "f": "hfm__onnx-community__F2LLM-v2-330M-ONNX",
+      "title": "F2LLM-v2-330M-ONNX",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:seamon67/F2LLM-v2-1.7B-GGUF",
+      "f": "hfm__seamon67__F2LLM-v2-1.7B-GGUF",
+      "title": "F2LLM-v2-1.7B-GGUF",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:seamon67/F2LLM-v2-14B-GGUF",
+      "f": "hfm__seamon67__F2LLM-v2-14B-GGUF",
+      "title": "F2LLM-v2-14B-GGUF",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:seamon67/F2LLM-v2-4B-GGUF",
+      "f": "hfm__seamon67__F2LLM-v2-4B-GGUF",
+      "title": "F2LLM-v2-4B-GGUF",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:seamon67/F2LLM-v2-8B-GGUF",
+      "f": "hfm__seamon67__F2LLM-v2-8B-GGUF",
+      "title": "F2LLM-v2-8B-GGUF",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50",
+    "fetched_at": "2026-11-27T06:21:09.038Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:09.038Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50"
+      }
+    ]
+  }
+}

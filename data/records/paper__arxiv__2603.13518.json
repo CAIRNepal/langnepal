@@ -1,0 +1,77 @@
+{
+  "id": "paper:arxiv:2603.13518",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "VoXtream2: Full-stream TTS with dynamic speaking rate control",
+  "url": "https://arxiv.org/abs/2603.13518",
+  "author": "Nikita Torgashov, Gustav Eje Henter, Gabriel Skantze",
+  "description": "Full-stream text-to-speech (TTS) for interactive systems must start speaking with minimal delay while remaining controllable as text arrives incrementally. We present VoXtream2, a zero-shot full-stream TTS model with dynamic speaking-rate control that can be updated mid-utterance on the fly. VoXtream2 combines a distribution matching mechanism over duration states with classifier-free guidance across conditioning signals to improve controllability and synthesis quality. Prompt-text masking enables textless audio prompting, removing the need for prompt transcription. Across standard zero-shot benchmarks and a dedicated speaking-rate test set, VoXtream2 achieves competitive objective and subjective results against public baselines despite a smaller model and less training data. In full-stream mode, it runs 4 times faster than real time with 74 ms first-packet latency on a consumer GPU.",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "text-to-speech"
+  ],
+  "year": 2026,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2603.13518",
+    "arxiv": "2603.13518",
+    "title": "VoXtream2: Full-stream TTS with dynamic speaking rate control",
+    "abstract": "Full-stream text-to-speech (TTS) for interactive systems must start speaking with minimal delay while remaining controllable as text arrives incrementally. We present VoXtream2, a zero-shot full-stream TTS model with dynamic speaking-rate control that can be updated mid-utterance on the fly. VoXtream2 combines a distribution matching mechanism over duration states with classifier-free guidance across conditioning signals to improve controllability and synthesis quality. Prompt-text masking enables textless audio prompting, removing the need for prompt transcription. Across standard zero-shot benchmarks and a dedicated speaking-rate test set, VoXtream2 achieves competitive objective and subjective results against public baselines despite a smaller model and less training data. In full-stream mode, it runs 4 times faster than real time with 74 ms first-packet latency on a consumer GPU.",
+    "authors": [
+      "Nikita Torgashov",
+      "Gustav Eje Henter",
+      "Gabriel Skantze"
+    ],
+    "published": "2026-03-13T18:49:25Z",
+    "year": 2026,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "eess.AS",
+      "cs.CL",
+      "cs.HC",
+      "cs.LG",
+      "cs.SD"
+    ],
+    "url": "https://arxiv.org/abs/2603.13518",
+    "pdf": "https://arxiv.org/pdf/2603.13518",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2612.07804,2603.13518,2509.15969,2503.23108&max_results=4",
+    "status": "resolved",
+    "fetched_at": "2026-12-07T13:31:07.219Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:anbufff2/voxtream3",
+      "f": "hfm__anbufff2__voxtream3",
+      "title": "voxtream3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:herimor/voxtream3",
+      "f": "hfm__herimor__voxtream3",
+      "title": "voxtream3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2612.07804,2603.13518,2509.15969,2503.23108&max_results=4",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2612.07804,2603.13518,2509.15969,2503.23108&max_results=4",
+    "fetched_at": "2026-12-07T13:31:07.219Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-12-07T13:31:07.219Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2612.07804,2603.13518,2509.15969,2503.23108&max_results=4"
+      }
+    ]
+  }
+}

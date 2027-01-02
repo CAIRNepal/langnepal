@@ -1,0 +1,122 @@
+{
+  "id": "hfm:Younicorn/whisper-small-ONNX",
+  "type": "model",
+  "source": "huggingface",
+  "title": "whisper-small-ONNX",
+  "hf_id": "Younicorn/whisper-small-ONNX",
+  "url": "https://huggingface.co/Younicorn/whisper-small-ONNX",
+  "author": "Younicorn",
+  "description": "",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 99,
+  "scope": "multilingual",
+  "tasks": [
+    "automatic-speech-recognition"
+  ],
+  "modalities": [],
+  "media": "audio",
+  "library": "onnx",
+  "base_model": [
+    "openai/whisper-small"
+  ],
+  "datasets_used": [],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 122,
+  "likes": 0,
+  "created_at": "2026-12-12T03:11:10.000Z",
+  "last_modified": "2026-12-31T17:49:19.000Z",
+  "upstream_sha": "41080226c314c63d518eed530a1d9409ea3c665b",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/Younicorn/whisper-small-ONNX",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:ne"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-12-15T23:10:07.609Z",
+    "last_verified_at": "2027-01-02T10:26:23.874Z",
+    "upstream_sha": "41080226c314c63d518eed530a1d9409ea3c665b",
+    "upstream_last_modified": "2026-12-31T17:49:19.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+      "actor": "tekrajchhetri",
+      "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+    },
+    "history": [
+      {
+        "at": "2026-12-15T23:10:07.609Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 0fa56ed)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49670749021"
+      },
+      {
+        "at": "2026-12-27T10:19:51.401Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 0fa56ed → a0e2c5a",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/52093875155"
+      },
+      {
+        "at": "2027-01-01T11:08:08.261Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha a0e2c5a → 4108022",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53129764535"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/Younicorn/whisper-small-ONNX",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Younicorn"
+      ],
+      "source": "https://huggingface.co/Younicorn/whisper-small-ONNX",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "automatic-speech-recognition"
+      ],
+      "source": "https://huggingface.co/Younicorn/whisper-small-ONNX",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

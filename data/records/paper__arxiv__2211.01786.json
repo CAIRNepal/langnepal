@@ -1,0 +1,385 @@
+{
+  "id": "paper:arxiv:2211.01786",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Crosslingual Generalization through Multitask Finetuning",
+  "url": "https://arxiv.org/abs/2211.01786",
+  "author": "Niklas Muennighoff, Thomas Wang, Lintang Sutawika et al.",
+  "description": "Multitask prompted finetuning (MTF) has been shown to help large language models generalize to new tasks in a zero-shot setting, but so far explorations of MTF have focused on English data and models. We apply MTF to the pretrained multilingual BLOOM and mT5 model families to produce finetuned variants called BLOOMZ and mT0. We find finetuning large multilingual language models on English tasks with English prompts allows for task generalization to non-English languages that appear only in the pretraining corpus. Finetuning on multilingual tasks with English prompts further improves performance on English and non-English tasks leading to various state-of-the-art zero-shot results. We also investigate finetuning on multilingual tasks with prompts that have been machine-translated from English to match the language of each dataset. We find training on these machine-translated prompts leads",
+  "languages": [
+    "awa",
+    "bho",
+    "mag",
+    "mai",
+    "npi",
+    "sat"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "other",
+    "translation",
+    "text-generation"
+  ],
+  "year": 2022,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2211.01786",
+    "arxiv": "2211.01786",
+    "title": "Crosslingual Generalization through Multitask Finetuning",
+    "abstract": "Multitask prompted finetuning (MTF) has been shown to help large language models generalize to new tasks in a zero-shot setting, but so far explorations of MTF have focused on English data and models. We apply MTF to the pretrained multilingual BLOOM and mT5 model families to produce finetuned variants called BLOOMZ and mT0. We find finetuning large multilingual language models on English tasks with English prompts allows for task generalization to non-English languages that appear only in the pretraining corpus. Finetuning on multilingual tasks with English prompts further improves performance on English and non-English tasks leading to various state-of-the-art zero-shot results. We also investigate finetuning on multilingual tasks with prompts that have been machine-translated from English to match the language of each dataset. We find training on these machine-translated prompts leads to better performance on human-written prompts in the respective languages. Surprisingly, we find models are capable of zero-shot generalization to tasks in languages they have never intentionally seen. We conjecture that the models are learning higher-level capabilities that are both task- and language-agnostic. In addition, we introduce xP3, a composite of supervised datasets in 46 languages with English and machine-translated prompts. Our code, datasets and models are freely available at https://github.com/bigscience-workshop/xmtf.",
+    "authors": [
+      "Niklas Muennighoff",
+      "Thomas Wang",
+      "Lintang Sutawika",
+      "Adam Roberts",
+      "Stella Biderman",
+      "Teven Le Scao",
+      "M Saiful Bari",
+      "Sheng Shen",
+      "Zheng-Xin Yong",
+      "Hailey Schoelkopf",
+      "Xiangru Tang",
+      "Dragomir Radev",
+      "Alham Fikri Aji",
+      "Khalid Almubarak",
+      "Samuel Albanie",
+      "Zaid Alyafeai",
+      "Albert Webson",
+      "Edward Raff",
+      "Colin Raffel"
+    ],
+    "published": "2022-11-03T13:19:32Z",
+    "year": 2022,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "url": "https://arxiv.org/abs/2211.01786",
+    "pdf": "https://arxiv.org/pdf/2211.01786",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:21:09.038Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:CohereLabs/xP3x",
+      "f": "hf__CohereLabs__xP3x",
+      "title": "xP3x",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:Svngoku/xP3x-Kongo",
+      "f": "hf__Svngoku__xP3x-Kongo",
+      "title": "xP3x",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:bigscience/xP3all",
+      "f": "hf__bigscience__xP3all",
+      "title": "xP3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:bigscience/xP3",
+      "f": "hf__bigscience__xP3",
+      "title": "xP3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:bigscience/xP3megds",
+      "f": "hf__bigscience__xP3megds",
+      "title": "xP3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:bigscience/xP3mt",
+      "f": "hf__bigscience__xP3mt",
+      "title": "xP3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:bigxho15/xP3all",
+      "f": "hf__bigxho15__xP3all",
+      "title": "xP3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:bigxho15/xP3mt",
+      "f": "hf__bigxho15__xP3mt",
+      "title": "xP3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:AIDSC/bloomz-7b1",
+      "f": "hfm__AIDSC__bloomz-7b1",
+      "title": "bloomz-7b1",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:AIDSC/mt0-xxl",
+      "f": "hfm__AIDSC__mt0-xxl",
+      "title": "mt0-xxl",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:LazarusNLP/bloomz-1b7-fp32",
+      "f": "hfm__LazarusNLP__bloomz-1b7-fp32",
+      "title": "bloomz-1b7-fp32",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:LazarusNLP/bloomz-560m-fp32",
+      "f": "hfm__LazarusNLP__bloomz-560m-fp32",
+      "title": "bloomz-560m-fp32",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:LazarusNLP/bloomz-7b1-mt-fp32",
+      "f": "hfm__LazarusNLP__bloomz-7b1-mt-fp32",
+      "title": "bloomz-7b1-mt-fp32",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Methamera/bloomz-mt-fork",
+      "f": "hfm__Methamera__bloomz-mt-fork",
+      "title": "bloomz-mt-fork",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:QuantFactory/bloomz-560m-GGUF",
+      "f": "hfm__QuantFactory__bloomz-560m-GGUF",
+      "title": "bloomz-560m-GGUF",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:QuantFactory/bloomz-7b1-GGUF",
+      "f": "hfm__QuantFactory__bloomz-7b1-GGUF",
+      "title": "bloomz-7b1-GGUF",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:TheBloke/bloomz-176B-GPTQ",
+      "f": "hfm__TheBloke__bloomz-176B-GPTQ",
+      "title": "bloomz-176B-GPTQ",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:aboly47/bloomz-560m-ONNX",
+      "f": "hfm__aboly47__bloomz-560m-ONNX",
+      "title": "bloomz-560m-ONNX",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bigscience/bloomz-1b1",
+      "f": "hfm__bigscience__bloomz-1b1",
+      "title": "bloomz-1b1",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bigscience/bloomz-1b7",
+      "f": "hfm__bigscience__bloomz-1b7",
+      "title": "bloomz-1b7",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bigscience/bloomz-3b",
+      "f": "hfm__bigscience__bloomz-3b",
+      "title": "bloomz-3b",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bigscience/bloomz-560m",
+      "f": "hfm__bigscience__bloomz-560m",
+      "title": "bloomz-560m",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bigscience/bloomz-7b1-mt",
+      "f": "hfm__bigscience__bloomz-7b1-mt",
+      "title": "bloomz-7b1-mt",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bigscience/bloomz-7b1-p3",
+      "f": "hfm__bigscience__bloomz-7b1-p3",
+      "title": "bloomz-7b1-p3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bigscience/bloomz-7b1",
+      "f": "hfm__bigscience__bloomz-7b1",
+      "title": "bloomz-7b1",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bigscience/bloomz-mt",
+      "f": "hfm__bigscience__bloomz-mt",
+      "title": "bloomz-mt",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bigscience/bloomz-p3",
+      "f": "hfm__bigscience__bloomz-p3",
+      "title": "bloomz-p3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bigscience/bloomz",
+      "f": "hfm__bigscience__bloomz",
+      "title": "bloomz",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bigscience/mt0-base",
+      "f": "hfm__bigscience__mt0-base",
+      "title": "mt0-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bigscience/mt0-large",
+      "f": "hfm__bigscience__mt0-large",
+      "title": "mt0-large",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bigscience/mt0-small",
+      "f": "hfm__bigscience__mt0-small",
+      "title": "mt0-small",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bigscience/mt0-xl",
+      "f": "hfm__bigscience__mt0-xl",
+      "title": "mt0-xl",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bigscience/mt0-xxl-mt",
+      "f": "hfm__bigscience__mt0-xxl-mt",
+      "title": "mt0-xxl-mt",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bigscience/mt0-xxl-p3",
+      "f": "hfm__bigscience__mt0-xxl-p3",
+      "title": "mt0-xxl-p3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:bigscience/mt0-xxl",
+      "f": "hfm__bigscience__mt0-xxl",
+      "title": "mt0-xxl",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:jamesdborin/ct2-int8-bloomz-7b1-mt",
+      "f": "hfm__jamesdborin__ct2-int8-bloomz-7b1-mt",
+      "title": "ct2-int8-bloomz-7b1-mt",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:jamesdborin/ct2-int8-mt0-xl",
+      "f": "hfm__jamesdborin__ct2-int8-mt0-xl",
+      "title": "ct2-int8-mt0-xl",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:kali147/bloomz-560m",
+      "f": "hfm__kali147__bloomz-560m",
+      "title": "bloomz-560m",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:monsterbeasts/LishizhenGPT",
+      "f": "hfm__monsterbeasts__LishizhenGPT",
+      "title": "LishizhenGPT",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:newsrx/bloomz-7b1",
+      "f": "hfm__newsrx__bloomz-7b1",
+      "title": "bloomz-7b1",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:newsrx/mt0-xl",
+      "f": "hfm__newsrx__mt0-xl",
+      "title": "mt0-xl",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:rayonlabs/bloomz-560m-databricks-dolly-15k-curated-en-622484de-f726-4a35-9a9c-a580e804a968",
+      "f": "hfm__rayonlabs__bloomz-560m-databricks-dolly-15k-curated-en-622484de-f726-4a35-9a9c-a580e804a968",
+      "title": "bloomz-560m-databricks-dolly-15k-curated-en-622484de-f726-4a35-9a9c-a580e804a968",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:rustformers/bloomz-ggml",
+      "f": "hfm__rustformers__bloomz-ggml",
+      "title": "bloomz-ggml",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50",
+    "fetched_at": "2026-11-27T06:21:09.038Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:09.038Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50"
+      }
+    ]
+  }
+}

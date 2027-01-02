@@ -1,0 +1,278 @@
+{
+  "id": "paper:arxiv:2603.11510",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Tiny Aya: Bridging Scale and Multilingual Depth",
+  "url": "https://arxiv.org/abs/2603.11510",
+  "author": "Alejandro R. Salamanca, Diana Abagyan, Daniel D'souza et al.",
+  "description": "Tiny Aya redefines what a small multilingual language model can achieve. Trained on 70 languages and refined through region-aware posttraining, it delivers state-of-the-art in translation quality, strong multilingual understanding, and high-quality target-language generation, all with just 3.35B parameters. The release includes a pretrained foundation model, a globally balanced instruction-tuned variant, and three region-specialized models targeting languages from Africa, South Asia, Europe, Asia-Pacific, and West Asia. This report details the training strategy, data composition, and comprehensive evaluation framework behind Tiny Aya, and presents an alternative scaling path for multilingual AI: one centered on efficiency, balanced performance across languages, and practical deployment.",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation"
+  ],
+  "year": 2026,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2603.11510",
+    "arxiv": "2603.11510",
+    "title": "Tiny Aya: Bridging Scale and Multilingual Depth",
+    "abstract": "Tiny Aya redefines what a small multilingual language model can achieve. Trained on 70 languages and refined through region-aware posttraining, it delivers state-of-the-art in translation quality, strong multilingual understanding, and high-quality target-language generation, all with just 3.35B parameters. The release includes a pretrained foundation model, a globally balanced instruction-tuned variant, and three region-specialized models targeting languages from Africa, South Asia, Europe, Asia-Pacific, and West Asia. This report details the training strategy, data composition, and comprehensive evaluation framework behind Tiny Aya, and presents an alternative scaling path for multilingual AI: one centered on efficiency, balanced performance across languages, and practical deployment.",
+    "authors": [
+      "Alejandro R. Salamanca",
+      "Diana Abagyan",
+      "Daniel D'souza",
+      "Ammar Khairi",
+      "David Mora",
+      "Saurabh Dash",
+      "Viraat Aryabumi",
+      "Sara Rajaee",
+      "Mehrnaz Mofakhami",
+      "Ananya Sahu",
+      "Thomas Euyang",
+      "Brittawnya Prince",
+      "Madeline Smith",
+      "Hangyu Lin",
+      "Acyr Locatelli",
+      "Sara Hooker",
+      "Tom Kocmi",
+      "Aidan Gomez",
+      "Ivan Zhang",
+      "Phil Blunsom",
+      "Nick Frosst",
+      "Joelle Pineau",
+      "Beyza Ermis",
+      "Ahmet Üstün",
+      "Julia Kreutzer",
+      "Marzieh Fadaee"
+    ],
+    "published": "2026-03-12T03:53:13Z",
+    "year": 2026,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL"
+    ],
+    "url": "https://arxiv.org/abs/2603.11510",
+    "pdf": "https://arxiv.org/pdf/2603.11510",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2608.08235,2509.14882,2412.04003,2205.13147,2406.16678,1810.04805,2604.02045,2007.01852,2101.06983,1909.00161,2609.09554,2311.00430,2610.20327,2610.20263,2602.16516,2605.15081,2402.07827,2603.11510,2609.28826,2506.10910,2305.11442,2006.03654,2111.09543,2409.18193,2510.13580,2507.22608,2502.10140,1910.01108,2103.10730,2505.24722,2203.15556,2407.01290,2212.03533,2210.15497,2505.17589,2103.12528,2001.08210,2610.11585,2508.17148,2005.07143,2309.15317,1804.00015,2305.10615,2210.00077,2106.07447,2111.09296,1607.04606,1802.06893,1612.03651,2105.00572&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:27:54.542Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:CohereLabs/tiny-aya-base",
+      "f": "hfm__CohereLabs__tiny-aya-base",
+      "title": "tiny-aya-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:CohereLabs/tiny-aya-earth",
+      "f": "hfm__CohereLabs__tiny-aya-earth",
+      "title": "tiny-aya-earth",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:CohereLabs/tiny-aya-fire",
+      "f": "hfm__CohereLabs__tiny-aya-fire",
+      "title": "tiny-aya-fire",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:CohereLabs/tiny-aya-global",
+      "f": "hfm__CohereLabs__tiny-aya-global",
+      "title": "tiny-aya-global",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:CohereLabs/tiny-aya-water",
+      "f": "hfm__CohereLabs__tiny-aya-water",
+      "title": "tiny-aya-water",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:JuliaKreutzerCohere/tiny-aya-earth-prompt",
+      "f": "hfm__JuliaKreutzerCohere__tiny-aya-earth-prompt",
+      "title": "tiny-aya-earth-prompt",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:JuliaKreutzerCohere/tiny-aya-fire-prompt",
+      "f": "hfm__JuliaKreutzerCohere__tiny-aya-fire-prompt",
+      "title": "tiny-aya-fire-prompt",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:JuliaKreutzerCohere/tiny-aya-global-prompt-explain",
+      "f": "hfm__JuliaKreutzerCohere__tiny-aya-global-prompt-explain",
+      "title": "tiny-aya-global-prompt-explain",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:JuliaKreutzerCohere/tiny-aya-global-prompt-majvote",
+      "f": "hfm__JuliaKreutzerCohere__tiny-aya-global-prompt-majvote",
+      "title": "tiny-aya-global-prompt-majvote",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:JuliaKreutzerCohere/tiny-aya-global-prompt-multilang",
+      "f": "hfm__JuliaKreutzerCohere__tiny-aya-global-prompt-multilang",
+      "title": "tiny-aya-global-prompt-multilang",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:JuliaKreutzerCohere/tiny-aya-global-prompt-postexplain",
+      "f": "hfm__JuliaKreutzerCohere__tiny-aya-global-prompt-postexplain",
+      "title": "tiny-aya-global-prompt-postexplain",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:JuliaKreutzerCohere/tiny-aya-global-prompt-tasktype",
+      "f": "hfm__JuliaKreutzerCohere__tiny-aya-global-prompt-tasktype",
+      "title": "tiny-aya-global-prompt-tasktype",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:JuliaKreutzerCohere/tiny-aya-global-prompt-userdetail-splitpass",
+      "f": "hfm__JuliaKreutzerCohere__tiny-aya-global-prompt-userdetail-splitpass",
+      "title": "tiny-aya-global-prompt-userdetail-splitpass",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:JuliaKreutzerCohere/tiny-aya-global-prompt-userdetail",
+      "f": "hfm__JuliaKreutzerCohere__tiny-aya-global-prompt-userdetail",
+      "title": "tiny-aya-global-prompt-userdetail",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:JuliaKreutzerCohere/tiny-aya-global-prompt",
+      "f": "hfm__JuliaKreutzerCohere__tiny-aya-global-prompt",
+      "title": "tiny-aya-global-prompt",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:JuliaKreutzerCohere/tiny-aya-water-prompt",
+      "f": "hfm__JuliaKreutzerCohere__tiny-aya-water-prompt",
+      "title": "tiny-aya-water-prompt",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Mouhamadmm/tiny-aya-earth",
+      "f": "hfm__Mouhamadmm__tiny-aya-earth",
+      "title": "tiny-aya-earth",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:oxmo88/tiny-aya-earth-mlx-4bit",
+      "f": "hfm__oxmo88__tiny-aya-earth-mlx-4bit",
+      "title": "tiny-aya-earth-mlx-4bit",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:rita-cohere/iolai-tiny-aya-global-j-fmt",
+      "f": "hfm__rita-cohere__iolai-tiny-aya-global-j-fmt",
+      "title": "iolai-tiny-aya-global-j-fmt",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:rita-cohere/iolai-tiny-aya-global-j-greedy-fmt",
+      "f": "hfm__rita-cohere__iolai-tiny-aya-global-j-greedy-fmt",
+      "title": "iolai-tiny-aya-global-j-greedy-fmt",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:rita-cohere/iolai-tiny-aya-global-j-mv3-t06",
+      "f": "hfm__rita-cohere__iolai-tiny-aya-global-j-mv3-t06",
+      "title": "iolai-tiny-aya-global-j-mv3-t06",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:rita-cohere/iolai-tiny-aya-global-j-mv3",
+      "f": "hfm__rita-cohere__iolai-tiny-aya-global-j-mv3",
+      "title": "iolai-tiny-aya-global-j-mv3",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:rita-cohere/iolai-tiny-aya-global-j-mv5-fmt",
+      "f": "hfm__rita-cohere__iolai-tiny-aya-global-j-mv5-fmt",
+      "title": "iolai-tiny-aya-global-j-mv5-fmt",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:rita-cohere/iolai-tiny-aya-global-j-p0-reroll",
+      "f": "hfm__rita-cohere__iolai-tiny-aya-global-j-p0-reroll",
+      "title": "iolai-tiny-aya-global-j-p0-reroll",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:rita-cohere/iolai-tiny-aya-global-j-t03-fix",
+      "f": "hfm__rita-cohere__iolai-tiny-aya-global-j-t03-fix",
+      "title": "iolai-tiny-aya-global-j-t03-fix",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:rita-cohere/iolai-tiny-aya-global-j-t06",
+      "f": "hfm__rita-cohere__iolai-tiny-aya-global-j-t06",
+      "title": "iolai-tiny-aya-global-j-t06",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:rita-cohere/iolai-tiny-aya-global-j-t08-fix",
+      "f": "hfm__rita-cohere__iolai-tiny-aya-global-j-t08-fix",
+      "title": "iolai-tiny-aya-global-j-t08-fix",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:rita-cohere/iolai-tiny-aya-global",
+      "f": "hfm__rita-cohere__iolai-tiny-aya-global",
+      "title": "iolai-tiny-aya-global",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2608.08235,2509.14882,2412.04003,2205.13147,2406.16678,1810.04805,2604.02045,2007.01852,2101.06983,1909.00161,2609.09554,2311.00430,2610.20327,2610.20263,2602.16516,2605.15081,2402.07827,2603.11510,2609.28826,2506.10910,2305.11442,2006.03654,2111.09543,2409.18193,2510.13580,2507.22608,2502.10140,1910.01108,2103.10730,2505.24722,2203.15556,2407.01290,2212.03533,2210.15497,2505.17589,2103.12528,2001.08210,2610.11585,2508.17148,2005.07143,2309.15317,1804.00015,2305.10615,2210.00077,2106.07447,2111.09296,1607.04606,1802.06893,1612.03651,2105.00572&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2608.08235,2509.14882,2412.04003,2205.13147,2406.16678,1810.04805,2604.02045,2007.01852,2101.06983,1909.00161,2609.09554,2311.00430,2610.20327,2610.20263,2602.16516,2605.15081,2402.07827,2603.11510,2609.28826,2506.10910,2305.11442,2006.03654,2111.09543,2409.18193,2510.13580,2507.22608,2502.10140,1910.01108,2103.10730,2505.24722,2203.15556,2407.01290,2212.03533,2210.15497,2505.17589,2103.12528,2001.08210,2610.11585,2508.17148,2005.07143,2309.15317,1804.00015,2305.10615,2210.00077,2106.07447,2111.09296,1607.04606,1802.06893,1612.03651,2105.00572&max_results=50",
+    "fetched_at": "2026-11-27T06:27:54.542Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:27:54.542Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2608.08235,2509.14882,2412.04003,2205.13147,2406.16678,1810.04805,2604.02045,2007.01852,2101.06983,1909.00161,2609.09554,2311.00430,2610.20327,2610.20263,2602.16516,2605.15081,2402.07827,2603.11510,2609.28826,2506.10910,2305.11442,2006.03654,2111.09543,2409.18193,2510.13580,2507.22608,2502.10140,1910.01108,2103.10730,2505.24722,2203.15556,2407.01290,2212.03533,2210.15497,2505.17589,2103.12528,2001.08210,2610.11585,2508.17148,2005.07143,2309.15317,1804.00015,2305.10615,2210.00077,2106.07447,2111.09296,1607.04606,1802.06893,1612.03651,2105.00572&max_results=50"
+      }
+    ]
+  }
+}

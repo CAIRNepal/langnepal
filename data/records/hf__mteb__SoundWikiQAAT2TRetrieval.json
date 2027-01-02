@@ -1,0 +1,390 @@
+{
+  "id": "hf:mteb/SoundWikiQAAT2TRetrieval",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "SoundWikiQAAT2TRetrieval",
+  "hf_id": "mteb/SoundWikiQAAT2TRetrieval",
+  "url": "https://huggingface.co/datasets/mteb/SoundWikiQAAT2TRetrieval",
+  "author": "mteb",
+  "description": "How it was made Somebody plays a recording of an instrument, an animal, a machine or a spoken language and asks a question about it, such as \"Who invented this instrument?\". The right answers are passages of English Wikipedia. The recordings are from FSD50K and FLEURS, the passages from FineWiki. Candidates: rules find the thing in the labels and tags of each FSD50K recording. Each language has up to 8 FLEURS recordings. 89 questions were written by claude-opus-5-6. Selection:…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 97,
+  "scope": "multilingual",
+  "tasks": [
+    "other",
+    "text-to-audio"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "audio",
+    "text"
+  ],
+  "media": "audio",
+  "volume": {
+    "total": {
+      "rows": 6250,
+      "bytes": 148018884
+    },
+    "per_language": {},
+    "source": "cardData.dataset_info (Hub API)"
+  },
+  "size_category": "1K<n<10K",
+  "license": "cc-by-sa-4.0",
+  "gated": false,
+  "downloads": 129,
+  "likes": 1,
+  "created_at": "2026-12-30T22:28:52.000Z",
+  "last_modified": "2027-01-02T04:40:13.000Z",
+  "upstream_sha": "93a8c4ae05730736d47a5f2dbb6728f7373ffdc3",
+  "arxiv": [
+    "2502.13595",
+    "2210.07316"
+  ],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/mteb/SoundWikiQAAT2TRetrieval",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:npi"
+    ],
+    "first_seen_at": "2026-12-31T10:58:53.121Z",
+    "last_verified_at": "2027-01-02T10:26:23.874Z",
+    "upstream_sha": "93a8c4ae05730736d47a5f2dbb6728f7373ffdc3",
+    "upstream_last_modified": "2027-01-02T04:40:13.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+      "actor": "tekrajchhetri",
+      "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-31T10:58:53.121Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha a9065fe)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/52952160502"
+      },
+      {
+        "at": "2027-01-01T11:08:08.261Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha a9065fe → c889286",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53129764535"
+      },
+      {
+        "at": "2027-01-02T10:26:23.874Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha c889286 → 93a8c4a",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-sa-4.0",
+      "source": "https://huggingface.co/datasets/mteb/SoundWikiQAAT2TRetrieval",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "mteb"
+      ],
+      "source": "https://huggingface.co/datasets/mteb/SoundWikiQAAT2TRetrieval",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": {
+      "value": [
+        "LM-generated"
+      ],
+      "source": "https://huggingface.co/datasets/mteb/SoundWikiQAAT2TRetrieval/raw/93a8c4ae05730736d47a5f2dbb6728f7373ffdc3/README.md",
+      "via": "dataset card metadata"
+    },
+    "language_creators": null,
+    "source_datasets": {
+      "value": [
+        "HuggingFaceFW/finewiki",
+        "google/fleurs",
+        "Fhrozen/FSD50k"
+      ],
+      "source": "https://huggingface.co/datasets/mteb/SoundWikiQAAT2TRetrieval/raw/93a8c4ae05730736d47a5f2dbb6728f7373ffdc3/README.md",
+      "via": "dataset card metadata"
+    },
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "other",
+        "text-to-audio"
+      ],
+      "source": "https://huggingface.co/datasets/mteb/SoundWikiQAAT2TRetrieval",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{fonseca_fsd50k_2022,\n  author = {Fonseca, Eduardo and Favory, Xavier and Pons, Jordi and Font, Frederic and Serra, Xavier},\n  doi = {10.1109/TASLP.2021.3133208},\n  journal = {IEEE/ACM Transactions on Audio, Speech, and Language Processing},\n  keywords = {Videos;Task analysis;Labeling;Vocabulary;Speech recognition;Ontologies;Benchmark testing;Audio dataset;sound event;recognition;classification;tagging;data collection;environmental sound},\n  number = {},\n  pages = {829-852},\n  title = {FSD50K: An Open Dataset of Human-Labeled Sound Events},\n  volume = {30},\n  year = {2022},\n}\n\n@inproceedings{conneau_fleurs_2023,\n  author = {Conneau, Alexis and Ma, Min and Khanuja, Simran and Zhang, Yu and Axelrod, Vera and Dalmia, Siddharth and Riesa, Jason and Rivera, Clara and Bapna, Ankur},\n  booktitle = {2022 IEEE Spoken Language Technology Workshop (SLT)},\n  organization = {IEEE},\n  pages = {798--805},\n  title = {Fleurs: Few-shot learning evaluation of universal representations of speech},\n  year = {2023},\n}\n\n\n@article{enevoldsen_mmteb_2025,\n  title={MMTEB: Massive Multilingual Text Embedding Benchmark},\n  author={Kenneth Enevoldsen and Isaac Chung and Imene Kerboua and Márton Kardos and Ashwin Mathur and David Stap and Jay Gala and Wissam Siblini and Dominik Krzemiński and Genta Indra Winata and Saba Sturua and Saiteja Utpala and Mathieu Ciancone and Marion Schaeffer and Gabriel Sequeira and Diganta Misra and Shreeya Dhakal and Jonathan Rystrøm and Roman Solomatin and Ömer Çağatan and Akash Kundu and Martin Bernstorff and Shitao Xiao and Akshita Sukhlecha and Bhavish Pahwa and Rafał Poświata and Kranthi Kiran GV and Shawon Ashraf and Daniel Auras and Björn Plüster and Jan Philipp Harries and Loïc Magne and Isabelle Mohr and Mariya Hendriksen and Dawei Zhu and Hippolyte Gisserot-Boukhlef and Tom Aarsen and Jan Kostkan and Konrad Wojtasik and Taemin Lee and Marek Šuppa and Crystina Zhang and Roberta Rocca and Mohammed Hamdy and Andrianos Michail and John Yang and Manuel Faysse and Aleksei Vatolin and Nandan Thakur and Manan Dey and Dipam Vasani and Pranjal Chitale and Simone Tedeschi and Nguyen Tai and Artem Snegirev and Michael Günther and Mengzhou Xia and Weijia Shi and Xing Han Lù and Jordan Clive and Gayatri Krishnakumar and Anna Maksimova and Silvan Wehrli and Maria Tikhonova and Henil Panchal and Aleksandr Abramov and Malte Ostendorff and Zheng Liu and Simon Clematide and Lester James Miranda and Alena Fenogenova and Guangyu Song and Ruqiya Bin Safi and Wen-Ding Li and Alessia Borghini and Federico Cassano and Hongjin Su and Jimmy Lin and Howard Yen and Lasse Hansen and Sara Hooker and Chenghao Xiao and Vaibhav Adlakha and Orion Weller and Siva Reddy and Niklas Muennighoff},\n  publisher = {arXiv},\n  journal={arXiv preprint arXiv:2502.13595},\n  year={2025},\n  url={https://arxiv.org/abs/2502.13595},\n  doi = {10.48550/arXiv.2502.13595},\n}\n\n@article{muennighoff_mteb_2022,\n  author = {Muennighoff, Niklas and Tazi, Nouamane and Magne, Loïc and Reimers, Nils},\n  title = {MTEB: Massive Text Embedding Benchmark},\n  publisher = {arXiv},\n  journal={arXiv preprint arXiv:2210.07316},\n  year = {2022}\n  url = {https://arxiv.org/abs/2210.07316},\n  doi = {10.48550/ARXIV.2210.07316},\n}",
+      "source": "https://huggingface.co/datasets/mteb/SoundWikiQAAT2TRetrieval/raw/93a8c4ae05730736d47a5f2dbb6728f7373ffdc3/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/mteb/SoundWikiQAAT2TRetrieval/raw/93a8c4ae05730736d47a5f2dbb6728f7373ffdc3/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2027-01-02T10:26:51.859Z",
+      "upstream_sha": "93a8c4ae05730736d47a5f2dbb6728f7373ffdc3"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "arxiv:2210.07316",
+      "title": "MTEB: Massive Text Embedding Benchmark",
+      "year": 2022,
+      "authors": [
+        "Niklas Muennighoff",
+        "Nouamane Tazi",
+        "Loïc Magne",
+        "Nils Reimers"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2210.07316",
+      "pdf": "https://arxiv.org/pdf/2210.07316",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2027-01-02T10:27:12.343Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+        "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/mteb/SoundWikiQAAT2TRetrieval",
+          "https://huggingface.co/datasets/mteb/SoundWikiQAAT2TRetrieval/raw/93a8c4ae05730736d47a5f2dbb6728f7373ffdc3/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "arxiv:2502.13595",
+      "title": "MMTEB: Massive Multilingual Text Embedding Benchmark",
+      "year": 2025,
+      "authors": [
+        "Kenneth Enevoldsen",
+        "Isaac Chung",
+        "Imene Kerboua",
+        "Márton Kardos",
+        "Ashwin Mathur",
+        "David Stap",
+        "Jay Gala",
+        "Wissam Siblini"
+      ],
+      "venue": null,
+      "url": "https://arxiv.org/abs/2502.13595",
+      "pdf": "https://arxiv.org/pdf/2502.13595",
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2027-01-02T10:27:12.343Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+        "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+      },
+      "confidence": 0.95,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/mteb/SoundWikiQAAT2TRetrieval",
+          "https://huggingface.co/datasets/mteb/SoundWikiQAAT2TRetrieval/raw/93a8c4ae05730736d47a5f2dbb6728f7373ffdc3/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:arxiv-link",
+          "hf-tag:arxiv"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.1109/taslp.2021.3133208",
+      "title": "FSD50K: An Open Dataset of Human-Labeled Sound Events",
+      "year": 2022,
+      "authors": [
+        "Eduardo Fonseca",
+        "Xavier Favory",
+        "Jordi Pons",
+        "Frederic Font",
+        "Xavier Serra"
+      ],
+      "venue": "IEEE/ACM Transactions on Audio, Speech, and Language Processing",
+      "url": "http://dx.doi.org/10.1109/taslp.2021.3133208",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2027-01-02T10:27:12.343Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+        "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/mteb/SoundWikiQAAT2TRetrieval/raw/93a8c4ae05730736d47a5f2dbb6728f7373ffdc3/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.48550/arxiv.2210.07316",
+      "title": "MTEB: Massive Text Embedding Benchmark",
+      "year": 2022,
+      "authors": [
+        "Niklas Muennighoff",
+        "Nouamane Tazi",
+        "Loïc Magne",
+        "Nils Reimers"
+      ],
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2210.07316",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2027-01-02T10:27:12.343Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+        "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/mteb/SoundWikiQAAT2TRetrieval/raw/93a8c4ae05730736d47a5f2dbb6728f7373ffdc3/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.48550/arxiv.2502.13595",
+      "title": "MMTEB: Massive Multilingual Text Embedding Benchmark",
+      "year": 2025,
+      "authors": [
+        "Kenneth Enevoldsen",
+        "Isaac Chung",
+        "Imene Kerboua",
+        "Márton Kardos",
+        "Ashwin Mathur",
+        "David Stap",
+        "Jay Gala",
+        "Wissam Siblini"
+      ],
+      "venue": "arXiv",
+      "url": "https://arxiv.org/abs/2502.13595",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2027-01-02T10:27:12.343Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+        "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/mteb/SoundWikiQAAT2TRetrieval/raw/93a8c4ae05730736d47a5f2dbb6728f7373ffdc3/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.5281/zenodo.4060432",
+      "title": "FSD50K",
+      "year": 2020,
+      "authors": [
+        "Eduardo Fonseca",
+        "Xavier Favory",
+        "Jordi Pons",
+        "Frederic Font",
+        "Xavier Serra"
+      ],
+      "venue": "Zenodo",
+      "url": "https://zenodo.org/record/4060432",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2027-01-02T10:27:12.343Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+        "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/mteb/SoundWikiQAAT2TRetrieval/raw/93a8c4ae05730736d47a5f2dbb6728f7373ffdc3/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

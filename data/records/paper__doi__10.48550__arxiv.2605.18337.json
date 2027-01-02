@@ -1,0 +1,70 @@
+{
+  "id": "paper:doi:10.48550/arxiv.2605.18337",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Infini-News: Efficiently Queryable Access to 1.3 Billion Processed Common Crawl News Articles",
+  "url": "https://arxiv.org/abs/2605.18337",
+  "author": "Ruggero Marino Lazzaroni, Jana Lasser, Kirill Solovev",
+  "description": "Large-scale news corpora support a wide range of research in Computational Social Science and NLP, yet access remains constrained: commercial archives impose prohibitive costs and licensing restrictions, while open alternatives like Common Crawl's CC-News require terabyte-scale storage and computationally intensive processing. We present Infini-News, a retrieval toolkit and index for the entire CC-News archive from August 2016 to the latest available snapshot. Our contributions are threefold. First, we extract, clean the text, and parse the structured metadata of over 1.35B articles. Second, we enrich the corpus with language detection using three frontier language classifiers (GlotLID, lingua, and CommonLingua), and with multi-source geographic attribution that resolves a country of origin for 83.4% of articles across 222 countries. Third, we construct Infini-gram indexes: suffix-array ",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "text-generation",
+    "text-classification",
+    "text-retrieval"
+  ],
+  "year": 2026,
+  "license": null,
+  "paper": {
+    "id": "doi:10.48550/arxiv.2605.18337",
+    "status": "resolved",
+    "resolved_via": "https://doi.org/10.48550/arxiv.2605.18337",
+    "title": "Infini-News: Efficiently Queryable Access to 1.3 Billion Processed Common Crawl News Articles",
+    "authors": [
+      "Ruggero Marino Lazzaroni",
+      "Jana Lasser",
+      "Kirill Solovev"
+    ],
+    "year": 2026,
+    "venue": "arXiv",
+    "abstract": "Large-scale news corpora support a wide range of research in Computational Social Science and NLP, yet access remains constrained: commercial archives impose prohibitive costs and licensing restrictions, while open alternatives like Common Crawl's CC-News require terabyte-scale storage and computationally intensive processing. We present Infini-News, a retrieval toolkit and index for the entire CC-News archive from August 2016 to the latest available snapshot. Our contributions are threefold. First, we extract, clean the text, and parse the structured metadata of over 1.35B articles. Second, we enrich the corpus with language detection using three frontier language classifiers (GlotLID, lingua, and CommonLingua), and with multi-source geographic attribution that resolves a country of origin for 83.4% of articles across 222 countries. Third, we construct Infini-gram indexes: suffix-array structures that let researchers search the full archive for arbitrary text patterns in sub-second time. Together, these resources lower the barrier to longitudinal, cross-national media research.",
+    "url": "https://arxiv.org/abs/2605.18337",
+    "doi": "10.48550/arxiv.2605.18337",
+    "type": "article",
+    "fetched_at": "2026-11-27T06:21:21.327Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:ksolovev/fine-news",
+      "f": "hf__ksolovev__fine-news",
+      "title": "Fine-News",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:lambfool15/fine-news",
+      "f": "hf__lambfool15__fine-news",
+      "title": "Fine-News",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://doi.org/10.48550/arxiv.2605.18337",
+    "resolved_via": "https://doi.org/10.48550/arxiv.2605.18337",
+    "fetched_at": "2026-11-27T06:21:21.327Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:21.327Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from doi.org",
+        "ref": "https://doi.org/10.48550/arxiv.2605.18337"
+      }
+    ]
+  }
+}

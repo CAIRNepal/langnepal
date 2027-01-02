@@ -1,0 +1,191 @@
+{
+  "id": "paper:arxiv:2408.10441",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Goldfish: Monolingual Language Models for 350 Languages",
+  "url": "https://arxiv.org/abs/2408.10441",
+  "author": "Tyler A. Chang, Catherine Arnett, Zhuowen Tu et al.",
+  "description": "For many low-resource languages, the only available language models are large multilingual models trained on many languages simultaneously. Despite state-of-the-art performance on reasoning tasks, we find that these models still struggle with basic grammatical text generation in many languages. First, large multilingual models perform worse than bigrams for many languages (e.g. 24% of languages in XGLM 4.5B; 43% in BLOOM 7.1B) using FLORES perplexity as an evaluation metric. Second, when we train small monolingual models with only 125M parameters on 1GB or less data for 350 languages, these small models outperform large multilingual models both in perplexity and on a massively multilingual grammaticality benchmark. To facilitate future work on low-resource language modeling, we release Goldfish, a suite of over 1,000 small monolingual language models trained comparably for 350 languages.",
+  "languages": [
+    "bho",
+    "mag",
+    "mai",
+    "npi",
+    "new",
+    "sat"
+  ],
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "year": 2024,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2408.10441",
+    "arxiv": "2408.10441",
+    "title": "Goldfish: Monolingual Language Models for 350 Languages",
+    "abstract": "For many low-resource languages, the only available language models are large multilingual models trained on many languages simultaneously. Despite state-of-the-art performance on reasoning tasks, we find that these models still struggle with basic grammatical text generation in many languages. First, large multilingual models perform worse than bigrams for many languages (e.g. 24% of languages in XGLM 4.5B; 43% in BLOOM 7.1B) using FLORES perplexity as an evaluation metric. Second, when we train small monolingual models with only 125M parameters on 1GB or less data for 350 languages, these small models outperform large multilingual models both in perplexity and on a massively multilingual grammaticality benchmark. To facilitate future work on low-resource language modeling, we release Goldfish, a suite of over 1,000 small monolingual language models trained comparably for 350 languages. These models represent the first publicly-available monolingual language models for 215 of the languages included.",
+    "authors": [
+      "Tyler A. Chang",
+      "Catherine Arnett",
+      "Zhuowen Tu",
+      "Benjamin K. Bergen"
+    ],
+    "published": "2024-08-19T22:31:21Z",
+    "year": 2024,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL"
+    ],
+    "url": "https://arxiv.org/abs/2408.10441",
+    "pdf": "https://arxiv.org/pdf/2408.10441",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2412.03304,2411.19799,2504.07072,2610.29968,2611.10044,2112.08804,2610.03367,2309.07445,2605.29637,2603.14563,2010.14571,2004.11867,1912.06670,2604.20549,2412.08274,2502.04314,2603.16309,2205.08533,2511.09690,2303.15265,2610.19190,2408.10441,2404.16816,2502.12301,2203.10752,2101.00390,2007.10310,2104.08524,2410.03115,2408.03326,2404.10690,2307.07049,2508.13079,2503.10267,2602.13139,2305.13820,2506.18421,2009.03300,2307.16039,1801.07779,2510.24081,2502.13595,2210.07316,2004.10643,2603.17512,2602.23940,2607.13081,2008.00401,2305.15011,2411.15734&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:21:09.038Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:goldfish-models/fish-food",
+      "f": "hf__goldfish-models__fish-food",
+      "title": "Goldfish Datasets",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:goldfish-models/bho_deva_10mb",
+      "f": "hfm__goldfish-models__bho_deva_10mb",
+      "title": "bho_deva_10mb",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:goldfish-models/bho_deva_5mb",
+      "f": "hfm__goldfish-models__bho_deva_5mb",
+      "title": "bho_deva_5mb",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:goldfish-models/bho_deva_full",
+      "f": "hfm__goldfish-models__bho_deva_full",
+      "title": "bho_deva_full",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:goldfish-models/mag_deva_5mb",
+      "f": "hfm__goldfish-models__mag_deva_5mb",
+      "title": "mag_deva_5mb",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:goldfish-models/mag_deva_full",
+      "f": "hfm__goldfish-models__mag_deva_full",
+      "title": "mag_deva_full",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:goldfish-models/mai_deva_10mb",
+      "f": "hfm__goldfish-models__mai_deva_10mb",
+      "title": "mai_deva_10mb",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:goldfish-models/mai_deva_5mb",
+      "f": "hfm__goldfish-models__mai_deva_5mb",
+      "title": "mai_deva_5mb",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:goldfish-models/mai_deva_full",
+      "f": "hfm__goldfish-models__mai_deva_full",
+      "title": "mai_deva_full",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:goldfish-models/nep_deva_1000mb",
+      "f": "hfm__goldfish-models__nep_deva_1000mb",
+      "title": "nep_deva_1000mb",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:goldfish-models/nep_deva_100mb",
+      "f": "hfm__goldfish-models__nep_deva_100mb",
+      "title": "nep_deva_100mb",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:goldfish-models/nep_deva_10mb",
+      "f": "hfm__goldfish-models__nep_deva_10mb",
+      "title": "nep_deva_10mb",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:goldfish-models/nep_deva_5mb",
+      "f": "hfm__goldfish-models__nep_deva_5mb",
+      "title": "nep_deva_5mb",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:goldfish-models/new_deva_10mb",
+      "f": "hfm__goldfish-models__new_deva_10mb",
+      "title": "new_deva_10mb",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:goldfish-models/new_deva_5mb",
+      "f": "hfm__goldfish-models__new_deva_5mb",
+      "title": "new_deva_5mb",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:goldfish-models/new_deva_full",
+      "f": "hfm__goldfish-models__new_deva_full",
+      "title": "new_deva_full",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:goldfish-models/sat_olck_5mb",
+      "f": "hfm__goldfish-models__sat_olck_5mb",
+      "title": "sat_olck_5mb",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:goldfish-models/sat_olck_full",
+      "f": "hfm__goldfish-models__sat_olck_full",
+      "title": "sat_olck_full",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2412.03304,2411.19799,2504.07072,2610.29968,2611.10044,2112.08804,2610.03367,2309.07445,2605.29637,2603.14563,2010.14571,2004.11867,1912.06670,2604.20549,2412.08274,2502.04314,2603.16309,2205.08533,2511.09690,2303.15265,2610.19190,2408.10441,2404.16816,2502.12301,2203.10752,2101.00390,2007.10310,2104.08524,2410.03115,2408.03326,2404.10690,2307.07049,2508.13079,2503.10267,2602.13139,2305.13820,2506.18421,2009.03300,2307.16039,1801.07779,2510.24081,2502.13595,2210.07316,2004.10643,2603.17512,2602.23940,2607.13081,2008.00401,2305.15011,2411.15734&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2412.03304,2411.19799,2504.07072,2610.29968,2611.10044,2112.08804,2610.03367,2309.07445,2605.29637,2603.14563,2010.14571,2004.11867,1912.06670,2604.20549,2412.08274,2502.04314,2603.16309,2205.08533,2511.09690,2303.15265,2610.19190,2408.10441,2404.16816,2502.12301,2203.10752,2101.00390,2007.10310,2104.08524,2410.03115,2408.03326,2404.10690,2307.07049,2508.13079,2503.10267,2602.13139,2305.13820,2506.18421,2009.03300,2307.16039,1801.07779,2510.24081,2502.13595,2210.07316,2004.10643,2603.17512,2602.23940,2607.13081,2008.00401,2305.15011,2411.15734&max_results=50",
+    "fetched_at": "2026-11-27T06:21:09.038Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:09.038Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2412.03304,2411.19799,2504.07072,2610.29968,2611.10044,2112.08804,2610.03367,2309.07445,2605.29637,2603.14563,2010.14571,2004.11867,1912.06670,2604.20549,2412.08274,2502.04314,2603.16309,2205.08533,2511.09690,2303.15265,2610.19190,2408.10441,2404.16816,2502.12301,2203.10752,2101.00390,2007.10310,2104.08524,2410.03115,2408.03326,2404.10690,2307.07049,2508.13079,2503.10267,2602.13139,2305.13820,2506.18421,2009.03300,2307.16039,1801.07779,2510.24081,2502.13595,2210.07316,2004.10643,2603.17512,2602.23940,2607.13081,2008.00401,2305.15011,2411.15734&max_results=50"
+      }
+    ]
+  }
+}

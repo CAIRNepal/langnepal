@@ -1,0 +1,175 @@
+{
+  "id": "hf:chhatramani/nepal-court-judgements",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "nepal-court-judgements",
+  "hf_id": "chhatramani/nepal-court-judgements",
+  "url": "https://huggingface.co/datasets/chhatramani/nepal-court-judgements",
+  "author": "chhatramani",
+  "description": "Nepal Court Judgements Corpus Structured judgements from the courts of Nepal, built for NyayaLM pretraining and the NyayaDesk judgement database. Author: Chhatramani Yadav. Data curated using multi-agents from official public sources. Status: backfill complete for NKP and Supreme Court upload-report routes (2026-12-24). 37,136 documents / 327,682 chunks: NKP 10,539 (browse total 10,550; all 163 overflow months reconciled, residual 0), Supreme Court 26,203 with hearing-details…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "text-generation"
+  ],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": null,
+  "license": "other",
+  "gated": true,
+  "downloads": 52743,
+  "likes": 12,
+  "created_at": "2026-12-21T14:03:33.000Z",
+  "last_modified": "2027-01-02T01:18:02.000Z",
+  "upstream_sha": "46d8c114f3b82fe0f07d1bd54daf1645aec09418",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/chhatramani/nepal-court-judgements",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-24T10:26:07.011Z",
+    "last_verified_at": "2027-01-02T10:26:23.874Z",
+    "upstream_sha": "46d8c114f3b82fe0f07d1bd54daf1645aec09418",
+    "upstream_last_modified": "2027-01-02T01:18:02.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+      "actor": "tekrajchhetri",
+      "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-24T10:26:07.011Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha b07fb01)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51565167111"
+      },
+      {
+        "at": "2026-12-25T10:36:41.804Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha b07fb01 → 1bab013",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51771461777"
+      },
+      {
+        "at": "2026-12-26T10:02:26.516Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 1bab013 → 7f48142",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51931794690"
+      },
+      {
+        "at": "2026-12-27T10:19:51.401Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 7f48142 → eb44796",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/52093875155"
+      },
+      {
+        "at": "2026-12-28T11:34:13.425Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha eb44796 → 22b97d7",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/52286265035"
+      },
+      {
+        "at": "2026-12-29T11:00:39.719Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 22b97d7 → 59939b5",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/52506133986"
+      },
+      {
+        "at": "2026-12-30T10:48:00.955Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 59939b5 → 4dbaae2",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/52733937253"
+      },
+      {
+        "at": "2026-12-31T10:58:53.121Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 4dbaae2 → fa63598",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/52952160502"
+      },
+      {
+        "at": "2027-01-01T11:08:08.261Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha fa63598 → 22618c6",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53129764535"
+      },
+      {
+        "at": "2027-01-02T10:26:23.874Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 22618c6 → 46d8c11",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-court-judgements",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "chhatramani"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-court-judgements",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-generation"
+      ],
+      "source": "https://huggingface.co/datasets/chhatramani/nepal-court-judgements",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/chhatramani/nepal-court-judgements/raw/46d8c114f3b82fe0f07d1bd54daf1645aec09418/README.md",
+      "status": 401,
+      "missing": false,
+      "fetched_at": "2027-01-02T10:26:50.749Z",
+      "upstream_sha": "46d8c114f3b82fe0f07d1bd54daf1645aec09418"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

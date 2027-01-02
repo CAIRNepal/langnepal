@@ -1,0 +1,57 @@
+{
+  "id": "paper:doi:10.5281/zenodo.24231835",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "CommonsWire: code and source registry, no article text",
+  "url": "https://zenodo.org/doi/10.5281/zenodo.24231835",
+  "author": "Obada Kraishan",
+  "description": "The code and the source registry of CommonsWire, a full-text corpus of news articles whose publishers allow their text to be shared again (public domain and Creative Commons licenses). This record holds no article text and no index of the articles.\nIt holds the Python package that collects and builds the corpus (one request at a time, robots.txt and crawl-delays honored, blocks never worked around), the source registry (data/sources.csv: every source checked, the pages read, the dates, the exact words quoted as evidence of its terms, and its status), the documentation, and the takedown list (article ids only).\nThe articles are on Hugging Face (obadakr/commonswire), with a mirror on Kaggle, where an article can be removed on request, which a permanent record cannot do. Each article keeps its publisher's license and credit line on its row.\nThe code and the registry are CommonsWire's own wo",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [],
+  "year": 2026,
+  "license": null,
+  "paper": {
+    "id": "doi:10.5281/zenodo.24231835",
+    "status": "resolved",
+    "resolved_via": "https://doi.org/10.5281/zenodo.24231835",
+    "title": "CommonsWire: code and source registry, no article text",
+    "authors": [
+      "Obada Kraishan"
+    ],
+    "year": 2026,
+    "venue": "Zenodo",
+    "abstract": "The code and the source registry of CommonsWire, a full-text corpus of news articles whose publishers allow their text to be shared again (public domain and Creative Commons licenses). This record holds no article text and no index of the articles.\nIt holds the Python package that collects and builds the corpus (one request at a time, robots.txt and crawl-delays honored, blocks never worked around), the source registry (data/sources.csv: every source checked, the pages read, the dates, the exact words quoted as evidence of its terms, and its status), the documentation, and the takedown list (article ids only).\nThe articles are on Hugging Face (obadakr/commonswire), with a mirror on Kaggle, where an article can be removed on request, which a permanent record cannot do. Each article keeps its publisher's license and credit line on its row.\nThe code and the registry are CommonsWire's own work under the Apache License 2.0; the short quotes in the registry are the publishers' words, quoted as evidence of their terms.",
+    "url": "https://zenodo.org/doi/10.5281/zenodo.24231835",
+    "doi": "10.5281/zenodo.24231835",
+    "type": "software",
+    "fetched_at": "2026-11-27T06:21:45.705Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:obadakr/commonswire",
+      "f": "hf__obadakr__commonswire",
+      "title": "CommonsWire",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://doi.org/10.5281/zenodo.24231835",
+    "resolved_via": "https://doi.org/10.5281/zenodo.24231835",
+    "fetched_at": "2026-11-27T06:21:45.705Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:45.705Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from doi.org",
+        "ref": "https://doi.org/10.5281/zenodo.24231835"
+      }
+    ]
+  }
+}

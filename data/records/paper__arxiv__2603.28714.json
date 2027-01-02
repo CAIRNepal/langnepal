@@ -1,0 +1,127 @@
+{
+  "id": "paper:arxiv:2603.28714",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "VAANI: Capturing the language landscape for an inclusive digital India",
+  "url": "https://arxiv.org/abs/2603.28714",
+  "author": "Sujith Pulikodan, Abhayjeet Singh, Agneedh Basu et al.",
+  "description": "Voice based technologies have the potential to bridge digital accessibility gaps; however, existing datasets fail to capture the linguistic and regional diversity of Indic languages. We present Project VAANI, a large scale multimodal dataset designed to represent India's linguistic landscape across 165 districts. Speech data is collected using image based prompts to elicit spontaneous responses, while images are curated through a separate pipeline covering diverse themes across regions. The dataset undergoes a rigorous multi stage quality control process, combining automated and manual evaluation to ensure high audio quality and transcription accuracy. We release approximately 289K images, 31,255 hours of speech, and 2,043 hours of transcribed audio spanning 105 languages from 28 states and 3 union territories. Many of these languages are represented at this scale for the first time, mak",
+  "languages": [
+    "npi",
+    "mai",
+    "vjk",
+    "bho",
+    "mag",
+    "lep",
+    "sat"
+  ],
+  "scope": "focused",
+  "tasks": [
+    "automatic-speech-recognition",
+    "text-to-speech",
+    "image-to-text",
+    "text-to-image"
+  ],
+  "year": 2026,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2603.28714",
+    "arxiv": "2603.28714",
+    "title": "VAANI: Capturing the language landscape for an inclusive digital India",
+    "abstract": "Voice based technologies have the potential to bridge digital accessibility gaps; however, existing datasets fail to capture the linguistic and regional diversity of Indic languages. We present Project VAANI, a large scale multimodal dataset designed to represent India's linguistic landscape across 165 districts. Speech data is collected using image based prompts to elicit spontaneous responses, while images are curated through a separate pipeline covering diverse themes across regions. The dataset undergoes a rigorous multi stage quality control process, combining automated and manual evaluation to ensure high audio quality and transcription accuracy. We release approximately 289K images, 31,255 hours of speech, and 2,043 hours of transcribed audio spanning 105 languages from 28 states and 3 union territories. Many of these languages are represented at this scale for the first time, making VAANI a foundational resource for inclusive speech technology. The dataset enables the development of robust, multilingual, and multimodal models, and supports research in speech recognition, language understanding, and cross-modal learning for underrepresented languages.",
+    "authors": [
+      "Sujith Pulikodan",
+      "Abhayjeet Singh",
+      "Agneedh Basu",
+      "Nihar Desai",
+      "Pavan Kumar J",
+      "Pranav D Bhat",
+      "Raghu Dharmaraju",
+      "Ritika Gupta",
+      "Sathvik Udupa",
+      "Saurabh Kumar",
+      "Sumit Sharma",
+      "Visruth Sanka",
+      "Dinesh Tewari",
+      "Harsh Dhand",
+      "Amrita Kamat",
+      "Sukhwinder Singh",
+      "Shikhar Vashishth",
+      "Partha Talukdar",
+      "Raj Acharya",
+      "Prasanta Kumar Ghosh"
+    ],
+    "published": "2026-03-30T17:30:53Z",
+    "year": 2026,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "eess.AS"
+    ],
+    "url": "https://arxiv.org/abs/2603.28714",
+    "pdf": "https://arxiv.org/pdf/2603.28714",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:21:09.037Z"
+  },
+  "linked_records": [
+    {
+      "id": "hf:ARTPARK-IISc/Vaani-Benchmark-V1.0",
+      "f": "hf__ARTPARK-IISc__Vaani-Benchmark-V1.0",
+      "title": "Vaani-Benchmark-V1.0",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hf:ARTPARK-IISc/Vaani",
+      "f": "hf__ARTPARK-IISc__Vaani",
+      "title": "Vaani",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ARTPARK-IISc/SraVaani-0.5-live",
+      "f": "hfm__ARTPARK-IISc__SraVaani-0.5-live",
+      "title": "SraVaani-0.5-live",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Aditya109/whisper-small-bhojpuri-lora",
+      "f": "hfm__Aditya109__whisper-small-bhojpuri-lora",
+      "title": "whisper-small-bhojpuri-lora",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Aditya109/whisper-small-bhojpuri-merged",
+      "f": "hfm__Aditya109__whisper-small-bhojpuri-merged",
+      "title": "whisper-small-bhojpuri-merged",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:PavanKumarJ-ARTPARK/SraVaani-1.0-live-dev",
+      "f": "hfm__PavanKumarJ-ARTPARK__SraVaani-1.0-live-dev",
+      "title": "SraVaani-1.0-live-dev",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50",
+    "fetched_at": "2026-11-27T06:21:09.037Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:21:09.037Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=1607.01759,2205.03018,2106.03193,2605.12623,2503.11576,2305.15814,2305.16307,2403.06350,2602.22125,2506.01615,2411.04699,2506.09653,2406.12634,2605.16740,2409.12958,2510.16928,2509.04111,2512.13961,1910.10683,2508.08680,1902.00193,2305.13516,2407.00837,2205.12446,2207.04672,2603.28714,2606.08451,2511.01066,2309.09400,2510.25409,2512.00333,2211.01786,2412.09587,2405.09496,2410.01171,1902.01382,2409.17892,2603.07792,2506.20920,2109.07445,2406.17557,2605.09167,2305.12182,2410.23825,2309.13320,2310.16248,2305.08487,2603.19223,2507.18791,2402.06619&max_results=50"
+      }
+    ]
+  }
+}

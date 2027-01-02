@@ -1,0 +1,107 @@
+{
+  "id": "hfm:helloboyn/byt5-santali-to-english",
+  "type": "model",
+  "source": "huggingface",
+  "title": "byt5-santali-to-english",
+  "hf_id": "helloboyn/byt5-santali-to-english",
+  "url": "https://huggingface.co/helloboyn/byt5-santali-to-english",
+  "author": "helloboyn",
+  "description": "",
+  "languages": [
+    "sat"
+  ],
+  "language_count": 2,
+  "scope": "focused",
+  "tasks": [
+    "translation"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": null,
+  "base_model": [
+    "google/byt5-small"
+  ],
+  "datasets_used": [
+    "helloboyn/MMLoSo25-IT2-BT5-ES-MT"
+  ],
+  "license": null,
+  "gated": true,
+  "downloads": 0,
+  "likes": 1,
+  "created_at": "2026-12-29T22:18:58.000Z",
+  "last_modified": "2026-12-30T11:19:09.000Z",
+  "upstream_sha": "ce9afeceff979140e17688760cd01c298833f9d7",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/helloboyn/byt5-santali-to-english",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:sat"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-12-31T10:58:53.121Z",
+    "last_verified_at": "2027-01-02T10:26:23.874Z",
+    "upstream_sha": "ce9afeceff979140e17688760cd01c298833f9d7",
+    "upstream_last_modified": "2026-12-30T11:19:09.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+      "actor": "tekrajchhetri",
+      "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+    },
+    "history": [
+      {
+        "at": "2026-12-31T10:58:53.121Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha ce9afec)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/52952160502"
+      }
+    ]
+  },
+  "documentation": {
+    "license": null,
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "helloboyn"
+      ],
+      "source": "https://huggingface.co/helloboyn/byt5-santali-to-english",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "translation"
+      ],
+      "source": "https://huggingface.co/helloboyn/byt5-santali-to-english",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 0,
+    "missing": [
+      "license",
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

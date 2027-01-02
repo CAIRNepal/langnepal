@@ -1,0 +1,95 @@
+{
+  "id": "paper:arxiv:2305.11938",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "XTREME-UP: A User-Centric Scarce-Data Benchmark for Under-Represented Languages",
+  "url": "https://arxiv.org/abs/2305.11938",
+  "author": "Sebastian Ruder, Jonathan H. Clark, Alexander Gutkin et al.",
+  "description": "Data scarcity is a crucial issue for the development of highly multilingual NLP systems. Yet for many under-represented languages (ULs) -- languages for which NLP re-search is particularly far behind in meeting user needs -- it is feasible to annotate small amounts of data. Motivated by this, we propose XTREME-UP, a benchmark defined by: its focus on the scarce-data scenario rather than zero-shot; its focus on user-centric tasks -- tasks with broad adoption by speakers of high-resource languages; and its focus on under-represented languages where this scarce-data scenario tends to be most realistic. XTREME-UP evaluates the capabilities of language models across 88 under-represented languages over 9 key user-centric technologies including ASR, OCR, MT, and information access tasks that are of general utility. We create new datasets for OCR, autocomplete, semantic parsing, and transliterat",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [],
+  "year": 2023,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2305.11938",
+    "arxiv": "2305.11938",
+    "title": "XTREME-UP: A User-Centric Scarce-Data Benchmark for Under-Represented Languages",
+    "abstract": "Data scarcity is a crucial issue for the development of highly multilingual NLP systems. Yet for many under-represented languages (ULs) -- languages for which NLP re-search is particularly far behind in meeting user needs -- it is feasible to annotate small amounts of data. Motivated by this, we propose XTREME-UP, a benchmark defined by: its focus on the scarce-data scenario rather than zero-shot; its focus on user-centric tasks -- tasks with broad adoption by speakers of high-resource languages; and its focus on under-represented languages where this scarce-data scenario tends to be most realistic. XTREME-UP evaluates the capabilities of language models across 88 under-represented languages over 9 key user-centric technologies including ASR, OCR, MT, and information access tasks that are of general utility. We create new datasets for OCR, autocomplete, semantic parsing, and transliteration, and build on and refine existing datasets for other tasks. XTREME-UP provides methodology for evaluating many modeling scenarios including text-only, multi-modal (vision, audio, and text),supervised parameter tuning, and in-context learning. We evaluate commonly used models on the benchmark. We release all code and scripts to train and evaluate models",
+    "authors": [
+      "Sebastian Ruder",
+      "Jonathan H. Clark",
+      "Alexander Gutkin",
+      "Mihir Kale",
+      "Min Ma",
+      "Massimo Nicosia",
+      "Shruti Rijhwani",
+      "Parker Riley",
+      "Jean-Michel A. Sarr",
+      "Xinyi Wang",
+      "John Wieting",
+      "Nitish Gupta",
+      "Anna Katanova",
+      "Christo Kirov",
+      "Dana L. Dickinson",
+      "Brian Roark",
+      "Bidisha Samanta",
+      "Connie Tao",
+      "David I. Adelani",
+      "Vera Axelrod",
+      "Isaac Caswell",
+      "Colin Cherry",
+      "Dan Garrette",
+      "Reeve Ingle",
+      "Melvin Johnson",
+      "Dmitry Panteleev",
+      "Partha Talukdar"
+    ],
+    "published": "2023-05-19T18:00:03Z",
+    "year": 2023,
+    "doi": "10.18653/v1/2023.findings-emnlp.125",
+    "venue": null,
+    "categories": [
+      "cs.CL"
+    ],
+    "url": "https://arxiv.org/abs/2305.11938",
+    "pdf": "https://arxiv.org/pdf/2305.11938",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1907.11692,2307.08720,2303.10512,2512.04844,2601.03496,2508.01691,2307.07331,2403.10691,2305.11938,2608.12327,2406.01835,2406.19892,2601.09648,2212.04089,2305.11806,2309.11925,2310.10482,2608.24053,2310.08754,2312.00752,2211.15613,2208.07339,2502.14429,2501.18251,2305.13303&max_results=25",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:27:54.542Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:Tomlim/myt5-base",
+      "f": "hfm__Tomlim__myt5-base",
+      "title": "myt5-base",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Tomlim/myt5-large",
+      "f": "hfm__Tomlim__myt5-large",
+      "title": "myt5-large",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=1907.11692,2307.08720,2303.10512,2512.04844,2601.03496,2508.01691,2307.07331,2403.10691,2305.11938,2608.12327,2406.01835,2406.19892,2601.09648,2212.04089,2305.11806,2309.11925,2310.10482,2608.24053,2310.08754,2312.00752,2211.15613,2208.07339,2502.14429,2501.18251,2305.13303&max_results=25",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=1907.11692,2307.08720,2303.10512,2512.04844,2601.03496,2508.01691,2307.07331,2403.10691,2305.11938,2608.12327,2406.01835,2406.19892,2601.09648,2212.04089,2305.11806,2309.11925,2310.10482,2608.24053,2310.08754,2312.00752,2211.15613,2208.07339,2502.14429,2501.18251,2305.13303&max_results=25",
+    "fetched_at": "2026-11-27T06:27:54.542Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:27:54.542Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=1907.11692,2307.08720,2303.10512,2512.04844,2601.03496,2508.01691,2307.07331,2403.10691,2305.11938,2608.12327,2406.01835,2406.19892,2601.09648,2212.04089,2305.11806,2309.11925,2310.10482,2608.24053,2310.08754,2312.00752,2211.15613,2208.07339,2502.14429,2501.18251,2305.13303&max_results=25"
+      }
+    ]
+  }
+}

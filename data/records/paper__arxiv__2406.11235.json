@@ -1,0 +1,67 @@
+{
+  "id": "paper:arxiv:2406.11235",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "QTIP: Quantization with Trellises and Incoherence Processing",
+  "url": "https://arxiv.org/abs/2406.11235",
+  "author": "Albert Tseng, Qingyao Sun, David Hou et al.",
+  "description": "Post-training quantization (PTQ) reduces the memory footprint of LLMs by quantizing weights to low-precision datatypes. Since LLM inference is usually memory-bound, PTQ methods can improve inference throughput. Recent state-of-the-art PTQ approaches use vector quantization (VQ) to quantize multiple weights at once, which improves information utilization through better shaping. However, VQ requires a codebook with size exponential in the dimension. This limits current VQ-based PTQ works to low VQ dimensions ($\\le 8$) that in turn limit quantization quality. Here, we introduce QTIP, which instead uses trellis coded quantization (TCQ) to achieve ultra-high-dimensional quantization. TCQ uses a stateful decoder that separates the codebook size from the bitrate and effective dimension. QTIP introduces a spectrum of lookup-only to computed lookup-free trellis codes designed for a hardware-effic",
+  "languages": [
+    "npi"
+  ],
+  "scope": "multilingual",
+  "tasks": [
+    "image-text-to-text"
+  ],
+  "year": 2024,
+  "license": null,
+  "paper": {
+    "id": "arxiv:2406.11235",
+    "arxiv": "2406.11235",
+    "title": "QTIP: Quantization with Trellises and Incoherence Processing",
+    "abstract": "Post-training quantization (PTQ) reduces the memory footprint of LLMs by quantizing weights to low-precision datatypes. Since LLM inference is usually memory-bound, PTQ methods can improve inference throughput. Recent state-of-the-art PTQ approaches use vector quantization (VQ) to quantize multiple weights at once, which improves information utilization through better shaping. However, VQ requires a codebook with size exponential in the dimension. This limits current VQ-based PTQ works to low VQ dimensions ($\\le 8$) that in turn limit quantization quality. Here, we introduce QTIP, which instead uses trellis coded quantization (TCQ) to achieve ultra-high-dimensional quantization. TCQ uses a stateful decoder that separates the codebook size from the bitrate and effective dimension. QTIP introduces a spectrum of lookup-only to computed lookup-free trellis codes designed for a hardware-efficient \"bitshift\" trellis structure; these codes achieve state-of-the-art results in both quantization quality and inference speed.",
+    "authors": [
+      "Albert Tseng",
+      "Qingyao Sun",
+      "David Hou",
+      "Christopher De Sa"
+    ],
+    "published": "2024-06-17T06:03:13Z",
+    "year": 2024,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.LG"
+    ],
+    "url": "https://arxiv.org/abs/2406.11235",
+    "pdf": "https://arxiv.org/pdf/2406.11235",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2611.02134,2406.11235,2307.13304&max_results=3",
+    "status": "resolved",
+    "fetched_at": "2026-12-29T11:01:12.975Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:nbKPS/NemoChonk-Nano-95B-FITQ2-GGUF",
+      "f": "hfm__nbKPS__NemoChonk-Nano-95B-FITQ2-GGUF",
+      "title": "NemoChonk-Nano-95B-FITQ2-GGUF",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2611.02134,2406.11235,2307.13304&max_results=3",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2611.02134,2406.11235,2307.13304&max_results=3",
+    "fetched_at": "2026-12-29T11:01:12.975Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-12-29T11:01:12.975Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2611.02134,2406.11235,2307.13304&max_results=3"
+      }
+    ]
+  }
+}

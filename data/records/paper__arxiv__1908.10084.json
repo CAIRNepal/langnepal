@@ -1,0 +1,190 @@
+{
+  "id": "paper:arxiv:1908.10084",
+  "type": "paper",
+  "source": "paper-registry",
+  "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+  "url": "https://arxiv.org/abs/1908.10084",
+  "author": "Nils Reimers, Iryna Gurevych",
+  "description": "BERT (Devlin et al., 2018) and RoBERTa (Liu et al., 2019) has set a new state-of-the-art performance on sentence-pair regression tasks like semantic textual similarity (STS). However, it requires that both sentences are fed into the network, which causes a massive computational overhead: Finding the most similar pair in a collection of 10,000 sentences requires about 50 million inference computations (~65 hours) with BERT. The construction of BERT makes it unsuitable for semantic similarity search as well as for unsupervised tasks like clustering. In this publication, we present Sentence-BERT (SBERT), a modification of the pretrained BERT network that use siamese and triplet network structures to derive semantically meaningful sentence embeddings that can be compared using cosine-similarity. This reduces the effort for finding the most similar pair from 65 hours with BERT / RoBERTa to ab",
+  "languages": [
+    "npi",
+    "mai",
+    "awa",
+    "new",
+    "dty",
+    "sat"
+  ],
+  "scope": "focused",
+  "tasks": [
+    "sentence-similarity",
+    "feature-extraction"
+  ],
+  "year": 2019,
+  "license": null,
+  "paper": {
+    "id": "arxiv:1908.10084",
+    "arxiv": "1908.10084",
+    "title": "Sentence-BERT: Sentence Embeddings using Siamese BERT-Networks",
+    "abstract": "BERT (Devlin et al., 2018) and RoBERTa (Liu et al., 2019) has set a new state-of-the-art performance on sentence-pair regression tasks like semantic textual similarity (STS). However, it requires that both sentences are fed into the network, which causes a massive computational overhead: Finding the most similar pair in a collection of 10,000 sentences requires about 50 million inference computations (~65 hours) with BERT. The construction of BERT makes it unsuitable for semantic similarity search as well as for unsupervised tasks like clustering. In this publication, we present Sentence-BERT (SBERT), a modification of the pretrained BERT network that use siamese and triplet network structures to derive semantically meaningful sentence embeddings that can be compared using cosine-similarity. This reduces the effort for finding the most similar pair from 65 hours with BERT / RoBERTa to about 5 seconds with SBERT, while maintaining the accuracy from BERT. We evaluate SBERT and SRoBERTa on common STS tasks and transfer learning tasks, where it outperforms other state-of-the-art sentence embeddings methods.",
+    "authors": [
+      "Nils Reimers",
+      "Iryna Gurevych"
+    ],
+    "published": "2019-08-27T08:50:17Z",
+    "year": 2019,
+    "doi": null,
+    "venue": null,
+    "categories": [
+      "cs.CL"
+    ],
+    "url": "https://arxiv.org/abs/1908.10084",
+    "pdf": "https://arxiv.org/pdf/1908.10084",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "status": "resolved",
+    "fetched_at": "2026-11-27T06:27:54.542Z"
+  },
+  "linked_records": [
+    {
+      "id": "hfm:BounharAbdelaziz/ModernBERT-Arabic-Embeddings",
+      "f": "hfm__BounharAbdelaziz__ModernBERT-Arabic-Embeddings",
+      "title": "ModernBERT-Arabic-Embeddings",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:Funghang/e5-nepali-qa-ir",
+      "f": "hfm__Funghang__e5-nepali-qa-ir",
+      "title": "e5-nepali-qa-ir",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:RomainDarous/preTrained_meanPooling_mistranslationModel",
+      "f": "hfm__RomainDarous__preTrained_meanPooling_mistranslationModel",
+      "title": "preTrained_meanPooling_mistranslationModel",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:acostillio/SemantiSearchNepaliSbert",
+      "f": "hfm__acostillio__SemantiSearchNepaliSbert",
+      "title": "SemantiSearchNepaliSbert",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:jangedoo/all-miniLM-L6-v4-nepali",
+      "f": "hfm__jangedoo__all-miniLM-L6-v4-nepali",
+      "title": "all-miniLM-L6-v4-nepali",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:jangedoo/sanolm-v1",
+      "f": "hfm__jangedoo__sanolm-v1",
+      "title": "sanolm-v1",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ritesh-07/fine_tuned_model_02",
+      "f": "hfm__ritesh-07__fine_tuned_model_02",
+      "title": "fine_tuned_model_02",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ritesh-07/fine_tuned_model_03",
+      "f": "hfm__ritesh-07__fine_tuned_model_03",
+      "title": "fine_tuned_model_03",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ritesh-07/nepali-legal-e5-finetuned",
+      "f": "hfm__ritesh-07__nepali-legal-e5-finetuned",
+      "title": "nepali-legal-e5-finetuned",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ritesh-07/nepali_sentence_embedding_v1_m1",
+      "f": "hfm__ritesh-07__nepali_sentence_embedding_v1_m1",
+      "title": "nepali_sentence_embedding_v1_m1",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:ritesh-07/sbert-nepali-sevabot",
+      "f": "hfm__ritesh-07__sbert-nepali-sevabot",
+      "title": "sbert-nepali-sevabot",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:sultanbi/e5-base-kazakh",
+      "f": "hfm__sultanbi__e5-base-kazakh",
+      "title": "e5-base-kazakh",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:syubraj/sentence_similarity_nepali_v2",
+      "f": "hfm__syubraj__sentence_similarity_nepali_v2",
+      "title": "sentence_similarity_nepali_v2",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:upskyy/bge-m3-korean",
+      "f": "hfm__upskyy__bge-m3-korean",
+      "title": "bge-m3-korean",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:upskyy/e5-base-korean",
+      "f": "hfm__upskyy__e5-base-korean",
+      "title": "e5-base-korean",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:upskyy/e5-large-korean",
+      "f": "hfm__upskyy__e5-large-korean",
+      "title": "e5-large-korean",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:upskyy/e5-small-korean",
+      "f": "hfm__upskyy__e5-small-korean",
+      "title": "e5-small-korean",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    },
+    {
+      "id": "hfm:upskyy/gte-base-korean",
+      "f": "hfm__upskyy__gte-base-korean",
+      "title": "gte-base-korean",
+      "relation": "described_in",
+      "asserted_by": "upstream"
+    }
+  ],
+  "provenance": {
+    "source": "Paper registry (data/papers/papers.json)",
+    "source_url": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "resolved_via": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50",
+    "fetched_at": "2026-11-27T06:27:54.542Z",
+    "language_note": "Languages are inherited from the linked datasets, not asserted by the paper.",
+    "history": [
+      {
+        "at": "2026-11-27T06:27:54.542Z",
+        "action": "resolved",
+        "agent": "langnepal.enrich",
+        "detail": "metadata from export.arxiv.org",
+        "ref": "https://export.arxiv.org/api/query?id_list=2211.05100,1909.08053,2110.02861,2108.12409,2008.03415,1910.09700,2603.08823,2402.05672,2108.08787,2104.08663,2604.00688,2309.04662,2401.08417,1908.10084,1705.00652,2601.21337,2601.18184,2305.11129,1912.08777,2112.07916,2509.06888,2601.15621,2610.18010,2506.03793,2402.01912,2401.00368,2010.11934,2509.26507,2412.04506,2407.19669,2210.09984,2402.03216,2007.15207,2402.07440,2210.11621,2312.05187,2509.20354,2503.19786,2507.22062,2505.09388,2506.05176,2502.14786,2609.11977,1901.04085,2609.25379,2402.15059,2106.04624,2406.11717,2409.10173,2407.14679&max_results=50"
+      }
+    ]
+  }
+}

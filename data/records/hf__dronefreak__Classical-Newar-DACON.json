@@ -1,0 +1,197 @@
+{
+  "id": "hf:dronefreak/Classical-Newar-DACON",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Diachronic Annotated Corpus of Newar",
+  "hf_id": "dronefreak/Classical-Newar-DACON",
+  "url": "https://huggingface.co/datasets/dronefreak/Classical-Newar-DACON",
+  "author": "dronefreak",
+  "description": "Classical Newar: Four Texts from Nepal with Part-of-Speech Tags (DACON) Unofficial redistribution of the Diachronic Annotated Corpus of Newar. Newar is a Sino-Tibetan language of the Kathmandu Valley with a written tradition of about 900 years. The corpus has parts of a royal chronicle, a story collection, a Buddhist legend and an early palm-leaf document, with a tag for every word. Disclaimer This repository is not an official release. created by Alexander O'Neill…",
+  "languages": [
+    "new"
+  ],
+  "language_count": 1,
+  "scope": "focused",
+  "tasks": [
+    "token-classification",
+    "fill-mask"
+  ],
+  "task_ids": [],
+  "modalities": [
+    "tabular",
+    "text"
+  ],
+  "media": "text",
+  "volume": null,
+  "size_category": "n<1K",
+  "license": "cc-by-4.0",
+  "gated": false,
+  "downloads": 0,
+  "likes": 0,
+  "created_at": "2027-01-01T14:27:09.000Z",
+  "last_modified": "2027-01-01T14:27:47.000Z",
+  "upstream_sha": "4350b5547932116e33d3a88b6ae8ec72ffb273ab",
+  "arxiv": [],
+  "doi": null,
+  "inferred_languages": [
+    "new"
+  ],
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/dronefreak/Classical-Newar-DACON",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "search:newar=>new"
+    ],
+    "first_seen_at": "2027-01-02T10:26:23.874Z",
+    "last_verified_at": "2027-01-02T10:26:23.874Z",
+    "upstream_sha": "4350b5547932116e33d3a88b6ae8ec72ffb273ab",
+    "upstream_last_modified": "2027-01-01T14:27:47.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+      "actor": "tekrajchhetri",
+      "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2027-01-02T10:26:23.874Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 4350b55)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "cc-by-4.0",
+      "source": "https://huggingface.co/datasets/dronefreak/Classical-Newar-DACON",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "CC BY 4.0, as the Zenodo record states.",
+      "source": "https://huggingface.co/datasets/dronefreak/Classical-Newar-DACON/raw/4350b5547932116e33d3a88b6ae8ec72ffb273ab/README.md",
+      "via": "dataset card § License"
+    },
+    "curators": {
+      "value": [
+        "dronefreak"
+      ],
+      "source": "https://huggingface.co/datasets/dronefreak/Classical-Newar-DACON",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "token-classification",
+        "fill-mask"
+      ],
+      "source": "https://huggingface.co/datasets/dronefreak/Classical-Newar-DACON",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": {
+      "value": "@article{oneill2024dacon,\n  title   = {The Diachronic Annotated Corpus of {Newar}: from Manuscript to Morphosyntax},\n  author  = {O'Neill, Alexander and Meelen, Marieke},\n  journal = {Cahiers de Linguistique Asie Orientale},\n  year    = {2024}\n}\n\n@dataset{oneill2024daconData,\n  title     = {Diachronic Annotated Corpus of {Newar}},\n  author    = {O'Neill, Alexander and Meelen, Marieke},\n  publisher = {Zenodo},\n  year      = {2024},\n  doi       = {10.5281/zenodo.12887386}\n}",
+      "source": "https://huggingface.co/datasets/dronefreak/Classical-Newar-DACON/raw/4350b5547932116e33d3a88b6ae8ec72ffb273ab/README.md",
+      "via": "dataset card BibTeX"
+    },
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/dronefreak/Classical-Newar-DACON/raw/4350b5547932116e33d3a88b6ae8ec72ffb273ab/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2027-01-02T10:26:51.298Z",
+      "upstream_sha": "4350b5547932116e33d3a88b6ae8ec72ffb273ab"
+    },
+    "landing_page": null,
+    "score": 2,
+    "missing": [
+      "curators",
+      "collection",
+      "uses"
+    ]
+  },
+  "papers": [
+    {
+      "id": "doi:10.5281/zenodo.12887386",
+      "title": "Diachronic Annotated Corpus of Newar",
+      "year": 2024,
+      "authors": [
+        "Alexander O'Neill",
+        "Marieke Meelen"
+      ],
+      "venue": "Zenodo",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.12887386",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2027-01-02T10:27:12.353Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+        "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/dronefreak/Classical-Newar-DACON/raw/4350b5547932116e33d3a88b6ae8ec72ffb273ab/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    },
+    {
+      "id": "doi:10.5281/zenodo.13117923",
+      "title": "Classical Newar Annotation Manual: Part I: Preprocessing",
+      "year": 2024,
+      "authors": [
+        "Marieke Meelen",
+        "Alexander O'Neill"
+      ],
+      "venue": "Zenodo",
+      "url": "https://zenodo.org/doi/10.5281/zenodo.13117923",
+      "pdf": null,
+      "citation_count": null,
+      "relation": "described_in",
+      "asserted_by": {
+        "type": "upstream",
+        "name": "langnepal.enrich",
+        "at": "2027-01-02T10:27:12.353Z",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+        "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+      },
+      "confidence": 0.7,
+      "review": {
+        "status": "auto"
+      },
+      "evidence": {
+        "source_urls": [
+          "https://huggingface.co/datasets/dronefreak/Classical-Newar-DACON/raw/4350b5547932116e33d3a88b6ae8ec72ffb273ab/README.md"
+        ],
+        "method": [
+          "hf-dataset-card:doi"
+        ]
+      },
+      "relation_file": "data/relations/auto-upstream.json"
+    }
+  ]
+}

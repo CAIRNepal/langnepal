@@ -1,0 +1,108 @@
+{
+  "id": "hf:openislamicrepo/openislamicrepo",
+  "type": "dataset",
+  "source": "huggingface",
+  "title": "Open Islamic Repo",
+  "hf_id": "openislamicrepo/openislamicrepo",
+  "url": "https://huggingface.co/datasets/openislamicrepo/openislamicrepo",
+  "author": "openislamicrepo",
+  "description": "Open Islamic Repo This is a complete copy of openislamicrepo/openislamicrepo on GitHub, brought up to date after every release. Please send corrections there. FILES.tsv lists every file with its SHA-256 checksum, and release/ holds the files of the latest release. To take one folder: hf download openislamicrepo/openislamicrepo --repo-type dataset --include \"text/<folder>/*\" An open archive of Islamic scholarly works, with a catalog that connects them across the archives that…",
+  "languages": [
+    "npi"
+  ],
+  "language_count": 84,
+  "scope": "multilingual",
+  "tasks": [],
+  "task_ids": [],
+  "modalities": [],
+  "media": "text",
+  "volume": null,
+  "size_category": null,
+  "license": "other",
+  "gated": false,
+  "downloads": 646,
+  "likes": 1,
+  "created_at": "2026-12-30T20:58:34.000Z",
+  "last_modified": "2026-12-31T08:37:05.000Z",
+  "upstream_sha": "366939d2ce42386944591b31e486a7e5a8f1635d",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API",
+    "source_url": "https://huggingface.co/datasets/openislamicrepo/openislamicrepo",
+    "api_endpoint": "https://huggingface.co/api/datasets",
+    "matched_by": [
+      "tag:language:ne"
+    ],
+    "first_seen_at": "2026-12-31T10:58:53.121Z",
+    "last_verified_at": "2027-01-02T10:26:23.874Z",
+    "upstream_sha": "366939d2ce42386944591b31e486a7e5a8f1635d",
+    "upstream_last_modified": "2026-12-31T08:37:05.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+      "actor": "tekrajchhetri",
+      "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+    },
+    "metadata_license_note": "Metadata as published by the dataset authors on the Hugging Face Hub; the dataset license applies to the data itself.",
+    "history": [
+      {
+        "at": "2026-12-31T10:58:53.121Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha 366939d)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/52952160502"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "other",
+      "source": "https://huggingface.co/datasets/openislamicrepo/openislamicrepo",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": {
+      "value": "The catalog records and schemas are released under [CC BY 4.0](LICENSE).\n\n**The works themselves are not covered by that licence.** Each edition keeps the terms given in its own `license` field. The files in `text/openiti/`, `text/ganjoor/` and `text/works/` are under CC BY-NC-SA 4.0: they may not be used commercially, and adaptations must be shared under the same licence. The Quran texts of the Tanzil Project may be copied only without any change, with credit and a link to [tanzil.net](https://tanzil.net).\n\nIf you hold the rights to a text here and object to it, write to info@openislamicrepo.com.",
+      "source": "https://huggingface.co/datasets/openislamicrepo/openislamicrepo/raw/366939d2ce42386944591b31e486a7e5a8f1635d/README.md",
+      "via": "dataset card § Licence"
+    },
+    "curators": {
+      "value": [
+        "openislamicrepo"
+      ],
+      "source": "https://huggingface.co/datasets/openislamicrepo/openislamicrepo",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": null,
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": {
+      "url": "https://huggingface.co/datasets/openislamicrepo/openislamicrepo/raw/366939d2ce42386944591b31e486a7e5a8f1635d/README.md",
+      "status": 200,
+      "missing": false,
+      "fetched_at": "2026-12-31T10:59:26.164Z",
+      "upstream_sha": "366939d2ce42386944591b31e486a7e5a8f1635d"
+    },
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}

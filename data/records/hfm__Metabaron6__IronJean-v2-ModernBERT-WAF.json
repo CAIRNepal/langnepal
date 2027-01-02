@@ -1,0 +1,149 @@
+{
+  "id": "hfm:Metabaron6/IronJean-v2-ModernBERT-WAF",
+  "type": "model",
+  "source": "huggingface",
+  "title": "IronJean-v2-ModernBERT-WAF",
+  "hf_id": "Metabaron6/IronJean-v2-ModernBERT-WAF",
+  "url": "https://huggingface.co/Metabaron6/IronJean-v2-ModernBERT-WAF",
+  "author": "Metabaron6",
+  "description": "",
+  "languages": [
+    "npi",
+    "mai",
+    "bho",
+    "sat"
+  ],
+  "language_count": 126,
+  "scope": "multilingual",
+  "tasks": [
+    "text-classification"
+  ],
+  "modalities": [],
+  "media": "text",
+  "library": "transformers",
+  "base_model": [
+    "answerdotai/ModernBERT-base"
+  ],
+  "datasets_used": [],
+  "license": "apache-2.0",
+  "gated": false,
+  "downloads": 414,
+  "likes": 2,
+  "created_at": "2026-10-11T21:14:52.000Z",
+  "last_modified": "2027-01-01T14:40:49.000Z",
+  "upstream_sha": "9f867f5ab0548d58ca7951e92241acc1ee83f928",
+  "arxiv": [],
+  "doi": null,
+  "status": "active",
+  "provenance": {
+    "source": "Hugging Face Hub API (models)",
+    "source_url": "https://huggingface.co/Metabaron6/IronJean-v2-ModernBERT-WAF",
+    "api_endpoint": "https://huggingface.co/api/models",
+    "matched_by": [
+      "model-tag:bho",
+      "model-tag:mai",
+      "model-tag:ne",
+      "model-tag:sat"
+    ],
+    "language_rule": "Matched by bare language tag, accepted only when the model card language field declares the same code.",
+    "first_seen_at": "2026-12-16T14:26:22.782Z",
+    "last_verified_at": "2027-01-02T10:26:23.874Z",
+    "upstream_sha": "9f867f5ab0548d58ca7951e92241acc1ee83f928",
+    "upstream_last_modified": "2027-01-01T14:40:49.000Z",
+    "generated_by": {
+      "tool": "langnepal.fetch_hf",
+      "workflow": "Sync Hugging Face",
+      "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480",
+      "actor": "tekrajchhetri",
+      "code_version": "393e11aea5ae06ed29815b4e99e29524aeb4fd84"
+    },
+    "history": [
+      {
+        "at": "2026-12-16T14:26:22.782Z",
+        "action": "created",
+        "agent": "hf-sync",
+        "detail": "first harvested (upstream sha b3a4cdd)",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/49819322498"
+      },
+      {
+        "at": "2026-12-21T10:38:40.525Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha b3a4cdd → c6e1989",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/50782055557"
+      },
+      {
+        "at": "2026-12-23T10:04:09.311Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha c6e1989 → a8f359a",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/51304642896"
+      },
+      {
+        "at": "2026-12-28T11:34:13.425Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha a8f359a → 38eaff1",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/52286265035"
+      },
+      {
+        "at": "2027-01-01T11:08:08.261Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 38eaff1 → 700c2b6",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53129764535"
+      },
+      {
+        "at": "2027-01-02T10:26:23.874Z",
+        "action": "updated",
+        "agent": "hf-sync",
+        "detail": "upstream sha 700c2b6 → 9f867f5",
+        "run_url": "https://github.com/CAIRNepal/langnepal/actions/runs/53284406480"
+      }
+    ]
+  },
+  "documentation": {
+    "license": {
+      "value": "apache-2.0",
+      "source": "https://huggingface.co/Metabaron6/IronJean-v2-ModernBERT-WAF",
+      "via": "Hugging Face license tag"
+    },
+    "licensing_notes": null,
+    "curators": {
+      "value": [
+        "Metabaron6"
+      ],
+      "source": "https://huggingface.co/Metabaron6/IronJean-v2-ModernBERT-WAF",
+      "via": "Hub owner (uploader, may differ from curators)"
+    },
+    "curation_rationale": null,
+    "collection": null,
+    "source_producers": null,
+    "annotation": null,
+    "annotations_creators": null,
+    "language_creators": null,
+    "source_datasets": null,
+    "uses": null,
+    "out_of_scope": null,
+    "tasks": {
+      "value": [
+        "text-classification"
+      ],
+      "source": "https://huggingface.co/Metabaron6/IronJean-v2-ModernBERT-WAF",
+      "via": "Hugging Face task tags"
+    },
+    "limitations": null,
+    "personal_info": null,
+    "citation": null,
+    "audio_hours": null,
+    "card": null,
+    "landing_page": null,
+    "score": 1,
+    "missing": [
+      "curators",
+      "collection",
+      "uses",
+      "citation"
+    ]
+  }
+}
